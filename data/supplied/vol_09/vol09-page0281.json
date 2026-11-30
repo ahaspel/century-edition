@@ -1,0 +1,197 @@
+{
+ "volume": 9,
+ "page_number": 281,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary09whit/page/n280.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary09whit/page/n280.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-11-30",
+  "fetched_by": "alaemmle",
+  "angle": 0.0,
+  "column_width": 809,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     94,
+     2302,
+     134
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     134,
+     809,
+     1206
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1206,
+     809,
+     2239
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2239,
+     809,
+     3262
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     809,
+     134,
+     1558,
+     982
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     809,
+     982,
+     1558,
+     2073
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     809,
+     2073,
+     1558,
+     3067
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     809,
+     3067,
+     1558,
+     3262
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1558,
+     134,
+     2302,
+     1115
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1558,
+     1115,
+     2302,
+     2130
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1558,
+     2130,
+     2302,
+     3225
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1558,
+     3225,
+     2302,
+     3262
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Colle, Rafaello dal|267|Collyer, Robert}}",
+   "c1s1": "¶\n'''Colle''' (kol′le), '''Rafaello dal,''' or '''Rafaellino dal.''' Born at or near San Sepolcro, Tuscany, about 1490: died about 1540(?). An Italian painter, pupil of Raphael (whence his surname Rafaellino).\n\n'''Colleen Bawn''' (kol′ēn bân), '''The,''' or '''The Brides of Garry-Owen.''' A play by Dion Boucicault, founded on Gerald Griffin’s novel “The Collegians.” {{smaller|It was first played on Sept. 10, 1860. A novel with this title was published in 1861. See ''Collegians, The.''}}\n\n'''Collège de France''' (ko-läzh′ dė froṅs), or '''Collège Royal.''' An institution of learning founded by Francis I. in 1529. {{smaller|It was designed to promote the more advanced tendencies of the time, and to counteract the scholasticism of the university. It at first consisted of four chairs for instruction in Greek and Hebrew. Later were added medicine, mathematics, philosophy (in the reign of Henry II.), eloquence, botany, Arabic (Henry III.), and Syriac (Louis XIII.). In 1789 there were 18 chairs; in 1835 there were 24 chairs. There are about 40 at the present time. The Collège Royal, or Collège de France, was at first dependent upon the university for lecture-rooms. In 1610 a new building was commenced, which has been finished in the present century.}}\n\n'''Collège Mazarin''' (ko-läzh′ mä-zä-raṅ′). A college in Paris, founded by Mazarin, March 6, 1661. {{smaller|He endowed it, and gave it his library of 40,000 volumes. The building was erected on the site of the Tour de Nesle by the architect Le Vau, and was finished in 1672. In 1674 the new college was incorporated in the university. Its object was the gratuitous instruction and sustenance of sixty sons of gentlemen living in the four newly acquired provinces, Piguerol, Alsace, La Flandre, and Roussillon; hence its name “Collège des Quatre Nations” (‘College of the Four Nations’).}}\n\n'''College of the Four Nations.''' See ''Collège Mazarin.''",
+   "c1s2": "¶\n'''College of William and Mary.''' See ''William and Mary College.''\n\n'''Collegians''' (kọ-lē′ji-a̤nz), '''The.''' A novel by Gerald Griffin, issued anonymously in 1829. {{smaller|In 1861 an edition was produced, illustrated by Phiz, and called “The Colleen Bawn, or The Collegian’s Wife.” See ''Colleen Bawn.''}}\n\n'''Collegiants''' (kọ-lē′ji-a̤nts). A sect founded near Leyden, Holland, in 1619, the societies of which are called ''colleges.'' {{smaller|The sect spread rapidly in the Netherlands, and is still maintained there and in Hanover. In doctrine and practice the Collegiants resemble the Quakers, having no creed or organized ministry; but they believe in the necessity of baptism, which they administer by immersion.}}\n\n'''Colleoni''' (kol-lā-ō′nē), or '''Coleone''' (kō-lā-ō′ne), '''Bartolommeo.''' Born at Solza, near Bergamo, 1400: died Nov. 4, 1475. A noted Italian mercenary commander, the foremost tactician and disciplinarian of the 15th century. {{smaller|He was of an ancient and noble family which exercised a minor sovereignty over the province of Bergamo. He served in his youth under the principal ''condottieri,'' or mercenary generals, of the time; and in wars between Milan and Venice followed his advantage by serving either side at discretion. The Visconti of Milan cast him into prison, and the Council of Ten at Venice conspired for his assassination. In 1454 he finally became generalissimo of the land forces of Venice, and retained this post until his death. He was a patron of the arts. The most notable works which celebrate his greatness are the statue by Verrocchio and Leopardi in Venice, the best equestrian statue in existence (see ''Verrocchio'' and ''Leopardi''); the castle of Malpaga, near Bergamo, with its frescos; and the Colleoni chapel in the Alta Citta at Bergamo, with the tombs of Bartolommeo and his daughter Medea. The statue by Verrocchio stands before San Giovanni e Paolo in Venice. It}}",
+   "c1s3": "{{smaller|was cast in 1496, and is the second equestrian statue of the Italian Renaissance. It characterizes with striking naturalism the haughty and formidable mercenary soldier. The rich marble pedestal has Corinthian columns and entablature.}}\n\n'''Collet''' (kol′et), '''John.''' Born at London about 1725: died at Chelsea, Aug. 6, 1780. An English painter, chiefly of humorous scenes from low life.\n\n'''Colleton''' (kol′e-ton), '''James.''' Governor of South Carolina 1686–90. {{smaller|He received with his appointment the dignity of landgrave and 48,000 acres of land. He attempted in vain to enforce the recognition of Locke’s constitution by the colonial parliament. He was deposed and banished by the colonists on the proclamation of William and Mary, 1690.}}\n\n'''Colletta''' (kol-let′tä), '''Pietro.''' Born at Naples, Jan. 23, 1775: died at Florence, Nov. 11, 1833. A Neapolitan general. {{smaller|He was made intendant of Calabria by Murat in 1808, obtained the rank of general in 1812, was one of the leaders of the constitutional party under the Bourbons, and on the outbreak of the revolution of 1820 was sent as viceroy to Sicily. He was named minister of war in Feb., 1821, but was banished through Austrian intervention and retired to Florence. He wrote “Storia del reame di Napoli 1734–1825” (1834).}}\n\n'''Colliberts.''' See ''Cagots.''\n\n'''Collier''' (kol′yėr), '''Arthur.''' Born at Langford Magna, Wiltshire, Oct. 12, 1680: died there, 1732. An English clergyman and metaphysical writer, rector of Langford after 1704. {{smaller|His chief work is his “Clavis Universalis, or a New Inquiry into Truth, being a Demonstration of the Non-existence or Impossibility of an External World” (1713), in which he propounds a subjective idealism closely resembling that of Berkeley.}}",
+   "c2s1": "¶\n'''Collier, Jeremy.''' Born at Stow-cum-Qui, Cambridgeshire, Sept. 23, 1650: died at London, April 26, 1726. An English nonjuring clergyman, celebrated as a controversialist. {{smaller|He was graduated at Cambridge in 1673, was rector of Ampton in Suffolk 1679–85, and removed to London in the latter year, where he was for some time lecturer at Gray’s Inn. A political pamphlet in which he maintained that the withdrawal of the king was not an abdication, and that the throne was not vacant, caused his imprisonment for a short time in Newgate in 1688, and in 1692 he was again imprisoned, for political reasons. In 1696 he, with two other nonjuring clergymen, attended Sir John Friend and Sir William Parkyns (who were condemned to death as conspirators against the life of William) to the scaffold and absolved them, and, having concealed himself to avoid arrest, was outlawed (July 2). He wrote a large number of controversial pamphlets, a “Historical, Geographical, Genealogical, and Poetical Dictionary” (1701–21), a learned “Ecclesiastical History of Great Britain . . . to the End of the Reign of Charles II.” (1708–14), and the famous “Short View of the Immorality and Profaneness of the English Stage” (1698). The last work was a vigorous attack upon the coarseness of the contemporary theater, and produced a great impression, forcing from Dryden a confession of fault and a declaration of repentance, and unwilling recognition from other dramatists, and initiating a reformation.}}\n\n'''Collier, John Payne.''' Born at London, Jan. 11, 1789: died at Maidenhead, Sept. 17, 1883. An English journalist, lawyer, and Shakspe-",
+   "c2s2": "rian critic. {{smaller|He was a reporter for the “Times” 1809–1821, and parliamentary reporter, dramatic and literary critic, and editorial writer for the “Morning Chronicle” 1821–47. In 1847 he was appointed secretary of the royal commission on the British Museum, and continued in that office until 1850, when he returned to Maidenhead. He published a new edition of Dodsley’s “Old Plays” (1825–27), a “History of English Dramatic Poetry and Annals of the Stage” (1831), an edition of Shakspere (1842–1844), “Shakespeare’s Library” (1844), “A Booke of Roxburghe Ballads” (1847), “Extracts from the Registers of the Stationers’ Company” (1848–49), “The Dramatic Works of Thomas Heywood” (1850–51), “The Works of Edmund Spenser” (1862), a “Biographical and Critical Account of the Rarest Books in the English Language” (1865), “An Old Man’s Diary—Forty Years Ago” (1871–72), an edition of Shakspere (1875–78). His able and useful work on the older English literature is marred and brought under general suspicion by a series of literary frauds which he committed, of which the most notable is his use and defense of spurious annotations “by a seventeenth century hand” which he professed to have found on the margin of a copy of the second folio Shakspere originally belonging to one “Thomas Perkins,” and since known as the “Perkins Folio.”}}\n\n'''Colline Gate''' (kol′in gāt). [L. ''porta collina.''] A gate at the northeastern extremity of ancient Rome. Near here, Nov., 82 {{sc|b. c.}}, Sulla defeated the Samnites under Pontius.\n\n'''Collingwood''' (kol′ing-wu̇d), '''Cuthbert.''' Born at Newcastle-on-Tyne, Sept. 26, 1750: died at sea near Port Mahon, Balearic Islands, March 7, 1810. A noted English admiral, created Lord Collingwood in 1805. {{smaller|He was appointed lieutenant for his services, with a party of seamen, at the battle of Bunker Hill; was promoted to commander (succeeding Nelson) in 1779; served with distinction in command of the Excellent in the battle off Cape St. Vincent Feb. 14, 1797; became rear-admiral in 1799, with a command in the Channel fleet, and vice-admiral in 1804; was}}",
+   "c2s3": "{{smaller|second in command at the battle of Trafalgar; and on Nelson’s death, in that action, succeeded to the chief command.}}\n\n¶\n'''Collingwood.''' A lake port in Simcoe County, Ontario, Canada, situated on Georgiȧn Bay, Lake Huron, 72 miles northwest of Toronto. Population (1891), 4,940.\n\n'''Collingwood.''' A northeastern suburb of Melbourne, Australia.\n\n'''Collins''' (kol′inz), '''Anthony.''' Born at Heston or Isleworth, near London, June 21, 1676: died at London, Dec. 13, 1729. A noted English deist, a disciple and friend of John Locke. {{smaller|He published “An Essay Concerning the Use of Reason” (1707), “Priestcraft in Perfection” (1709), a “Discourse on Freethinking” (1713), “A Philosophical Enquiry Concerning Human Liberty” (1715), “A Discourse on the Grounds and Reasons of the Christian Religion” (1724), etc.}}\n\n'''Collins, Charles Allston.''' Born at Hampstead, near London, Jan. 25, 1828: died at London, April 9, 1873. An English painter (of the Preraphaelite school) and writer, brother of William Wilkie Collins. He married the younger daughter of Charles Dickens.\n\n'''Collins, John.''' Born at Bath, England, about 1742: died at Birmingham, England, May 2, 1808. An English actor and poet.\n\n'''Collins, Mortimer.''' Born at Plymouth, England, June 29, 1827: died at Knowl Hill, Berkshire, July 28, 1876. An English novelist, poet, and miscellaneous writer. {{smaller|He was mathematical}}",
+   "c2s4": "master of Queen Elizabeth’s College, Guernsey, 1850(?)–56, and after 1862 was occupied with literary work at his residence at Knowl Hill. He published “Idyls and Rhymes” (1865), “Sweet Anne Page” (1868), “The Inn of Strange Meetings, and Other Poems” (1871), “The Secret of Long Life” (1871), etc.\n\n'''Collins, Rev. Mr.''' A character in Jane Aus-",
+   "c3s1": "ten’s novel “Pride and Prejudice.” He is a self-conceited toady.\n\n'''Collins, William.''' Born at Chichester, England, Dec. 25, 1721: died there, June 12, 1759. An English poet. {{smaller|He was the son of a hatter who was twice mayor of Chichester; studied at Winchester and at Oxford, where he was graduated B. A. Nov. 18, 1743; and about 1745 went to London to follow literature as a profession. The later years of his life were obscured by insanity. He published “Persian Eclogues” (1742: republished as “Oriental Eclogues” 1757), “Odes” (1746), etc. His works have been edited by J. Langhorne (1765), Mrs. Barbauld (1797), A. Dyce (1827), and others.}}\n\n'''Collins, William.''' Born at London, Sept. 8, 1788: died at London, Feb. 17, 1847. A noted English landscape and figure painter, father of William Wilkie Collins.\n\n'''Collins, William Wilkie.''' Born at London, Jan. 8, 1824: died there, Sept. 23, 1889. An English novelist, son of William Collins (1788–1847): author of “The Dead Secret” (1857), “The Woman in White” (1860), “No Name” (1862), “Armadale” (1866), “The Moonstone” (1868), “The New Magdalen” (1873), “Man and Wife” (1870), etc. “No Thoroughfare,” in collaboration with Charles Dickens, appeared as a Christmas story in 1867.\n\n'''Collinson''' (kol′in-son), '''James.''' Born at Mansfield, Nottinghamshire, about 1825: died April, 1881. An English painter, one of the original members of the Preraphaelite Brotherhood, which he abandoned about 1850. His work",
+   "c3s2": "was unimportant.\n\n'''Collinson, Peter.''' Born in Westmoreland (?), England, Jan. 14, 1694: died in Essex, England, Aug. 11, 1768. An English botanist and natural philosopher.\n\n'''Collioure''' (ko-lyör′). A town in the department of Pyrénées-Orientales, France, situated on the Mediterranean 15 miles southeast of Perpignan. It has a castle and considerable trade in cork. Population (1891), commune, 3,411.\n\n'''Cölln''' (kėln), '''Georg Friedrich Wilibald Ferdinand von.''' Born at Örlinghausen, Lippe, Germany, 1766: died at Berlin, May 31, 1820. A German publicist. His works include “Vertraute Briefe,” etc. (1807–09), “Neue Feuerbrände” (1807–08), etc.\n\n'''Collombet''' (ko-lôṅ-bā′), '''François Zénon.''' Born at Siéges, Jura, France, March 28, 1808: died at Lyons, Oct. 16, 1853. A French Roman Catholic historian and littérateur. He wrote “Histoire de St. Jérôme” (1844), and many other historical and critical works.\n\n'''Collop Monday''' (kol′ọp mun′dā). The day before Shrove Tuesday: named from the custom of eating collops of salted meat and eggs on that day.\n\n'''Colloredo''' (kol-lō-rā′dō), '''Rudolf von.''' Born Nov. 2, 1585: died Jan. 24, 1657. An Austrian general in the Thirty Years’ War. {{smaller|As field-marshal of the imperial army he successfully defended Prague against the Swedes in 1648.}}\n\n'''Colloredo-Mansfeld''' (kol-lō-rā′dō-mäns′feld),",
+   "c3s3": "'''Hieronymus,''' Count '''von.''' Born at Wetzlar, Germany, March 30, 1775: died at Vienna, July 23, 1822. An Austrian general, distinguished in the campaign of 1813.\n\n'''Colloredo-Mels''' (mels) '''und Wallsee''' (väl′sā), Count '''Joseph Maria von.''' Born at Regensburg, Bavaria, Sept. 11, 1735: died Nov. 26, 1818. An Austrian general. {{smaller|He fought with distinction in the Seven Years’ War, and was minister of state and conference, and director of the council of war 1805–09.}}\n\n'''Collot-d’Herbois''' (ko-lō′der-bwä′), '''Jean Marie.''' Born at Paris about 1750: died in Cayenne, South America, Jan. 8, 1796. A French actor and revolutionist, notorious for his brutality. {{smaller|He was deputy to the Convention in 1792, and a member of the Committee of Public Safety in 1793. In Nov., 1793, he was sent with Fouché as judge to Lyons, by Robespierre, and executed his commission with great cruelty. An unsuccessful attempt upon his life was made May 23, 1794. Having become hostile to Robespierre, he joined the successful conspiracy against him (9 Thermidor), but was nevertheless expelled from the Convention (April, 1795) and transported. He published “Almanach du père Gérard” (1792).}}\n\n'''Collyer''' (kol′yėr), '''Joseph.''' Born at London, Sept. 14, 1748: died Dec. 24, 1827. A noted English engraver, member of the Royal Academy, and engraver to Queen Charlotte.\n\n'''Collyer, Robert.''' Born at Keighley, Yorkshire, England, Dec. 8, 1823. An American Unitarian clergyman. {{smaller|He was apprenticed to a blacksmith about 1837; emigrated to the United States in 1850; settled at Shoemakertown, Pennsylvania, where he followed the trade of a hammer-maker; joined the Unitarian Church in 1859; became a missionary to Chicago, where in 1860 he founded the Unity Church; and in 1879 became pastor of the Church of the Messiah in New York city. He wrote “Na-}}",
+   "c3s4": "ture and Life” (1866), “The Life that Now is” (1871), etc."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 1,
+    "input_tokens": 4,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 2669,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 12,
+    "input_tokens": 9904,
+    "output_tokens": 7735,
+    "cache_creation_input_tokens": 3966,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Colle, Rafaello dal|267|Collyer, Robert}}</noinclude>{{nop}}'''Colle''' (kol′le), '''Rafaello dal,''' or '''Rafaellino dal.''' Born at or near San Sepolcro, Tuscany, about 1490: died about 1540(?). An Italian painter, pupil of Raphael (whence his surname Rafaellino).\n\n'''Colleen Bawn''' (kol′ēn bân), '''The,''' or '''The Brides of Garry-Owen.''' A play by Dion Boucicault, founded on Gerald Griffin’s novel “The Collegians.” {{smaller|It was first played on Sept. 10, 1860. A novel with this title was published in 1861. See ''Collegians, The.''}}\n\n'''Collège de France''' (ko-läzh′ dė froṅs), or '''Collège Royal.''' An institution of learning founded by Francis I. in 1529. {{smaller|It was designed to promote the more advanced tendencies of the time, and to counteract the scholasticism of the university. It at first consisted of four chairs for instruction in Greek and Hebrew. Later were added medicine, mathematics, philosophy (in the reign of Henry II.), eloquence, botany, Arabic (Henry III.), and Syriac (Louis XIII.). In 1789 there were 18 chairs; in 1835 there were 24 chairs. There are about 40 at the present time. The Collège Royal, or Collège de France, was at first dependent upon the university for lecture-rooms. In 1610 a new building was commenced, which has been finished in the present century.}}\n\n'''Collège Mazarin''' (ko-läzh′ mä-zä-raṅ′). A college in Paris, founded by Mazarin, March 6, 1661. {{smaller|He endowed it, and gave it his library of 40,000 volumes. The building was erected on the site of the Tour de Nesle by the architect Le Vau, and was finished in 1672. In 1674 the new college was incorporated in the university. Its object was the gratuitous instruction and sustenance of sixty sons of gentlemen living in the four newly acquired provinces, Piguerol, Alsace, La Flandre, and Roussillon; hence its name “Collège des Quatre Nations” (‘College of the Four Nations’).}}\n\n'''College of the Four Nations.''' See ''Collège Mazarin.''\n\n'''College of William and Mary.''' See ''William and Mary College.''\n\n'''Collegians''' (kọ-lē′ji-a̤nz), '''The.''' A novel by Gerald Griffin, issued anonymously in 1829. {{smaller|In 1861 an edition was produced, illustrated by Phiz, and called “The Colleen Bawn, or The Collegian’s Wife.” See ''Colleen Bawn.''}}\n\n'''Collegiants''' (kọ-lē′ji-a̤nts). A sect founded near Leyden, Holland, in 1619, the societies of which are called ''colleges.'' {{smaller|The sect spread rapidly in the Netherlands, and is still maintained there and in Hanover. In doctrine and practice the Collegiants resemble the Quakers, having no creed or organized ministry; but they believe in the necessity of baptism, which they administer by immersion.}}\n\n'''Colleoni''' (kol-lā-ō′nē), or '''Coleone''' (kō-lā-ō′ne), '''Bartolommeo.''' Born at Solza, near Bergamo, 1400: died Nov. 4, 1475. A noted Italian mercenary commander, the foremost tactician and disciplinarian of the 15th century. {{smaller|He was of an ancient and noble family which exercised a minor sovereignty over the province of Bergamo. He served in his youth under the principal ''condottieri,'' or mercenary generals, of the time; and in wars between Milan and Venice followed his advantage by serving either side at discretion. The Visconti of Milan cast him into prison, and the Council of Ten at Venice conspired for his assassination. In 1454 he finally became generalissimo of the land forces of Venice, and retained this post until his death. He was a patron of the arts. The most notable works which celebrate his greatness are the statue by Verrocchio and Leopardi in Venice, the best equestrian statue in existence (see ''Verrocchio'' and ''Leopardi''); the castle of Malpaga, near Bergamo, with its frescos; and the Colleoni chapel in the Alta Citta at Bergamo, with the tombs of Bartolommeo and his daughter Medea. The statue by Verrocchio stands before San Giovanni e Paolo in Venice. It was cast in 1496, and is the second equestrian statue of the Italian Renaissance. It characterizes with striking naturalism the haughty and formidable mercenary soldier. The rich marble pedestal has Corinthian columns and entablature.}}\n\n'''Collet''' (kol′et), '''John.''' Born at London about 1725: died at Chelsea, Aug. 6, 1780. An English painter, chiefly of humorous scenes from low life.\n\n'''Colleton''' (kol′e-ton), '''James.''' Governor of South Carolina 1686–90. {{smaller|He received with his appointment the dignity of landgrave and 48,000 acres of land. He attempted in vain to enforce the recognition of Locke’s constitution by the colonial parliament. He was deposed and banished by the colonists on the proclamation of William and Mary, 1690.}}\n\n'''Colletta''' (kol-let′tä), '''Pietro.''' Born at Naples, Jan. 23, 1775: died at Florence, Nov. 11, 1833. A Neapolitan general. {{smaller|He was made intendant of Calabria by Murat in 1808, obtained the rank of general in 1812, was one of the leaders of the constitutional party under the Bourbons, and on the outbreak of the revolution of 1820 was sent as viceroy to Sicily. He was named minister of war in Feb., 1821, but was banished through Austrian intervention and retired to Florence. He wrote “Storia del reame di Napoli 1734–1825” (1834).}}\n\n'''Colliberts.''' See ''Cagots.''\n\n'''Collier''' (kol′yėr), '''Arthur.''' Born at Langford Magna, Wiltshire, Oct. 12, 1680: died there, 1732. An English clergyman and metaphysical writer, rector of Langford after 1704. {{smaller|His chief work is his “Clavis Universalis, or a New Inquiry into Truth, being a Demonstration of the Non-existence or Impossibility of an External World” (1713), in which he propounds a subjective idealism closely resembling that of Berkeley.}}\n\n'''Collier, Jeremy.''' Born at Stow-cum-Qui, Cambridgeshire, Sept. 23, 1650: died at London, April 26, 1726. An English nonjuring clergyman, celebrated as a controversialist. {{smaller|He was graduated at Cambridge in 1673, was rector of Ampton in Suffolk 1679–85, and removed to London in the latter year, where he was for some time lecturer at Gray’s Inn. A political pamphlet in which he maintained that the withdrawal of the king was not an abdication, and that the throne was not vacant, caused his imprisonment for a short time in Newgate in 1688, and in 1692 he was again imprisoned, for political reasons. In 1696 he, with two other nonjuring clergymen, attended Sir John Friend and Sir William Parkyns (who were condemned to death as conspirators against the life of William) to the scaffold and absolved them, and, having concealed himself to avoid arrest, was outlawed (July 2). He wrote a large number of controversial pamphlets, a “Historical, Geographical, Genealogical, and Poetical Dictionary” (1701–21), a learned “Ecclesiastical History of Great Britain . . . to the End of the Reign of Charles II.” (1708–14), and the famous “Short View of the Immorality and Profaneness of the English Stage” (1698). The last work was a vigorous attack upon the coarseness of the contemporary theater, and produced a great impression, forcing from Dryden a confession of fault and a declaration of repentance, and unwilling recognition from other dramatists, and initiating a reformation.}}\n\n'''Collier, John Payne.''' Born at London, Jan. 11, 1789: died at Maidenhead, Sept. 17, 1883. An English journalist, lawyer, and Shaksperian critic. {{smaller|He was a reporter for the “Times” 1809–1821, and parliamentary reporter, dramatic and literary critic, and editorial writer for the “Morning Chronicle” 1821–47. In 1847 he was appointed secretary of the royal commission on the British Museum, and continued in that office until 1850, when he returned to Maidenhead. He published a new edition of Dodsley’s “Old Plays” (1825–27), a “History of English Dramatic Poetry and Annals of the Stage” (1831), an edition of Shakspere (1842–1844), “Shakespeare’s Library” (1844), “A Booke of Roxburghe Ballads” (1847), “Extracts from the Registers of the Stationers’ Company” (1848–49), “The Dramatic Works of Thomas Heywood” (1850–51), “The Works of Edmund Spenser” (1862), a “Biographical and Critical Account of the Rarest Books in the English Language” (1865), “An Old Man’s Diary—Forty Years Ago” (1871–72), an edition of Shakspere (1875–78). His able and useful work on the older English literature is marred and brought under general suspicion by a series of literary frauds which he committed, of which the most notable is his use and defense of spurious annotations “by a seventeenth century hand” which he professed to have found on the margin of a copy of the second folio Shakspere originally belonging to one “Thomas Perkins,” and since known as the “Perkins Folio.”}}\n\n'''Colline Gate''' (kol′in gāt).   [L. ''porta collina.'']   A gate at the northeastern extremity of ancient Rome. Near here, Nov., 82 {{sc|b. c.}}, Sulla defeated the Samnites under Pontius.\n\n'''Collingwood''' (kol′ing-wu̇d), '''Cuthbert.''' Born at Newcastle-on-Tyne, Sept. 26, 1750: died at sea near Port Mahon, Balearic Islands, March 7, 1810. A noted English admiral, created Lord Collingwood in 1805. {{smaller|He was appointed lieutenant for his services, with a party of seamen, at the battle of Bunker Hill; was promoted to commander (succeeding Nelson) in 1779; served with distinction in command of the Excellent in the battle off Cape St. Vincent Feb. 14, 1797; became rear-admiral in 1799, with a command in the Channel fleet, and vice-admiral in 1804; was second in command at the battle of Trafalgar; and on Nelson’s death, in that action, succeeded to the chief command.}}\n\n'''Collingwood.''' A lake port in Simcoe County, Ontario, Canada, situated on Georgiȧn Bay, Lake Huron, 72 miles northwest of Toronto. Population (1891), 4,940.\n\n'''Collingwood.''' A northeastern suburb of Melbourne, Australia.\n\n'''Collins''' (kol′inz), '''Anthony.''' Born at Heston or Isleworth, near London, June 21, 1676: died at London, Dec. 13, 1729. A noted English deist, a disciple and friend of John Locke. {{smaller|He published “An Essay Concerning the Use of Reason” (1707), “Priestcraft in Perfection” (1709), a “Discourse on Freethinking” (1713), “A Philosophical Enquiry Concerning Human Liberty” (1715), “A Discourse on the Grounds and Reasons of the Christian Religion” (1724), etc.}}\n\n'''Collins, Charles Allston.''' Born at Hampstead, near London, Jan. 25, 1828: died at London, April 9, 1873. An English painter (of the Preraphaelite school) and writer, brother of William Wilkie Collins. He married the younger daughter of Charles Dickens.\n\n'''Collins, John.''' Born at Bath, England, about 1742: died at Birmingham, England, May 2, 1808. An English actor and poet.\n\n'''Collins, Mortimer.''' Born at Plymouth, England, June 29, 1827: died at Knowl Hill, Berkshire, July 28, 1876. An English novelist, poet, and miscellaneous writer. {{smaller|He was mathematical}} master of Queen Elizabeth’s College, Guernsey, 1850(?)–56, and after 1862 was occupied with literary work at his residence at Knowl Hill. He published “Idyls and Rhymes” (1865), “Sweet Anne Page” (1868), “The Inn of Strange Meetings, and Other Poems” (1871), “The Secret of Long Life” (1871), etc.\n\n'''Collins, Rev. Mr.''' A character in Jane Austen’s novel “Pride and Prejudice.” He is a self-conceited toady.\n\n'''Collins, William.''' Born at Chichester, England, Dec. 25, 1721: died there, June 12, 1759. An English poet. {{smaller|He was the son of a hatter who was twice mayor of Chichester; studied at Winchester and at Oxford, where he was graduated B. A. Nov. 18, 1743; and about 1745 went to London to follow literature as a profession. The later years of his life were obscured by insanity. He published “Persian Eclogues” (1742: republished as “Oriental Eclogues” 1757), “Odes” (1746), etc. His works have been edited by J. Langhorne (1765), Mrs. Barbauld (1797), A. Dyce (1827), and others.}}\n\n'''Collins, William.''' Born at London, Sept. 8, 1788: died at London, Feb. 17, 1847. A noted English landscape and figure painter, father of William Wilkie Collins.\n\n'''Collins, William Wilkie.''' Born at London, Jan. 8, 1824: died there, Sept. 23, 1889. An English novelist, son of William Collins (1788–1847): author of “The Dead Secret” (1857), “The Woman in White” (1860), “No Name” (1862), “Armadale” (1866), “The Moonstone” (1868), “The New Magdalen” (1873), “Man and Wife” (1870), etc. “No Thoroughfare,” in collaboration with Charles Dickens, appeared as a Christmas story in 1867.\n\n'''Collinson''' (kol′in-son), '''James.''' Born at Mansfield, Nottinghamshire, about 1825: died April, 1881. An English painter, one of the original members of the Preraphaelite Brotherhood, which he abandoned about 1850. His work was unimportant.\n\n'''Collinson, Peter.''' Born in Westmoreland (?), England, Jan. 14, 1694: died in Essex, England, Aug. 11, 1768. An English botanist and natural philosopher.\n\n'''Collioure''' (ko-lyör′). A town in the department of Pyrénées-Orientales, France, situated on the Mediterranean 15 miles southeast of Perpignan. It has a castle and considerable trade in cork. Population (1891), commune, 3,411.\n\n'''Cölln''' (kėln), '''Georg Friedrich Wilibald Ferdinand von.''' Born at Örlinghausen, Lippe, Germany, 1766: died at Berlin, May 31, 1820. A German publicist. His works include “Vertraute Briefe,” etc. (1807–09), “Neue Feuerbrände” (1807–08), etc.\n\n'''Collombet''' (ko-lôṅ-bā′), '''François Zénon.''' Born at Siéges, Jura, France, March 28, 1808: died at Lyons, Oct. 16, 1853. A French Roman Catholic historian and littérateur. He wrote “Histoire de St. Jérôme” (1844), and many other historical and critical works.\n\n'''Collop Monday''' (kol′ọp mun′dā). The day before Shrove Tuesday: named from the custom of eating collops of salted meat and eggs on that day.\n\n'''Colloredo''' (kol-lō-rā′dō), '''Rudolf von.''' Born Nov. 2, 1585: died Jan. 24, 1657. An Austrian general in the Thirty Years’ War. {{smaller|As field-marshal of the imperial army he successfully defended Prague against the Swedes in 1648.}}\n\n'''Colloredo-Mansfeld''' (kol-lō-rā′dō-mäns′feld), '''Hieronymus,''' Count '''von.''' Born at Wetzlar, Germany, March 30, 1775: died at Vienna, July 23, 1822. An Austrian general, distinguished in the campaign of 1813.\n\n'''Colloredo-Mels''' (mels) '''und Wallsee''' (väl′sā), Count '''Joseph Maria von.''' Born at Regensburg, Bavaria, Sept. 11, 1735: died Nov. 26, 1818. An Austrian general. {{smaller|He fought with distinction in the Seven Years’ War, and was minister of state and conference, and director of the council of war 1805–09.}}\n\n'''Collot-d’Herbois''' (ko-lō′der-bwä′), '''Jean Marie.''' Born at Paris about 1750: died in Cayenne, South America, Jan. 8, 1796. A French actor and revolutionist, notorious for his brutality. {{smaller|He was deputy to the Convention in 1792, and a member of the Committee of Public Safety in 1793. In Nov., 1793, he was sent with Fouché as judge to Lyons, by Robespierre, and executed his commission with great cruelty. An unsuccessful attempt upon his life was made May 23, 1794. Having become hostile to Robespierre, he joined the successful conspiracy against him (9 Thermidor), but was nevertheless expelled from the Convention (April, 1795) and transported. He published “Almanach du père Gérard” (1792).}}\n\n'''Collyer''' (kol′yėr), '''Joseph.''' Born at London, Sept. 14, 1748: died Dec. 24, 1827. A noted English engraver, member of the Royal Academy, and engraver to Queen Charlotte.\n\n'''Collyer, Robert.''' Born at Keighley, Yorkshire, England, Dec. 8, 1823. An American Unitarian clergyman. {{smaller|He was apprenticed to a blacksmith about 1837; emigrated to the United States in 1850; settled at Shoemakertown, Pennsylvania, where he followed the trade of a hammer-maker; joined the Unitarian Church in 1859; became a missionary to Chicago, where in 1860 he founded the Unity Church; and in 1879 became pastor of the Church of the Messiah in New York city. He wrote “Nature}} and Life” (1866), “The Life that Now is” (1871), etc.<noinclude><references/></noinclude>"
+}
