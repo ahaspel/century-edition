@@ -1,0 +1,209 @@
+{
+ "volume": 9,
+ "page_number": 448,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary09whit/page/n447.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary09whit/page/n447.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-11-30",
+  "fetched_by": "alaemmle",
+  "angle": 0.0,
+  "column_width": 819,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     147,
+     0,
+     2453,
+     142
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     147,
+     142,
+     886,
+     1150
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     147,
+     1150,
+     886,
+     2136
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     147,
+     2136,
+     886,
+     2797
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     147,
+     2797,
+     886,
+     3406
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     142,
+     1634,
+     1157
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     1157,
+     1634,
+     2252
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     2252,
+     1634,
+     3337
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     3337,
+     1634,
+     3406
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1634,
+     142,
+     2453,
+     1242
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1634,
+     1242,
+     2453,
+     2279
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1634,
+     2279,
+     2453,
+     2345
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1634,
+     2345,
+     2453,
+     3406
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Germany|434|Gervinus}}",
+   "c1s1": "''Germania'', Gr. Γερμανία, from L. ''Germani'', Gr. Γερμανοί, Germans. Another name appears in the obs. E. ''Almain'', ''Almayne'', from F. ''Allemagne'', Sp. ''Alemánia'', Pg. ''Alemania'', It. ''Alemagna'', ML. ''Alamania'', ''Alemannia'', from ''Alemanni'', ''Alamanni'', the Alamanni (which see). A third name is the obs. E. ''Dutchland'', ME. ''Duchelond'', D. ''Duitschland'', G. ''Deutschland''.] A country of central Europe. {{smaller|The country has been of widely different extent, and the name of different significance, at different times. The present Germany, or the German Empire (G. ''Deutsches Reich''), one of the great European powers, is bounded by the North Sea, Denmark, and the Baltic Sea on the north, Russia and Austria-Hungary on the east, Austria-Hungary (partly separated by the Sudetic Mountains, Riesengebirge, Erzgebirge, and Alps) and Switzerland (separated mainly by the Rhine and Lake of Constance) on the south, and France (partly separated by the Vosges), Luxemburg (separated by the Moselle and Our), Belgium, and the Netherlands on the west. It extends from lat. 47° 16′ to 55° 54′ N., and from long. 5° 52′ to 22° 53′ E. The northern part belongs to the great northern plain; the middle and southern parts are generally hilly and mountainous. The chief mountains are the Alps, Black Forest, Vosges, Swabian and Franconian Jura, Fichtelgebirge, Erzgebirge, Taunus, Thüringerwald, Harz, mountains of Westphalia and the Rhine, Riesengebirge, and Böhmerwald. The chief rivers are the Rhine (with the Moselle, Neckar, and Main), Ems, Weser, Elbe, Oder, Vistula, and Danube. The main products are grain, beet-root, hemp, flax, and wine. There are mines of iron, coal, salt, copper, zinc, lead, silver, etc., and important manufactures of cotton, woolen, linen, iron, steel, sugar, beer, etc. Germany contains 26 states: Prussia, Bavaria, Würtemberg, Baden, Saxony, Hesse, Mecklenburg-Schwerin, Mecklenburg-Strelitz, Oldenburg, Brunswick, Saxe-Weimar-Eisenach, Saxe-Coburg-Gotha, Saxe-Mein-}}",
+   "c1s2": "ingen, Saxe-Altenburg, Waldeck, Lippe, Schaumburg-Lippe, Reuss (elder line), Reuss (younger line), Anhalt, Schwarzburg-Rudolstadt, Schwarzburg-Sondershausen, Hamburg, Bremen, Lübeck, and the “Reichsland” Alsace-Lorraine. The government is a constitutional monarchy; the King of Prussia is hereditary German emperor. The legislature consists of a Bundesrat of 58 members and a Reichstag of 397 members. The language of the great majority is German; other nationalities are Poles, Lithuanians, Wends, Czechs, Danes, French, and Walloons. The religion of a large majority is Protestant; about 35 per cent. are Roman Catholics. The foreign dependencies are Togoland, Kamerun, German Southwest Africa (protectorate), German East Africa (protectorate), Kaiser Wilhelm’s Land (a protectorate in Papua), Bismarck Archipelago (protectorate), Solomon Islands, and Marshall Islands. The present empire replaced the North German Confederation, and is based on treaties between that body and the different South German states. William I., king of Prussia, was proclaimed emperor at Versailles, Jan. 18, 1871. The empire was one result of the successful war with France in 1870–71. Recent events have been the “Kulturkampf,” the rise of the Social Democrats, the union of the three emperors (of Germany, Austria-Hungary, and Russia), replaced by the Triple Alliance (Germany, Austria-Hungary, and Italy), the acquisition since 1884 of foreign dependencies and “spheres of influence,” and the retirement of Bismarck in 1890. (See ''Germania'', ''Holy Roman Empire'', and ''German Confederation''; also ''Prussia'', ''Bavaria'', and the different states.) Area, 208,738 square miles. Population (1890), 49,428,470.\n{{smaller block|He [Tacitus] includes in Germany all the countries lying north of the Danube and west of the line of the Vistula, as far as the Arctic Regions: taking in Bohemia, Silesia, Poland, Pomerania, and a vast number of Slavonian districts besides, over an area about three times as large as that which is now allowed to the Teutonic stock.\n{{right|''Elton'', Origins of Eng. Hist., p. 41.}}}}",
+   "c1s3": "¶\n'''Germersheim''' (ger′mers-hīm). A fortified town in the Palatinate, Bavaria, situated at the junction of the Queich with the Rhine, 8 miles southwest of Spires. {{smaller|It is an important strategic point, and was the scene of a defeat of the French under Beauharnais by the Austrians under Wurmser, July 19 and 22, 1793. Population (1890), 6,038.}}\n\n'''Germinal''' (zhãr-mē-näl′). [F., ‘the germinating.’] The name adopted in 1793 by the National Convention of the first French republic for the seventh month of the year. {{smaller|It consisted of 30 days, beginning in the years 1 to 7 with March 21, and in the years 8 to 13 with March 22.}}\n\n'''Germinal Insurrection.''' The insurrection (“bread riots”) at Paris against the Convention, 12th Germinal, year III (April 1, 1795).\n\n'''Gero''' (gā′rō). Died May 20, 965. A German hero. {{smaller|He was made margrave of the Ostmark in 939, and compelled the Slavic tribes between the Elbe and the Oder to acknowledge his suzerainty. He is referred to in the “Niebelungenlied.”}}\n\n'''Gérôme''' (zhā-rōm′), '''Jean Léon.''' Born at Vesoul,",
+   "c1s4": "Haute-Saône, May 11, 1824. A celebrated French painter, a pupil of Paul Delaroche. {{smaller|He studied in Italy 1844–45, and later traveled in Turkey, Egypt, and elsewhere. He became professor of painting at the Academy of Fine Arts in 1863. His first appearance at the Salon was in 1847. His works include “Madonna and St. John” (1848), “Anacreon with Bacchus and Cupid” (1848), “Bacchus and Cupid Intoxicated” (1850), “Greek Interior,” “Souvenir of Italy” (1851), “View of Pæstum” (1852), “An Idyl” (1853), “Russian Concert,” “Age of Augustus” (1855), “Egyptian Recruits crossing the Desert,” “Memnon and Sesostris,” “Camels at a Watering-place” (1857). “Gladiators saluting Cæsar,” “King Candaules” (1859), “Phryne before the Tribunal,” “Alcibiades in the House of Aspasia,” “Rembrandt Etching” (1861), “Prisoner” (1863), “Reception of Siamese Ambassadors at Fontainebleau,” “Prayer” (1865) “Cleopatra and Cæsar,” “Door of Mosque of El-Hacamyn” (1866), “Slave Market,” “Clothing Mer-}}",
+   "c2s1": "{{smaller|chant,” “Death of Cæsar” (1867), “Seventh of December, 1815” (1868), “Jerusalem,” “Cairo Peddler,” “Promenade of the Harem” (1869), “Rex Tibicen,” “Santon at the Door of a Mosque,” “Women at the Bath,” “Bashi-Bazouks Dancing,” “Return from the Chase” (1878), “Slave Market in Rome,” “Night in the Desert,” “Danse du bâton” (1884), “Great Bath at Brusa” (1885), etc. ''C. C. Perkins'', Cyclopedia of Painters and Paintings.}}\n\n'''Gerona''' ({{sc|h}}ā-rō′nä). '''1.''' A province in Catalonia, Spain, bounded by France on the north, the Mediterranean on the east, and Barcelona and Lerida on the south and west. Area, 2,272 square miles. Population (1887), 305,539.—'''2.''' The capital of the province of Gerona, situated on the Ter 55 miles northeast of Barcelona. {{smaller|It has a cathedral which dates from the 14th and 15th centuries. The roof is remarkable in that it covers in a single span, with a vault of 73 feet, the entire width of nave and aisles of the sanctuary. There is a 14th-century cloister, with beautiful capitals. The town is noted for its sieges, especially those of 1808 and 1809 by the French. Population (1887), 15,497.}}\n\n'''Geronimo''' (je-ron′i-mō). A North American Indian, chief of the Chiricahua band of the Apache tribe. {{smaller|He commanded a party of hostiles who were pursued first by General George Crook and afterward by General Nelson A. Miles in 1886. He was captured in the summer of that year, and was sent to Fort Pickens, Florida.}}\n\n'''Géronte''' (zhā-rôṅt′). In French comedy, a common name for a credulous and ridiculous old man. {{smaller|Originally, as in Corneille’s “Le menteur,” he was old and not ridiculous, but the Gérontes in Molière’s “Le médecin malgré lui” and “Les fourberies de Scapin” became a type. Regnard introduces a Géronte in “Le joueur,” “Le retour imprévu,” and “Le légataire universel.”}}",
+   "c2s2": "¶\n'''Gerontius''' (je-ron′shi-us). A British general in the army of the usurper Constantine. {{smaller|He rebelled against his master in 409, and proclaimed one Maximus emperor. He drove Constantine’s son, Constans, out of Spain, and, when Constans was captured by the insurgents at Vienne, ordered him to be put to death. He was eventually abandoned by his troops, and, being surrounded by a superior enemy, put himself to death.}}\n\n'''Gerrard''' (je-rärd′). '''1.''' The real name of the King of the Beggars in Beaumont and Fletcher’s “Beggar’s Bush.” He goes under the name of Clause.—'''2.''' The “gentleman dancing-master” in Wycherley’s comedy of that name. {{smaller|He is a perfumed coxcomb who, to conduct an intrigue with Hippolita under the nose of her father and duenna, is induced to assume the rôle of a dancing-master.}}\n\n'''Gerrha''' (jer′ä). In ancient geography, a city of Arabia Felix, situated on the Persian Gulf. {{smaller|It was important in the 7th and 6th centuries {{sc|b. c.}}, under the Assyrians, Babylonians, and Persians.}}\n\n'''Gerry''' (ger′i), '''Elbridge.''' Born at Marblehead, Mass., July 17, 1744: died at Washington, D. C., Nov. 23, 1814. An American statesman. {{smaller|He was a member of the Continental Congress 1776–80 and 1783–85; a delegate to the Constitutional Convention in 1787; member of Congress from Massachusetts 1789–93; commissioner to France 1797–98; governor of Massachusetts 1810–12; and Vice-President 1813–14. During his governorship the legislature of Massachusetts redistricted the State in an arbitrary manner (1811), to procure a majority for the Democrats in the elections for State senators. It was erroneously thought that the redistricting was undertaken at his instigation (whence arose the word “gerrymander,” in allusion to the fancied resemblance between a salamander and a map of the new districts of the State).}}\n\n'''Gers''' (zhãr). A department of southern France, capital Auch: part of the ancient Gascony. {{smaller|It is bounded by Lot-et-Garonne on the north, Tarn-et-Garonne and Haute-Garonne on the east, Haute-Garonne,}}",
+   "c2s3": "Hautes-Pyrénées, and Basses-Pyrénées on the south, and Landes on the west. Area, 2,425 square miles. Population (1891), 261,084.\n\n'''Gersau''' (ger′sou). A village in the canton of Schwyz, Switzerland, on the Lake of Lucerne near the Righi. It was a republic from 1390 to the wars of the French Revolution.\n\n'''Gerson''' (zher-sôṅ′), '''Jean Charlier de.''' Born at Gerson, Ardennes, Dec. 14, 1363: died at Lyons, July 12, 1429. A noted French theologian. {{smaller|He was chancellor of the University of Paris, and was prominent in the councils of Pisa and Constance, striving for the unity of the church and for ecclesiastical reforms. In 1419 he went to Lyons, where he died. The authorship of the “De imitatione Christi” (which see) has been attributed to him.}}\n\n{{smaller block|Jean Charlier, or Gerson, one of the most respectable and considerable names of the later mediæval literature. Gerson was born in 1363, at a village of the same name in Lorraine. He early entered the Collège de Navarre, and distinguished himself under Peter d’Ailly, the most famous of the later nominalists. He became Chancellor of the University, received a living in Flanders, and for many years preached in the most constantly attended churches of Paris. He represented the University at the Council of Constance, and, becoming obnoxious to the Burgundian party, sought refuge with one of his brothers at Lyons, where he is said to have taught little children. He died in 1429. Gerson, it is perhaps needless to say, is one of the numerous candidates (but one of the least likely) for the honour of having written the “Imitation.”\n{{right|''Saintsbury'', French Lit., p. 141.}}}}\n\n'''Gersoppa, Falls of.''' A cataract in the river Shiravati, India, which here breaks through the western Ghauts about 100 miles southeast of Goa. Height, 960 feet (in four falls).",
+   "c2s4": "",
+   "c3s1": "¶\n'''Gerstäcker''' (ger′stek-er), '''Friedrich.''' Born at Hamburg, May 10, 1816: died at Brunswick, May 31, 1872. A German writer and traveler. {{smaller|In 1837 he went to America, where he traveled extensively until 1843, when he returned to Germany and adopted literature as a profession. During 1849 to 1852 he made a journey around the world. In 1860–61 he traveled in South America. In 1862 he accompanied the Duke of Coburg-Gotha to Egypt and Abyssinia. In 1867 he was in the United States, Mexico, and Venezuela, returning to Germany in 1868. His last years were spent in Brunswick. He was a voluminous writer of novels, tales, and stories of adventure in all parts of the world. Bearing upon America are, among others, “Streif- und Jagdzüge durch die Vereinigten Staaten von Nord-amerika” (“Rambling and Hunting Excursions through the United States of North America,” 1844), “Die Regulatoren in Arkansas” (“The Regulators of Arkansas,” 1845), “Mississippibilder” (“Mississippi Pictures,” 1847–48), “Die Flusspiraten des Mississippi” (“The River Pirates of the Mississippi,” 1848), “Amerikanische Wald- und Strombilder” (“American Forest and Stream Pictures,” 1849), “Wie ist es denn nun eigentlich in Amerika?” (“How is it then, really, in America?” 1853), “Nach Amerika” (“To America,” 1855), “Kalifornische Skizzen” (“California Sketches,” 1856). His collected works appeared after his death in 44 volumes (1872–79).}}\n\n'''Gerster''' (gär′ster), '''Etelka.''' Born at Kaschau, June 16, 1856. A Hungarian singer (soprano). {{smaller|She was a pupil of Madame Marchesi at Vienna, and made her first appearance in 1876 at Venice as Gilda in “Rigoletto.” She has sung with success in all the principal cities of Europe. She came to America in 1878, 1880, and 1887. In 1877 she married Pietro Gardini, her director.}}\n\n'''Gertrude''' (gėr′tröd), Saint. Died March 17, 659. An abbess of Nivelles in Brabant. {{smaller|She was the daughter of Pippin of Landen, majordomo to Clotaire II., and Itta. On the death of Pippin, Itta built a cloister at Nivelles, which included both a monastery and a nunnery, and Gertrude became abbess of the latter. She is commemorated throughout Brabant on March 17.}}",
+   "c3s2": "¶\n'''Gertrude,''' Saint, surnamed “The Great.” Born in Germany, Jan. 6, 1256: died 1311. A German mystic. {{smaller|She was placed in the convent of Helfta at the age of five, and studied the liberal arts with great zeal until her twenty-fifth year, when, in consequence of supernatural visions, she began to devote herself to the study of the Scriptures and the writings of the fathers. Her visions are recorded in her “Insinuationes divinæ pietatis,” the first printed edition of which appeared in 1662. She is commemorated Nov. 15.}}\n\n'''Gertrude.''' '''1.''' In Shakspere’s “Hamlet,” the mother of Hamlet, and queen of Denmark. {{smaller|She is a weak woman whose share in her second husband’s crime is doubtful. She dies accidentally of poison prepared for Hamlet.}}\n\n'''2.''' The ambitious, extravagant daughter of the goldsmith in Marston, Chapman, and Jonson’s “Eastward Hoe.”\n\n'''Gertrude of Wyoming.''' A poem by Thomas Campbell, published in 1809.\n\n'''Gertruydenberg,''' or '''Gertruidenberg''' (ger-troi′den-ber{{sc|g}}), D. '''Geertruidenberg''' ({{sc|g}}ãr-troi′-den-ber{{sc|g}}). A town in the province of North Brabant, Netherlands, 25 miles southeast of Rotterdam. {{smaller|It was the scene of an unsuccessful conference June 10–July 25, 1710, designed to terminate the war between Louis XIV. and the Allies.}}\n{{smaller block|Louis agreed to give up—(1) to the Dutch, ten fortresses in Flanders as a barrier; (2) to the Empire, Luxembourg, Strasburg, Brisach; (3) to the Duke of Savoy, Exilles and Fenestrelles; (4) to England, Newfoundland. But though he would allow the Archduke Charles to be King of Spain, he refused to assist the Allies to expel Philip from Madrid.\n{{right|''Acland and Ransome'', Eng. Polit. Hist., p. 128.}}}}\n\n'''Gerund,''' or '''Gerundio, Friar.''' See ''Fray Gerundio.''",
+   "c3s3": "¶\n'''Gervais''' (zher-vā′), '''Paul.''' Born at Paris, Sept. 26, 1816: died at Paris, Feb. 10, 1879. A French",
+   "c3s4": "zoölogist and paleontologist. {{smaller|He was at first assistant to Blaineville at the Jardin des Plantes, and became professor and dean of the faculty of natural sciences at Montpellier in 1846, professor at the Sorbonne in 1865, and professor of comparative anatomy at the Jardin des Plantes in 1868.}}\n\n'''Gervase''' (jėr′vạ̄s), or '''Gervaise''' (jėr-vāz′), of Canterbury. Born about 1150: died early in the 13th century. An English monk and chronicler. {{smaller|He wrote a history of the archbishops of Canterbury to the accession of Hubert; a chronicle of the reigns of Stephen, Henry II., and Richard I.; a “Mappa Mundi,” showing the bishops’ sees, monasteries, etc., in each county of England; etc.}}\n\n'''Gervase,''' or '''Gervaise,''' of Tilbury. Born probably at Tilbury, Essex: died probably about 1235. An English historical writer. {{smaller|He was called, without foundation, a grandson of Henry II. He became a favorite of the emperor Otho IV., and wrote for his amusement “Otia Imperialia” (about 1211), a valuable medley of the tales and superstitions of the middle ages.}}\n\n'''Gervex''' (zher-vā′), '''Henri.''' Born at Paris, 1848. A French painter, a pupil of Cabanel, Fromentin, and Brisset: a member of the impressionist school. {{smaller|Among his paintings are “Diane et Endymion” (1875), ‘Retour du bal” (1879), “Le mariage civil” (1881: a decorative panel for the mairie of the 19th arrondissement at Paris), “Bassin de La Villette” (1882: for the same building), “La femme au masque” (1886), “A la République française” (1890: at the Salon of the Champ-de-Mars).}}\n\n'''Gervinus''' (ger-fē′nös), '''Georg Gottfried.''' Born at Darmstadt, Germany, May 20, 1805: died at"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 1,
+    "input_tokens": 4,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 2723,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 13,
+    "input_tokens": 10797,
+    "output_tokens": 9785,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|Germany|434|Gervinus}}</noinclude>''Germania'', Gr. Γερμανία, from L.   ''Germani'', Gr. Γερμανοί, Germans. Another name appears in the obs. E. ''Almain'', ''Almayne'', from F.   ''Allemagne'', Sp.   ''Alemánia'', Pg.   ''Alemania'', It.   ''Alemagna'', ML. ''Alamania'', ''Alemannia'', from ''Alemanni'', ''Alamanni'', the Alamanni (which see). A third name is the obs. E.   ''Dutchland'', ME.   ''Duchelond'', D.   ''Duitschland'', G.   ''Deutschland''.] A country of central Europe. {{smaller|The country has been of widely different extent, and the name of different significance, at different times. The present Germany, or the German Empire (G. ''Deutsches Reich''), one of the great European powers, is bounded by the North Sea, Denmark, and the Baltic Sea on the north, Russia and Austria-Hungary on the east, Austria-Hungary (partly separated by the Sudetic Mountains, Riesengebirge, Erzgebirge, and Alps) and Switzerland (separated mainly by the Rhine and Lake of Constance) on the south, and France (partly separated by the Vosges), Luxemburg (separated by the Moselle and Our), Belgium, and the Netherlands on the west. It extends from lat. 47° 16′ to 55° 54′ N., and from long. 5° 52′ to 22° 53′ E. The northern part belongs to the great northern plain; the middle and southern parts are generally hilly and mountainous. The chief mountains are the Alps, Black Forest, Vosges, Swabian and Franconian Jura, Fichtelgebirge, Erzgebirge, Taunus, Thüringerwald, Harz, mountains of Westphalia and the Rhine, Riesengebirge, and Böhmerwald. The chief rivers are the Rhine (with the Moselle, Neckar, and Main), Ems, Weser, Elbe, Oder, Vistula, and Danube. The main products are grain, beet-root, hemp, flax, and wine. There are mines of iron, coal, salt, copper, zinc, lead, silver, etc., and important manufactures of cotton, woolen, linen, iron, steel, sugar, beer, etc. Germany contains 26 states: Prussia, Bavaria, Würtemberg, Baden, Saxony, Hesse, Mecklenburg-Schwerin, Mecklenburg-Strelitz, Oldenburg, Brunswick, Saxe-Weimar-Eisenach, Saxe-Coburg-Gotha, Saxe-Meiningen}}, Saxe-Altenburg, Waldeck, Lippe, Schaumburg-Lippe, Reuss (elder line), Reuss (younger line), Anhalt, Schwarzburg-Rudolstadt, Schwarzburg-Sondershausen, Hamburg, Bremen, Lübeck, and the “Reichsland” Alsace-Lorraine. The government is a constitutional monarchy; the King of Prussia is hereditary German emperor. The legislature consists of a Bundesrat of 58 members and a Reichstag of 397 members. The language of the great majority is German; other nationalities are Poles, Lithuanians, Wends, Czechs, Danes, French, and Walloons. The religion of a large majority is Protestant; about 35 per cent. are Roman Catholics. The foreign dependencies are Togoland, Kamerun, German Southwest Africa (protectorate), German East Africa (protectorate), Kaiser Wilhelm’s Land (a protectorate in Papua), Bismarck Archipelago (protectorate), Solomon Islands, and Marshall Islands. The present empire replaced the North German Confederation, and is based on treaties between that body and the different South German states. William I., king of Prussia, was proclaimed emperor at Versailles, Jan. 18, 1871. The empire was one result of the successful war with France in 1870–71. Recent events have been the “Kulturkampf,” the rise of the Social Democrats, the union of the three emperors (of Germany, Austria-Hungary, and Russia), replaced by the Triple Alliance (Germany, Austria-Hungary, and Italy), the acquisition since 1884 of foreign dependencies and “spheres of influence,” and the retirement of Bismarck in 1890. (See ''Germania'', ''Holy Roman Empire'', and ''German Confederation''; also ''Prussia'', ''Bavaria'', and the different states.) Area, 208,738 square miles. Population (1890), 49,428,470.\n{{smaller block|He [Tacitus] includes in Germany all the countries lying north of the Danube and west of the line of the Vistula, as far as the Arctic Regions: taking in Bohemia, Silesia, Poland, Pomerania, and a vast number of Slavonian districts besides, over an area about three times as large as that which is now allowed to the Teutonic stock.\n{{right|''Elton'', Origins of Eng. Hist., p. 41.}}}}\n\n'''Germersheim''' (ger′mers-hīm). A fortified town in the Palatinate, Bavaria, situated at the junction of the Queich with the Rhine, 8 miles southwest of Spires. {{smaller|It is an important strategic point, and was the scene of a defeat of the French under Beauharnais by the Austrians under Wurmser, July 19 and 22, 1793. Population (1890), 6,038.}}\n\n'''Germinal''' (zhãr-mē-näl′).   [F., ‘the germinating.’]   The name adopted in 1793 by the National Convention of the first French republic for the seventh month of the year. {{smaller|It consisted of 30 days, beginning in the years 1 to 7 with March 21, and in the years 8 to 13 with March 22.}}\n\n'''Germinal Insurrection.''' The insurrection (“bread riots”) at Paris against the Convention, 12th Germinal, year III (April 1, 1795).\n\n'''Gero''' (gā′rō). Died May 20, 965. A German hero. {{smaller|He was made margrave of the Ostmark in 939, and compelled the Slavic tribes between the Elbe and the Oder to acknowledge his suzerainty. He is referred to in the “Niebelungenlied.”}}\n\n'''Gérôme''' (zhā-rōm′), '''Jean Léon.''' Born at Vesoul, Haute-Saône, May 11, 1824. A celebrated French painter, a pupil of Paul Delaroche. {{smaller|He studied in Italy 1844–45, and later traveled in Turkey, Egypt, and elsewhere. He became professor of painting at the Academy of Fine Arts in 1863. His first appearance at the Salon was in 1847. His works include “Madonna and St. John” (1848), “Anacreon with Bacchus and Cupid” (1848), “Bacchus and Cupid Intoxicated” (1850), “Greek Interior,” “Souvenir of Italy” (1851), “View of Pæstum” (1852), “An Idyl” (1853), “Russian Concert,” “Age of Augustus” (1855), “Egyptian Recruits crossing the Desert,” “Memnon and Sesostris,” “Camels at a Watering-place” (1857). “Gladiators saluting Cæsar,” “King Candaules” (1859), “Phryne before the Tribunal,” “Alcibiades in the House of Aspasia,” “Rembrandt Etching” (1861), “Prisoner” (1863), “Reception of Siamese Ambassadors at Fontainebleau,” “Prayer” (1865) “Cleopatra and Cæsar,” “Door of Mosque of El-Hacamyn” (1866), “Slave Market,” “Clothing Merchant,” “Death of Cæsar” (1867), “Seventh of December, 1815” (1868), “Jerusalem,” “Cairo Peddler,” “Promenade of the Harem” (1869), “Rex Tibicen,” “Santon at the Door of a Mosque,” “Women at the Bath,” “Bashi-Bazouks Dancing,” “Return from the Chase” (1878), “Slave Market in Rome,” “Night in the Desert,” “Danse du bâton” (1884), “Great Bath at Brusa” (1885), etc.   ''C. C. Perkins'', Cyclopedia of Painters and Paintings.}}\n\n'''Gerona''' ({{sc|h}}ā-rō′nä). '''1.''' A province in Catalonia, Spain, bounded by France on the north, the Mediterranean on the east, and Barcelona and Lerida on the south and west. Area, 2,272 square miles. Population (1887), 305,539.—'''2.''' The capital of the province of Gerona, situated on the Ter 55 miles northeast of Barcelona. {{smaller|It has a cathedral which dates from the 14th and 15th centuries. The roof is remarkable in that it covers in a single span, with a vault of 73 feet, the entire width of nave and aisles of the sanctuary. There is a 14th-century cloister, with beautiful capitals. The town is noted for its sieges, especially those of 1808 and 1809 by the French. Population (1887), 15,497.}}\n\n'''Geronimo''' (je-ron′i-mō). A North American Indian, chief of the Chiricahua band of the Apache tribe. {{smaller|He commanded a party of hostiles who were pursued first by General George Crook and afterward by General Nelson A. Miles in 1886. He was captured in the summer of that year, and was sent to Fort Pickens, Florida.}}\n\n'''Géronte''' (zhā-rôṅt′). In French comedy, a common name for a credulous and ridiculous old man. {{smaller|Originally, as in Corneille’s “Le menteur,” he was old and not ridiculous, but the Gérontes in Molière’s “Le médecin malgré lui” and “Les fourberies de Scapin” became a type. Regnard introduces a Géronte in “Le joueur,” “Le retour imprévu,” and “Le légataire universel.”}}\n\n'''Gerontius''' (je-ron′shi-us). A British general in the army of the usurper Constantine. {{smaller|He rebelled against his master in 409, and proclaimed one Maximus emperor. He drove Constantine’s son, Constans, out of Spain, and, when Constans was captured by the insurgents at Vienne, ordered him to be put to death. He was eventually abandoned by his troops, and, being surrounded by a superior enemy, put himself to death.}}\n\n'''Gerrard''' (je-rärd′). '''1.''' The real name of the King of the Beggars in Beaumont and Fletcher’s “Beggar’s Bush.” He goes under the name of Clause.—'''2.''' The “gentleman dancing-master” in Wycherley’s comedy of that name. {{smaller|He is a perfumed coxcomb who, to conduct an intrigue with Hippolita under the nose of her father and duenna, is induced to assume the rôle of a dancing-master.}}\n\n'''Gerrha''' (jer′ä). In ancient geography, a city of Arabia Felix, situated on the Persian Gulf. {{smaller|It was important in the 7th and 6th centuries {{sc|b. c.}}, under the Assyrians, Babylonians, and Persians.}}\n\n'''Gerry''' (ger′i), '''Elbridge.''' Born at Marblehead, Mass., July 17, 1744: died at Washington, D. C., Nov. 23, 1814. An American statesman. {{smaller|He was a member of the Continental Congress 1776–80 and 1783–85; a delegate to the Constitutional Convention in 1787; member of Congress from Massachusetts 1789–93; commissioner to France 1797–98; governor of Massachusetts 1810–12; and Vice-President 1813–14. During his governorship the legislature of Massachusetts redistricted the State in an arbitrary manner (1811), to procure a majority for the Democrats in the elections for State senators. It was erroneously thought that the redistricting was undertaken at his instigation (whence arose the word “gerrymander,” in allusion to the fancied resemblance between a salamander and a map of the new districts of the State).}}\n\n'''Gers''' (zhãr). A department of southern France, capital Auch: part of the ancient Gascony. {{smaller|It is bounded by Lot-et-Garonne on the north, Tarn-et-Garonne and Haute-Garonne on the east, Haute-Garonne,}} Hautes-Pyrénées, and Basses-Pyrénées on the south, and Landes on the west. Area, 2,425 square miles. Population (1891), 261,084.\n\n'''Gersau''' (ger′sou). A village in the canton of Schwyz, Switzerland, on the Lake of Lucerne near the Righi. It was a republic from 1390 to the wars of the French Revolution.\n\n'''Gerson''' (zher-sôṅ′), '''Jean Charlier de.''' Born at Gerson, Ardennes, Dec. 14, 1363: died at Lyons, July 12, 1429. A noted French theologian. {{smaller|He was chancellor of the University of Paris, and was prominent in the councils of Pisa and Constance, striving for the unity of the church and for ecclesiastical reforms. In 1419 he went to Lyons, where he died. The authorship of the “De imitatione Christi” (which see) has been attributed to him.}}\n\n{{smaller block|Jean Charlier, or Gerson, one of the most respectable and considerable names of the later mediæval literature. Gerson was born in 1363, at a village of the same name in Lorraine. He early entered the Collège de Navarre, and distinguished himself under Peter d’Ailly, the most famous of the later nominalists. He became Chancellor of the University, received a living in Flanders, and for many years preached in the most constantly attended churches of Paris. He represented the University at the Council of Constance, and, becoming obnoxious to the Burgundian party, sought refuge with one of his brothers at Lyons, where he is said to have taught little children. He died in 1429. Gerson, it is perhaps needless to say, is one of the numerous candidates (but one of the least likely) for the honour of having written the “Imitation.”\n{{right|''Saintsbury'', French Lit., p. 141.}}}}\n\n'''Gersoppa, Falls of.''' A cataract in the river Shiravati, India, which here breaks through the western Ghauts about 100 miles southeast of Goa. Height, 960 feet (in four falls).\n\n'''Gerstäcker''' (ger′stek-er), '''Friedrich.''' Born at Hamburg, May 10, 1816: died at Brunswick, May 31, 1872. A German writer and traveler. {{smaller|In 1837 he went to America, where he traveled extensively until 1843, when he returned to Germany and adopted literature as a profession. During 1849 to 1852 he made a journey around the world. In 1860–61 he traveled in South America. In 1862 he accompanied the Duke of Coburg-Gotha to Egypt and Abyssinia. In 1867 he was in the United States, Mexico, and Venezuela, returning to Germany in 1868. His last years were spent in Brunswick. He was a voluminous writer of novels, tales, and stories of adventure in all parts of the world. Bearing upon America are, among others, “Streif- und Jagdzüge durch die Vereinigten Staaten von Nord-amerika” (“Rambling and Hunting Excursions through the United States of North America,” 1844), “Die Regulatoren in Arkansas” (“The Regulators of Arkansas,” 1845), “Mississippibilder” (“Mississippi Pictures,” 1847–48), “Die Flusspiraten des Mississippi” (“The River Pirates of the Mississippi,” 1848), “Amerikanische Wald- und Strombilder” (“American Forest and Stream Pictures,” 1849), “Wie ist es denn nun eigentlich in Amerika?” (“How is it then, really, in America?” 1853), “Nach Amerika” (“To America,” 1855), “Kalifornische Skizzen” (“California Sketches,” 1856). His collected works appeared after his death in 44 volumes (1872–79).}}\n\n'''Gerster''' (gär′ster), '''Etelka.''' Born at Kaschau, June 16, 1856. A Hungarian singer (soprano). {{smaller|She was a pupil of Madame Marchesi at Vienna, and made her first appearance in 1876 at Venice as Gilda in “Rigoletto.” She has sung with success in all the principal cities of Europe. She came to America in 1878, 1880, and 1887. In 1877 she married Pietro Gardini, her director.}}\n\n'''Gertrude''' (gėr′tröd), Saint. Died March 17, 659. An abbess of Nivelles in Brabant. {{smaller|She was the daughter of Pippin of Landen, majordomo to Clotaire II., and Itta. On the death of Pippin, Itta built a cloister at Nivelles, which included both a monastery and a nunnery, and Gertrude became abbess of the latter. She is commemorated throughout Brabant on March 17.}}\n\n'''Gertrude,''' Saint, surnamed “The Great.” Born in Germany, Jan. 6, 1256: died 1311. A German mystic. {{smaller|She was placed in the convent of Helfta at the age of five, and studied the liberal arts with great zeal until her twenty-fifth year, when, in consequence of supernatural visions, she began to devote herself to the study of the Scriptures and the writings of the fathers. Her visions are recorded in her “Insinuationes divinæ pietatis,” the first printed edition of which appeared in 1662. She is commemorated Nov. 15.}}\n\n'''Gertrude.''' '''1.''' In Shakspere’s “Hamlet,” the mother of Hamlet, and queen of Denmark. {{smaller|She is a weak woman whose share in her second husband’s crime is doubtful. She dies accidentally of poison prepared for Hamlet.}}\n\n'''2.''' The ambitious, extravagant daughter of the goldsmith in Marston, Chapman, and Jonson’s “Eastward Hoe.”\n\n'''Gertrude of Wyoming.''' A poem by Thomas Campbell, published in 1809.\n\n'''Gertruydenberg,''' or '''Gertruidenberg''' (ger-troi′den-ber{{sc|g}}), D. '''Geertruidenberg''' ({{sc|g}}ãr-troi′-den-ber{{sc|g}}). A town in the province of North Brabant, Netherlands, 25 miles southeast of Rotterdam. {{smaller|It was the scene of an unsuccessful conference June 10–July 25, 1710, designed to terminate the war between Louis XIV. and the Allies.}}\n{{smaller block|Louis agreed to give up—(1) to the Dutch, ten fortresses in Flanders as a barrier; (2) to the Empire, Luxembourg, Strasburg, Brisach; (3) to the Duke of Savoy, Exilles and Fenestrelles; (4) to England, Newfoundland. But though he would allow the Archduke Charles to be King of Spain, he refused to assist the Allies to expel Philip from Madrid.\n{{right|''Acland and Ransome'', Eng. Polit. Hist., p. 128.}}}}\n\n'''Gerund,''' or '''Gerundio, Friar.''' See ''Fray Gerundio.''\n\n'''Gervais''' (zher-vā′), '''Paul.''' Born at Paris, Sept. 26, 1816: died at Paris, Feb. 10, 1879. A French zoölogist and paleontologist. {{smaller|He was at first assistant to Blaineville at the Jardin des Plantes, and became professor and dean of the faculty of natural sciences at Montpellier in 1846, professor at the Sorbonne in 1865, and professor of comparative anatomy at the Jardin des Plantes in 1868.}}\n\n'''Gervase''' (jėr′vạ̄s), or '''Gervaise''' (jėr-vāz′), of Canterbury. Born about 1150: died early in the 13th century. An English monk and chronicler. {{smaller|He wrote a history of the archbishops of Canterbury to the accession of Hubert; a chronicle of the reigns of Stephen, Henry II., and Richard I.; a “Mappa Mundi,” showing the bishops’ sees, monasteries, etc., in each county of England; etc.}}\n\n'''Gervase,''' or '''Gervaise,''' of Tilbury. Born probably at Tilbury, Essex: died probably about 1235. An English historical writer. {{smaller|He was called, without foundation, a grandson of Henry II. He became a favorite of the emperor Otho IV., and wrote for his amusement “Otia Imperialia” (about 1211), a valuable medley of the tales and superstitions of the middle ages.}}\n\n'''Gervex''' (zher-vā′), '''Henri.''' Born at Paris, 1848. A French painter, a pupil of Cabanel, Fromentin, and Brisset: a member of the impressionist school. {{smaller|Among his paintings are “Diane et Endymion” (1875), ‘Retour du bal” (1879), “Le mariage civil” (1881: a decorative panel for the mairie of the 19th arrondissement at Paris), “Bassin de La Villette” (1882: for the same building), “La femme au masque” (1886), “A la République française” (1890: at the Salon of the Champ-de-Mars).}}\n\n'''Gervinus''' (ger-fē′nös), '''Georg Gottfried.''' Born at Darmstadt, Germany, May 20, 1805: died at<noinclude><references/></noinclude>"
+}

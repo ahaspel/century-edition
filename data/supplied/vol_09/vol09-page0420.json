@@ -1,0 +1,217 @@
+{
+ "volume": 9,
+ "page_number": 420,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary09whit/page/n419.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary09whit/page/n419.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-11-30",
+  "fetched_by": "alaemmle",
+  "angle": -0.4,
+  "column_width": 856,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     123,
+     8,
+     2453,
+     143
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     143,
+     849,
+     835
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     835,
+     849,
+     1897
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     1897,
+     849,
+     2733
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     2733,
+     849,
+     3266
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     849,
+     143,
+     1597,
+     1102
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     849,
+     1102,
+     1597,
+     2126
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     849,
+     2126,
+     1597,
+     2910
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     849,
+     2910,
+     1597,
+     3266
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     143,
+     2453,
+     1078
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     1078,
+     2453,
+     1703
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     1703,
+     2453,
+     2618
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     2618,
+     2453,
+     3266
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|France|406|Francis I.}}",
+   "c1s1": "ranges (the Pyrenees, Alps, Jura, and Vosges), the chief mountains are the Cévennes in the south, Auvergne in the center, and the mountains of the Côte-d’Or (and their continuations southward). There are also the plateaus of the Morvan and Limousin in the interior, and Ardennes in the northeast. Brittany is broken and hilly. The highest mountain in France is Mont Blanc. The chief river-systems are those of the Seine, Loire, Garonne, and Rhône. Parts of the Schelde, Meuse, and Moselle (Rhine) basins are in France. The largest lakes are Geneva (on the border), Annecy, and Bourget. France is the fourth European country in area and population. The leading agricultural products are grain and wine: next to these are beet-root, fruit and vegetables, and potatoes. The agricultural exports are butter, eggs, poultry, and cattle, especially to England. France has fisheries of oysters, cod, herring, mackerel, etc. The leading mines are iron and coal. Salt and building-stones are produced in large quantities. The chief manufactures are silk, cotton, woolens, linen, lace, chemicals, sugar, pottery, glass, paper, “articles of Paris,” etc. The country holds the first rank in silk manufacture, and exports woolens, wine, silks, etc. France is subdivided into 87 departments. The government is republican, administered by a president (term 7 years) as executive, a senate (300 members), and a chamber of deputies (584 members). The prevailing language is French, but Basque is spoken in the southwest, Breton in the northwest, Flemish in the north-",
+   "c1s2": "east, and Italian by a few in the southeast. The religions supported by the state are Roman Catholic (adherents numbering about 98 per cent. of all), Protestant (chiefly Calvinist), and Jewish. Mohammedanism is supported in Algeria. The following are the principal colonial possessions: in Africa — Algeria, Tunis (a French protectorate), Senegal and dependencies, French Sudan and Ivory Coast, French Kongo (Gaboon), Réunion, Mayotte, Nossi-Bé, Sainte-Marie, Obok, Comoro Islands (protectorate), Madagascar (protectorate), French Sahara; in Asia — Pondicherry, Tongking, Cochin-China, Annam (protectorate), Cambodia (protectorate); in America — French Guiana, Martinique, Guadeloupe and dependencies, St. Pierre and Miquelon; in Oceania — New Caledonia, Tahiti, Marquesas Islands, Tubuai Islands, Tuamotu Islands, Wallis, Raiatea, and some small acquisitions. France corresponds partly to the ancient Gaul. It was inhabited in the earliest historic times by the Iberians (Aquitanians and Basques) and Celts (Gauls). Greek colonies were settled at Marseilles and elsewhere in southern France. Roman settlements were made at Narbo {{sc|b. c.}} 118, and southern France (''Provincia'') was acquired by Rome. The conquest of all Gaul was effected by Cæsar 58–51 {{sc|b. c.}}, and the country was subdivided into Roman provinces, becoming Romanized and Christian. It was overrun in the 5th century by the West Goths, Burgundians, and Franks; but an invasion of the Huns under Attila was checked at Châlons (451). The Frankish monarchy (Merovingian) was established under Clovis after his defeat of the Roman governor Syagrius near Soissons in 486. A Saracen invasion was checked by Charles Martel at Tours in 732. Carolingians came into power with the accession of Pepin the Short in 751. Pepin’s son Charlemagne was crowned emperor of the West in 800; but the troubles after his death led to a division of the Frankish empire in the treaty of Verdun (843). The settlement of the Northmen in France took place in the beginning of the 10th century, and the accession of the Capetian dynasty in 987. France took a leading part in the Crusades. The power of the crown was increased by various sovereigns, especially by Philip II., Louis IX., Philip IV., and Louis XI. The Hundred Years’ War with England extended from about 1337 to 1453. The Valois branch of the",
+   "c1s3": "Capetian house acceded in 1328, and continued with its branch Valois-Orléans till the accession of the Bourbons with Henry IV. (of Navarre) in 1589. The Huguenot wars lasted from 1562 to the Edict of Nantes, 1598. The power of the crown was greatly developed by Richelieu and Louis XIV. France took a leading part in the Thirty Years’ War. There were various combinations of European states against Louis XIV. (the last in the War of the Spanish Succession). France took part in the War of the Austrian Succession. In the Seven Years’ War it was defeated by England, losing large possessions in America and India. It aided the United States in the Revolutionary War. The first French Revolution began in 1789, and the republic was established in 1792. Great increase of French territory and power resulted from the wars of the Revolution. The Directory was established in 1795, the Consulate in 1799, and the empire under Napoleon in 1804. Later events are the restoration of the Bourbons (1814); the Hundred Days of Napoleon (1815); the second restoration of the Bourbons (1815); the revolution of July and accession of the Orléans family (1830); the revolution and establishment of the second republic (1848); the coup d’état of Louis Napoleon (Dec., 1851); and the establishment of the second empire under Napoleon III. (1852). France took part in the Crimean war and in the Austrian-Italian war of 1859. In the war of 1870–71 with the Germans (the so-called Franco-German war) France was severely defeated; the empire was overthrown (Sept., 1870), and was succeeded by the third republic; and France was obliged to cede Alsace-Lorraine (1871). This disaster was followed by the Communist civil war of 1871. More recent events have been the extension of French territory or influence in southeastern Asia (war with China, ending 1885), in Tunis and western Africa, and",
+   "c1s4": "in Madagascar; the Centennial Exposition of 1889; the efforts to overturn the existing republic by royalists, Bonapartists, and Boulangists; the leaning toward Russia (to offset the Triple Alliance); and the Panama imbroglio, culminating in 1892. (See, further, ''Gaul'', ''Burgundy'', ''Normandy'', and the other provinces; ''Franco-German War'' and other wars; ''French Revolution'', and ''Napoleon''.) The following is a statement of the incorporation of the provinces of France since the Carolingian period: Gâtinais annexed to the crown 1068; viscounty of Bourges 1100; counties of Amiens and Vermandois (in Picardy) annexed to the crown 1183 (finally about 1479); county of Valois annexed 1215 (final union 1515); Normandy about 1203; Anjou about 1204 (definitely 1480); Maine about 1204 (definitely 1481); Touraine annexed to the crown about 1204 (incorporated about 1584); Narbonne (eastern Languedoc) 1229; Blois and Chartres (in Orléanais) 1234 (Blois finally in possession of the crown 1498); Perche 1257; county of Toulouse 1271; Champagne 1335 (incorporated 1361); Montpellier acquired 1349 (?); Aquitaine 1453; Berry 1465, and definitely 1601; duchy of Burgundy 1479; Brittany 1491 (incorporated",
+   "c2s1": "1532); Auvergne incorporated 1532; Bourbon united to the crown 1523; Forez united to the crown 1532; bishoprics of Metz, Toul, and Verdun 1552 (formally ceded 1648); Rouergue 1525; Navarre and Béarn united with France 1589; Bresse, Bugey, and the pays de Gex all in 1601; part of Alsace 1648; Roussillon 1659; Dunkirk 1662; Artois 1659, 1668, 1678; Flanders 1659, 1668, 1678, 1713; Franche-Comté (county of Burgundy) 1674–78; Strasburg 1681; Orange 1713; Lorraine 1766; Avignon and the Comtat-Venaissin 1791; remaining parts of Alsace about 1791; county of Montbéliard 1793; Nice and its territory and Savoy 1860. Of regions outside of France, Corsica was acquired 1768, Algeria 1830–47. At its height under Napoleon, France included Belgium, Holland, Germany west of the Rhine, northwestern Germany as far as the mouth of the Elbe and Lübeck, Valais in Switzerland, Piedmont, Liguria, Tuscany, and Latium; the kingdom of Italy (in northeastern Italy), the Illyrian provinces, and some smaller tracts were governed from France; and in French alliance or under French protection were the Rhenish Confederation (including the kingdom of Westphalia), Dantzic, Switzerland, the duchy of Warsaw, Neuchâtel, the kingdom of Naples, and various minor Italian states. Area of France, 207,301 square miles. Population (1891), 38,343,192. Population of French colonial possessions, estimated, 35,000,000–37,000,000; the entire area is undetermined.\n\nFrance then — the Western or Latin Francia, as distinguished from the German Francia or Franken — properly meant only the King’s immediate dominions. Though Normandy, Aquitaine, and the Duchy of Burgundy allowed homage to the French king, no one would have spoken of them as parts of France. But, as the French kings, step by step, got possession of the dominions of their vassals and other neighbours, the name of France gradually spread till it took in, as it now does, by far the greater part of Gaul. On the other hand, Flanders, Barcelona, and the",
+   "c2s2": "{{smaller block|Norman islands, though once under the homage of the French kings, have fallen altogether away, and have therefore never been reckoned as parts of France. Thus the name of France supplanted the name of Karolingia as the name of the Western kingdom.\n{{right|''Freeman'', Hist. Geog., p. 143.}}}}\n\n¶\n'''France, Île de.''' See ''Île-de-France.''\n\n'''France, Isle of.''' See ''Mauritius.''\n\n'''France, Jacques Anatole Thibault''' (known as '''Anatole'''). Born at Paris, April 16, 1844. A French poet and miscellaneous writer. {{smaller|He is principally known from his critical articles in “La Vie Littéraire,” “Le Globe,” “Les Débats,” “Le Temps,” etc., and his novel “Le Crime de Sylvestre Bonnard” (1881).}}\n\n'''France Antarctique''' (froṅs oṅ-tärk-tēk′). A name given by the French Huguenots to the short-lived colony on the bay of Rio de Janeiro, Brazil, 1555–67. {{smaller|Thevet and other authors extended the title to the whole of Brazil, and even to all South America.}}\n\n'''France Équinoxiale''' (froṅs ā-kē-noks-yäl′). [F., ‘equinoctial France.’] A name given by some authors of the 18th century to French Guiana. It was occasionally used in official documents.\n\n'''Francesca''' (frän-ches′kä), '''Piero della,''' surnamed '''di San-Sepolcro''' (from his place of birth). Born in Italy, 1420: died 1492. An Italian painter. {{smaller|He worked in Florence (1439–40), Arezzo, Rimini, Rome, and elsewhere. He wrote “De prospectiva pingendi.”}}\n\n'''Francesca da Rimini''' (frän-ches′kä dä rē′mē-nē). An Italian lady of the 13th century, daughter of Guido da Polenta, lord of Rimini, and",
+   "c2s3": "wife of Giovanni Malatesta. {{smaller|The story of her love for Paolo, the young brother of her husband, and their subsequent death (about 1288) at the hand of the latter, has been told by Dante in a famous episode in the “Inferno.” Silvio Pellico wrote a tragedy on the subject, and Leigh Hunt a poem. Boker also wrote a tragedy with the same title, which has been successfully played. Noted pictures illustrating the story have been painted by Ingres, Cabanel, Ary Scheffer, George Frederic Watts, and others.}}\n\n'''Franceschina''' (frän-ches-kē′nä). The principal character in Marston’s “Dutch Courtesan.”\n{{smaller block|The character of the passionate and implacable courtesan, Franceschina, is conceived with masterly ability. Few figures in the Elizabethan drama are more striking than this fair vengeful fiend, who is as playful and pitiless as a tigress; whose caresses are sweet as honey and poisonous as aconite.\n{{right|''Bullen.''}}}}\n\n'''Franceschini''' (frän-ches-kē′nē), '''Baldassare.''' Born at Volterra, Italy, about 1612: died at Florence, 1681. An Italian painter.\n\n'''Franceschini, Marcantonio.''' Born at Bologna, Italy, April 5, 1648: died at Bologna, Dec. 24, 1728. An Italian painter.\n\n'''Franche-Comté''' (fronṅsh kôṅ-tā′). [F., ‘free county.’] An ancient government of eastern France. {{smaller|It was bounded by Champagne on the northwest, Lorraine on the north, Montbéliard and Switzerland}}",
+   "c2s4": "on the east, Gex, Bugey, and Bresse on the south, and Burgundy on the west. It was called in its earlier history Upper Burgundy, and often later was known as the county of Burgundy. Besançon and Dôle are the chief towns. The departments of Doubs, Jura, and Haute-Saône correspond to it. It was part of the old kingdom of Burgundy. It became a countship in early times and a fief of the empire, was held at different times by Frederick Barbarossa and Philip V. of France, and was definitely annexed to the duchy of Burgundy in 1384. It was conquered by Louis XI. of France in 1477; was ceded by Charles VIII. to the Hapsburgs in 1493, retaining local privileges under Spanish rule; was conquered by Louis XIV. 1668, but restored; and was again conquered in 1674",
+   "c3s1": "{{smaller|and annexed to France (formally ceded by treaties of Nimwegen 1678–79).}}\n\n'''Franchi''' (frän′kē), '''Ausonio:''' pseudonym of '''Cristoforo Bonavino.''' Born at Pegli, near Genoa, Italy, Feb. 24, 1821. An Italian philosophical writer. {{smaller|He became a priest, but in 1849 abandoned the church on account of heterodox opinions, returning to it, however, in 1890. He became professor of philosophy at the University of Pavia in 1860, and professor at the Academy in Milan in 1863. The most notable of his works is “La filosofia delle scuole italiane” (1852), etc.}}\n\n'''Franchi, Fabian''' and '''Louis dei.''' Twin brothers, characters in Boucicault’s play “The Corsican Brothers.” {{smaller|The mysterious sympathy between them, a family inheritance, brings Fabian from his country home to Paris to avenge the death of Louis in a duel, revealed to him in a sort of vision at the time of its occurrence. Both parts are played by one actor.}}\n\n'''Franci''' (fran′sī). See the extract.\n\n{{smaller block|Even so early as the reign of Lewis the Pious, one writer distinguished Franci and Germani, meaning by the former the people of the Western Kingdom. Gradually the name was, in the usage of Gaul and of Europe, thoroughly fixed in this sense. The Merwings, the Karlings, the Capets, all alike called themselves Reges Francorum; Francus having of course totally changed its meaning in the meanwhile.\n{{right|''Freeman'', Hist. Essays, I. 189.}}}}\n\n'''Francia''' (fran′shiä̤). The land of the Franks. {{smaller|The name varied in meaning with the extent of the Frankish power. Western Francia was Neustria, which grew into France. Eastern Francia became Franconia.}}\n\n{{smaller block|As for the mere name of Francia, like other names of}}",
+   "c3s2": "{{smaller block|the kind, it shifted its geographical use according to the wanderings of the people from whom it was derived. After many such changes of meaning, it gradually settled down as the name for those parts of Germany and Gaul where it still abides. There are the Teutonic or Austrian Francia, part of which still keeps the name of Franken or Franconia, and the Romance or Neustrian Francia, which by various annexations has grown into modern France.\n{{right|''Freeman'', Hist. Geog., p. 121.}}}}\n\n¶\n'''Francia''' (frän′chä) ('''Francesco Raibolini'''). Born 1450: died Jan. 5, 1518. An Italian painter.\n{{smaller block|The name Francia is probably an abbreviation of the full name Francesco. In his own day he was better known as a goldsmith than as a painter, and one of the most successful medallists of the time. In 1508 he came under the influence of Raphael. Of his frescos only two remain, much retouched, in the Oratory of St. Cecilia at Bologna. His easel-pictures and portraits in oil are numerous, and show the tendencies of Perugini and Raphael so strongly that some have long been attributed to one or the other painter.}}\n\n'''Francia''' (frän′sē-ä), '''José Gaspar Rodriguez,''' called '''Dr. Francia.''' Born in Asuncion, 1761:",
+   "c3s3": "died there, Sept. 20, 1840. A dictator of Paraguay. {{smaller|He was a lawyer, and in May, 1811, was made a member of the governmental junta which was formed after the expulsion of the Spanish governor. He quickly took the lead in affairs; was made consul in Oct., 1811; dictator for three years in 1814; and dictator for life in 1817. From the first he governed with absolute power, and his orders became the only law of the country. Aiming to cut off Paraguay from intercourse with the rest of the world, he restricted foreign commerce to a few absolutely necessary articles. Except in rare instances nobody was allowed to leave the country, and this rule was enforced with the few foreigners who entered it. He regulated agriculture as he pleased, and would not permit the accumulation of wealth. His real or supposed enemies were imprisoned and executed, often secretly and always without any real trial. Primary education was somewhat encouraged, and quarrels with the surrounding powers were avoided, so that during his rule Paraguay had no wars.}}\n\n'''Franciabigio''' (frän-chä-bē′jō), '''Francesco di Cristofano.''' Born at Florence about 1480: died there, about 1525. An Italian painter, a pupil and imitator of Andrea del Sarto.\n\n'''Francion.''' See ''Histoire Comique de Francion.''\n\n'''Francis''' (fran′sis) '''I.''' (of Austria: Francis II. of the Holy Roman Empire). [The E. name ''Francis'' was formerly also ''Frauncis'', from OF. ''Franceis'', F. ''François'', Sp. Pg. ''Francisco'', It. ''Francesco'', G. ''Franciscus'', ''Franz'', from ML. ''Franciscus'', Frankish, of France, from ''Francus'', Frank, ''Francia'', France.] Born at Florence, Feb. 12, 1768: died at Vienna, March",
+   "c3s4": "2, 1835. Emperor of Austria, son of the emperor Leopold II. whom he succeeded in 1792. {{smaller|He joined in 1793 the first coalition against France, but was forced by the successes of Napoleon in Italy to conclude (Oct. 17, 1797) the peace of Campo-Formio (which see). In 1799 he joined the second coalition against France, but in consequence of the victories of Napoleon at Marengo (June 14, 1800), and Moreau at Hohenlinden (Dec. 3, 1800), he accepted (Feb. 9, 1801) the peace of Lunéville, which in the main confirmed the peace of Campo-Formio. He joined the third coalition against France in 1805, but was forced by the victory of Napoleon at Austerlitz (Dec. 2, 1805) to conclude (Dec. 26, 1805) the peace of Presburg, by which Austria was deprived of Venetia and Tyrol. Having already proclaimed himself hereditary emperor of Austria in 1804, he formally abdicated the crown of the Holy Roman Empire in 1806. He declared war against France in 1809, but was forced by the victory of Napoleon over the archduke Charles at Wagram (July 5–6, 1809) to conclude (Oct. 14, 1809) the peace of Vienna, by which Austria lost 32,000 square miles of territory. His daughter Maria Louisa married Napoleon in 1810. He sided with France against Russia in 1812, joined the Allies in 1813, and acquired by the Congress of Vienna more territory than he had lost in his previous wars with France.}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ],
+   "3": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 1,
+    "input_tokens": 4,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 2723,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 13,
+    "input_tokens": 10273,
+    "output_tokens": 8684,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|France|406|Francis I.}}</noinclude>ranges (the Pyrenees, Alps, Jura, and Vosges), the chief mountains are the Cévennes in the south, Auvergne in the center, and the mountains of the Côte-d’Or (and their continuations southward). There are also the plateaus of the Morvan and Limousin in the interior, and Ardennes in the northeast. Brittany is broken and hilly. The highest mountain in France is Mont Blanc. The chief river-systems are those of the Seine, Loire, Garonne, and Rhône. Parts of the Schelde, Meuse, and Moselle (Rhine) basins are in France. The largest lakes are Geneva (on the border), Annecy, and Bourget. France is the fourth European country in area and population. The leading agricultural products are grain and wine: next to these are beet-root, fruit and vegetables, and potatoes. The agricultural exports are butter, eggs, poultry, and cattle, especially to England. France has fisheries of oysters, cod, herring, mackerel, etc. The leading mines are iron and coal. Salt and building-stones are produced in large quantities. The chief manufactures are silk, cotton, woolens, linen, lace, chemicals, sugar, pottery, glass, paper, “articles of Paris,” etc. The country holds the first rank in silk manufacture, and exports woolens, wine, silks, etc. France is subdivided into 87 departments. The government is republican, administered by a president (term 7 years) as executive, a senate (300 members), and a chamber of deputies (584 members). The prevailing language is French, but Basque is spoken in the southwest, Breton in the northwest, Flemish in the northeast, and Italian by a few in the southeast. The religions supported by the state are Roman Catholic (adherents numbering about 98 per cent. of all), Protestant (chiefly Calvinist), and Jewish. Mohammedanism is supported in Algeria. The following are the principal colonial possessions: in Africa — Algeria, Tunis (a French protectorate), Senegal and dependencies, French Sudan and Ivory Coast, French Kongo (Gaboon), Réunion, Mayotte, Nossi-Bé, Sainte-Marie, Obok, Comoro Islands (protectorate), Madagascar (protectorate), French Sahara; in Asia — Pondicherry, Tongking, Cochin-China, Annam (protectorate), Cambodia (protectorate); in America — French Guiana, Martinique, Guadeloupe and dependencies, St. Pierre and Miquelon; in Oceania — New Caledonia, Tahiti, Marquesas Islands, Tubuai Islands, Tuamotu Islands, Wallis, Raiatea, and some small acquisitions. France corresponds partly to the ancient Gaul. It was inhabited in the earliest historic times by the Iberians (Aquitanians and Basques) and Celts (Gauls). Greek colonies were settled at Marseilles and elsewhere in southern France. Roman settlements were made at Narbo {{sc|b. c.}} 118, and southern France (''Provincia'') was acquired by Rome. The conquest of all Gaul was effected by Cæsar 58–51 {{sc|b. c.}}, and the country was subdivided into Roman provinces, becoming Romanized and Christian. It was overrun in the 5th century by the West Goths, Burgundians, and Franks; but an invasion of the Huns under Attila was checked at Châlons (451). The Frankish monarchy (Merovingian) was established under Clovis after his defeat of the Roman governor Syagrius near Soissons in 486. A Saracen invasion was checked by Charles Martel at Tours in 732. Carolingians came into power with the accession of Pepin the Short in 751. Pepin’s son Charlemagne was crowned emperor of the West in 800; but the troubles after his death led to a division of the Frankish empire in the treaty of Verdun (843). The settlement of the Northmen in France took place in the beginning of the 10th century, and the accession of the Capetian dynasty in 987. France took a leading part in the Crusades. The power of the crown was increased by various sovereigns, especially by Philip II., Louis IX., Philip IV., and Louis XI. The Hundred Years’ War with England extended from about 1337 to 1453. The Valois branch of the Capetian house acceded in 1328, and continued with its branch Valois-Orléans till the accession of the Bourbons with Henry IV. (of Navarre) in 1589. The Huguenot wars lasted from 1562 to the Edict of Nantes, 1598. The power of the crown was greatly developed by Richelieu and Louis XIV. France took a leading part in the Thirty Years’ War. There were various combinations of European states against Louis XIV. (the last in the War of the Spanish Succession). France took part in the War of the Austrian Succession. In the Seven Years’ War it was defeated by England, losing large possessions in America and India. It aided the United States in the Revolutionary War. The first French Revolution began in 1789, and the republic was established in 1792. Great increase of French territory and power resulted from the wars of the Revolution. The Directory was established in 1795, the Consulate in 1799, and the empire under Napoleon in 1804. Later events are the restoration of the Bourbons (1814); the Hundred Days of Napoleon (1815); the second restoration of the Bourbons (1815); the revolution of July and accession of the Orléans family (1830); the revolution and establishment of the second republic (1848); the coup d’état of Louis Napoleon (Dec., 1851); and the establishment of the second empire under Napoleon III. (1852). France took part in the Crimean war and in the Austrian-Italian war of 1859. In the war of 1870–71 with the Germans (the so-called Franco-German war) France was severely defeated; the empire was overthrown (Sept., 1870), and was succeeded by the third republic; and France was obliged to cede Alsace-Lorraine (1871). This disaster was followed by the Communist civil war of 1871. More recent events have been the extension of French territory or influence in southeastern Asia (war with China, ending 1885), in Tunis and western Africa, and in Madagascar; the Centennial Exposition of 1889; the efforts to overturn the existing republic by royalists, Bonapartists, and Boulangists; the leaning toward Russia (to offset the Triple Alliance); and the Panama imbroglio, culminating in 1892. (See, further, ''Gaul'', ''Burgundy'', ''Normandy'', and the other provinces; ''Franco-German War'' and other wars; ''French Revolution'', and ''Napoleon''.) The following is a statement of the incorporation of the provinces of France since the Carolingian period: Gâtinais annexed to the crown 1068; viscounty of Bourges 1100; counties of Amiens and Vermandois (in Picardy) annexed to the crown 1183 (finally about 1479); county of Valois annexed 1215 (final union 1515); Normandy about 1203; Anjou about 1204 (definitely 1480); Maine about 1204 (definitely 1481); Touraine annexed to the crown about 1204 (incorporated about 1584); Narbonne (eastern Languedoc) 1229; Blois and Chartres (in Orléanais) 1234 (Blois finally in possession of the crown 1498); Perche 1257; county of Toulouse 1271; Champagne 1335 (incorporated 1361); Montpellier acquired 1349 (?); Aquitaine 1453; Berry 1465, and definitely 1601; duchy of Burgundy 1479; Brittany 1491 (incorporated 1532); Auvergne incorporated 1532; Bourbon united to the crown 1523; Forez united to the crown 1532; bishoprics of Metz, Toul, and Verdun 1552 (formally ceded 1648); Rouergue 1525; Navarre and Béarn united with France 1589; Bresse, Bugey, and the pays de Gex all in 1601; part of Alsace 1648; Roussillon 1659; Dunkirk 1662; Artois 1659, 1668, 1678; Flanders 1659, 1668, 1678, 1713; Franche-Comté (county of Burgundy) 1674–78; Strasburg 1681; Orange 1713; Lorraine 1766; Avignon and the Comtat-Venaissin 1791; remaining parts of Alsace about 1791; county of Montbéliard 1793; Nice and its territory and Savoy 1860. Of regions outside of France, Corsica was acquired 1768, Algeria 1830–47. At its height under Napoleon, France included Belgium, Holland, Germany west of the Rhine, northwestern Germany as far as the mouth of the Elbe and Lübeck, Valais in Switzerland, Piedmont, Liguria, Tuscany, and Latium; the kingdom of Italy (in northeastern Italy), the Illyrian provinces, and some smaller tracts were governed from France; and in French alliance or under French protection were the Rhenish Confederation (including the kingdom of Westphalia), Dantzic, Switzerland, the duchy of Warsaw, Neuchâtel, the kingdom of Naples, and various minor Italian states. Area of France, 207,301 square miles. Population (1891), 38,343,192. Population of French colonial possessions, estimated, 35,000,000–37,000,000; the entire area is undetermined.\n\nFrance then — the Western or Latin Francia, as distinguished from the German Francia or Franken — properly meant only the King’s immediate dominions. Though Normandy, Aquitaine, and the Duchy of Burgundy allowed homage to the French king, no one would have spoken of them as parts of France. But, as the French kings, step by step, got possession of the dominions of their vassals and other neighbours, the name of France gradually spread till it took in, as it now does, by far the greater part of Gaul. On the other hand, Flanders, Barcelona, and the {{smaller block|Norman islands, though once under the homage of the French kings, have fallen altogether away, and have therefore never been reckoned as parts of France. Thus the name of France supplanted the name of Karolingia as the name of the Western kingdom.\n{{right|''Freeman'', Hist. Geog., p. 143.}}}}\n\n'''France, Île de.''' See ''Île-de-France.''\n\n'''France, Isle of.''' See ''Mauritius.''\n\n'''France, Jacques Anatole Thibault''' (known as '''Anatole'''). Born at Paris, April 16, 1844. A French poet and miscellaneous writer. {{smaller|He is principally known from his critical articles in “La Vie Littéraire,” “Le Globe,” “Les Débats,” “Le Temps,” etc., and his novel “Le Crime de Sylvestre Bonnard” (1881).}}\n\n'''France Antarctique''' (froṅs oṅ-tärk-tēk′). A name given by the French Huguenots to the short-lived colony on the bay of Rio de Janeiro, Brazil, 1555–67. {{smaller|Thevet and other authors extended the title to the whole of Brazil, and even to all South America.}}\n\n'''France Équinoxiale''' (froṅs ā-kē-noks-yäl′).   [F., ‘equinoctial France.’]   A name given by some authors of the 18th century to French Guiana. It was occasionally used in official documents.\n\n'''Francesca''' (frän-ches′kä), '''Piero della,''' surnamed '''di San-Sepolcro''' (from his place of birth). Born in Italy, 1420: died 1492. An Italian painter. {{smaller|He worked in Florence (1439–40), Arezzo, Rimini, Rome, and elsewhere. He wrote “De prospectiva pingendi.”}}\n\n'''Francesca da Rimini''' (frän-ches′kä dä rē′mē-nē). An Italian lady of the 13th century, daughter of Guido da Polenta, lord of Rimini, and wife of Giovanni Malatesta. {{smaller|The story of her love for Paolo, the young brother of her husband, and their subsequent death (about 1288) at the hand of the latter, has been told by Dante in a famous episode in the “Inferno.” Silvio Pellico wrote a tragedy on the subject, and Leigh Hunt a poem. Boker also wrote a tragedy with the same title, which has been successfully played. Noted pictures illustrating the story have been painted by Ingres, Cabanel, Ary Scheffer, George Frederic Watts, and others.}}\n\n'''Franceschina''' (frän-ches-kē′nä). The principal character in Marston’s “Dutch Courtesan.”\n{{smaller block|The character of the passionate and implacable courtesan, Franceschina, is conceived with masterly ability. Few figures in the Elizabethan drama are more striking than this fair vengeful fiend, who is as playful and pitiless as a tigress; whose caresses are sweet as honey and poisonous as aconite.\n{{right|''Bullen.''}}}}\n\n'''Franceschini''' (frän-ches-kē′nē), '''Baldassare.''' Born at Volterra, Italy, about 1612: died at Florence, 1681. An Italian painter.\n\n'''Franceschini, Marcantonio.''' Born at Bologna, Italy, April 5, 1648: died at Bologna, Dec. 24, 1728. An Italian painter.\n\n'''Franche-Comté''' (fronṅsh kôṅ-tā′).   [F., ‘free county.’]   An ancient government of eastern France. {{smaller|It was bounded by Champagne on the northwest, Lorraine on the north, Montbéliard and Switzerland}} on the east, Gex, Bugey, and Bresse on the south, and Burgundy on the west. It was called in its earlier history Upper Burgundy, and often later was known as the county of Burgundy. Besançon and Dôle are the chief towns. The departments of Doubs, Jura, and Haute-Saône correspond to it. It was part of the old kingdom of Burgundy. It became a countship in early times and a fief of the empire, was held at different times by Frederick Barbarossa and Philip V. of France, and was definitely annexed to the duchy of Burgundy in 1384. It was conquered by Louis XI. of France in 1477; was ceded by Charles VIII. to the Hapsburgs in 1493, retaining local privileges under Spanish rule; was conquered by Louis XIV. 1668, but restored; and was again conquered in 1674 {{smaller|and annexed to France (formally ceded by treaties of Nimwegen 1678–79).}}\n\n'''Franchi''' (frän′kē), '''Ausonio:''' pseudonym of '''Cristoforo Bonavino.''' Born at Pegli, near Genoa, Italy, Feb. 24, 1821. An Italian philosophical writer. {{smaller|He became a priest, but in 1849 abandoned the church on account of heterodox opinions, returning to it, however, in 1890. He became professor of philosophy at the University of Pavia in 1860, and professor at the Academy in Milan in 1863. The most notable of his works is “La filosofia delle scuole italiane” (1852), etc.}}\n\n'''Franchi, Fabian''' and '''Louis dei.''' Twin brothers, characters in Boucicault’s play “The Corsican Brothers.” {{smaller|The mysterious sympathy between them, a family inheritance, brings Fabian from his country home to Paris to avenge the death of Louis in a duel, revealed to him in a sort of vision at the time of its occurrence. Both parts are played by one actor.}}\n\n'''Franci''' (fran′sī). See the extract.\n\n{{smaller block|Even so early as the reign of Lewis the Pious, one writer distinguished Franci and Germani, meaning by the former the people of the Western Kingdom. Gradually the name was, in the usage of Gaul and of Europe, thoroughly fixed in this sense. The Merwings, the Karlings, the Capets, all alike called themselves Reges Francorum; Francus having of course totally changed its meaning in the meanwhile.\n{{right|''Freeman'', Hist. Essays, I. 189.}}}}\n\n'''Francia''' (fran′shiä̤). The land of the Franks. {{smaller|The name varied in meaning with the extent of the Frankish power. Western Francia was Neustria, which grew into France. Eastern Francia became Franconia.}}\n\n{{smaller block|As for the mere name of Francia, like other names of the kind, it shifted its geographical use according to the wanderings of the people from whom it was derived. After many such changes of meaning, it gradually settled down as the name for those parts of Germany and Gaul where it still abides. There are the Teutonic or Austrian Francia, part of which still keeps the name of Franken or Franconia, and the Romance or Neustrian Francia, which by various annexations has grown into modern France.\n{{right|''Freeman'', Hist. Geog., p. 121.}}}}\n\n'''Francia''' (frän′chä) ('''Francesco Raibolini'''). Born 1450: died Jan. 5, 1518. An Italian painter.\n{{smaller block|The name Francia is probably an abbreviation of the full name Francesco. In his own day he was better known as a goldsmith than as a painter, and one of the most successful medallists of the time. In 1508 he came under the influence of Raphael. Of his frescos only two remain, much retouched, in the Oratory of St. Cecilia at Bologna. His easel-pictures and portraits in oil are numerous, and show the tendencies of Perugini and Raphael so strongly that some have long been attributed to one or the other painter.}}\n\n'''Francia''' (frän′sē-ä), '''José Gaspar Rodriguez,''' called '''Dr. Francia.''' Born in Asuncion, 1761: died there, Sept. 20, 1840. A dictator of Paraguay. {{smaller|He was a lawyer, and in May, 1811, was made a member of the governmental junta which was formed after the expulsion of the Spanish governor. He quickly took the lead in affairs; was made consul in Oct., 1811; dictator for three years in 1814; and dictator for life in 1817. From the first he governed with absolute power, and his orders became the only law of the country. Aiming to cut off Paraguay from intercourse with the rest of the world, he restricted foreign commerce to a few absolutely necessary articles. Except in rare instances nobody was allowed to leave the country, and this rule was enforced with the few foreigners who entered it. He regulated agriculture as he pleased, and would not permit the accumulation of wealth. His real or supposed enemies were imprisoned and executed, often secretly and always without any real trial. Primary education was somewhat encouraged, and quarrels with the surrounding powers were avoided, so that during his rule Paraguay had no wars.}}\n\n'''Franciabigio''' (frän-chä-bē′jō), '''Francesco di Cristofano.''' Born at Florence about 1480: died there, about 1525. An Italian painter, a pupil and imitator of Andrea del Sarto.\n\n'''Francion.''' See ''Histoire Comique de Francion.''\n\n'''Francis''' (fran′sis) '''I.''' (of Austria: Francis II. of the Holy Roman Empire).   [The E. name ''Francis'' was formerly also ''Frauncis'', from OF. ''Franceis'', F. ''François'', Sp. Pg. ''Francisco'', It. ''Francesco'', G. ''Franciscus'', ''Franz'', from ML. ''Franciscus'', Frankish, of France, from ''Francus'', Frank, ''Francia'', France.]   Born at Florence, Feb. 12, 1768: died at Vienna, March 2, 1835. Emperor of Austria, son of the emperor Leopold II. whom he succeeded in 1792. {{smaller|He joined in 1793 the first coalition against France, but was forced by the successes of Napoleon in Italy to conclude (Oct. 17, 1797) the peace of Campo-Formio (which see). In 1799 he joined the second coalition against France, but in consequence of the victories of Napoleon at Marengo (June 14, 1800), and Moreau at Hohenlinden (Dec. 3, 1800), he accepted (Feb. 9, 1801) the peace of Lunéville, which in the main confirmed the peace of Campo-Formio. He joined the third coalition against France in 1805, but was forced by the victory of Napoleon at Austerlitz (Dec. 2, 1805) to conclude (Dec. 26, 1805) the peace of Presburg, by which Austria was deprived of Venetia and Tyrol. Having already proclaimed himself hereditary emperor of Austria in 1804, he formally abdicated the crown of the Holy Roman Empire in 1806. He declared war against France in 1809, but was forced by the victory of Napoleon over the archduke Charles at Wagram (July 5–6, 1809) to conclude (Oct. 14, 1809) the peace of Vienna, by which Austria lost 32,000 square miles of territory. His daughter Maria Louisa married Napoleon in 1810. He sided with France against Russia in 1812, joined the Allies in 1813, and acquired by the Congress of Vienna more territory than he had lost in his previous wars with France.}}<noinclude><references/></noinclude>"
+}
