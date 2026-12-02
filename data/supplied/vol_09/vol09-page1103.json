@@ -1,0 +1,72 @@
+{
+ "volume": 9,
+ "page_number": 1103,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary09whit/page/n1102.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary09whit/page/n1102.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-02",
+  "fetched_by": "alaemmle",
+  "angle": 0.0,
+  "column_width": 2021,
+  "items": [
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1097,
+     2021,
+     2235
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2235,
+     2021,
+     3368
+    ]
+   }
+  ],
+  "readings": {
+   "c1s1": "",
+   "c1s2": "(no text)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 1,
+    "input_tokens": 4,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 2669,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 2,
+    "input_tokens": 6036,
+    "output_tokens": 24,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7932
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" /></noinclude>(no text)<noinclude><references/></noinclude>"
+}

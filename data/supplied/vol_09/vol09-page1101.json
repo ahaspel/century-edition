@@ -1,0 +1,60 @@
+{
+ "volume": 9,
+ "page_number": 1101,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary09whit/page/n1100.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary09whit/page/n1100.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-02",
+  "fetched_by": "alaemmle",
+  "angle": 0.1,
+  "column_width": 2190,
+  "items": [
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     2655,
+     2195,
+     2754
+    ]
+   }
+  ],
+  "readings": {
+   "c1s1": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 1,
+    "input_tokens": 4,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 2669,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "batch": false,
+    "calls": 1,
+    "input_tokens": 341,
+    "output_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3966
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" /></noinclude><noinclude><references/></noinclude>"
+}
