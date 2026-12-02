@@ -185,6 +185,8 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
 .signin .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .signin input { flex: 1; min-width: 16em; font-family: ui-monospace, monospace; }
 .btn.send { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.volpick { display: flex; gap: 6px; align-items: center; color: var(--muted); }
+.volpick[hidden] { display: none; }
 </style>
 
 <div class="wrap">
@@ -200,6 +202,7 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
         <span>Signed in as <b id="whoName"></b></span>
         <button type="button" class="linkish" id="signOut">change token</button>
       </div>
+      <label class="volpick" id="volWrap" hidden>Start from <select id="volPick"></select></label>
       <button type="button" class="btn send" id="sendBtn" hidden>Send checked pages and get more</button>
     </div>
     <div class="notice signin" id="signin" hidden>
@@ -218,6 +221,8 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
       <p><b>Sending.</b> When you want more pages, press <b>Send checked pages and get more</b> and confirm. Your saved pages
       go into the book on your branch, and the desk is rebuilt with your next pages. It takes a few minutes; the
       desk reloads itself when it is ready.</p>
+      <p><b>Start from.</b> With pages waiting in more than one volume, choose which your desk gives you first;
+      it takes effect when the desk is next rebuilt, at your next Send.</p>
       <p><b>Flags.</b> Words in yellow were caught by checks on the book's own order and notation, such as a headword
       out of alphabetical order or a mark not in the pronunciation key. Click a flag to find it in the wikitext.
       A flag is a pointer, not a verdict: the page may well print what was read.</p>
@@ -789,6 +794,33 @@ function setLock(on) {
   state.anchors = null;
 }
 
+/* Which volume the desk begins with: the person's own choice, saved to their
+   branch as desk/prefs.json and read when the desk is next built (at Send):
+   their pages of that volume first, then the rest in the book's order. */
+function buildVolumes() {
+  const vols = state.site.volumes || {}, keys = Object.keys(vols).map(Number).sort((a, b) => a - b);
+  $("#volWrap").hidden = keys.length < 2;
+  const pick = $("#volPick"); pick.textContent = "";
+  for (const v of keys) {
+    const o = document.createElement("option");
+    o.value = v; o.textContent = `Vol. ${v} (${vols[v]} waiting)`;
+    pick.appendChild(o);
+  }
+  pick.value = state.site.first_volume ?? keys[0];
+}
+async function chooseVolume() {
+  const v = Number($("#volPick").value);
+  if (!state.canPush) { setStatus("Sign in to choose where your desk starts.", "warn"); return; }
+  try {
+    const old = await readFile("desk/prefs.json");
+    await writeFile("desk/prefs.json", { ...(old ? old.data : {}), volume: v },
+      `desk: start from vol. ${v} (${state.login})`, old && old.sha);
+    setStatus(`Saved. Your desk starts from vol. ${v} the next time it is rebuilt: press Send checked pages and get more (with or without checked pages).`, "");
+  } catch (e) {
+    setStatus(`Could not save your choice (${e.message}). Try again.`, "warn");
+  }
+}
+
 /* Send: commit desk/send.json; the workflow applies the inbox and rebuilds
    this desk, and site.json then names this send.  Asked once to confirm. */
 async function send() {
@@ -875,6 +907,8 @@ async function start() {
   $("#checkBtn").addEventListener("click", () => save(true));
   $("#revertBtn").addEventListener("click", revert);
   $("#sendBtn").addEventListener("click", send);
+  buildVolumes();
+  $("#volPick").addEventListener("change", chooseVolume);
   $("#signOut").addEventListener("click", signOut);
   $("#tokenSave").addEventListener("click", async () => {
     const t = $("#tokenInput").value.trim(); if (!t) return;
