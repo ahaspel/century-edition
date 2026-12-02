@@ -205,8 +205,8 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
       <summary>How to proofread a page</summary>
       <p>Each page is shown whole: the scan, the page as a reader of the site will see it, and our transcription in
       wikitext. Compare the scan with the reader's view, correct the wikitext, and <b>Save</b>. When the whole page
-      is right, press <b>Save and mark page checked</b>. Every save goes straight to your branch on GitHub: nothing
-      is lost if you close the page.</p>
+      is right, press <b>Save and mark page checked</b>, and the desk moves on to your next page not yet checked.
+      Every save goes straight to your branch on GitHub: nothing is lost if you close the page.</p>
       <p><b>Sending.</b> When you want more pages, press <b>Send checked pages and get more</b> and confirm. Your saved pages
       go into the book on your branch, and the desk is rebuilt with your next pages. It takes a few minutes; the
       desk reloads itself when it is ready.</p>
@@ -598,10 +598,29 @@ async function save(check) {
     state.inbox[pg.id] = { row, sha: res.content.sha };
     delete state.drafts[pg.id];
     setStatus(check ? "Saved, and the page is marked checked." : "Saved.", "");
+    state.busy = false;
+    if (check) advance(pg);
   } catch (e) {
     setStatus(`Could not save (${e.message}). Your text is still in the box; try again.`, "warn");
   }
   state.busy = false; refreshState();
+}
+
+/* After a page is checked: on to the next page not yet checked (after this
+   one, else from the start), its panes brought to the top of the window,
+   under the palette — the proofreader need not scroll up to Next and back
+   down (alaemmle, 2026-12-02).  Every page checked: stay, and say so. */
+function advance(from) {
+  const pages = state.desk.pages, i = pages.indexOf(from);
+  const next = pages.slice(i + 1).find(p => !isChecked(p)) || pages.slice(0, i).find(p => !isChecked(p));
+  if (!next) {
+    setStatus("Saved, and the page is marked checked. Every page is checked: press Send checked pages and get more.", "");
+    return;
+  }
+  $("#pagePick").value = next.id; showPage();
+  setStatus(`Saved, and ${from.label} is marked checked. Now on ${next.label}.`, "");
+  const top = $("#desk").getBoundingClientRect().top + window.scrollY - $(".palette").offsetHeight - 8;
+  window.scrollTo({ top: Math.max(0, top) });
 }
 
 function revert() {
