@@ -6,9 +6,10 @@
  "provenance": {
   "scan": "https://archive.org/download/centurydictionary08whit/page/n103.jpg",
   "model": "claude-opus-5-5",
-  "transcribed": "2026-10-09",
+  "transcribed": "2026-12-03",
+  "fetched_by": "ahaspel",
   "angle": 0.0,
-  "column_width": 1453,
+  "column_width": 847,
   "items": [
    {
     "name": "head",
@@ -28,30 +29,8 @@
     "box": [
      142,
      121,
-     1595,
-     211
-    ]
-   },
-   {
-    "name": "c1f1",
-    "kind": "figure",
-    "column": 1,
-    "box": [
-     142,
-     211,
-     1595,
-     858
-    ]
-   },
-   {
-    "name": "c1c1",
-    "kind": "caption",
-    "column": 1,
-    "box": [
-     142,
-     860,
-     1595,
-     911
+     867,
+     1159
     ]
    },
    {
@@ -60,9 +39,9 @@
     "column": 1,
     "box": [
      142,
-     911,
-     1595,
-     1951
+     1159,
+     867,
+     2171
     ]
    },
    {
@@ -71,19 +50,8 @@
     "column": 1,
     "box": [
      142,
-     1951,
-     1595,
-     3037
-    ]
-   },
-   {
-    "name": "c1s4",
-    "kind": "text",
-    "column": 1,
-    "box": [
-     142,
-     3037,
-     1595,
+     2171,
+     867,
      3239
     ]
    },
@@ -92,10 +60,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1595,
+     867,
      121,
-     2442,
-     932
+     1603,
+     1173
     ]
    },
    {
@@ -103,21 +71,10 @@
     "kind": "figure",
     "column": 2,
     "box": [
-     1949,
-     932,
-     2442,
-     1465
-    ]
-   },
-   {
-    "name": "c2c1",
-    "kind": "caption",
-    "column": 2,
-    "box": [
-     1949,
-     1472,
-     2442,
-     1501
+     948,
+     256,
+     1526,
+     870
     ]
    },
    {
@@ -125,10 +82,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1595,
-     932,
-     1949,
-     1541
+     867,
+     1173,
+     1603,
+     2228
     ]
    },
    {
@@ -136,112 +93,108 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1595,
-     1541,
-     2442,
-     1801
+     867,
+     2228,
+     1603,
+     3239
     ]
    },
    {
-    "name": "c2f2",
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1603,
+     121,
+     2442,
+     781
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1603,
+     781,
+     2442,
+     1832
+    ]
+   },
+   {
+    "name": "c3f1",
     "kind": "figure",
-    "column": 2,
+    "column": 3,
     "box": [
-     1595,
-     1860,
-     2075,
-     2305
+     1948,
+     923,
+     2336,
+     1474
     ]
    },
    {
-    "name": "c2c2",
-    "kind": "caption",
-    "column": 2,
-    "box": [
-     1595,
-     2313,
-     2075,
-     2339
-    ]
-   },
-   {
-    "name": "c2s4",
+    "name": "c3s3",
     "kind": "text",
-    "column": 2,
+    "column": 3,
     "box": [
-     2075,
-     1801,
+     1603,
+     1832,
      2442,
-     2339
+     2582
     ]
    },
    {
-    "name": "c2s5",
-    "kind": "text",
-    "column": 2,
-    "box": [
-     1595,
-     2339,
-     2442,
-     2593
-    ]
-   },
-   {
-    "name": "c2f3",
+    "name": "c3f2",
     "kind": "figure",
-    "column": 2,
+    "column": 3,
     "box": [
-     1595,
-     2593,
-     2442,
-     3060
+     1613,
+     1847,
+     2081,
+     2317
     ]
    },
    {
-    "name": "c2c3",
-    "kind": "caption",
-    "column": 2,
-    "box": [
-     1595,
-     3072,
-     2442,
-     3097
-    ]
-   },
-   {
-    "name": "c2s6",
+    "name": "c3s4",
     "kind": "text",
-    "column": 2,
+    "column": 3,
     "box": [
-     1595,
-     3097,
+     1603,
+     2582,
      2442,
      3239
+    ]
+   },
+   {
+    "name": "c3f3",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1657,
+     2580,
+     2295,
+     3066
     ]
    }
   ],
   "readings": {
    "head": "{{RunningHeader|thorax|6300|thorn-bird}}",
-   "c1s1": "¶\n3. One of numerous thorny shrubs or trees, especially the members of the genus ''Cratægus'',",
-   "c1c1": "{{c|Flowering Branch of Washington Thorn (''Cratægus cordata'').<br>''a'', the fruit; ''b'', leaf, showing the nervation.}}",
-   "c1s2": "{{smaller block|the abdomen as well as from the head, and the character of its appendages does not always decide the case. See ''Decapoda, Tetradecapoda, Thoracipoda, thoracetron.''}}\n\n4. A breastplate, cuirass, or corselet; more especially, the cuirass or corselet worn by the ancient Greek warriors, corresponding to the lorica of the Romans. {{smaller|It consisted of a breastplate and a backpiece fastened by buckles, and was often richly ornamented.—'''Cornute, dimerous, isthmiate thorax.''' See the adjectives.—'''Rectus thoracis.''' See ''rectus.''—'''Transversus thoracis.''' Same as ''sternocostalis.''}}\n\n'''thore†''', ''adv.'' An obsolete form of ''there.''\n\n'''Thoresday†''', ''n.'' A Middle English form of ''Thursday.''\n\n'''Thoresene†''', ''n.'' [ME., < ''Thores'', Thor's (see ''Thursday''), + ''ene'', even: see ''even''<sup>2</sup>.] The eve of Holy Thursday (Ascension day).\n\n{{smaller block|Hii by gonne an holy ''Thoresene'', then toun asaly þere Stalwardlyche ⁊ vaste ȳnou, noblemen is th<sup>t</sup> were.\n{{right|''Rob. of Gloucester'', p. 394 (quoted in Hampson, Medii Ævi Kalendarium, II. 374).}}}}\n\n'''thoria''' (thō′ri-ä̤), ''n.'' [NL., < ''Thor.''] An oxid of thorium, ThO<sub>2</sub>. {{smaller|When pure it is a white powder, without taste, smell, or alkaline reaction on litmus. Its specific gravity is 9.4. It is insoluble in all acids except sulphuric.}}\n\n'''thoric''' (thō′rik), ''a.'' [< ''thorium'' + ''-ic.''] Of or pertaining to, or derived from, thorium.\n\n'''thorina''' (thọ̄-rī′nä̤), ''n.'' [NL., < ''Thor'' + ''-ina''<sup>1</sup>.] Same as ''thoria.''\n\n'''thorinum''' (thọ̄-rī′num), ''n.'' [NL., < ''Thor'' + ''-in-um.''] Same as ''thorium.''\n\n'''thorite''' (thō′rīt), ''n.'' [< ''Thor'' + ''-ite''<sup>2</sup>.] A silicate of thorium, generally compact with conchoidal fracture, and of a black color, or, as in\n\n{{smaller block|sometimes edible. The wood is hard and close-grained—in some species, as the hawthorn, useful for turnery and even for wood-engraving. Several acacias and various other plants receive the name. See ''hawthorn'', and specific names below.}}\n\n{{smaller block|The rose also mid hire rude [redness],\nThat cumeth ut of the ''thorne'' wude.\n{{right|''Owl and Nightingale'', l. 444 (Morris and Skeat, I. 183).}}\nAll about the ''thorn'' will blow\nIn tufts of rosy-tinted snow.\n{{right|''Tennyson'', Two Voices.}}}}\n\n4. In ''zoöl.'', some sharp process, horn, or spine. See ''spine'', 3.—5. In ''entom.'', one of certain geometrid moths: an English book-name. The little thorn is ''Epione advenaria;'' the early thorn is ''Selenia illunaria.''—6. In ''lace-making'', a small pointed projection used to decorate the cordon-net, etc. Compare ''spine'', 5.—7. The Anglo-Saxon letter þ, equivalent to ''th;'' also, the corresponding character in Icelandic.\n\n{{smaller block|The English letter ''thorn'', þ, survived and continued in use down to the 15th century, when it was transformed to y.\n{{right|''Encyc. Brit.'', XVIII. 160.}}}}\n\n{{smaller|'''A thorn in the flesh''' or '''side''', a source of constant annoyance.}}\n\n{{smaller block|There was given to me a ''thorn'' [or stake, R. V., margin] ''in the flesh'', the messenger of Satan to buffet me, lest I should be exalted above measure.\n{{right|2 Cor. xii. 7.}}}}\n\n{{smaller|'''Buffalo-thorn''', ''Acacia Latronum'', of India, a low tree with an umbrella-like top when old, and bearing long prickles.—'''Christ's thorn.''' See ''Christ's-thorn, Paliurus'', and ''nebbuk-tree.'' In Germany the holly is said to be the Christ's-thorn.—'''Cockspur-thorn''', the American ''Cratægus Crus-galli'', also called ''Newcastle thorn.'' It reaches the height of 30 feet, is of a table-like growth, and has dark shining leaves, and thorns 4 inches long. It is planted for}}",
-   "c1s3": "the variety orangite, orange-yellow. {{smaller|It is found in Norway in considerable quantity, especially in the neighborhood of Arendal. As found it always contains water, but the original mineral was doubtless anhydrous, and isomorphous with zirconium, silicate, or zircon. Some varieties of the mineral, called ''uranothorite'', contain a considerable amount of uranium.}}\n\n'''thorium''' (thō′ri-um), ''n.'' [NL., < ''Thor'' + ''-ium''.] Chemical symbol, Th; atomic weight, 231.9. The metallic base of the earth thoria, discovered by Berzelius, in 1828, in a mineral from Norway, to which the name of ''thorite'' is now given, and which consists essentially of the silicate of thorium. {{smaller|This earth has also been found in various other rare minerals. The metal thorium, as artificially prepared, resembles nickel in color, has a specific gravity of 7.66 to 7.8, takes fire when heated in the air, and burns with a bright flame; it dissolves readily in nitric acid, but only with difficulty in hydrochloric acid. Its chemical relations place it in the same group with tin. Also ''thorinum''.}}\n\n'''thorl†''', ''v.'' An obsolete form of ''thirl''<sup>1</sup>.\n\n'''thorn'''<sup>1</sup> (thôrn), ''n.'' [< ME. ''thorn'', < AS. ''thorn'' = OS. OFries. ''thorn'' = D. ''doorn'' = MLG. ''dorn'' = OHG. MHG. G. ''dorn'' = Icel. ''thorn'' = Sw. ''torn'' = Dan. ''torn'', ''tjörn'' = Goth. ''thaurnus'', thorn, = OBulg. ''trŭnŭ'' = Serv. Bohem. ''trn'' = Pol. ''tarn'', a thorn, = Russ. ''ternŭ'', the blackthorn; cf. Skt. ''tarna'', a blade of grass.] 1. A sharp excrescence on a plant: usually a branch, or the termination of a stem or branch, indurated, leafless, and attenuated to a point; a spine; a prickle. See ''spine'', 1.\n\n{{smaller block|O thin heaued wes set te crune of scharpe ''thornes'', that with eauriche thorn wrang ut te reade blod of thin heali heaued. {{right|''Wooing of Our Lord'' (Morris and Skeat, I. 127).}}}}\n\n{{smaller block|But ne're the rose without the ''thorn''.\n{{right|''Herrick'', The Rose.}}}}\n\nornament in Europe, being perhaps the best American species for the purpose, as it is also for hedging.—'''Egyptian thorn,''' ''Acacia Arabica'' (''A. vera''), one of the gum-arabic trees.—'''Elephant-thorn,''' ''Acacia tomentosa''.—'''Evergreen thorn,''' the pyracanth, ''Cratægus Pyracantha'', of southern Europe. It is a favorite in culture for its luxuriant evergreen foliage and abundant orange-scarlet fruit. Being of a spreading and trailing habit, it is in England often trained upon walls.—'''Glastonbury thorn,''' a variety of hawthorn, ''Cratægus Oxyacantha'', var. ''præcox'', which puts forth leaves and flowers about Christmas. This variety is said to have originated at Glastonbury Abbey, England, and it was believed that the original tree was the staff with which Joseph of Arimathea aided his steps on his wanderings from the Holy Land to Glastonbury, where, according to tradition, he became the founder of the celebrated abbey.—'''Jerusalem thorn.''' See ''Parkinsonia''.—'''Jews' thorn.''' Same as ''Christ's-thorn''.—'''Karoo thorn,''' the karoo doorn or doorn boom of South Africa, ''Acacia horrida'', a tree with very sharp spines from ½ inch to 3 inches long.—'''Lily thorn,''' a plant of the West Indian rubiaceous genus ''Catesbæa'', particularly ''C. spinosa'' with large yellow n",
-   "c1s4": "¶\n2. Figuratively, that which wounds or annoys; a cause of discomfort or irritation; a painful circumstance.\n\n{{smaller block|I am amazed, methinks, and lose my way<br>Among the ''thorns'' and dangers of this world.\n{{right|''Shak.'', K. John, iv. 3. 141.}}}}\n\n'''thorn''', the buckthorn, ''Rhamnus catharticus:'' so called as springing up along highways. [Prov. Eng.]—'''White thorn.''' (''a'') In England, the common hawthorn: so called from its lighter bark in contrast with the sloe or blackthorn. (''b'') In the United States, sometimes, the scarlet-fruited thorn. (''c'') See ''Macrocnemum.''—'''Willow-thorn.''' Same as ''sallow-thorn.'' (See also ''blackthorn, buckthorn, camel's-thorn, mouse-thorn, orange-thorn.'')",
-   "c2s1": "¶\n'''thorn'''<sup>1</sup> (thôrn), ''v. t.'' [< ''thorn''<sup>1</sup>, ''n.''] 1. To prick or pierce with or as with a thorn. [Rare.]\n\n{{smaller block|I am the only rose of all the stock\nThat never ''thorn'd'' him.\n{{right|''Tennyson'', Harold, i. 1.}}}}\n\n2. To fasten with a thorn.\n\n{{smaller block|Somtimes the Plane, somtimes the Vine they shear,\nChoosing their fairest tresses heer and there;\nAnd with their sundry locks, ''thorn'd'' each to other,\nTheir tender limbs they hide from Cynthias Brother.\n{{right|''Sylvester'', tr. of Du Bartas's Weeks, ii., The Handy-Crafts.}}}}\n\n'''thorn'''<sup>2</sup>† (thôrn), ''a.'' [Origin obscure.] Supplied (?).\n\n{{smaller block|Ye'll eat and drink, my merry men a',\nAn' see ye be weell ''thorn.''\n{{right|''Sir Patrick Spens'' (Child's Ballads, III. 339).}}}}\n\n'''thorn'''<sup>2</sup>†, ''v. i.'' [< ''thorn''<sup>2</sup>, ''a.''] To be supplied (?).\n\n{{smaller block|When they had eaten and well drunken,\nAnd a' had ''thorn'd'' fine;\nThe bride's father he took the cup,\nFor to serve out the wine.\n{{right|''Sweet Willie and Fair Maisry'' (Child's Ballads, II. 335).}}}}\n\n'''thorn-apple''' (thôrn′ap″l), ''n.'' 1. A plant of the genus ''Datura'', chiefly ''D. Stramonium''. The name refers to the large spiny capsule. See ''stramonium''.—2. A fruit of some species of ''Cratægus'' or thorn-tree; a haw;",
-   "c2c1": "{{c|Thornback (''Raia clavata'').}}",
-   "c2s2": "of thorn-tree; a haw; also, the tree itself.\n\n'''thornback''' (thôrn′bak), ''n.'' [< ME. ''thornbak, thornbake''; < ''thorn''<sup>1</sup> + ''back''<sup>1</sup>.] 1. A kind of ray or skate, ''Raia clavata'', common on the British coasts, distinguished by the short and strong spines which are scattered over the back and tail. {{smaller|It grows about 2 feet long, and is very voracious, feeding on small flounders, herrings, sand-eels, crabs, lobsters, etc. Many are taken every year, and the flesh is considered}}",
-   "c2s3": "in Scotland called ''maiden-skate.''\n\n{{smaller block|The spreading ray, the ''thornback'' thin and flat.\n{{right|''J. Dennys'' (Arber's Eng. Garner, I. 166).}}}}\n\n'''2.''' The common British spider-crab, ''Maia squinado.'' Sometimes called ''king-crab.'' See cut under ''Maia.''\n\n'''thornback-ray''' (thôrn′bak-rā), ''n.'' Same as ''thornback'', 1.",
-   "c2c2": "{{c|Thornbill (''Rhamphomicron heteropogon'').}}",
-   "c2s4": "mming-bird of the genus ''Rhamphomicron:'' a book-name. {{smaller|These notable hummers are large (averaging over four inches long), with broad forked tail, the gorget pendent like a beard, and specially short sharp bill (whence both the generic and vernacular names). Six species are described, one of the best-known being ''R. heteropogon.'' They range from}}",
-   "c2s5": "{{smaller block|the Colombian States through Ecuador, Peru, and Bolivia. The genus has three synonyms—''Chalcostigma, Lampropogon,'' and ''Eupogonus.''}}\n\n'''thorn-bird''' (thôrn′bėrd), ''n.'' A South American dendrocolaptine bird, originally ''Furnarius anumbi'' (Vieillot, after Azara), now ''Anumbius acuticaudatus'' (and rarely ''Sphenopyga anumbi'').",
-   "c2c3": "{{c|Thorn-bird (''Anumbius acuticaudatus'').}}",
-   "c2s6": "It is about 8 inches long, brown varied with black, white, and chestnut, and noted for the great size of the nest which it builds, of twigs and thorns, in bushes. It is a well-known Argentine type, a sort of large synallaxine bird with short wings, stout feet, and sharp tail-feathers."
+   "c1s1": "{{smaller|''post-thorax.'' The hard crust of each of these segments may and normally does consist of a number of pieces or individual sclerites, on the dorsal or tergal, on the lateral or pleural, and on the ventral or sternal aspects. These sclerites are known as ''tergites'', ''pleurites'', and ''sternites''; they have also other names, and many of the individual sclerites have specific designations. Thus, dorsal sclerites or parts of each segment may be known as ''pronotum'', ''mesonotum'', and ''metanotum'', and so with pleural and sternal sclerites of each thoracic segment. (See ''sclerite'', and cuts under ''mesothorax'' and ''metathorax''.) In ordinary descriptive entomology the name ''thorax'' has two special restrictions: (1) to the pronotum of coleopterous, hemipterous, and orthopterous insects; and (2) to the large mesothorax of dipterous insects (see ''thoraciform'').}}\n\n'''3.''' In ''Crustacea'' and ''Arachnida'', a part of the body in advance of and in any way distinguished from the abdomen or tail, but usually blended with the head to form a cephalothorax. {{smaller|In ordinary arachnidans, as spiders, and in the higher crustaceans, as crabs, lobsters, shrimps, prawns, and crawfishes, several segments of the body are more or less completely fused in one mass; and the limbs are often so gradually metamorphosed into mouth-parts that even these indicia fail to discriminate a thorax from the head in every case. Generally, however, the bearing of eight or ten legs, developed as ambulatory organs, serves to denote a thorax. In many or most of the lower or entomostracous crustaceans a thorax is indistinguishable from the abdomen as well as from the head, and the character of its appendages does not always decide the case. See ''Decapoda'', ''Tetradecapoda'', ''Thoracipoda'', ''thoracetron''.}}\n\n'''4.''' A breastplate, cuirass, or corselet; more especially, the cuirass or corselet worn by the ancient Greek warriors, corresponding to the lorica of the Romans. {{smaller|It consisted of a breastplate and a backpiece fastened by buckles, and was often richly ornamented.}}—'''Cornute, dimerous, isthmiate thorax.'''",
+   "c1s2": "See the adjectives.—'''Rectus thoracis.''' See ''rectus.''—'''Transversus thoracis.''' Same as ''sternocostalis.''\n\n'''thore†''', ''adv.'' An obsolete form of ''there.''\n\n'''Thoresday†''', ''n.'' A Middle English form of ''Thursday.''\n\n'''Thoresene†''', ''n.'' [ME., < ''Thores'', Thor’s (see ''Thursday''), + ''ene'', even: see ''even''<sup>2</sup>.] The eve of Holy Thursday (Ascension day).\n{{smaller block|<poem>Hii by gonne an holy ''Thoresene'', then toun asaly þere\nStalwardlyche ⁊ vaste ȳnou, noblemen is þ<sup>t</sup> were.</poem>\n{{right|''Rob. of Glouceter'', p. 394 (quoted in Hampson, Medii Ævi Kalendarium, II. 374).}}}}\n\n'''thoria''' (thō′ri-ä̤), ''n.'' [NL., < ''Thor.''] An oxid of thorium, ThO<sub>2</sub>. {{smaller|When pure it is a white powder, without taste, smell, or alkaline reaction on litmus. Its specific gravity is 9.4. It is insoluble in all acids except sulphuric.}}\n\n'''thoric''' (thō′rik), ''a.'' [< ''thorium'' + ''-ic.''] Of or pertaining to, or derived from, thorium.\n\n'''thorina''' (thō-rī′nä̤), ''n.'' [NL., < ''Thor'' + ''-ina''<sup>1</sup>.] Same as ''thoria.''\n\n'''thorinum''' (thō-rī′num), ''n.'' [NL., < ''Thor'' + ''-in-um.''] Same as ''thorium.''\n\n'''thorite''' (thō′rīt), ''n.'' [< ''Thor'' + ''-ite''<sup>2</sup>.] A silicate of thorium, generally compact with conchoidal fracture, and of a black color, or, as in the variety orangite, orange-yellow. {{smaller|It is found in Norway in considerable quantity, especially in the neighborhood of Arendal. As found it always contains water, but the original mineral was doubtless anhydrous, and isomorphous with zirconium, silicate, or zircon. Some varieties of the mineral, called ''uranothorite'', contain a considerable amount of uranium.}}\n\n'''thorium''' (thō′ri-um), ''n.'' [NL., < ''Thor'' + ''-ium.'']",
+   "c1s3": "Chemical symbol, Th; atomic weight, 231.9. The metallic base of the earth thoria, discovered by Berzelius, in 1828, in a mineral from Norway, to which the name of ''thorite'' is now given, and which consists essentially of the silicate of thorium. {{smaller|This earth has also been found in various other rare minerals. The metal thorium, as artificially prepared, resembles nickel in color, has a specific gravity of 7.66 to 7.8, takes fire when heated in the air, and burns with a bright flame; it dissolves readily in nitric acid, but only with difficulty in hydrochloric acid. Its chemical relations place it in the same group with tin. Also ''thorinum.''}}\n\n'''thorl†''', ''v.'' An obsolete form of ''thirl''<sup>1</sup>.\n\n'''thorn'''<sup>1</sup> (thôrn), ''n.'' [< ME. ''thorn'', < AS. ''thorn'' = OS. OFries. ''thorn'' = D. ''doorn'' = MLG. ''dorn'' = OHG. MHG. G. ''dorn'' = Icel. ''thorn'' = Sw. ''torn'' = Dan. ''torn'', ''tjörn'' = Goth. ''thaurnus'', thorn, = OBulg. ''trŭnŭ'' = Serv. Bohem. ''trn'' = Pol. ''tarn'', a thorn, = Russ. ''ternŭ'', the blackthorn; cf. Skt. ''tarna'', a blade of grass.] '''1.''' A sharp excrescence on a plant: usually a branch, or the termination of a stem or branch, indurated, leafless, and attenuated to a point; a spine; a prickle. See ''spine'', 1.\n{{smaller block|O thin heaued wes set te crune of scharpe ''thornes'', that with eauriche thorn wrang ut te reade blod of thin heali heaued. ''Wooing of Our Lord'' (Morris and Skeat, I. 127).\n<poem>But ne’re the rose without the ''thorn''.</poem>\n{{right|''Herrick'', The Rose.}}}}\n'''2.''' Figuratively, that which wounds or annoys; a cause of discomfort or irritation; a painful circumstance.\n{{smaller block|<poem>I am amazed, methinks, and lose my way\nAmong the ''thorns'' and dangers of this world.</poem>\n{{right|''Shak.'', K. John, iv. 3. 141.}}}}",
+   "c2s1": "¶\n'''3.''' One of numerous thorny shrubs or trees, especially the members of the genus ''Cratægus'', otherwise called ''haw''. {{smaller|These are low trees or shrubs with abundant white blossoms, and small apple-like fruit}}\n[[FIGURE]]\n{{c|{{smaller|Flowering Branch of Washington Thorn (''Cratægus cordata''). ''a'', the fruit; ''b'', leaf, showing the nervation.}}}}\n{{smaller|sometimes edible. The wood is hard and close-grained—in some species, as the hawthorn, useful for turnery and even for wood-engraving. Several acacias and various other plants receive the name. See ''hawthorn'', and specific names below.}}\n{{smaller block|<poem>The rose also mid hire rude [redness],\nThat cumeth ut of the ''thorne'' wude.</poem>\n{{right|''Owl and Nightingale'', l. 444 (Morris and Skeat, I. 183).}}}}\n{{smaller block|<poem>All about the ''thorn'' will blow</poem>}}",
+   "c2s2": "{{smaller block|In tufts of rosy-tinted snow.\n{{right|''Tennyson'', Two Voices.}}}}\n'''4.''' In ''zoöl.'', some sharp process, horn, or spine. See ''spine'', 3.—'''5.''' In ''entom.'', one of certain geometrid moths: an English book-name. The little thorn is ''Epione advenaria;'' the early thorn is ''Selenia illunaria.''—'''6.''' In ''lace-making'', a small pointed projection used to decorate the cordon-net, etc. Compare ''spine'', 5.—'''7.''' The Anglo-Saxon letter þ, equivalent to ''th;'' also, the corresponding character in Icelandic.\n{{smaller block|The English letter ''thorn'', þ, survived and continued in use down to the 15th century, when it was transformed to y.\n{{right|''Encyc. Brit.'', XVIII. 160.}}}}\n\n{{smaller|'''A thorn in the flesh''' or '''side''', a source of constant annoyance.}}\n{{smaller block|There was given to me a ''thorn'' [or stake, R. V., margin] ''in the flesh'', the messenger of Satan to buffet me, lest I should be exalted above measure.\n{{right|2 Cor. xii. 7.}}}}\n\n{{smaller|'''Buffalo-thorn''', ''Acacia Latronum'', of India, a low tree with an umbrella-like top when old, and bearing long prickles.—'''Christ’s thorn.''' See ''Christ’s-thorn'', ''Paliurus'', and ''nebbuk-tree.'' In Germany the holly is said to be the Christ’s-thorn.—'''Cockspur-thorn''', the American ''Cratægus Crus-galli'', also called ''Newcastle thorn.'' It reaches the height of 30 feet, is of a table-like growth, and has dark shining leaves, and thorns 4 inches long. It is planted for ornament in Europe, being perhaps the best American species for the purpose, as it is also for hedging.—'''Egyptian thorn''', ''Acacia Arabica'' (''A. vera''), one of the gum-arabic trees.—'''Elephant-thorn''', ''Acacia tomentosa.''—'''Evergreen thorn''', the pyracanth, ''Cratægus Pyracantha'', of southern Europe. It is a favorite in culture for its luxuriant evergreen foliage and abundant orange-scarlet fruit. Being of a spreading and trailing habit, it is in England often trained upon walls.—'''Glastonbury thorn''', a variety of hawthorn, ''Cratægus Oxyacantha'', var. ''præcox'', which puts forth leaves and flowers about Christmas. This va-}}",
+   "c2s3": "{{smaller|riety is said to have originated at Glastonbury Abbey, England, and it was believed that the original tree was the staff with which Joseph of Arimathea aided his steps on his wanderings from the Holy Land to Glastonbury, where, according to tradition, he became the founder of the celebrated abbey.—'''Jerusalem thorn.''' See ''Parkinsonia.''—'''Jews’ thorn.''' Same as ''Christ’s-thorn.''—'''Karoo thorn,''' the karoo doorn or doorn boom of South Africa, ''Acacia horrida,'' a tree with very sharp spines from ½ inch to 3 inches long.—'''Lily thorn,''' a plant of the West Indian rubiaceous genus ''Catesbæa,'' particularly ''C. spinosa'' with large yellow nodding flowers, and ''C. parviflora'' with small white flowers. These plants are spiny in the axils of the leaves.—'''Newcastle thorn.''' See ''cockspur-thorn,'' above.—'''Parsley-leafed thorn,''' the parsley-haw, ''Cratægus apiifolia,'' of the southern United States.—'''Pear-thorn.''' Same as ''pear-haw'' (which see, under ''haw'').—'''Pyracanth thorn,''' the evergreen thorn.—'''Sallow-thorn.''' See ''Hippophaë.''—'''Scarlet-fruited thorn,''' the scarlet or red haw, ''Cratægus coccinea,'' a small tree common northward in North America, with finely cut-toothed leaves and small scarlet, barely edible haws.—'''Scorpion-thorn, scorpion’s thorn.''' Same as ''scorpion-plant,'' 2.—'''September thorn.''' See ''September.''—'''Silkworm-thorn,''' a small Chinese tree, ''Cudrania triloba,'' of the nettle family. Its leaves are considered as good as those of the mulberry for silkworms, but are more difficult to gather on account of thorns.—'''Thirsty thorn,''' ''Acacia Seyal.''—'''Wait-a-bit thorn,''' the grapple-plant.—'''Washington thorn,''' ''Cratægus cordata,'' found in Virginia, and thence southward and westward. It was formerly widely planted for hedges, being disseminated from near Washington city. See cut above.—'''Way-thorn,''' the buckthorn, ''Rhamnus catharticus:'' so called as springing up along highways. [Prov. Eng.]—'''White thorn.''' (''a'') In England, the common hawthorn: so called from its lighter bark in contrast with the sloe or blackthorn. (''b'') In the United States, sometimes, the scarlet-fruited thorn. (''c'') See ''Macrocnemum.''—'''Willow-thorn.''' Same as ''sallow-thorn.'' (See also ''blackthorn, buckthorn, camel’s-thorn, mouse-thorn, orange-thorn.'')}}",
+   "c3s1": "¶\n'''thorn'''<sup>1</sup> (thôrn), ''v. t.'' [< ''thorn''<sup>1</sup>, ''n.''] '''1.''' To prick or pierce with or as with a thorn. [Rare.]\n{{smaller block|<poem>I am the only rose of all the stock\nThat never ''thorn’d'' him.</poem>\n{{right|''Tennyson'', Harold, i. 1.}}}}\n'''2.''' To fasten with a thorn.\n{{smaller block|<poem>Somtimes the Plane, somtimes the Vine they shear,\nChoosing their fairest tresses heer and there;\nAnd with their sundry locks, ''thorn’d'' each to other,\nTheir tender limbs they hide from Cynthias Brother.</poem>\n{{right|''Sylvester'', tr. of Du Bartas’s Weeks, ii., The Handy-Crafts.}}}}\n\n'''thorn'''<sup>2</sup>† (thôrn), ''a.'' [Origin obscure.] Supplied (?).\n{{smaller block|<poem>Ye’ll eat and drink, my merry men a’,\nAn’ see ye be weell ''thorn.''</poem>\n{{right|''Sir Patrick Spens'' (Child’s Ballads, III. 339).}}}}\n\n'''thorn'''<sup>2</sup>†, ''v. i.'' [< ''thorn''<sup>2</sup>, ''a.''] To be supplied (?).\n{{smaller block|<poem>When they had eaten and well drunken,\nAnd a’ had ''thorn’d'' fine;\nThe bride’s father he took the cup,\nFor to serve out the wine.</poem>\n{{right|''Sweet Willie and Fair Maisry'' (Child’s Ballads, II. 335).}}}}",
+   "c3s2": "¶\n'''thorn-apple''' (thôrn′ap″l), ''n.'' '''1.''' A plant of the genus ''Datura'', chiefly ''D. Stramonium''. The name refers to the large spiny capsule. See ''stramonium''.—'''2.''' A fruit of some species of ''Cratægus'' or thorn-tree; a haw; also, the tree itself.\n\n'''thornback''' (thôrn′bak), ''n.'' [< ME. ''thornbak'', ''thornbake''; < ''thorn''<sup>1</sup> + ''back''<sup>1</sup>.] '''1.''' A kind of ray or skate, ''Raia clavata'', common on the British coasts, distinguished by the short and strong spines which are scattered over the back and tail. {{smaller|It grows about 2 feet long, and is very voracious, feeding on small flounders, herrings, sand-eels, crabs, lobsters, etc. Many are taken every year,}}\n[[FIGURE]]\n{{c|{{smaller|Thornback (''Raia clavata'').}}}}\n{{smaller|and the flesh is considered to be excellent. The female is in Scotland called ''maiden-skate''.}}\n{{smaller block|The spreading ray, the ''thornback'' thin and flat.\n{{right|''J. Dennys'' (Arber’s Eng. Garner, I. 166).}}}}\n'''2.''' The common British spider-crab, ''Maia squinado''. Sometimes called ''king-crab''. See cut under ''Maia''.\n\n'''thornback-ray''' (thôrn′bak-rā), ''n.'' Same as ''thornback'', 1.\n\n'''thornbill''' (thôrn′bil), ''n.'' A humming-bird of the",
+   "c3s3": "[[FIGURE]]\n{{c|{{smaller|Thornbill (''Rhamphomicron heteropogon'').}}}}\ngenus ''Rhamphomicron:'' a book-name. {{smaller|These notable hummers are large (averaging over four inches long), with broad forked tail, the gorget pendent like a beard, and specially short sharp bill (whence both the generic and vernacular names). Six species are described, one of the best-known being ''R. heteropogon.'' They range from the Colombian States through Ecuador, Peru, and Bolivia. The genus has three synonyms—''Chalcostigma'', ''Lampropogon'', and ''Eupogonus''.}}\n\n¶\n'''thorn-bird''' (thôrn′bėrd), ''n.'' A South American dendrocolaptine bird, originally ''Furnarius anumbi'' (Vieillot, after Azara), now ''Anumbius acuticaudatus'' (and rarely ''Sphenopyga anumbi'').",
+   "c3s4": "[[FIGURE]]\n{{c|{{smaller|Thorn-bird (''Anumbius acuticaudatus'').}}}}\nIt is about 8 inches long, brown varied with black, white, and chestnut, and noted for the great size of the nest which it builds, of twigs and thorns, in bushes. It is a well-known Argentine type, a sort of large synallaxine bird with short wings, stout feet, and sharp tail-feathers."
   },
   "figure_files": {
-   "c1f1": "century v08 p0104 c1f1.png",
    "c2f1": "century v08 p0104 c2f1.png",
-   "c2f2": "century v08 p0104 c2f2.png",
-   "c2f3": "century v08 p0104 c2f3.png"
+   "c3f1": "century v08 p0104 c3f1.png",
+   "c3f2": "century v08 p0104 c3f2.png",
+   "c3f3": "century v08 p0104 c3f3.png"
   },
   "figures": [
    {
@@ -338,11 +291,15 @@
   "unread": {},
   "rejected": {},
   "disagreements": {
-   "1": [
+   "0": [
+    0,
+    1
+   ],
+   "2": [
     1,
     0
    ],
-   "2": [
+   "3": [
     3,
     0
    ]
@@ -358,17 +315,19 @@
     "cache_read_input_tokens": 0
    },
    "text": {
-    "model": "claude-opus-5-5",
-    "batch": false,
-    "calls": 15,
-    "input_tokens": 7638,
-    "output_tokens": 11090,
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9851,
+    "output_tokens": 10515,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 40710
+    "cache_read_input_tokens": 43626
    }
   },
   "captions_marked": true,
-  "fetched_by": "alaemmle"
+  "insets": {
+   "c3f1": "right",
+   "c3f2": "left"
+  }
  },
- "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|thorax|6300|thorn-bird}}</noinclude>{{nop}}3. One of numerous thorny shrubs or trees, especially the members of the genus ''Cratægus'', {{smaller block|the abdomen as well as from the head, and the character of its appendages does not always decide the case. See ''Decapoda, Tetradecapoda, Thoracipoda, thoracetron.''}}\n\n[[File:century v08 p0104 c1f1.png|center|360px]]\n{{c|Flowering Branch of Washington Thorn (''Cratægus cordata''). ''a'', the fruit; ''b'', leaf, showing the nervation.}}\n\n4. A breastplate, cuirass, or corselet; more especially, the cuirass or corselet worn by the ancient Greek warriors, corresponding to the lorica of the Romans. {{smaller|It consisted of a breastplate and a backpiece fastened by buckles, and was often richly ornamented.—'''Cornute, dimerous, isthmiate thorax.''' See the adjectives.—'''Rectus thoracis.''' See ''rectus.''—'''Transversus thoracis.''' Same as ''sternocostalis.''}}\n\n'''thore†''', ''adv.'' An obsolete form of ''there.''\n\n'''Thoresday†''', ''n.'' A Middle English form of ''Thursday.''\n\n'''Thoresene†''', ''n.''   [ME., < ''Thores'', Thor's (see ''Thursday''), + ''ene'', even: see ''even''<sup>2</sup>.]   The eve of Holy Thursday (Ascension day).\n\n{{smaller block|Hii by gonne an holy ''Thoresene'', then toun asaly þere Stalwardlyche ⁊ vaste ȳnou, noblemen is th<sup>t</sup> were.\n{{right|''Rob. of Gloucester'', p. 394 (quoted in Hampson, Medii Ævi Kalendarium, II. 374).}}}}\n\n'''thoria''' (thō′ri-ä̤), ''n.''   [NL., < ''Thor.'']   An oxid of thorium, ThO<sub>2</sub>. {{smaller|When pure it is a white powder, without taste, smell, or alkaline reaction on litmus. Its specific gravity is 9.4. It is insoluble in all acids except sulphuric.}}\n\n'''thoric''' (thō′rik), ''a.''   [< ''thorium'' + ''-ic.'']   Of or pertaining to, or derived from, thorium.\n\n'''thorina''' (thọ̄-rī′nä̤), ''n.''   [NL., < ''Thor'' + ''-ina''<sup>1</sup>.]   Same as ''thoria.''\n\n'''thorinum''' (thọ̄-rī′num), ''n.''   [NL., < ''Thor'' + ''-in-um.'']   Same as ''thorium.''\n\n'''thorite''' (thō′rīt), ''n.''   [< ''Thor'' + ''-ite''<sup>2</sup>.]   A silicate of thorium, generally compact with conchoidal fracture, and of a black color, or, as in\n\n{{smaller block|sometimes edible. The wood is hard and close-grained—in some species, as the hawthorn, useful for turnery and even for wood-engraving. Several acacias and various other plants receive the name. See ''hawthorn'', and specific names below.}}\n\n{{smaller block|The rose also mid hire rude [redness],\nThat cumeth ut of the ''thorne'' wude.\n{{right|''Owl and Nightingale'', l. 444 (Morris and Skeat, I. 183).}}}}\n{{smaller block|All about the ''thorn'' will blow\nIn tufts of rosy-tinted snow.\n{{right|''Tennyson'', Two Voices.}}}}\n\n4. In ''zoöl.'', some sharp process, horn, or spine. See ''spine'', 3.—5. In ''entom.'', one of certain geometrid moths: an English book-name. The little thorn is ''Epione advenaria;'' the early thorn is ''Selenia illunaria.''—6. In ''lace-making'', a small pointed projection used to decorate the cordon-net, etc. Compare ''spine'', 5.—7. The Anglo-Saxon letter þ, equivalent to ''th;'' also, the corresponding character in Icelandic.\n\n{{smaller block|The English letter ''thorn'', þ, survived and continued in use down to the 15th century, when it was transformed to y.\n{{right|''Encyc. Brit.'', XVIII. 160.}}}}\n\n{{smaller|'''A thorn in the flesh''' or '''side''', a source of constant annoyance.}}\n\n{{smaller block|There was given to me a ''thorn'' [or stake, R. V., margin] ''in the flesh'', the messenger of Satan to buffet me, lest I should be exalted above measure.\n{{right|2 Cor. xii. 7.}}}}\n\n{{smaller|'''Buffalo-thorn''', ''Acacia Latronum'', of India, a low tree with an umbrella-like top when old, and bearing long prickles.—'''Christ's thorn.''' See ''Christ's-thorn, Paliurus'', and ''nebbuk-tree.'' In Germany the holly is said to be the Christ's-thorn.—'''Cockspur-thorn''', the American ''Cratægus Crus-galli'', also called ''Newcastle thorn.'' It reaches the height of 30 feet, is of a table-like growth, and has dark shining leaves, and thorns 4 inches long. It is planted for}} the variety orangite, orange-yellow. {{smaller|It is found in Norway in considerable quantity, especially in the neighborhood of Arendal. As found it always contains water, but the original mineral was doubtless anhydrous, and isomorphous with zirconium, silicate, or zircon. Some varieties of the mineral, called ''uranothorite'', contain a considerable amount of uranium.}}\n\n'''thorium''' (thō′ri-um), ''n.''   [NL., < ''Thor'' + ''-ium''.]   Chemical symbol, Th; atomic weight, 231.9. The metallic base of the earth thoria, discovered by Berzelius, in 1828, in a mineral from Norway, to which the name of ''thorite'' is now given, and which consists essentially of the silicate of thorium. {{smaller|This earth has also been found in various other rare minerals. The metal thorium, as artificially prepared, resembles nickel in color, has a specific gravity of 7.66 to 7.8, takes fire when heated in the air, and burns with a bright flame; it dissolves readily in nitric acid, but only with difficulty in hydrochloric acid. Its chemical relations place it in the same group with tin. Also ''thorinum''.}}\n\n'''thorl†''', ''v.'' An obsolete form of ''thirl''<sup>1</sup>.\n\n'''thorn'''<sup>1</sup> (thôrn), ''n.''   [< ME. ''thorn'', < AS. ''thorn'' = OS. OFries. ''thorn'' = D. ''doorn'' = MLG. ''dorn'' = OHG. MHG. G. ''dorn'' = Icel. ''thorn'' = Sw. ''torn'' = Dan. ''torn'', ''tjörn'' = Goth. ''thaurnus'', thorn, = OBulg. ''trŭnŭ'' = Serv. Bohem. ''trn'' = Pol. ''tarn'', a thorn, = Russ. ''ternŭ'', the blackthorn; cf. Skt. ''tarna'', a blade of grass.]   1. A sharp excrescence on a plant: usually a branch, or the termination of a stem or branch, indurated, leafless, and attenuated to a point; a spine; a prickle. See ''spine'', 1.\n\n{{smaller block|O thin heaued wes set te crune of scharpe ''thornes'', that with eauriche thorn wrang ut te reade blod of thin heali heaued. {{right|''Wooing of Our Lord'' (Morris and Skeat, I. 127).}}}}\n\n{{smaller block|But ne're the rose without the ''thorn''.\n{{right|''Herrick'', The Rose.}}}}\n\nornament in Europe, being perhaps the best American species for the purpose, as it is also for hedging.—'''Egyptian thorn,''' ''Acacia Arabica'' (''A. vera''), one of the gum-arabic trees.—'''Elephant-thorn,''' ''Acacia tomentosa''.—'''Evergreen thorn,''' the pyracanth, ''Cratægus Pyracantha'', of southern Europe. It is a favorite in culture for its luxuriant evergreen foliage and abundant orange-scarlet fruit. Being of a spreading and trailing habit, it is in England often trained upon walls.—'''Glastonbury thorn,''' a variety of hawthorn, ''Cratægus Oxyacantha'', var. ''præcox'', which puts forth leaves and flowers about Christmas. This variety is said to have originated at Glastonbury Abbey, England, and it was believed that the original tree was the staff with which Joseph of Arimathea aided his steps on his wanderings from the Holy Land to Glastonbury, where, according to tradition, he became the founder of the celebrated abbey.—'''Jerusalem thorn.''' See ''Parkinsonia''.—'''Jews' thorn.''' Same as ''Christ's-thorn''.—'''Karoo thorn,''' the karoo doorn or doorn boom of South Africa, ''Acacia horrida'', a tree with very sharp spines from ½ inch to 3 inches long.—'''Lily thorn,''' a plant of the West Indian rubiaceous genus ''Catesbæa'', particularly ''C. spinosa'' with large yellow n\n\n2. Figuratively, that which wounds or annoys; a cause of discomfort or irritation; a painful circumstance.\n\n{{smaller block|<poem>I am amazed, methinks, and lose my way\nAmong the ''thorns'' and dangers of this world.</poem>\n{{right|''Shak.'', K. John, iv. 3. 141.}}}}\n\n'''thorn''', the buckthorn, ''Rhamnus catharticus:'' so called as springing up along highways. [Prov. Eng.]—'''White thorn.''' (''a'') In England, the common hawthorn: so called from its lighter bark in contrast with the sloe or blackthorn. (''b'') In the United States, sometimes, the scarlet-fruited thorn. (''c'') See ''Macrocnemum.''—'''Willow-thorn.''' Same as ''sallow-thorn.'' (See also ''blackthorn, buckthorn, camel's-thorn, mouse-thorn, orange-thorn.'')\n\n'''thorn'''<sup>1</sup> (thôrn), ''v. t.''   [< ''thorn''<sup>1</sup>, ''n.'']   1. To prick or pierce with or as with a thorn. [Rare.]\n\n{{smaller block|I am the only rose of all the stock\nThat never ''thorn'd'' him.\n{{right|''Tennyson'', Harold, i. 1.}}}}\n\n2. To fasten with a thorn.\n\n{{smaller block|Somtimes the Plane, somtimes the Vine they shear,\nChoosing their fairest tresses heer and there;\nAnd with their sundry locks, ''thorn'd'' each to other,\nTheir tender limbs they hide from Cynthias Brother.\n{{right|''Sylvester'', tr. of Du Bartas's Weeks, ii., The Handy-Crafts.}}}}\n\n'''thorn'''<sup>2</sup>† (thôrn), ''a.''   [Origin obscure.]   Supplied (?).\n\n{{smaller block|Ye'll eat and drink, my merry men a',\nAn' see ye be weell ''thorn.''\n{{right|''Sir Patrick Spens'' (Child's Ballads, III. 339).}}}}\n\n'''thorn'''<sup>2</sup>†, ''v. i.''   [< ''thorn''<sup>2</sup>, ''a.'']   To be supplied (?).\n\n{{smaller block|When they had eaten and well drunken,\nAnd a' had ''thorn'd'' fine;\nThe bride's father he took the cup,\nFor to serve out the wine.\n{{right|''Sweet Willie and Fair Maisry'' (Child's Ballads, II. 335).}}}}\n\n'''thorn-apple''' (thôrn′ap″l), ''n.'' 1. A plant of the genus ''Datura'', chiefly ''D. Stramonium''. The name refers to the large spiny capsule. See ''stramonium''.—2. A fruit of some species of ''Cratægus'' or thorn-tree; a haw; of thorn-tree; a haw; also, the tree itself.\n\n[[File:century v08 p0104 c2f1.png|center|122px]]\n{{c|Thornback (''Raia clavata'').}}\n\n'''thornback''' (thôrn′bak), ''n.''   [< ME. ''thornbak, thornbake''; < ''thorn''<sup>1</sup> + ''back''<sup>1</sup>.]   1. A kind of ray or skate, ''Raia clavata'', common on the British coasts, distinguished by the short and strong spines which are scattered over the back and tail. {{smaller|It grows about 2 feet long, and is very voracious, feeding on small flounders, herrings, sand-eels, crabs, lobsters, etc. Many are taken every year, and the flesh is considered}} in Scotland called ''maiden-skate.''\n\n{{smaller block|The spreading ray, the ''thornback'' thin and flat.\n{{right|''J. Dennys'' (Arber's Eng. Garner, I. 166).}}}}\n\n'''2.''' The common British spider-crab, ''Maia squinado.'' Sometimes called ''king-crab.'' See cut under ''Maia.''\n\n'''thornback-ray''' (thôrn′bak-rā), ''n.'' Same as ''thornback'', 1. mming-bird of the genus ''Rhamphomicron:'' a book-name. {{smaller|These notable hummers are large (averaging over four inches long), with broad forked tail, the gorget pendent like a beard, and specially short sharp bill (whence both the generic and vernacular names). Six species are described, one of the best-known being ''R. heteropogon.'' They range from the Colombian States through Ecuador, Peru, and Bolivia. The genus has three synonyms—''Chalcostigma, Lampropogon,'' and ''Eupogonus.''}}\n\n[[File:century v08 p0104 c2f2.png|center|119px]]\n{{c|Thornbill (''Rhamphomicron heteropogon'').}}\n\n'''thorn-bird''' (thôrn′bėrd), ''n.'' A South American dendrocolaptine bird, originally ''Furnarius anumbi'' (Vieillot, after Azara), now ''Anumbius acuticaudatus'' (and rarely ''Sphenopyga anumbi''). It is about 8 inches long, brown varied with black, white, and chestnut, and noted for the great size of the nest which it builds, of twigs and thorns, in bushes. It is a well-known Argentine type, a sort of large synallaxine bird with short wings, stout feet, and sharp tail-feathers.\n\n[[File:century v08 p0104 c2f3.png|center|210px]]\n{{c|Thorn-bird (''Anumbius acuticaudatus'').}}<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|thorax|6300|thorn-bird}}</noinclude>{{smaller|''post-thorax.'' The hard crust of each of these segments may and normally does consist of a number of pieces or individual sclerites, on the dorsal or tergal, on the lateral or pleural, and on the ventral or sternal aspects. These sclerites are known as ''tergites'', ''pleurites'', and ''sternites''; they have also other names, and many of the individual sclerites have specific designations. Thus, dorsal sclerites or parts of each segment may be known as ''pronotum'', ''mesonotum'', and ''metanotum'', and so with pleural and sternal sclerites of each thoracic segment. (See ''sclerite'', and cuts under ''mesothorax'' and ''metathorax''.) In ordinary descriptive entomology the name ''thorax'' has two special restrictions: (1) to the pronotum of coleopterous, hemipterous, and orthopterous insects; and (2) to the large mesothorax of dipterous insects (see ''thoraciform'').}}\n\n'''3.''' In ''Crustacea'' and ''Arachnida'', a part of the body in advance of and in any way distinguished from the abdomen or tail, but usually blended with the head to form a cephalothorax. {{smaller|In ordinary arachnidans, as spiders, and in the higher crustaceans, as crabs, lobsters, shrimps, prawns, and crawfishes, several segments of the body are more or less completely fused in one mass; and the limbs are often so gradually metamorphosed into mouth-parts that even these indicia fail to discriminate a thorax from the head in every case. Generally, however, the bearing of eight or ten legs, developed as ambulatory organs, serves to denote a thorax. In many or most of the lower or entomostracous crustaceans a thorax is indistinguishable from the abdomen as well as from the head, and the character of its appendages does not always decide the case. See ''Decapoda'', ''Tetradecapoda'', ''Thoracipoda'', ''thoracetron''.}}\n\n'''4.''' A breastplate, cuirass, or corselet; more especially, the cuirass or corselet worn by the ancient Greek warriors, corresponding to the lorica of the Romans. {{smaller|It consisted of a breastplate and a backpiece fastened by buckles, and was often richly ornamented.}}—'''Cornute, dimerous, isthmiate thorax.''' See the adjectives.—'''Rectus thoracis.''' See ''rectus.''—'''Transversus thoracis.''' Same as ''sternocostalis.''\n\n'''thore†''', ''adv.'' An obsolete form of ''there.''\n\n'''Thoresday†''', ''n.'' A Middle English form of ''Thursday.''\n\n'''Thoresene†''', ''n.''   [ME., < ''Thores'', Thor’s (see ''Thursday''), + ''ene'', even: see ''even''<sup>2</sup>.]   The eve of Holy Thursday (Ascension day).\n{{smaller block|<poem>Hii by gonne an holy ''Thoresene'', then toun asaly þere\nStalwardlyche ⁊ vaste ȳnou, noblemen is þ<sup>t</sup> were.</poem>\n{{right|''Rob. of Glouceter'', p. 394 (quoted in Hampson, Medii Ævi Kalendarium, II. 374).}}}}\n\n'''thoria''' (thō′ri-ä̤), ''n.''   [NL., < ''Thor.'']   An oxid of thorium, ThO<sub>2</sub>. {{smaller|When pure it is a white powder, without taste, smell, or alkaline reaction on litmus. Its specific gravity is 9.4. It is insoluble in all acids except sulphuric.}}\n\n'''thoric''' (thō′rik), ''a.''   [< ''thorium'' + ''-ic.'']   Of or pertaining to, or derived from, thorium.\n\n'''thorina''' (thō-rī′nä̤), ''n.''   [NL., < ''Thor'' + ''-ina''<sup>1</sup>.]   Same as ''thoria.''\n\n'''thorinum''' (thō-rī′num), ''n.''   [NL., < ''Thor'' + ''-in-um.'']   Same as ''thorium.''\n\n'''thorite''' (thō′rīt), ''n.''   [< ''Thor'' + ''-ite''<sup>2</sup>.]   A silicate of thorium, generally compact with conchoidal fracture, and of a black color, or, as in the variety orangite, orange-yellow. {{smaller|It is found in Norway in considerable quantity, especially in the neighborhood of Arendal. As found it always contains water, but the original mineral was doubtless anhydrous, and isomorphous with zirconium, silicate, or zircon. Some varieties of the mineral, called ''uranothorite'', contain a considerable amount of uranium.}}\n\n'''thorium''' (thō′ri-um), ''n.''   [NL., < ''Thor'' + ''-ium.'']   Chemical symbol, Th; atomic weight, 231.9. The metallic base of the earth thoria, discovered by Berzelius, in 1828, in a mineral from Norway, to which the name of ''thorite'' is now given, and which consists essentially of the silicate of thorium. {{smaller|This earth has also been found in various other rare minerals. The metal thorium, as artificially prepared, resembles nickel in color, has a specific gravity of 7.66 to 7.8, takes fire when heated in the air, and burns with a bright flame; it dissolves readily in nitric acid, but only with difficulty in hydrochloric acid. Its chemical relations place it in the same group with tin. Also ''thorinum.''}}\n\n'''thorl†''', ''v.'' An obsolete form of ''thirl''<sup>1</sup>.\n\n'''thorn'''<sup>1</sup> (thôrn), ''n.''   [< ME. ''thorn'', < AS. ''thorn'' = OS. OFries. ''thorn'' = D. ''doorn'' = MLG. ''dorn'' = OHG. MHG. G. ''dorn'' = Icel. ''thorn'' = Sw. ''torn'' = Dan. ''torn'', ''tjörn'' = Goth. ''thaurnus'', thorn, = OBulg. ''trŭnŭ'' = Serv. Bohem. ''trn'' = Pol. ''tarn'', a thorn, = Russ. ''ternŭ'', the blackthorn; cf. Skt. ''tarna'', a blade of grass.]   '''1.''' A sharp excrescence on a plant: usually a branch, or the termination of a stem or branch, indurated, leafless, and attenuated to a point; a spine; a prickle. See ''spine'', 1.\n{{smaller block|O thin heaued wes set te crune of scharpe ''thornes'', that with eauriche thorn wrang ut te reade blod of thin heali heaued. ''Wooing of Our Lord'' (Morris and Skeat, I. 127).\n<poem>But ne’re the rose without the ''thorn''.</poem>\n{{right|''Herrick'', The Rose.}}}}\n'''2.''' Figuratively, that which wounds or annoys; a cause of discomfort or irritation; a painful circumstance.\n{{smaller block|<poem>I am amazed, methinks, and lose my way\nAmong the ''thorns'' and dangers of this world.</poem>\n{{right|''Shak.'', K. John, iv. 3. 141.}}}}\n\n'''3.''' One of numerous thorny shrubs or trees, especially the members of the genus ''Cratægus'', otherwise called ''haw''. {{smaller|These are low trees or shrubs with abundant white blossoms, and small apple-like fruit}}\n{{smaller|sometimes edible. The wood is hard and close-grained—in some species, as the hawthorn, useful for turnery and even for wood-engraving. Several acacias and various other plants receive the name. See ''hawthorn'', and specific names below.}}\n{{smaller block|<poem>The rose also mid hire rude [redness],\nThat cumeth ut of the ''thorne'' wude.</poem>\n{{right|''Owl and Nightingale'', l. 444 (Morris and Skeat, I. 183).}}}}\n{{smaller block|<poem>All about the ''thorn'' will blow</poem> In tufts of rosy-tinted snow.\n{{right|''Tennyson'', Two Voices.}}}}\n'''4.''' In ''zoöl.'', some sharp process, horn, or spine. See ''spine'', 3.—'''5.''' In ''entom.'', one of certain geometrid moths: an English book-name. The little thorn is ''Epione advenaria;'' the early thorn is ''Selenia illunaria.''—'''6.''' In ''lace-making'', a small pointed projection used to decorate the cordon-net, etc. Compare ''spine'', 5.—'''7.''' The Anglo-Saxon letter þ, equivalent to ''th;'' also, the corresponding character in Icelandic.\n{{smaller block|The English letter ''thorn'', þ, survived and continued in use down to the 15th century, when it was transformed to y.\n{{right|''Encyc. Brit.'', XVIII. 160.}}}}\n\n[[File:century v08 p0104 c2f1.png|center|246px]]\n{{c|{{smaller|Flowering Branch of Washington Thorn (''Cratægus cordata''). ''a'', the fruit; ''b'', leaf, showing the nervation.}}}}\n\n{{smaller|'''A thorn in the flesh''' or '''side''', a source of constant annoyance.}}\n{{smaller block|There was given to me a ''thorn'' [or stake, R. V., margin] ''in the flesh'', the messenger of Satan to buffet me, lest I should be exalted above measure.\n{{right|2 Cor. xii. 7.}}}}\n\n{{smaller|'''Buffalo-thorn''', ''Acacia Latronum'', of India, a low tree with an umbrella-like top when old, and bearing long prickles.—'''Christ’s thorn.''' See ''Christ’s-thorn'', ''Paliurus'', and ''nebbuk-tree.'' In Germany the holly is said to be the Christ’s-thorn.—'''Cockspur-thorn''', the American ''Cratægus Crus-galli'', also called ''Newcastle thorn.'' It reaches the height of 30 feet, is of a table-like growth, and has dark shining leaves, and thorns 4 inches long. It is planted for ornament in Europe, being perhaps the best American species for the purpose, as it is also for hedging.—'''Egyptian thorn''', ''Acacia Arabica'' (''A. vera''), one of the gum-arabic trees.—'''Elephant-thorn''', ''Acacia tomentosa.''—'''Evergreen thorn''', the pyracanth, ''Cratægus Pyracantha'', of southern Europe. It is a favorite in culture for its luxuriant evergreen foliage and abundant orange-scarlet fruit. Being of a spreading and trailing habit, it is in England often trained upon walls.—'''Glastonbury thorn''', a variety of hawthorn, ''Cratægus Oxyacantha'', var. ''præcox'', which puts forth leaves and flowers about Christmas. This variety is said to have originated at Glastonbury Abbey, England, and it was believed that the original tree was the staff with which Joseph of Arimathea aided his steps on his wanderings from the Holy Land to Glastonbury, where, according to tradition, he became the founder of the celebrated abbey.—'''Jerusalem thorn.''' See ''Parkinsonia.''—'''Jews’ thorn.''' Same as ''Christ’s-thorn.''—'''Karoo thorn,''' the karoo doorn or doorn boom of South Africa, ''Acacia horrida,'' a tree with very sharp spines from ½ inch to 3 inches long.—'''Lily thorn,''' a plant of the West Indian rubiaceous genus ''Catesbæa,'' particularly ''C. spinosa'' with large yellow nodding flowers, and ''C. parviflora'' with small white flowers. These plants are spiny in the axils of the leaves.—'''Newcastle thorn.''' See ''cockspur-thorn,'' above.—'''Parsley-leafed thorn,''' the parsley-haw, ''Cratægus apiifolia,'' of the southern United States.—'''Pear-thorn.''' Same as ''pear-haw'' (which see, under ''haw'').—'''Pyracanth thorn,''' the evergreen thorn.—'''Sallow-thorn.''' See ''Hippophaë.''—'''Scarlet-fruited thorn,''' the scarlet or red haw, ''Cratægus coccinea,'' a small tree common northward in North America, with finely cut-toothed leaves and small scarlet, barely edible haws.—'''Scorpion-thorn, scorpion’s thorn.''' Same as ''scorpion-plant,'' 2.—'''September thorn.''' See ''September.''—'''Silkworm-thorn,''' a small Chinese tree, ''Cudrania triloba,'' of the nettle family. Its leaves are considered as good as those of the mulberry for silkworms, but are more difficult to gather on account of thorns.—'''Thirsty thorn,''' ''Acacia Seyal.''—'''Wait-a-bit thorn,''' the grapple-plant.—'''Washington thorn,''' ''Cratægus cordata,'' found in Virginia, and thence southward and westward. It was formerly widely planted for hedges, being disseminated from near Washington city. See cut above.—'''Way-thorn,''' the buckthorn, ''Rhamnus catharticus:'' so called as springing up along highways. [Prov. Eng.]—'''White thorn.''' (''a'') In England, the common hawthorn: so called from its lighter bark in contrast with the sloe or blackthorn. (''b'') In the United States, sometimes, the scarlet-fruited thorn. (''c'') See ''Macrocnemum.''—'''Willow-thorn.''' Same as ''sallow-thorn.'' (See also ''blackthorn, buckthorn, camel’s-thorn, mouse-thorn, orange-thorn.'')}}\n\n'''thorn'''<sup>1</sup> (thôrn), ''v. t.''   [< ''thorn''<sup>1</sup>, ''n.'']   '''1.''' To prick or pierce with or as with a thorn. [Rare.]\n{{smaller block|<poem>I am the only rose of all the stock\nThat never ''thorn’d'' him.</poem>\n{{right|''Tennyson'', Harold, i. 1.}}}}\n'''2.''' To fasten with a thorn.\n{{smaller block|<poem>Somtimes the Plane, somtimes the Vine they shear,\nChoosing their fairest tresses heer and there;\nAnd with their sundry locks, ''thorn’d'' each to other,\nTheir tender limbs they hide from Cynthias Brother.</poem>\n{{right|''Sylvester'', tr. of Du Bartas’s Weeks, ii., The Handy-Crafts.}}}}\n\n'''thorn'''<sup>2</sup>† (thôrn), ''a.''   [Origin obscure.]   Supplied (?).\n{{smaller block|<poem>Ye’ll eat and drink, my merry men a’,\nAn’ see ye be weell ''thorn.''</poem>\n{{right|''Sir Patrick Spens'' (Child’s Ballads, III. 339).}}}}\n\n'''thorn'''<sup>2</sup>†, ''v. i.''   [< ''thorn''<sup>2</sup>, ''a.'']   To be supplied (?).\n{{smaller block|<poem>When they had eaten and well drunken,\nAnd a’ had ''thorn’d'' fine;\nThe bride’s father he took the cup,\nFor to serve out the wine.</poem>\n{{right|''Sweet Willie and Fair Maisry'' (Child’s Ballads, II. 335).}}}}\n\n'''thorn-apple''' (thôrn′ap″l), ''n.'' '''1.''' A plant of the genus ''Datura'', chiefly ''D. Stramonium''. The name refers to the large spiny capsule. See ''stramonium''.—'''2.''' A fruit of some species of ''Cratægus'' or thorn-tree; a haw; also, the tree itself.\n\n'''thornback''' (thôrn′bak), ''n.''   [< ME. ''thornbak'', ''thornbake''; < ''thorn''<sup>1</sup> + ''back''<sup>1</sup>.]   '''1.''' A kind of ray or skate, ''Raia clavata'', common on the British coasts, distinguished by the short and strong spines which are scattered over the back and tail. {{smaller|It grows about 2 feet long, and is very voracious, feeding on small flounders, herrings, sand-eels, crabs, lobsters, etc. Many are taken every year,}} {{img float|file=century v08 p0104 c3f1.png|width=165px|align=right|cap={{smaller|Thornback (''Raia clavata'').}}}}\n{{smaller|and the flesh is considered to be excellent. The female is in Scotland called ''maiden-skate''.}}\n{{smaller block|The spreading ray, the ''thornback'' thin and flat.\n{{right|''J. Dennys'' (Arber’s Eng. Garner, I. 166).}}}}\n'''2.''' The common British spider-crab, ''Maia squinado''. Sometimes called ''king-crab''. See cut under ''Maia''.\n\n'''thornback-ray''' (thôrn′bak-rā), ''n.'' Same as ''thornback'', 1.\n\n'''thornbill''' (thôrn′bil), ''n.'' A humming-bird of the {{img float|file=century v08 p0104 c3f2.png|width=199px|align=left|cap={{smaller|Thornbill (''Rhamphomicron heteropogon'').}}}} genus ''Rhamphomicron:'' a book-name. {{smaller|These notable hummers are large (averaging over four inches long), with broad forked tail, the gorget pendent like a beard, and specially short sharp bill (whence both the generic and vernacular names). Six species are described, one of the best-known being ''R. heteropogon.'' They range from the Colombian States through Ecuador, Peru, and Bolivia. The genus has three synonyms—''Chalcostigma'', ''Lampropogon'', and ''Eupogonus''.}}\n\n'''thorn-bird''' (thôrn′bėrd), ''n.'' A South American dendrocolaptine bird, originally ''Furnarius anumbi'' (Vieillot, after Azara), now ''Anumbius acuticaudatus'' (and rarely ''Sphenopyga anumbi''). It is about 8 inches long, brown varied with black, white, and chestnut, and noted for the great size of the nest which it builds, of twigs and thorns, in bushes. It is a well-known Argentine type, a sort of large synallaxine bird with short wings, stout feet, and sharp tail-feathers.\n\n[[File:century v08 p0104 c3f3.png|center|271px]]\n{{c|{{smaller|Thorn-bird (''Anumbius acuticaudatus'').}}}}<noinclude><references/></noinclude>"
 }
