@@ -36,15 +36,36 @@ One the definition goes on after is set off as well (user, 2026-10-25:
 "Abroad. Burns. Also spelled abraid.", p. 44) — shaped as a source, never a
 field label, an abbreviation explained or a word a synonym paragraph defines
 (`_MID_FORM`).
+
+VERSE (user, 2026-11-16: "We never want <br> in our markup"): a quotation
+in verse is a <poem>, one line of the print to a line.  Pages read before
+the model was given <poem> set its lines apart with <br>; a citation whose
+lines are so broken is set as a poem, its source, if read run in on the last
+line, set right below it.  Only a citation: a note, a synonym paragraph or
+a sub-entry (`_NOT_PROSE`) is left to the proofreader, as is a line's indent.
+
+CAPTIONS (user, 2026-11-17: joined — "That's a CSS issue, not a markup
+issue"): a caption's printed lines (the figure's name, then its key: "Hoary
+Pea (Tephrosia Virginiana). / a, the fruits.") are one text; where they
+break is the page's width, set by the book's CSS.  A <br> read in a caption
+is a word space: a centred one ({{c|…}}), and an inset's (cap=), whose
+small-type runs follow one another to the float's end (user, 2026-11-20:
+"The captions always go with the images in the century, so no manual line
+breaks should be necessary for them").
 """
 from __future__ import annotations
 
 import re
 
+#: a sense's number, all a bold run holds when a sense opens: '''2.''',
+#: '''II.''', '''2'''; obsolete, '''4†.''' or '''II.†''' (66 paragraphs,
+#: 2026-12-04).  Not a headword; the desk hangs only an entry's first line
+#: (tools/desk.html, through site.json).
+SENSE_NUMBER = r"[\dIVXLC]+†?\.?†?"
 #: an entry: its headword in bold, opening a line (the page's first behind
 #: its {{nop}}; some behind the book's ¶) or following a quotation's close on
-#: its line — never a sense's number ('''2.''', '''II.''', '''1'''†, '''4†.''')
-_ENTRY = re.compile(r"(?:^|\n|\}\} )(?:\{\{nop\}\})?(?:¶ ?)?'''(?![\dIVXLC]+†?\.?''')[^'\n]+'''")
+#: its line — never a sense's number
+_ENTRY = re.compile(r"(?:^|\n|\}\} )(?:\{\{nop\}\})?(?:¶ ?)?'''(?!(?:" + SENSE_NUMBER + r")''')[^'\n]+'''")
 #: what an entry's head holds between its headword and its etymology, set
 #: aside to see whether anything else is left: bold and italic runs (more
 #: headwords, the part of speech, inflections), the pronunciation and other
@@ -238,6 +259,81 @@ def source_spacing(text: str) -> str:
         for k in at:
             out.append(text[last:k] + SPACE)
             last = k
+    out.append(text[last:])
+    return "".join(out)
+
+
+_BR = re.compile(r"[ \t]*<br\s*/?>[ \t]*\n?")
+
+
+def _as_poem(piece: str) -> str:
+    """A citation whose lines are broken with <br>, set as a poem (module doc)."""
+    if "<br" not in piece or "<poem>" in piece or piece.lstrip().startswith(_NOT_PROSE):
+        return piece
+    right = _RIGHT.search(piece)
+    verse, rest = (piece[:right.start()], piece[right.start():]) if right else (piece, "")
+    lead = verse[:len(verse) - len(verse.lstrip())]
+    verse = verse.strip()
+    if not rest:
+        m = _RUN_IN.search(verse)
+        if m:
+            verse, rest = verse[:m.start()], "{{right|" + m.group(1) + "}}"
+    poem = "<poem>" + _BR.sub("\n", verse).strip() + "</poem>"
+    return lead + poem + ("\n" + rest.lstrip("\n ") if rest else "")
+
+
+def verse_as_poem(text: str) -> str:
+    """Each citation in verse, read with <br>, set as a <poem> (module doc)."""
+    out, last, i = [], 0, 0
+    while (i := text.find(BLOCK, i)) >= 0:
+        end = _template_end(text, i)
+        if end is None:
+            # not closed on the page (or a block misread inside another):
+            # the next one may be
+            i += len(BLOCK)
+            continue
+        inner = text[i + len(BLOCK):end - 2]
+        if "<br" in inner:
+            # one citation at a time: each ends in its source set right
+            pieces, start = [], 0
+            for m in _RIGHT.finditer(inner):
+                if not inner[m.end():].lstrip().startswith("{{right|"):
+                    pieces.append(inner[start:m.end()])
+                    start = m.end()
+            pieces.append(inner[start:])
+            inner = "".join(_as_poem(p) if p.strip() else p for p in pieces)
+            out.append(text[last:i] + BLOCK + inner + "}}")
+            last = end
+        i = end
+    out.append(text[last:])
+    return "".join(out)
+
+
+#: a caption: below its figure ({{c|…}}), or an inset's (cap={{smaller|…}})
+_CAPTION = re.compile(r"\{\{c\||(?<=cap=)\{\{smaller\|")
+#: the next small-type run of an inset's caption, after a break or a space
+_NEXT_SMALL = re.compile(r"(?:[ \t]*<br\s*/?>)?[ \t]*\{\{smaller\|")
+
+
+def caption_joined(text: str) -> str:
+    """A caption's lines as one text (module doc): a centred caption's
+    template; an inset's cap= run on through the small-type runs that follow
+    it (`cap={{smaller|Reverse.}}<br>{{smaller|Broad of James I.…}}`)."""
+    out, last, at = [], 0, 0
+    while m := _CAPTION.search(text, at):
+        i = m.start()
+        end = _template_end(text, i)
+        if end is None:
+            at = m.end()
+            continue
+        if text.startswith("{{smaller|", i):     # an inset's cap=
+            while (nxt := _NEXT_SMALL.match(text, end)) and \
+                    (e := _template_end(text, nxt.end() - len("{{smaller|"))):
+                end = e
+        if "<br" in text[i:end]:
+            out.append(text[last:i] + _BR.sub(" ", text[i:end]))
+            last = end
+        at = end
     out.append(text[last:])
     return "".join(out)
 
