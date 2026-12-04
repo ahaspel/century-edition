@@ -37,6 +37,7 @@ from pathlib import Path
 from century import TEXT_STARTS
 from century.scans import scan
 from century.flags import page_flags
+from century.rules import SENSE_NUMBER
 from wikikit.scan import desk, supplied
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -111,7 +112,10 @@ def site(out: Path, person: str, branch: str, each: int, send_id: str | None) ->
         "send_id": send_id, "waiting": len(pending),
         # the volumes they have pages waiting in, and the one they chose to begin with
         "volumes": {v: sum(1 for k in pending if k[0] == v) for v in volumes},
-        "first_volume": first if first in volumes else None}, indent=1), encoding="utf-8")
+        "first_volume": first if first in volumes else None,
+        # what a bold run opening a paragraph holds when a sense opens, not an
+        # entry: the desk hangs an entry's first line, as the book prints it
+        "sense_number": SENSE_NUMBER}, indent=1), encoding="utf-8")
     labels = [pg["label"] for pg in json.loads(path.read_text(encoding="utf-8"))["pages"]]
     print(f"{person} ({branch}): {len(keys)} of {len(pending)} waiting"
           + (f", {labels[0]} to {labels[-1]}" if labels else ""))

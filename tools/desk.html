@@ -116,6 +116,15 @@ details.help p { margin: .5em 0; }
 .render { background: var(--scan-bg); color: #2c2416; padding: 12px 16px;
   font-family: "Greek Didot", Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: 1rem; line-height: 1.7; }
 .render p { margin: 0 0 .75em; }
+/* An entry's first line hangs: the column's text is set in about a character
+   and the headword stands out to the left of it (vol. 1 p. 60: "accessional"
+   16px left of its turnovers, its senses and citations; alaemmle,
+   2026-12-04).  A sense ("4. In law"), a phrase in small type, a citation
+   are at the margin.  Which paragraphs are entries: `entries()`. */
+.render { padding-left: calc(16px + 1em); }
+.render .rh { margin-left: -1em; }
+.render p.entry { text-indent: -1em; }
+.render p:empty { display: none; }
 .render .small-caps { font-variant: small-caps; }
 .render .centered { text-align: center; margin: 0.5em 0; }
 /* The Century's verse is a quotation like any other: its source follows it
@@ -482,10 +491,25 @@ function paint() {
   const tokens = [...new Set(leaks.filter(l => !l.includes(" ")))];
   for (const l of tokens) out = out.split(escapeHtml(l)).join(`<span class="leak" title="Not in the markup the edition renders">${escapeHtml(l)}</span>`);
   const box = $("#render");
-  box.innerHTML = headHtml(head) + out;
+  // the page's first paragraph as a <p> like the rest (the render sets <p>
+  // only between paragraphs), so an entry opening the page hangs too
+  box.innerHTML = headHtml(head) + "<p>" + out;
+  entries(box);
   state.anchors = null;
   markFlags(box, pg.flags || []);
   paintIssues(pg, leaks);
+}
+/* An entry is a paragraph opening with its headword in bold; a sense opens
+   with its number in bold, which is no headword (`century.rules`,
+   SENSE_NUMBER, sent in site.json).  Each entry is marked to hang. */
+function entries(box) {
+  if (!state.site.sense_number) return;
+  const sense = new RegExp("^(?:" + state.site.sense_number + ")$");
+  for (const p of box.querySelectorAll(":scope > p")) {
+    let first = p.firstChild;
+    while (first && first.nodeType === Node.TEXT_NODE && !first.data.trim()) first = first.nextSibling;
+    if (first && first.nodeName === "B" && !sense.test(first.textContent.trim())) p.classList.add("entry");
+  }
 }
 function schedulePaint() { clearTimeout(state.renderTimer); state.renderTimer = setTimeout(paint, 150); }
 
