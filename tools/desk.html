@@ -99,8 +99,16 @@ details.help p { margin: .5em 0; }
 .scan { background: var(--scan-bg); }
 .scan img { display: block; width: calc(100% * var(--zoom, 1)); max-width: none; height: auto; }
 .zoom { display: flex; gap: 4px; }
+.zoom[hidden] { display: none; }
 .zoom button { min-width: 2.2rem; padding: 2px 8px; }
 .zoom button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+/* The scan as one column: the page's columns stacked, each a window on the
+   one scan (its box: wikikit.scan.desk.scan_columns), read down, never
+   across (alaemmle, 2026-12-02).  Page: the scan as printed. */
+.scan { position: relative; }
+.scan .cols { width: calc(100% * var(--zoom, 1)); }
+.scan .cols > div { background-repeat: no-repeat; border-bottom: 3px solid var(--line); }
+.scan[data-view="cols"] img, .scan[data-view="page"] .cols { display: none; }
 
 /* The reader's view: the edition's own article styles (wikikit.site viewer),
    Georgia with its Greek in GFS Didot, as the site sets them (the user,
@@ -108,6 +116,15 @@ details.help p { margin: .5em 0; }
 .render { background: var(--scan-bg); color: #2c2416; padding: 12px 16px;
   font-family: "Greek Didot", Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: 1rem; line-height: 1.7; }
 .render p { margin: 0 0 .75em; }
+/* An entry's first line hangs: the column's text is set in about a character
+   and the headword stands out to the left of it (vol. 1 p. 60: "accessional"
+   16px left of its turnovers, its senses and citations; alaemmle,
+   2026-12-04).  A sense ("4. In law"), a phrase in small type, a citation
+   are at the margin.  Which paragraphs are entries: `entries()`. */
+.render { padding-left: calc(16px + 1em); }
+.render .rh { margin-left: -1em; }
+.render p.entry { text-indent: -1em; }
+.render p:empty { display: none; }
 .render .small-caps { font-variant: small-caps; }
 .render .centered { text-align: center; margin: 0.5em 0; }
 /* The Century's verse is a quotation like any other: its source follows it
@@ -177,6 +194,8 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
 .signin .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .signin input { flex: 1; min-width: 16em; font-family: ui-monospace, monospace; }
 .btn.send { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.volpick { display: flex; gap: 6px; align-items: center; color: var(--muted); }
+.volpick[hidden] { display: none; }
 </style>
 
 <div class="wrap">
@@ -192,6 +211,7 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
         <span>Signed in as <b id="whoName"></b></span>
         <button type="button" class="linkish" id="signOut">change token</button>
       </div>
+      <label class="volpick" id="volWrap" hidden>Start from <select id="volPick"></select></label>
       <button type="button" class="btn send" id="sendBtn" hidden>Send checked pages and get more</button>
     </div>
     <div class="notice signin" id="signin" hidden>
@@ -205,11 +225,13 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
       <summary>How to proofread a page</summary>
       <p>Each page is shown whole: the scan, the page as a reader of the site will see it, and our transcription in
       wikitext. Compare the scan with the reader's view, correct the wikitext, and <b>Save</b>. When the whole page
-      is right, press <b>Save and mark page checked</b>. Every save goes straight to your branch on GitHub: nothing
-      is lost if you close the page.</p>
+      is right, press <b>Save and mark page checked</b>, and the desk moves on to your next page not yet checked.
+      Every save goes straight to your branch on GitHub: nothing is lost if you close the page.</p>
       <p><b>Sending.</b> When you want more pages, press <b>Send checked pages and get more</b> and confirm. Your saved pages
       go into the book on your branch, and the desk is rebuilt with your next pages. It takes a few minutes; the
       desk reloads itself when it is ready.</p>
+      <p><b>Start from.</b> With pages waiting in more than one volume, choose which your desk gives you first;
+      it takes effect when the desk is next rebuilt, at your next Send.</p>
       <p><b>Flags.</b> Words in yellow were caught by checks on the book's own order and notation, such as a headword
       out of alphabetical order or a mark not in the pronunciation key. Click a flag to find it in the wikitext.
       A flag is a pointer, not a verdict: the page may well print what was read.</p>
@@ -226,6 +248,10 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
       <p><b>Indents.</b> Spaces typed at the start of a line do not show. To set a line in (verse), put
       <b>indent</b> from the Markup palette at its start.</p>
       <p><b>Figures</b> appear in the reader's view where they stand in the page.</p>
+      <p><b>Reading the scan.</b> <b>Columns</b> sets the page's columns one under another, so the scan reads
+      straight down; <b>Page</b> shows it as printed. <b>Scroll together</b> keeps the scan (in Columns), the
+      reader's view and the wikitext on the same place: scroll any one and the others follow. The desk
+      remembers both choices.</p>
     </details>
     <ul class="issues" id="issues" aria-label="Notes, flags and markup to look at"></ul>
     <div id="status" class="notice" hidden></div>
@@ -239,6 +265,10 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
     <section class="pane scan-pane" aria-label="Scan">
       <div class="pane-head">
         <span class="pane-title">Scan</span>
+        <div class="zoom" role="group" aria-label="Scan layout" id="views">
+          <button type="button" class="btn" data-view="cols" aria-pressed="true" title="The page's columns one under another">Columns</button>
+          <button type="button" class="btn" data-view="page" aria-pressed="false" title="The page as printed">Page</button>
+        </div>
         <div class="zoom" role="group" aria-label="Zoom">
           <button type="button" class="btn" data-zoom="1" aria-pressed="true">Fit</button>
           <button type="button" class="btn" data-zoom="1.5" aria-pressed="false">150%</button>
@@ -246,10 +276,13 @@ textarea { flex: 1; width: 100%; min-height: 12rem; resize: none; padding: 10px 
           <button type="button" class="btn" data-zoom="3" aria-pressed="false">300%</button>
         </div>
       </div>
-      <div class="pane-body scan" id="scanBox"><img id="scanImg" alt=""></div>
+      <div class="pane-body scan" id="scanBox" data-view="cols"><img id="scanImg" alt=""><div class="cols" id="scanCols"></div></div>
     </section>
     <section class="pane reader-pane" aria-label="As the reader sees it">
-      <div class="pane-head"><span class="pane-title">As the reader sees it</span></div>
+      <div class="pane-head"><span class="pane-title">As the reader sees it</span>
+        <div class="zoom"><button type="button" class="btn" id="lockBtn" aria-pressed="false"
+          title="Scroll the scan, the reader's view and the wikitext together">Scroll together</button></div>
+      </div>
       <div class="pane-body"><div class="render" id="render" aria-live="off"></div></div>
     </section>
     <section class="pane edit" aria-label="Transcription">
@@ -294,7 +327,8 @@ const TOKEN_KEY = "century-desk-token";
 
 const $ = (s, el = document) => el.querySelector(s);
 const state = { desk: null, site: null, token: null, login: null, canPush: false,
-                inbox: {}, drafts: {}, renderTimer: 0, busy: false };
+                inbox: {}, drafts: {}, renderTimer: 0, busy: false,
+                view: "cols", lock: false, anchors: null };
 
 function hex(c) { return "U+" + c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0"); }
 function graphemeAt(text, pos) {
@@ -457,9 +491,25 @@ function paint() {
   const tokens = [...new Set(leaks.filter(l => !l.includes(" ")))];
   for (const l of tokens) out = out.split(escapeHtml(l)).join(`<span class="leak" title="Not in the markup the edition renders">${escapeHtml(l)}</span>`);
   const box = $("#render");
-  box.innerHTML = headHtml(head) + out;
+  // the page's first paragraph as a <p> like the rest (the render sets <p>
+  // only between paragraphs), so an entry opening the page hangs too
+  box.innerHTML = headHtml(head) + "<p>" + out;
+  entries(box);
+  state.anchors = null;
   markFlags(box, pg.flags || []);
   paintIssues(pg, leaks);
+}
+/* An entry is a paragraph opening with its headword in bold; a sense opens
+   with its number in bold, which is no headword (`century.rules`,
+   SENSE_NUMBER, sent in site.json).  Each entry is marked to hang. */
+function entries(box) {
+  if (!state.site.sense_number) return;
+  const sense = new RegExp("^(?:" + state.site.sense_number + ")$");
+  for (const p of box.querySelectorAll(":scope > p")) {
+    let first = p.firstChild;
+    while (first && first.nodeType === Node.TEXT_NODE && !first.data.trim()) first = first.nextSibling;
+    if (first && first.nodeName === "B" && !sense.test(first.textContent.trim())) p.classList.add("entry");
+  }
 }
 function schedulePaint() { clearTimeout(state.renderTimer); state.renderTimer = setTimeout(paint, 150); }
 
@@ -571,6 +621,7 @@ function showPage() {
     refreshState(); return;
   }
   const img = $("#scanImg"); img.src = pg.img; img.alt = "Scan of " + pg.label;
+  buildCols(pg);
   $("#scanBox").scrollTop = 0; $("#scanBox").scrollLeft = 0;
   const v = state.drafts[pg.id] || stored(pg);
   $("#headInput").value = v.head; $("#text").value = v.text;
@@ -598,10 +649,29 @@ async function save(check) {
     state.inbox[pg.id] = { row, sha: res.content.sha };
     delete state.drafts[pg.id];
     setStatus(check ? "Saved, and the page is marked checked." : "Saved.", "");
+    state.busy = false;
+    if (check) advance(pg);
   } catch (e) {
     setStatus(`Could not save (${e.message}). Your text is still in the box; try again.`, "warn");
   }
   state.busy = false; refreshState();
+}
+
+/* After a page is checked: on to the next page not yet checked (after this
+   one, else from the start), its panes brought to the top of the window,
+   under the palette — the proofreader need not scroll up to Next and back
+   down (alaemmle, 2026-12-02).  Every page checked: stay, and say so. */
+function advance(from) {
+  const pages = state.desk.pages, i = pages.indexOf(from);
+  const next = pages.slice(i + 1).find(p => !isChecked(p)) || pages.slice(0, i).find(p => !isChecked(p));
+  if (!next) {
+    setStatus("Saved, and the page is marked checked. Every page is checked: press Send checked pages and get more.", "");
+    return;
+  }
+  $("#pagePick").value = next.id; showPage();
+  setStatus(`Saved, and ${from.label} is marked checked. Now on ${next.label}.`, "");
+  const top = $("#desk").getBoundingClientRect().top + window.scrollY - $(".palette").offsetHeight - 8;
+  window.scrollTo({ top: Math.max(0, top) });
 }
 
 function revert() {
@@ -614,6 +684,165 @@ function step(k) {
   const pick = $("#pagePick"), i = pick.selectedIndex + k;
   if (i < 0 || i >= pick.options.length) return;
   pick.selectedIndex = i; showPage();
+}
+
+/* ── The scan as one column ───────────────────────────────────────────────
+   Each region (wikikit.scan.desk.scan_columns: the running head, each column
+   whole) a window on the one scan, stacked; Fit sets a column the pane's
+   width.  A page without regions shows as printed. */
+function buildCols(pg) {
+  const cols = $("#scanCols"); cols.textContent = "";
+  const regions = pg.columns || [], [W, H] = pg.size || [0, 0];
+  const can = regions.length > 0 && W > 0;
+  $("#views").hidden = !can;
+  $("#scanBox").dataset.view = can ? state.view : "page";
+  if (!can) return;
+  for (const [x0, y0, x1, y1] of regions) {
+    const w = x1 - x0, h = y1 - y0, d = document.createElement("div");
+    d.style.aspectRatio = `${w} / ${h}`;
+    d.style.backgroundImage = `url("${pg.img}")`;
+    d.style.backgroundSize = `${100 * W / w}% auto`;
+    d.style.backgroundPosition = `${W > w ? 100 * x0 / (W - w) : 0}% ${H > h ? 100 * y0 / (H - h) : 0}%`;
+    d.dataset.w = w;
+    cols.appendChild(d);
+  }
+}
+function setView(v) {
+  state.view = v;
+  try { localStorage.setItem("century-desk-view", v); } catch (e) {}
+  document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+  const pg = page(); if (pg) buildCols(pg);
+  state.anchors = null;
+}
+
+/* ── Scrolling together ───────────────────────────────────────────────────
+   The three panes share one measure: a place in the wikitext.  Anchors tie
+   it to each pane — every bold run ('''…''', a headword or a sense's number)
+   to its <b> in the reader's view, matched in order by its letters; every
+   strip the model read (its opening words, column_anchors) to its top in the
+   stacked scan — and between anchors the place is interpolated.  The pane
+   being scrolled leads; the others follow, at a line a third of the way down. */
+const LEAD = 0.3;
+function letters(s) { return s.replace(/<[^>]*>/g, "").replace(/\{\{[^|{}]*\|/g, "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, ""); }
+function textYs(ta, positions) {
+  // where each position falls in the textarea, measured on a copy of it
+  const cs = getComputedStyle(ta), m = document.createElement("div");
+  for (const p of ["fontFamily", "fontSize", "fontWeight", "lineHeight", "letterSpacing", "paddingTop", "paddingRight",
+                   "paddingBottom", "paddingLeft", "borderTopWidth", "borderRightWidth", "borderBottomWidth",
+                   "borderLeftWidth", "boxSizing", "tabSize", "wordSpacing"]) m.style[p] = cs[p];
+  Object.assign(m.style, { position: "absolute", visibility: "hidden", top: "0", left: "-9999px",
+    whiteSpace: "pre-wrap", overflowWrap: "break-word", borderStyle: "solid", width: ta.offsetWidth + "px" });
+  const text = ta.value, marks = [];
+  let last = 0;
+  for (const p of positions) {
+    m.appendChild(document.createTextNode(text.slice(last, p)));
+    const s = document.createElement("span"); s.textContent = "​"; m.appendChild(s); marks.push(s);
+    last = p;
+  }
+  m.appendChild(document.createTextNode(text.slice(last)));
+  document.body.appendChild(m);
+  const ys = marks.map(s => s.offsetTop);
+  m.remove();
+  return ys;
+}
+function anchors() {
+  if (state.anchors) return state.anchors;
+  const pg = page(), ta = $("#text"), text = ta.value, rp = $(".reader-pane .pane-body"), sb = $("#scanBox");
+  // bold runs, paired with the reader's <b> in order
+  const src = [...text.matchAll(/'''(?!')(.+?)'''/g)].map(m => ({ pos: m.index, key: letters(m[1]) })).filter(a => a.key);
+  const top = rp.getBoundingClientRect().top - rp.scrollTop;
+  const shown = [...$("#render").querySelectorAll("b, strong")].map(b => ({ key: letters(b.textContent), y: b.getBoundingClientRect().top - top }));
+  const bold = [];
+  let j = 0;
+  for (const a of src) {
+    for (let k = j; k < Math.min(shown.length, j + 8); k++) {
+      if (shown[k].key === a.key) { bold.push({ pos: a.pos, ry: shown[k].y }); j = k + 1; break; }
+    }
+  }
+  // strips, by their opening words, in order
+  const strips = [], cols = $("#scanCols").children;
+  if (sb.dataset.view === "cols") {
+    let at = 0;
+    for (const a of pg.column_anchors || []) {
+      const i = text.indexOf(a.text, at), d = cols[a.region];
+      if (i < 0 || !d) continue;
+      strips.push({ pos: i, sy: d.offsetTop + a.y * d.clientWidth / Number(d.dataset.w) });
+      at = i + a.text.length;
+    }
+  }
+  const positions = [...new Set([...bold.map(b => b.pos), ...strips.map(s => s.pos)])].sort((a, b) => a - b);
+  const ys = textYs(ta, positions), ty = new Map(positions.map((p, i) => [p, ys[i]]));
+  const end = text.length;
+  const list = (pairs, el) => {
+    // (position, y), both rising: an anchor out of step with the last is dropped
+    const out = [{ pos: 0, y: 0 }];
+    for (const [pos, y] of pairs.sort((a, b) => a[0] - b[0])) if (pos > out.at(-1).pos && y > out.at(-1).y) out.push({ pos, y });
+    const far = el.scrollHeight;
+    if (end > out.at(-1).pos && far > out.at(-1).y) out.push({ pos: end, y: far });
+    return out;
+  };
+  state.anchors = {
+    text: list(positions.map(p => [p, ty.get(p)]), ta),
+    render: list(bold.map(b => [b.pos, b.ry]), rp),
+    scan: sb.dataset.view === "cols" ? list(strips.map(s => [s.pos, s.sy]), sb) : null,
+  };
+  return state.anchors;
+}
+function across(list, from, to, v) {
+  // interpolate v, a value of `from`, to the value of `to`, along the anchors
+  let i = 0;
+  while (i < list.length - 2 && list[i + 1][from] <= v) i++;
+  const a = list[i], b = list[i + 1] || a;
+  const f = b[from] === a[from] ? 0 : Math.max(0, Math.min(1, (v - a[from]) / (b[from] - a[from])));
+  return a[to] + f * (b[to] - a[to]);
+}
+function panes() {
+  return { text: $("#text"), render: $(".reader-pane .pane-body"), scan: $("#scanBox") };
+}
+function follow(lead) {
+  if (!state.lock) return;
+  const el = panes()[lead], a = anchors();
+  if (!a[lead] || Math.abs(el.scrollTop - (el._set ?? -99)) < 2) return;   // ours, not the reader's
+  const pos = across(a[lead], "y", "pos", el.scrollTop + el.clientHeight * LEAD);
+  for (const [name, other] of Object.entries(panes())) {
+    if (name === lead || !a[name]) continue;
+    const y = Math.max(0, across(a[name], "pos", "y", pos) - other.clientHeight * LEAD);
+    other.scrollTop = y; other._set = other.scrollTop;
+  }
+  el._set = undefined;
+}
+function setLock(on) {
+  state.lock = on;
+  try { localStorage.setItem("century-desk-lock", on ? "1" : ""); } catch (e) {}
+  $("#lockBtn").setAttribute("aria-pressed", String(on));
+  state.anchors = null;
+}
+
+/* Which volume the desk begins with: the person's own choice, saved to their
+   branch as desk/prefs.json and read when the desk is next built (at Send):
+   their pages of that volume first, then the rest in the book's order. */
+function buildVolumes() {
+  const vols = state.site.volumes || {}, keys = Object.keys(vols).map(Number).sort((a, b) => a - b);
+  $("#volWrap").hidden = keys.length < 2;
+  const pick = $("#volPick"); pick.textContent = "";
+  for (const v of keys) {
+    const o = document.createElement("option");
+    o.value = v; o.textContent = `Vol. ${v} (${vols[v]} waiting)`;
+    pick.appendChild(o);
+  }
+  pick.value = state.site.first_volume ?? keys[0];
+}
+async function chooseVolume() {
+  const v = Number($("#volPick").value);
+  if (!state.canPush) { setStatus("Sign in to choose where your desk starts.", "warn"); return; }
+  try {
+    const old = await readFile("desk/prefs.json");
+    await writeFile("desk/prefs.json", { ...(old ? old.data : {}), volume: v },
+      `desk: start from vol. ${v} (${state.login})`, old && old.sha);
+    setStatus(`Saved. Your desk starts from vol. ${v} the next time it is rebuilt: press Send checked pages and get more (with or without checked pages).`, "");
+  } catch (e) {
+    setStatus(`Could not save your choice (${e.message}). Try again.`, "warn");
+  }
 }
 
 /* Send: commit desk/send.json; the workflow applies the inbox and rebuilds
@@ -702,6 +931,8 @@ async function start() {
   $("#checkBtn").addEventListener("click", () => save(true));
   $("#revertBtn").addEventListener("click", revert);
   $("#sendBtn").addEventListener("click", send);
+  buildVolumes();
+  $("#volPick").addEventListener("change", chooseVolume);
   $("#signOut").addEventListener("click", signOut);
   $("#tokenSave").addEventListener("click", async () => {
     const t = $("#tokenInput").value.trim(); if (!t) return;
@@ -731,7 +962,26 @@ async function start() {
     box.style.setProperty("--zoom", z);
     box.scrollLeft = fx * z - box.clientWidth / 2; box.scrollTop = fy * z - box.clientHeight / 2;
     document.querySelectorAll("[data-zoom]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    state.anchors = null;
   }));
+  try {
+    state.view = localStorage.getItem("century-desk-view") === "page" ? "page" : "cols";
+    state.lock = !!localStorage.getItem("century-desk-lock");
+  } catch (e) {}
+  setView(state.view); setLock(state.lock);
+  document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+  $("#lockBtn").addEventListener("click", () => setLock(!state.lock));
+  for (const [name, el] of Object.entries(panes())) {
+    let queued = false;
+    el.addEventListener("scroll", () => {
+      if (queued) return; queued = true;
+      requestAnimationFrame(() => { queued = false; follow(name); });
+    }, { passive: true });
+  }
+  // what moves the anchors: the text edited (paint follows), the panes resized, a figure loaded
+  ta.addEventListener("input", () => { state.anchors = null; });
+  window.addEventListener("resize", () => { state.anchors = null; });
+  $("#render").addEventListener("load", () => { state.anchors = null; }, true);
   window.addEventListener("beforeunload", e => {
     if (state.desk.pages.some(isDirty)) { e.preventDefault(); e.returnValue = ""; }
   });

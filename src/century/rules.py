@@ -57,10 +57,15 @@ from __future__ import annotations
 
 import re
 
+#: a sense's number, all a bold run holds when a sense opens: '''2.''',
+#: '''II.''', '''2'''; obsolete, '''4†.''' or '''II.†''' (66 paragraphs,
+#: 2026-12-04).  Not a headword; the desk hangs only an entry's first line
+#: (tools/desk.html, through site.json).
+SENSE_NUMBER = r"[\dIVXLC]+†?\.?†?"
 #: an entry: its headword in bold, opening a line (the page's first behind
 #: its {{nop}}; some behind the book's ¶) or following a quotation's close on
-#: its line — never a sense's number ('''2.''', '''II.''', '''1'''†, '''4†.''')
-_ENTRY = re.compile(r"(?:^|\n|\}\} )(?:\{\{nop\}\})?(?:¶ ?)?'''(?![\dIVXLC]+†?\.?''')[^'\n]+'''")
+#: its line — never a sense's number
+_ENTRY = re.compile(r"(?:^|\n|\}\} )(?:\{\{nop\}\})?(?:¶ ?)?'''(?!(?:" + SENSE_NUMBER + r")''')[^'\n]+'''")
 #: what an entry's head holds between its headword and its etymology, set
 #: aside to see whether anything else is left: bold and italic runs (more
 #: headwords, the part of speech, inflections), the pronunciation and other

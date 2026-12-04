@@ -12,7 +12,8 @@ data/supplied, commits it to the branch, and rebuilds every person's desk.
     uv run python tools/desk.py site OUT PERSON BRANCH [--each N] [--send-id ID]
         -> OUT: PERSON's next N pages not yet proofread (default 20), from the
            first page of the text on (`century.TEXT_STARTS`), in the book's
-           order: desk.json, page scans, figure copies, desk_render.js, the
+           order — the volume they chose at the desk first (`PREFS`, on their
+           branch): desk.json, page scans, figure copies, desk_render.js, the
            desk (tools/desk.html, as index.html) and site.json (whose desk it
            is, and the send it answers)
     uv run python tools/desk.py index OUT
@@ -36,6 +37,7 @@ from pathlib import Path
 from century import TEXT_STARTS
 from century.scans import scan
 from century.flags import page_flags
+from century.rules import SENSE_NUMBER
 from wikikit.scan import desk, supplied
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -78,8 +80,26 @@ def waiting(who: str) -> list[tuple[int, int]]:
             and (p := supplied.read(*k)) and supplied.owner(p) == who and supplied.level(p) < 3]
 
 
+#: A person's own choices at the desk, on their branch (the desk writes it):
+#: {"volume": N} — their pages of volume N first, then the rest in the book's
+#: order (alaemmle, 2026-12-02: to proofread vol. 9 while vol. 8's mis-cut
+#: pages were read again).
+PREFS = Path("desk/prefs.json")
+
+
+def prefs() -> dict:
+    try:
+        return json.loads(PREFS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
 def site(out: Path, person: str, branch: str, each: int, send_id: str | None) -> None:
     pending = waiting(person)
+    volumes = sorted({v for v, _ in pending})
+    first = prefs().get("volume")
+    if first in volumes:
+        pending = [k for k in pending if k[0] == first] + [k for k in pending if k[0] != first]
     keys = pending[:each]
     shutil.rmtree(out, ignore_errors=True)
     path = desk.bundle(keys, {k: scan(*k) for k in keys}, out, flags=page_flags, label=label,
@@ -89,7 +109,13 @@ def site(out: Path, person: str, branch: str, each: int, send_id: str | None) ->
     built = datetime.now(timezone.utc).isoformat(timespec="seconds")
     (out / "site.json").write_text(json.dumps({
         "repo": REPO, "branch": branch, "person": person, "built_at": built,
-        "send_id": send_id, "waiting": len(pending)}, indent=1), encoding="utf-8")
+        "send_id": send_id, "waiting": len(pending),
+        # the volumes they have pages waiting in, and the one they chose to begin with
+        "volumes": {v: sum(1 for k in pending if k[0] == v) for v in volumes},
+        "first_volume": first if first in volumes else None,
+        # what a bold run opening a paragraph holds when a sense opens, not an
+        # entry: the desk hangs an entry's first line, as the book prints it
+        "sense_number": SENSE_NUMBER}, indent=1), encoding="utf-8")
     labels = [pg["label"] for pg in json.loads(path.read_text(encoding="utf-8"))["pages"]]
     print(f"{person} ({branch}): {len(keys)} of {len(pending)} waiting"
           + (f", {labels[0]} to {labels[-1]}" if labels else ""))
