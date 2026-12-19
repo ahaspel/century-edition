@@ -1,0 +1,294 @@
+{
+ "volume": 1,
+ "page_number": 741,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n740.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n740.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 743,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     50,
+     133,
+     2260,
+     174
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     174,
+     784,
+     1015
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     1015,
+     784,
+     1989
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     98,
+     1018,
+     710,
+     1399
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     1989,
+     784,
+     3087
+    ]
+   },
+   {
+    "name": "c1f2",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     365,
+     2065,
+     784,
+     2367
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     3087,
+     784,
+     3276
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     784,
+     173,
+     1526,
+     1204
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     784,
+     1204,
+     1526,
+     2278
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     784,
+     2278,
+     1526,
+     3276
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1526,
+     172,
+     2260,
+     1197
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1526,
+     1197,
+     2260,
+     2295
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1526,
+     2295,
+     2260,
+     3276
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1857,
+     2434,
+     2260,
+     2594
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|bull|715|bullet-bag}}",
+   "c1s1": "{{smaller block|“Why, Friend,” says he, . . . “I myself have knowne a beast winter’d one whole summer for a noble.” “That was a ''Bull'', my Lord, I beleeve,” says the fellow.\n{{right|''Thoms'', Anecdotes and Traditions (Camden Soc.), p. 79.}}}}\n{{smaller|='''Syn.''' ''Error'', ''Mistake'', etc. See ''blunder''.}}\n\n¶\n'''bulla''' (bul′ä), ''n.''; pl. ''bullæ'' (-ē). [L., a bubble, boss, knob, an ornament, etc.; hence E. ''bull''<sup>2</sup>, ''bull''<sup>3</sup>, ''bill''<sup>3</sup>, ''bowl''<sup>2</sup>, etc.; cf. Hind. ''bulbulā'', ''bullā'', a bubble, and E. ''bubble''<sup>1</sup>, etc.; all perhaps orig. imitative.] '''1.''' An ornament in the form of a capsule or locket, in use among the ancient Romans, who adopted it from the Etruscans. {{smaller|It was worn especially around the neck as an amulet by Roman children, both boys and girls, its protective virtue being supposed to reside either in its precious material or in some substance inclosed within it. It was of gold in the families of the nobly born and the rich, and of commoner material among others. It was laid aside by young men upon attaining maturity, and dedicated to Hercules or to the household lares; by young women it was dedicated to Juno.}}\n{{smaller block|<poem>When now my golden ''Bulla'' (hung on high\nTo household gods) declar’d me past a boy.</poem>\n{{right|''Dryden'', tr. of Persius, Satires, v. 42.}}}}\n\n'''2.''' A seal attached to a document. {{smaller|Specifically—(''a'') A seal used by the emperors of Constantinople, and by the early emperors of the Holy Roman (German) Empire, and by other sovereigns. (''b'') A leaden seal attached to important documents issued by the pope. See ''bull''<sup>2</sup>, 2.}}",
+   "c1s2": "[[FIGURE]]\n{{c|{{smaller|Bulla of Pope Alexander IV.}}}}\n'''3.''' Any ornament of rounded form, especially if suspended, such as those which are attached by small chains to the Hungarian crown.—'''4.''' In ''pathol.'', a bleb or portion of epidermis raised by the extravasation of a transparent watery fluid, as in erysipelas, etc.—'''5.''' In ''anat.'', an inflated portion of the bony external meatus of the ear, forming a more or less well-marked prominence on each side at the base of the skull of many animals, usually constituted by a bulbous tympanic bone. Also called ''bulla ossea''. See extract.\n{{smaller block|In some Marsupials, where the tympanic does not pass beyond the annular condition, there is an apparently similar ''bulla'', but this is formed by an extension of the bases of the alæ temporales (Dasyurus, Petaurista, Perameles).\n{{right|''Gegenbaur'', Comp. Anat. (trans.), p. 466.}}}}",
+   "c1s3": "¶\n'''6.''' [''cap.''] A genus of tectibranchiate (or pleurobranchiate) gastropods, to which very different limits have\n[[FIGURE]]\n{{c|{{smaller|Bubble-shells.}}}}\n{{c|{{smaller|1, ''Bulla ampulla''; 2, ''Bulla'' (''Atys'') ''naucium''.}}}}\nbeen assigned. {{smaller|(''a'') By the old conchologists not only were most of the tectibranchiates included, but also various other gastropods having shells like or supposed to be like them were referred to the genus. (''b'') By recent writers it is restricted to the bubble-shells, so called from their ventricous oval shells, so convoluted that the last whorl envelops all the others: typical of the family ''Bullidæ''. Also called ''Glandula''.}}\n\n'''bullace''' (bu̇l′ās), ''n.'' [Early mod. E. also ''bullis'', ''bulloes''; < ME. ''bulas'', ''bolas'', also ''bolaster'', ''bolystre'' (cf. ''bolas tre'', ''bulas-tre'', where ''tre'' is regarded as E. ''tree''), < Gael. ''bulaistear'' = Ir. ''bulistair'', a bullace, sloe, connected with Ir. ''bulos'', a prune, = Bret. ''bolos'', ''polos'', bullace, > prob. OF. ''baloce'', ''beloce'', ''belloche'' (F. dial. ''beloce''), bullace, ''bellocier'', bullace-tree. Cf. E. dial. (Cornwall) ''bullum'', the fruit of the bullace-tree.] '''1.''' A species of plum, ''Prunus insititia'', a native of Asia Minor and southern Europe, but now naturalized and cultivated further north. {{smaller|It differs from the common plum, ''P. domestica'', chiefly in its spiny branches. The fruit is used like damsons.}}\n\n'''2.''' The popular name of ''Melicocca bijuga'', a common West Indian tree, producing a green egg-shaped fruit with a pleasant vinous and aromatic flavor.—'''3.''' In the United States, the",
+   "c1s4": "muscadine grape, ''Vitis vulpina.''\n\n¶\n'''Bulladæ''' (bul′a̤-dē), ''n. pl.'' Same as ''Bullidæ.''\n\n'''bullæ''', ''n.'' Plural of ''bulla.''\n\n'''bullah''' (bul′ä̤), ''n.'' [E. Ind.] A weight equal to 4½ pounds, used in some parts of the East Indies for grain.",
+   "c2s1": "¶\n'''bullantic''' (bu-lan′tik), ''a.'' [< ML. ''bullan(t-)s'', ppr. of ''bullare'', attach the seal, < ''bulla'', seal: see ''bull''<sup>2</sup>.] Pertaining to or used in apostolic bulls: as, ''bullantic'' letters, certain ornamental capitals used in these bulls.\n\n'''bullarium''' (bu-lā′ri-um), ''n.'' Same as ''bullary''<sup>1</sup>.\n\n'''bullary'''<sup>1</sup> (bul′a-ri), ''n.'' [< ML. ''bullarium'', a collection of papal bulls, < ''bulla'': see ''bull''<sup>2</sup>.] A collection of papal bulls.\n\n'''bullary'''<sup>2</sup> (bul′a-ri), ''n.'' [A pedantic (law) form of ''boilary'' or ''boilery'', as if < ML. *''bullarium'', < L. ''bullare'' for ''bullire'', boil: see ''boil''<sup>2</sup>.] A house in which salt is prepared by boiling.\n\n'''bullate''' (bul′āt), ''a.'' [< L. ''bullatus'', pp. and adj.: see the verb.] '''1.''' In ''bot.'', having elevations like blisters. {{smaller|A bullate leaf is one whose surface between the veins is thrown into projections, which are convex on the upper surface and concave beneath, as in the cabbage. In the bullate thallus of a lichen the concavities are on the upper surface.}} '''2.''' In ''pathol.'', blistered.—'''3.''' In ''anat.'', inflated; vaulted; ventricous; fornicated and with thin walls: as, a ''bullate'' tympanic bone (that is, one forming a bulla ossea).—'''4.''' In ''zoöl.'', having the surface covered with irregular and slight elevations, giving a blistered appearance.\n\n'''bullate†''', ''v. i.'' [< L. ''bullatus'', pp. of ''bullare'', bubble, < ''bulla'', a bubble: see ''boil''<sup>2</sup>, ''bulla''.] To bubble or boil.\n\n'''bullated''' (bul′ā-ted), ''a.'' Bullate; rendered bullate.\n\n'''bullation''' (bu-lā′shọn), ''n.'' In ''anat.'', inflation; fornication; cameration.",
+   "c2s2": "¶\n'''bull-baiting''' (bu̇l′bā″ting), ''n.'' The practice of baiting or attacking bulls with dogs, a sport formerly very popular in England, but made illegal in 1835.\n{{smaller block|Among those who at a late period patronised or defended ''bull-baiting'' were Windham and Parr; and even Canning and Peel opposed the measure for its abolition by law.\n{{right|''Lecky'', Eng. in 18th Cent., iv.}}}}\n\n'''bullbat''' (bu̇l′bat), ''n.'' A local or popular name in the United States of the night-hawk or long-winged goatsucker, ''Chordeiles popetue'' or ''C. virginianus.'' {{smaller|So called from its flying most in the evening or in cloudy weather, and from the noise which it makes as it moves through the air. It belongs to the family ''Caprimulgidæ'', like the whippoorwill, but is of a different genus. Also called ''pisk'' and ''piramidig.''}}\n\n'''bullbear†''', ''n.'' [< ''bull''<sup>1</sup> + ''bear''<sup>2</sup>. Cf. ''bugbear.''] A bugbear. ''Harvey.'' (''Halliwell.'')\n\n'''bullbee''' (bu̇l′bē), ''n.'' Same as ''bullfly.''\n\n'''bull-beef''' (bu̇l′bēf), ''n.'' The flesh of a bull; hence, coarse beef. [In the latter sense colloquial.]\n\n'''bullbeggar''' (bu̇l′beg″är), ''n.'' [In form, < ''bull''<sup>1</sup> + ''beggar''; but prob. a corruption of a word of different origin; cf. ''bully'', ''v.'', ''bullbear'', a bugbear, D. ''bullebak'', a bugbear: see ''bugbear.''] Something that excites needless fear; a hobgoblin; an object of terror.\n{{smaller block|<poem>They are all as mad as I; they all have trades now,\nAnd roar about the streets like ''bull-beggars.''</poem>\n{{right|''Fletcher'', Loyal Subject, iv. 2.}}\nThis was certainly an ass in a lion’s skin; a harmless ''bull-beggar'', who delights to frighten innocent people.\n{{right|''Tatler'', No. 212.}}}}\n\n'''bull-boat''' (bu̇l′bōt), ''n.'' A rude boat made by",
+   "c2s3": "the North American Indians, usually a shallow crate covered with the raw hide of the bull elk.\n\n'''bullbrier''' (bu̇l′brī″ėr), ''n.'' A name given to species of ''Smilax, S. Pseudo-China'' and ''S. tamnoides'', of the southern United States, which have tuberous roots, and stems armed with stout prickles.\n\n'''bull-calf''' (bu̇l′käf), ''n.'' [< ''bull''<sup>1</sup> + ''calf''; = D. ''bulkalf'' = Icel. ''bola-kālfr.''] '''1.''' A male calf.—'''2.''' A stupid fellow. ''Shak.''\n\n'''bullcomber''' (bu̇l′kō″mėr), ''n.'' A name of the common English beetle, ''Scarabæus typhæus'', or ''Typhæus vulgaris'', and other species of the family ''Scarabæidæ''.\n\n'''bull-dance''' (bu̇l′dȧns), ''n.'' ''Naut.'', a dance performed by men only.\n\n'''bulldog''' (bu̇l′dog), ''n.'' [< ''bull''<sup>1</sup> + ''dog''; hence F. ''bouledogue'', Russ. ''bulĭdogŭ'', Hind. ''guldānk-kuttā'' (''kuttā'', dog). Cf. equiv. D. ''bulhond'' (''hond'' = E. ''hound''), LG. ''bullenbiter'' = G. ''bullenbeisser'' = Dan. ''bulbider'', lit. ‘bull-biter.’] '''1.''' A variety of dog of comparatively small size, but very strong and muscular, with a large head, broad muzzle, short hair, tapering smooth tail, and remarkable courage and ferocity. Dogs of this kind were formerly much used in bull-baiting, whence the name.—'''2†.''' A bailiff.\n{{smaller block|I sent for a couple of ''bull-dogs'', and arrested him.\n{{right|''Farquhar'', Love and a Bottle, iii. 2.}}}}\n'''3.''' The assistant or servant who attends the proctor of an English university when on duty.",
+   "c3s1": "{{smaller block|Sentiments which vanish for ever at the sight of the proctor with his ''bull-dogs'', as they call them, or four muscular fellows which [sic] always follow him, like so many bailiffs.\n{{right|''Westminster Rev.'', XXXV. 232.}}}}\n'''4.''' [Cf. ''barker''<sup>1</sup>, 4.] A pistol; in recent use, a small revolver with a short barrel carrying a large ball. [Cant.]\n{{smaller block|“I have always a brace of ''bulldogs'' about me.” . . . So saying, he exhibited a very handsome, highly finished, and richly mounted pair of pistols.\n{{right|''Scott'', St. Ronan’s Well, II. 191.}}}}\n'''5.''' ''Naut.'': (''a'') The great gun in the officers’ ward-room cabin. (''b'') A general term for main-deck guns.—'''6.''' In ''metal.'', tap-cinder from the puddling-furnace, after the protoxid of iron has been converted into sesquioxid by roasting. {{smaller|It may be used as an ore of iron for making what is known as cinder-iron. It is also extensively used as a lining for the sides of the puddling-furnace. [Eng.]}}\n'''7.''' A name given by the Canadian half-breeds to the gadfly.—{{smaller|'''Bulldog bat.''' See ''bat''<sup>2</sup>.—'''Bulldog forceps,''' forceps with pointed teeth for grasping an artery, etc.}}\n\n'''bulldoze''' (bu̇l′dōz), ''v. t.''; pret. and pp. ''bulldozed'', ppr. ''bulldozing''. [Also written ''bulldose''; explained as orig. to give one a ''dose'' of the ''bull-whack'' or ''bull-whip''; but the second element, if of this origin, would hardly become ''-doze''.] '''1.''' To punish summarily with a bull-whip; cowhide.—'''2.''' To coerce or intimidate by violence or threats; especially, in politics, to bully; influence unfairly: applied particularly to the practices of some southern whites since the civil war. [U. S. slang.]",
+   "c3s2": "¶\n{{smaller block|The use of this weapon [the bull-whip] was the original application of ''bull-doze.'' It first found its way into print after the civil war, when it came to mean intimidation for political purposes by violence or threats of violence. Since that time it has acquired a wider significance, and may be used with reference to intimidation of any kind.\n{{right|''Mag. of Amer. Hist.'', XIII. 98.}}}}\n\n'''bulldozer''' (bu̇l′dō-zėr), ''n.'' '''1.''' One who bulldozes; one who intimidates others by threats of violence.—'''2.''' A revolver. [U. S. slang in both senses.]\n\n'''bulled†''', ''p. a.'' [For ''bolled'', pp. of ME. ''bollen'', swell: see ''boln''<sup>1</sup>.] Swollen; expanded.\n{{smaller block|And hang the ''bulled'' nosegays ’bove their heads.\n{{right|''B. Jonson'', Sad Shepherd, i. 2.}}}}\n\n'''bullen''' (bu̇l′en), ''n.'' [Origin unknown.] The awn or chaff from hemp or flax. [Prov. Eng.]\n\n'''bullen-bullen''' (bu̇l′en-bu̇l″en), ''n.'' [Imitative reduplication; cf. ''bulbul''.] The native name of the Australian lyre-bird, ''Menura superba.''\n\n'''bullenger†''', ''n.'' A variant of ''balinger.''\n\n'''bullen-nail''' (bu̇l′en-nāl), ''n.'' A round-headed nail with a short shank, tinned and lacquered, used chiefly by upholsterers.\n\n'''buller''' (bu̇l′ėr), ''v. i.'' [E. dial.: see ''bulder, boulder.''] To roar. [Prov. Eng.]\n\n'''bullescence''' (bu-les′ens), ''n.'' [< L. ''bullescen(t-)s'', ppr. of ''bullescere'', begin to bubble, < ''bullire'', bubble: see ''boil''<sup>2</sup>.] In ''bot.'', a bullate condition. See ''bullate'', 1.\n\n'''bullet''' (bu̇l′et), ''n.'' [< F. ''boulet'', a cannon-ball, dim. of OF. ''boule'', a ball, > E. ''bowl''<sup>2</sup>, of which ''bullet'' is thus practically a diminutive: see ''bowl''<sup>2</sup>.] '''1†.''' A small ball.\n{{smaller block|When one doth die another is elected by the Great Master and his Knights, who give their voices by ''bullets'', as do}}",
+   "c3s3": "{{smaller block|the Venetians.{{right|''Sandys'', Travels, p. 180.}}}}\nSpecifically—'''2.''' A small metallic projectile intended to be discharged from a firearm: commonly limited to leaden projectiles for small arms.\n[[FIGURE]]\n{{c|{{smaller|Rifle-bullets.<br>''a'', Minié; ''b'', Enfield; ''c'', Springfield; ''d'', Prussian needle-gun.}}}}\n{{smaller|Bullets were formerly always spherical in form, but many changes have been made in them in both shape and structure. The bullet used for rifles of recent construction is elongated and conical, or rather ogival, at the apex, somewhat like half an egg drawn out, with a hollow at the base, into which a plug of wood or clay is inserted, and with small cuts (cannelures) in the metal outside, which are filled with beeswax to lubricate the barrel while the bullet is passing through it. When the gun is fired the plug is driven forward to the head of the cavity, forcing the base of the bullet outward till the lead completely fills the grooves in the rifled barrel. The plug is often omitted, the base of the bullet being forced into the grooves by the expansive force of the powder.}}\n'''3.''' In ''her.'', a roundel sable (that is, a black circle), supposed to represent a cannon-ball.—{{smaller|'''Bullet-compasses.''' See ''compass''.—'''Every bullet has its billet.''' See ''billet''<sup>1</sup>.—'''Naked bullet''' (''milit.''), an elongated projectile with one or more grooves or cannelures encircling it, as distinguished from the patched bullet formerly used.}}\n\n¶\n'''bullet-bag''' (bu̇l′et-bag), ''n.'' A leathern pouch for holding bullets, formerly carried attached to a bandoleer or baldric. {{smaller|When the baldric was not worn, the bullet-bag was attached to the girdle, beside the powder-flask.}}"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0741 c1f1.png",
+   "c1f2": "century v01 p0741 c1f2.png",
+   "c3f1": "century v01 p0741 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     110,
+     1030,
+     698,
+     1387
+    ],
+    "caption": [
+     261,
+     1402,
+     557,
+     1424
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     64,
+     1102,
+     755,
+     1390
+    ]
+   },
+   {
+    "box": [
+     377,
+     2077,
+     778,
+     2355
+    ],
+    "caption": [
+     394,
+     2358,
+     783,
+     2425
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     365,
+     2065,
+     780,
+     2323
+    ]
+   },
+   {
+    "box": [
+     1869,
+     2446,
+     2257,
+     2582
+    ],
+    "caption": [
+     1869,
+     2589,
+     2259,
+     2659
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1862,
+     2396,
+     2264,
+     2581
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    2,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 6406,
+    "output_tokens": 449,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9564,
+    "output_tokens": 9745,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f2": "right",
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|bull|715|bullet-bag}}</noinclude>{{smaller block|“Why, Friend,” says he, . . . “I myself have knowne a beast winter’d one whole summer for a noble.” “That was a ''Bull'', my Lord, I beleeve,” says the fellow.\n{{right|''Thoms'', Anecdotes and Traditions (Camden Soc.), p. 79.}}}}\n{{smaller|='''Syn.''' ''Error'', ''Mistake'', etc. See ''blunder''.}}\n\n'''bulla''' (bul′ä), ''n.''; pl. ''bullæ'' (-ē).   [L., a bubble, boss, knob, an ornament, etc.; hence E. ''bull''<sup>2</sup>, ''bull''<sup>3</sup>, ''bill''<sup>3</sup>, ''bowl''<sup>2</sup>, etc.; cf. Hind. ''bulbulā'', ''bullā'', a bubble, and E. ''bubble''<sup>1</sup>, etc.; all perhaps orig. imitative.]   '''1.''' An ornament in the form of a capsule or locket, in use among the ancient Romans, who adopted it from the Etruscans. {{smaller|It was worn especially around the neck as an amulet by Roman children, both boys and girls, its protective virtue being supposed to reside either in its precious material or in some substance inclosed within it. It was of gold in the families of the nobly born and the rich, and of commoner material among others. It was laid aside by young men upon attaining maturity, and dedicated to Hercules or to the household lares; by young women it was dedicated to Juno.}}\n{{smaller block|<poem>When now my golden ''Bulla'' (hung on high\nTo household gods) declar’d me past a boy.</poem>\n{{right|''Dryden'', tr. of Persius, Satires, v. 42.}}}}\n\n'''2.''' A seal attached to a document. {{smaller|Specifically—(''a'') A seal used by the emperors of Constantinople, and by the early emperors of the Holy Roman (German) Empire, and by other sovereigns. (''b'') A leaden seal attached to important documents issued by the pope. See ''bull''<sup>2</sup>, 2.}} '''3.''' Any ornament of rounded form, especially if suspended, such as those which are attached by small chains to the Hungarian crown.—'''4.''' In ''pathol.'', a bleb or portion of epidermis raised by the extravasation of a transparent watery fluid, as in erysipelas, etc.—'''5.''' In ''anat.'', an inflated portion of the bony external meatus of the ear, forming a more or less well-marked prominence on each side at the base of the skull of many animals, usually constituted by a bulbous tympanic bone. Also called ''bulla ossea''. See extract.\n{{smaller block|In some Marsupials, where the tympanic does not pass beyond the annular condition, there is an apparently similar ''bulla'', but this is formed by an extension of the bases of the alæ temporales (Dasyurus, Petaurista, Perameles).\n{{right|''Gegenbaur'', Comp. Anat. (trans.), p. 466.}}}}\n\n[[File:century v01 p0741 c1f1.png|center|297px]]\n{{c|{{smaller|Bulla of Pope Alexander IV.}}}}\n\n'''6.''' [''cap.''] A genus of tectibranchiate (or pleurobranchiate) gastropods, to which very different limits have {{img float|file=century v01 p0741 c1f2.png|width=203px|align=right|cap={{smaller|Bubble-shells.}} {{smaller|1, ''Bulla ampulla''; 2, ''Bulla'' (''Atys'') ''naucium''.}}}} been assigned. {{smaller|(''a'') By the old conchologists not only were most of the tectibranchiates included, but also various other gastropods having shells like or supposed to be like them were referred to the genus. (''b'') By recent writers it is restricted to the bubble-shells, so called from their ventricous oval shells, so convoluted that the last whorl envelops all the others: typical of the family ''Bullidæ''. Also called ''Glandula''.}}\n\n'''bullace''' (bu̇l′ās), ''n.''   [Early mod. E. also ''bullis'', ''bulloes''; < ME. ''bulas'', ''bolas'', also ''bolaster'', ''bolystre'' (cf. ''bolas tre'', ''bulas-tre'', where ''tre'' is regarded as E. ''tree''), < Gael. ''bulaistear'' = Ir. ''bulistair'', a bullace, sloe, connected with Ir. ''bulos'', a prune, = Bret. ''bolos'', ''polos'', bullace, > prob. OF. ''baloce'', ''beloce'', ''belloche'' (F. dial. ''beloce''), bullace, ''bellocier'', bullace-tree. Cf. E. dial. (Cornwall) ''bullum'', the fruit of the bullace-tree.]   '''1.''' A species of plum, ''Prunus insititia'', a native of Asia Minor and southern Europe, but now naturalized and cultivated further north. {{smaller|It differs from the common plum, ''P. domestica'', chiefly in its spiny branches. The fruit is used like damsons.}}\n\n'''2.''' The popular name of ''Melicocca bijuga'', a common West Indian tree, producing a green egg-shaped fruit with a pleasant vinous and aromatic flavor.—'''3.''' In the United States, the muscadine grape, ''Vitis vulpina.''\n\n'''Bulladæ''' (bul′a̤-dē), ''n. pl.'' Same as ''Bullidæ.''\n\n'''bullæ''', ''n.'' Plural of ''bulla.''\n\n'''bullah''' (bul′ä̤), ''n.''   [E. Ind.]   A weight equal to 4½ pounds, used in some parts of the East Indies for grain.\n\n'''bullantic''' (bu-lan′tik), ''a.''   [< ML. ''bullan(t-)s'', ppr. of ''bullare'', attach the seal, < ''bulla'', seal: see ''bull''<sup>2</sup>.]   Pertaining to or used in apostolic bulls: as, ''bullantic'' letters, certain ornamental capitals used in these bulls.\n\n'''bullarium''' (bu-lā′ri-um), ''n.'' Same as ''bullary''<sup>1</sup>.\n\n'''bullary'''<sup>1</sup> (bul′a-ri), ''n.''   [< ML. ''bullarium'', a collection of papal bulls, < ''bulla'': see ''bull''<sup>2</sup>.]   A collection of papal bulls.\n\n'''bullary'''<sup>2</sup> (bul′a-ri), ''n.''   [A pedantic (law) form of ''boilary'' or ''boilery'', as if < ML. *''bullarium'', < L. ''bullare'' for ''bullire'', boil: see ''boil''<sup>2</sup>.]   A house in which salt is prepared by boiling.\n\n'''bullate''' (bul′āt), ''a.''   [< L. ''bullatus'', pp. and adj.: see the verb.]   '''1.''' In ''bot.'', having elevations like blisters. {{smaller|A bullate leaf is one whose surface between the veins is thrown into projections, which are convex on the upper surface and concave beneath, as in the cabbage. In the bullate thallus of a lichen the concavities are on the upper surface.}} '''2.''' In ''pathol.'', blistered.—'''3.''' In ''anat.'', inflated; vaulted; ventricous; fornicated and with thin walls: as, a ''bullate'' tympanic bone (that is, one forming a bulla ossea).—'''4.''' In ''zoöl.'', having the surface covered with irregular and slight elevations, giving a blistered appearance.\n\n'''bullate†''', ''v. i.''   [< L. ''bullatus'', pp. of ''bullare'', bubble, < ''bulla'', a bubble: see ''boil''<sup>2</sup>, ''bulla''.]   To bubble or boil.\n\n'''bullated''' (bul′ā-ted), ''a.'' Bullate; rendered bullate.\n\n'''bullation''' (bu-lā′shọn), ''n.'' In ''anat.'', inflation; fornication; cameration.\n\n'''bull-baiting''' (bu̇l′bā″ting), ''n.'' The practice of baiting or attacking bulls with dogs, a sport formerly very popular in England, but made illegal in 1835.\n{{smaller block|Among those who at a late period patronised or defended ''bull-baiting'' were Windham and Parr; and even Canning and Peel opposed the measure for its abolition by law.\n{{right|''Lecky'', Eng. in 18th Cent., iv.}}}}\n\n'''bullbat''' (bu̇l′bat), ''n.'' A local or popular name in the United States of the night-hawk or long-winged goatsucker, ''Chordeiles popetue'' or ''C. virginianus.'' {{smaller|So called from its flying most in the evening or in cloudy weather, and from the noise which it makes as it moves through the air. It belongs to the family ''Caprimulgidæ'', like the whippoorwill, but is of a different genus. Also called ''pisk'' and ''piramidig.''}}\n\n'''bullbear†''', ''n.''   [< ''bull''<sup>1</sup> + ''bear''<sup>2</sup>. Cf. ''bugbear.'']   A bugbear.   ''Harvey.'' (''Halliwell.'')\n\n'''bullbee''' (bu̇l′bē), ''n.'' Same as ''bullfly.''\n\n'''bull-beef''' (bu̇l′bēf), ''n.'' The flesh of a bull; hence, coarse beef. [In the latter sense colloquial.]\n\n'''bullbeggar''' (bu̇l′beg″är), ''n.''   [In form, < ''bull''<sup>1</sup> + ''beggar''; but prob. a corruption of a word of different origin; cf. ''bully'', ''v.'', ''bullbear'', a bugbear, D. ''bullebak'', a bugbear: see ''bugbear.'']   Something that excites needless fear; a hobgoblin; an object of terror.\n{{smaller block|<poem>They are all as mad as I; they all have trades now,\nAnd roar about the streets like ''bull-beggars.''</poem>\n{{right|''Fletcher'', Loyal Subject, iv. 2.}}}}\n{{smaller block|This was certainly an ass in a lion’s skin; a harmless ''bull-beggar'', who delights to frighten innocent people.\n{{right|''Tatler'', No. 212.}}}}\n\n'''bull-boat''' (bu̇l′bōt), ''n.'' A rude boat made by the North American Indians, usually a shallow crate covered with the raw hide of the bull elk.\n\n'''bullbrier''' (bu̇l′brī″ėr), ''n.'' A name given to species of ''Smilax, S. Pseudo-China'' and ''S. tamnoides'', of the southern United States, which have tuberous roots, and stems armed with stout prickles.\n\n'''bull-calf''' (bu̇l′käf), ''n.''   [< ''bull''<sup>1</sup> + ''calf''; = D. ''bulkalf'' = Icel. ''bola-kālfr.'']   '''1.''' A male calf.—'''2.''' A stupid fellow.   ''Shak.''\n\n'''bullcomber''' (bu̇l′kō″mėr), ''n.'' A name of the common English beetle, ''Scarabæus typhæus'', or ''Typhæus vulgaris'', and other species of the family ''Scarabæidæ''.\n\n'''bull-dance''' (bu̇l′dȧns), ''n.''   ''Naut.'', a dance performed by men only.\n\n'''bulldog''' (bu̇l′dog), ''n.''   [< ''bull''<sup>1</sup> + ''dog''; hence F. ''bouledogue'', Russ. ''bulĭdogŭ'', Hind. ''guldānk-kuttā'' (''kuttā'', dog). Cf. equiv. D. ''bulhond'' (''hond'' = E. ''hound''), LG. ''bullenbiter'' = G. ''bullenbeisser'' = Dan. ''bulbider'', lit. ‘bull-biter.’]   '''1.''' A variety of dog of comparatively small size, but very strong and muscular, with a large head, broad muzzle, short hair, tapering smooth tail, and remarkable courage and ferocity. Dogs of this kind were formerly much used in bull-baiting, whence the name.—'''2†.''' A bailiff.\n{{smaller block|I sent for a couple of ''bull-dogs'', and arrested him.\n{{right|''Farquhar'', Love and a Bottle, iii. 2.}}}}\n'''3.''' The assistant or servant who attends the proctor of an English university when on duty. {{smaller block|Sentiments which vanish for ever at the sight of the proctor with his ''bull-dogs'', as they call them, or four muscular fellows which [sic] always follow him, like so many bailiffs.\n{{right|''Westminster Rev.'', XXXV. 232.}}}}\n'''4.''' [Cf. ''barker''<sup>1</sup>, 4.] A pistol; in recent use, a small revolver with a short barrel carrying a large ball. [Cant.]\n{{smaller block|“I have always a brace of ''bulldogs'' about me.” . . . So saying, he exhibited a very handsome, highly finished, and richly mounted pair of pistols.\n{{right|''Scott'', St. Ronan’s Well, II. 191.}}}}\n'''5.''' ''Naut.'': (''a'') The great gun in the officers’ ward-room cabin. (''b'') A general term for main-deck guns.—'''6.''' In ''metal.'', tap-cinder from the puddling-furnace, after the protoxid of iron has been converted into sesquioxid by roasting. {{smaller|It may be used as an ore of iron for making what is known as cinder-iron. It is also extensively used as a lining for the sides of the puddling-furnace. [Eng.]}}\n'''7.''' A name given by the Canadian half-breeds to the gadfly.—{{smaller|'''Bulldog bat.''' See ''bat''<sup>2</sup>.—'''Bulldog forceps,''' forceps with pointed teeth for grasping an artery, etc.}}\n\n'''bulldoze''' (bu̇l′dōz), ''v. t.''; pret. and pp. ''bulldozed'', ppr. ''bulldozing''.   [Also written ''bulldose''; explained as orig. to give one a ''dose'' of the ''bull-whack'' or ''bull-whip''; but the second element, if of this origin, would hardly become ''-doze''.]   '''1.''' To punish summarily with a bull-whip; cowhide.—'''2.''' To coerce or intimidate by violence or threats; especially, in politics, to bully; influence unfairly: applied particularly to the practices of some southern whites since the civil war. [U. S. slang.]\n\n{{smaller block|The use of this weapon [the bull-whip] was the original application of ''bull-doze.'' It first found its way into print after the civil war, when it came to mean intimidation for political purposes by violence or threats of violence. Since that time it has acquired a wider significance, and may be used with reference to intimidation of any kind.\n{{right|''Mag. of Amer. Hist.'', XIII. 98.}}}}\n\n'''bulldozer''' (bu̇l′dō-zėr), ''n.'' '''1.''' One who bulldozes; one who intimidates others by threats of violence.—'''2.''' A revolver. [U. S. slang in both senses.]\n\n'''bulled†''', ''p. a.''   [For ''bolled'', pp. of ME. ''bollen'', swell: see ''boln''<sup>1</sup>.]   Swollen; expanded.\n{{smaller block|And hang the ''bulled'' nosegays ’bove their heads.\n{{right|''B. Jonson'', Sad Shepherd, i. 2.}}}}\n\n'''bullen''' (bu̇l′en), ''n.''   [Origin unknown.]   The awn or chaff from hemp or flax. [Prov. Eng.]\n\n'''bullen-bullen''' (bu̇l′en-bu̇l″en), ''n.''   [Imitative reduplication; cf. ''bulbul''.]   The native name of the Australian lyre-bird, ''Menura superba.''\n\n'''bullenger†''', ''n.'' A variant of ''balinger.''\n\n'''bullen-nail''' (bu̇l′en-nāl), ''n.'' A round-headed nail with a short shank, tinned and lacquered, used chiefly by upholsterers.\n\n'''buller''' (bu̇l′ėr), ''v. i.''   [E. dial.: see ''bulder, boulder.'']   To roar. [Prov. Eng.]\n\n'''bullescence''' (bu-les′ens), ''n.''   [< L. ''bullescen(t-)s'', ppr. of ''bullescere'', begin to bubble, < ''bullire'', bubble: see ''boil''<sup>2</sup>.]   In ''bot.'', a bullate condition. See ''bullate'', 1.\n\n'''bullet''' (bu̇l′et), ''n.''   [< F. ''boulet'', a cannon-ball, dim. of OF. ''boule'', a ball, > E. ''bowl''<sup>2</sup>, of which ''bullet'' is thus practically a diminutive: see ''bowl''<sup>2</sup>.]   '''1†.''' A small ball.\n{{smaller block|When one doth die another is elected by the Great Master and his Knights, who give their voices by ''bullets'', as do the Venetians.{{right|''Sandys'', Travels, p. 180.}}}}\nSpecifically—'''2.''' A small metallic projectile intended to be discharged from a firearm: commonly limited to leaden projectiles for small arms. {{img float|file=century v01 p0741 c3f1.png|width=195px|align=right|cap={{smaller|Rifle-bullets. ''a'', Minié; ''b'', Enfield; ''c'', Springfield; ''d'', Prussian needle-gun.}} {{smaller|Bullets were formerly always spherical in form, but many changes have been made in them in both shape and structure. The bullet used for rifles of recent construction is elongated and conical, or rather ogival, at the apex, somewhat like half an egg drawn out, with a hollow at the base, into which a plug of wood or clay is inserted, and with small cuts (cannelures) in the metal outside, which are filled with beeswax to lubricate the barrel while the bullet is passing through it. When the gun is fired the plug is driven forward to the head of the cavity, forcing the base of the bullet outward till the lead completely fills the grooves in the rifled barrel. The plug is often omitted, the base of the bullet being forced into the grooves by the expansive force of the powder.}}}} '''3.''' In ''her.'', a roundel sable (that is, a black circle), supposed to represent a cannon-ball.—{{smaller|'''Bullet-compasses.''' See ''compass''.—'''Every bullet has its billet.''' See ''billet''<sup>1</sup>.—'''Naked bullet''' (''milit.''), an elongated projectile with one or more grooves or cannelures encircling it, as distinguished from the patched bullet formerly used.}}\n\n'''bullet-bag''' (bu̇l′et-bag), ''n.'' A leathern pouch for holding bullets, formerly carried attached to a bandoleer or baldric. {{smaller|When the baldric was not worn, the bullet-bag was attached to the girdle, beside the powder-flask.}}<noinclude><references/></noinclude>"
+}

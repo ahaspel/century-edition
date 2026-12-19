@@ -1,0 +1,253 @@
+{
+ "volume": 1,
+ "page_number": 821,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n820.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n820.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 740,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     61,
+     157,
+     2266,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     61,
+     188,
+     802,
+     1263
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     61,
+     1263,
+     802,
+     2180
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     61,
+     2180,
+     802,
+     3172
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     61,
+     3172,
+     802,
+     3287
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     802,
+     190,
+     1541,
+     1276
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     802,
+     1276,
+     1541,
+     2351
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     802,
+     2351,
+     1541,
+     3287
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1541,
+     195,
+     2266,
+     1265
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1640,
+     380,
+     2166,
+     1000
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1541,
+     1265,
+     2266,
+     2318
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1631,
+     1495,
+     2192,
+     2043
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1541,
+     2318,
+     2266,
+     3287
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|canonic|795|canopy}}",
+   "c1s1": "κανονικός, < κανών (κανον-), > L. ''canon'', a rule, etc.: see ''canon''<sup>1</sup> and ''canon''<sup>2</sup>.] '''I.''' ''a.'' Same as ''canonical''.\n{{smaller block|You are my learned and ''canonic'' neighbour.\n{{right|''B. Jonson'', Tale of a Tub, i. 3.}}}}\n{{smaller|'''Canonic imitation''', in ''music'', the exact or methodical imitation of one voice-part by another. See ''canon''<sup>1</sup>, 8.}}\n\n'''II.''' ''n.'' [Gr. τὸ κανονικόν, neut. of κανονικός: see above.] In the ''Epicurean philosophy'', a name for logic, considered as supplying a norm or rule to which reasoning has to conform.\n\n'''canonical''' (ka̤-non′i-ka̤l), ''a.'' and ''n.'' [As ''canonic'' + ''-al''. Cf. ML. ''canonicalis'', pertaining to a canon, < ''canonicus'', a canon or prebendary: see ''canon''<sup>2</sup>.] '''I.''' ''a.'' '''1.''' Of the nature of or constituting a canon or rule; accepted as a norm or rule: as, ''canonical'' writings.\n{{smaller block|The term ''canonical'' signified normal, as constituting a rule and source of faith, or it was used as a synonym of authorized, or approved in this character.\n{{right|''G. P. Fisher'', Begin. of Christianity, p. 573.}}}}\n'''2.''' Forming a part of the sacred canon. See ''canon''<sup>1</sup>, 3.—'''3.''' Conformed or conforming to rule; fixed or determined by rule; specifically, regulated by or in accordance with the canons of the church; authorized: as, ''canonical'' age; ''canonical'' hours.\n{{smaller block|These two prelates [Giso of Wells and Walter of Hereford], having doubts about the ''canonical'' competency of Archbishop Stigand, went to Nicolas II. in 1061, and received consecration at his hands.\n{{right|''Stubbs'', Const. Hist., § 704.}}\nWe have one [successful epic] here, subdivided into ten distinct poems, each of which suits the ''canonical'' requirement, and may be read at a single sitting.}}",
+   "c1s2": "{{smaller block|{{right|''Stedman'', Vict. Poets, p. 177.}}}}\n\n{{smaller|'''Canonical age.''' See ''age''.—'''Canonical books,''' or '''canonical Scriptures,''' those books or writings which are received by the church as the rule of faith and practice. (See ''apocrypha'', 2.)—'''Canonical dissection,''' in ''math.'', a standard mode of cutting up a Riemann’s surface.—'''Canonical epistles,''' an appellation given to those epistles of the New Testament which are called ''general'' or ''catholic.'' They are the epistles of Peter, John, James, and Jude.—'''Canonical form,''' in ''alg.'', the simplest form to which a quantic can be reduced without loss of generality. Thus, a binary quantic of the (2 ''m'' + 1)th degree can be expressed as the sum of ''m'' + 1 powers.—'''Canonical hours,''' certain stated times of the day, fixed by ecclesiastical laws, appropriated to the offices of prayer and devotion. In the Roman Catholic Church the canonical hours are the seven periods of daily prayer, viz., matins (consisting of nocturns with lauds), prime, terce, sext, nones, evensong or vespers, and complin. In England the same name is also sometimes given to the hours from eight o’clock to twelve in the forenoon, before and after which marriage cannot be legally performed in a parish church.—'''Canonical letters,''' letters formerly interchanged by the orthodox clergy, as testimonials of their faith, to keep up the catholic communion, and to distinguish them from heretics.—'''Canonical life,''' the method or rule of living prescribed by the ancient clergy who lived in community. It was less rigid than the monastic life.—'''Canonical obedience,''' the obedience, as regulated by the canons, of an ecclesiastic of lower rank to his superior, as of a presbyter to his bishop.—'''Canonical punishments,''' such punishments as the church may inflict, as excommunication, degradation, penance, etc.—'''Canonical scholar,''' a scholar in a cathedral school who is supported upon an episcopal foundation.—'''Canonical sins,''' in the ancient church, those sins for which capital}}",
+   "c1s3": "{{smaller block|punishment was inflicted, as idolatry, murder, adultery, heresy, etc.}}\n\n'''II.''' ''n. pl.'' [Cf. ML. ''canonicæ vestes'', canonicals.] The dress or habit prescribed by canon to be worn by the clergy when they officiate; hence, the prescribed official costume or decoration of any functionary, as, in English usage, the pouch on the gown of an M.D., the coif of a serjeant-at-law, the lambskin on the hood of a B. A., the strings of an Oxford undergraduate, the tippet on a barrister’s gown, proctors’ and subproctors’ tippets, etc.\n{{smaller block|An ecclesiastic in full ''canonicals.''{{right|''Macaulay.''}}}}\n\n'''canonically''' (ka̤-non′i-ka̤l-i), ''adv.'' In conformity with a canon or rule; specifically, in conformity with, or in the manner prescribed by, the canons of a church: as, “''canonically'' admitted bishops,” ''Bp. Bale'', Apology, p. 23.\n\n'''canonicalness''' (ka̤-non′i-ka̤l-nes), ''n.'' The quality of being canonical.\n{{smaller block|The ''canonicalness'' of the Apostolic Constitutions.{{right|''Bp. Burnet'', Hist. Own Times, an. 1711.}}}}\n\n'''canonicate''' (ka̤-non′i-kāt), ''n.'' [= F. ''canonicat'', < ML. *''canonicatus'', n., office of a canon; cf. ''canonicatus'', pp. of ''canonicare'', make a canon, < ''canonicus'', a canon: see ''canonic'', ''canon''<sup>2</sup>.] The office of a canon; a canonry.\n\n'''canonicity''' (kan-ọ-nis′i-ti), ''n.'' [= F. ''canonicité'', < ML. *''canonicita(t-)s'', < ''canonicus'', canonical.] The quality of being canonical; canonicalness.\n{{smaller block|The ''canonicity'', that is, the divine authority, of the}}",
+   "c1s4": "{{smaller block|books of the New Testament.\n{{right|''J. H. Newman'', Development of Christ. Doct., iii. 4.}}}}\n\n'''canonisation, canonise,''' etc. See ''canonization'', ''canonize'', etc.",
+   "c2s1": "¶\n'''canonism''' (kan′ọn-izm), ''n.'' [< ''canon''<sup>1</sup> + ''-ism.''] Adherence to canon or rule.\n\n'''canonist''' (kan′ọn-ist), ''n.'' [= F. ''canoniste''; < ''canon''<sup>1</sup> + ''-ist.''] One skilled in ecclesiastical or canon law.\n\n{{smaller block|He must be a ''canonist'': that is to say, one that is brought up in the study of the pope’s laws and decrees.\n{{right|''Latimer'', Sermon of the Plough.}}\n\nWest and Clark, the Bishops of Ely and of Bath, . . . were both celebrated ''canonists'' and devoted adherents of the old religion. {{right|''R. W. Dixon'', Hist. Church of Eng., i.}}\n\nAll through the Middle Ages the lawyer who was avowedly a priest held his own against the lawyer who professed to be a layman; and ours [England] is the only country in which, owing to the peculiar turn of our legal history, it is difficult to see that, on the whole, the ''canonist'' exercised as much influence on the course of legal development as the legist or civilian.\n{{right|''Maine'', Early Law and Custom, p. 27.}}}}\n\n'''canonistic''' (kan-ọ-nis′tik), ''a.'' [< ''canonist'' + ''-ic.''] Of or pertaining to canonists.\n\n{{smaller block|They became the apt scholars of this ''canonistic'' exposition. {{right|''Milton'', Tetrachordon.}}}}\n\n'''canonizant''' (ka-non′i-za̤nt), ''n.'' [< ''canonize'' + ''-ant''<sup>1</sup>.] In ''math.'', a certain covariant used in reducing quantics to the canonical forms. {{smaller|The canonizant of a quantic of odd order is the catalecticant of the penultimate emanant. Thus, the canonizant of the quantic <math>(a, b, c, d, e, f)(x, y)^5</math> is}}\n{{block center|<math>\\begin{array}{lll} ax+by, & bx+cy, & cx+dy \\\\ bx+cy, & cx+dy, & dx+ey \\\\ cx+dy, & dx+ey, & ex+fy. \\end{array}</math>}}\n\n'''canonizate†''' (ka-non′i-zāt), ''v. t.'' [< ML. ''canonizatus'', pp. of ''canonizare'', canonize: see ''canonize.''] To canonize.",
+   "c2s2": "¶\n'''canonization''' (kan″ọn-i-zā′shọn), ''n.'' [= F. ''canonisation'', < ML. ''canonizare'', canonize: see ''canonize''.] In the ''Rom. Cath. Ch.'', the act of enrolling a beatified person among the saints. See ''beatification''. {{smaller|Originally each bishop was accustomed to declare that particular deceased persons should be regarded as saints; but the exercise of this power was gradually assumed by the popes, who since 1179 have exercised the exclusive right of canonization. In order to canonization, it must be shown that two miracles have been wrought by the candidate before beatification, and two more after it by his intercession. The pope, on application, resumes the case of the beatified person, with the view of testing his qualifications for the higher rank which is claimed for him. A secret consistory is summoned, at which three cardinals are appointed to inquire into the matter, who make their report at a second private meeting. In the third, which is a public consistory, one person, called the ''advocatus diaboli'', or devil’s advocate, attacks the person to be canonized, raises doubts as to the miracles said to have been wrought by him, and exposes any want of formality in the procedure; while another person, called ''advocatus Dei'', or God’s advocate, supports his claim. Lastly, a fourth consistory is held, in which the votes of the prelates are taken for or against the canonization. If a plurality of votes are cast in favor of the candidate, the pope announces the day appointed for the ceremony, which takes place at St. Peter’s. Also spelled ''canonisation''.}}\n\n'''canonize''' (kan′ọn-īz), ''v. t.''; pret. and pp. ''canonized'', ppr. ''canonizing''. [= F. ''canoniser'', < ML. ''canonizare'', canonize, put into the canon or catalogue of the saints, < ''canon'', a canon, catalogue of the saints, etc.: see ''canon''<sup>1</sup>.] '''1.''' To enroll officially in the canon or catalogue of the saints; declare to be a saint; regard as a saint. See ''canonization''.\n\n{{smaller block|The king, desirous to bring into the house of Lancaster celestial honour, became suitor to Pope Julius, to ''canonize''}}",
+   "c2s3": "{{smaller block|King Henry VI. for a saint.{{right|''Bacon'', Hist. Hen. VII.}}}}\n\n{{smaller block|The best of them will never be ''canonized'' for a saint when she’s dead.{{right|''Goldsmith'', Good-Natured Man, i.}}}}\n\n{{smaller block|<poem>And has a Champion risen in arms to try\nHis Country’s virtue, fought, and breathes no more;\nHim in their hearts the people ''canonize.''</poem>{{right|''Wordsworth'', Eccles. Sonnets, i. 32.}}}}\n'''2.''' To admit into the canon, as of Scripture. [Rare.]\n\n{{smaller block|Bathsheba was so wise a woman that some of her counsels are ''canonized'' for divine.{{right|''Bp. Hall'', David’s End.}}}}\n'''3.''' To embody in canons. [Rare.]\n\n{{smaller block|Planting our faith one while in the old convocation house; and another while in the chapel at Westminster; when all the faith and religion that shall be there ''canonized'' is not sufficient without plain convincement, and the charity of patient instruction. {{right|''Milton'', Areopagitica, p. 55.}}}}\n\nAlso spelled ''canonise.''\n\n'''canonizer''' (kan′ọn-ī-zėr), ''n.'' One who canonizes. Also spelled ''canoniser.''\n\n'''canonly†''' (kan′ọn-li), ''a.'' [< ''canon''<sup>1</sup> + ''-ly''<sup>1</sup>.] According to the canon; canonically.\n\n'''canonry''' (kan′ọn-ri), ''n.''; pl. ''canonries'' (-riz). [< ''canon''<sup>2</sup> + ''-ry.''] The benefice filled by a canon.\n\n{{smaller block|The patronage of the ''canonries'' was secured to the Archbishop of York by the Act 13 and 14 Vict., c. 98, s. 25.{{right|''N. and Q.'', 6th ser., IX. 479.}}}}\n\n'''canons†''' (kan′ọnz), ''n. pl.'' See ''cannon'', ''n.'', 7.\n\n'''canonship''' (kan′ọn-ship), ''n.'' [< ''canon''<sup>2</sup> + ''-ship.''] The position or office of canon; canonry.",
+   "c3s1": "¶\n'''canon-wise†''' (kan′ọn-wīz), ''a.'' Versed in the canon law: as, “''canon-wise'' prelate,” ''Milton'', Reformation in Eng., i.\n\n'''cañon-wren''' (kan′yọn-ren), ''n.'' A bird of the family ''Troglodytidæ'' and genus ''Catherpes'', as\n[[FIGURE]]\n{{c|{{smaller|Cañon-wren (''Catherpes mexicanus'').}}}}\n''C. mexicanus:'' so called from its frequenting cañons. ''Coues.'' See ''Catherpes.''\n\n'''canooskie''' (ka-nös′ki), ''n.'' A local name in Alaska of the crested auklet, ''Simorhynchus cristatellus.'' ''H. W. Elliott.''\n\n'''can-opener''' (kan′ō″pn-ėr), ''n.'' An implement for cutting open one end of a sealed tin can.",
+   "c3s2": "¶\n'''Canopic''' (ka-nō′pik), ''a.'' [< L. ''Canopicus'', < ''Canopus'': see ''Canopus''.] Of or pertaining to Canopus, an ancient city of Egypt. Also written ''Canobic''. {{smaller|—'''Canopic vases''', vases of a special type, with tops in the form of heads of human beings or divinities, used in ancient Egypt to hold the entrails of embalmed bodies, four being provided for each body. They were made in large numbers at Canopus, whence their name. Their form is}}\n[[FIGURE]]\n{{c|{{smaller|Etruscan Canopic Vases.}}}}\n{{smaller|that of a reversed truncated cone rounded off above hemispherically, with the opening in the top, which is closed by the head as a lid. Their material is generally terra-cotta, but frequently some valuable stone. The name is also given to vases of similar form containing the ashes of the dead found in Etruscan tombs of the eighth and seventh centuries {{sc|b. c.}} The Etruscan examples have handles, and bear human arms as well as the head, represented either in low relief along the body of the vase, or in}}",
+   "c3s3": "complete relief, and sometimes articulated to the handles.\n{{smaller block|Against the walls [of the mummy-chamber] were piled . . . libation jars of bronze and terra cotta, and ''canopic vases'' of precious Lycopolitan alabaster.\n{{right|''Harper’s Mag.'', LXV. 187.}}}}\n\n¶\n'''Canopus''' (ka-nō′pus), ''n.'' [L., the brightest star in the constellation Argo, named from ''Canopus'', < Gr. Κάνωπος, earlier Κάνωβος, a town in Lower Egypt.] The brightest star but one in the heavens, one magnitude brighter than Arcturus and only half a magnitude fainter than Sirius. {{smaller|It is situated in one of the steering-paddles of Argo, about 35° south of Sirius and about the same distance east of Achenar; it is of a white or yellowish color, and is conspicuous in Florida in winter. Astronomers call it α or ''alpha Argus'', or α or ''alpha Carinæ''. See cut under ''Argo''.}}\n\n'''canopy''' (kan′ọ̄-pi), ''n.''; pl. ''canopies'' (-piz). [Early mod. E. also ''canapy'', ''canapie''; = D. ''kanapee'' = G. ''canapee'', ''kanapee'', a canopied couch, sofa, < F. ''canapé'' (after It.), prop. ''conopée'' (Cotgrave) = OPg. ''ganapé'' = Sp. Pg. ''canape'' = It. ''canope'' = Wall. ''canapeu'', a canopy, canopied couch, < ML. ''canapeum'', ''canapeium'', ''canapium'', ''canopium'', prop. ''conopeum'', a mosquito-net, a tent, pavilion, < Gr. κωνωπεῖον, κωνωπεών, an Egyptian bed with mosquito-curtains, a pavilion, < κώνωψ (κωνωπ-), a gnat, mosquito, perhaps an accom. of a foreign (Egyptian?) word, but appar. ‘cone-faced,’ as if from some fancied likeness to a cone, < κῶνος, a cone, + ὦψ, face: see ''cone'' and ''optic''.] '''1.''' In general, any suspended covering"
+  },
+  "figure_files": {
+   "c3f1": "century v01 p0821 c3f1.png",
+   "c3f2": "century v01 p0821 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1652,
+     392,
+     2154,
+     988
+    ],
+    "caption": [
+     1706,
+     996,
+     2100,
+     1020
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1661,
+     347,
+     2268,
+     986
+    ]
+   },
+   {
+    "box": [
+     1643,
+     1507,
+     2180,
+     2031
+    ],
+    "caption": [
+     1777,
+     2047,
+     2040,
+     2069
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1611,
+     1472,
+     2149,
+     2035
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5835,
+    "output_tokens": 174,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9425,
+    "output_tokens": 8944,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|canonic|795|canopy}}</noinclude>κανονικός, < κανών (κανον-), > L. ''canon'', a rule, etc.: see ''canon''<sup>1</sup> and ''canon''<sup>2</sup>.] '''I.''' ''a.'' Same as ''canonical''.\n{{smaller block|You are my learned and ''canonic'' neighbour.\n{{right|''B. Jonson'', Tale of a Tub, i. 3.}}}}\n{{smaller|'''Canonic imitation''', in ''music'', the exact or methodical imitation of one voice-part by another. See ''canon''<sup>1</sup>, 8.}}\n\n'''II.''' ''n.'' [Gr. τὸ κανονικόν, neut. of κανονικός: see above.] In the ''Epicurean philosophy'', a name for logic, considered as supplying a norm or rule to which reasoning has to conform.\n\n'''canonical''' (ka̤-non′i-ka̤l), ''a.'' and ''n.''   [As ''canonic'' + ''-al''. Cf. ML. ''canonicalis'', pertaining to a canon, < ''canonicus'', a canon or prebendary: see ''canon''<sup>2</sup>.]   '''I.''' ''a.'' '''1.''' Of the nature of or constituting a canon or rule; accepted as a norm or rule: as, ''canonical'' writings.\n{{smaller block|The term ''canonical'' signified normal, as constituting a rule and source of faith, or it was used as a synonym of authorized, or approved in this character.\n{{right|''G. P. Fisher'', Begin. of Christianity, p. 573.}}}}\n'''2.''' Forming a part of the sacred canon. See ''canon''<sup>1</sup>, 3.—'''3.''' Conformed or conforming to rule; fixed or determined by rule; specifically, regulated by or in accordance with the canons of the church; authorized: as, ''canonical'' age; ''canonical'' hours.\n{{smaller block|These two prelates [Giso of Wells and Walter of Hereford], having doubts about the ''canonical'' competency of Archbishop Stigand, went to Nicolas II. in 1061, and received consecration at his hands.\n{{right|''Stubbs'', Const. Hist., § 704.}}}}\n{{smaller block|We have one [successful epic] here, subdivided into ten distinct poems, each of which suits the ''canonical'' requirement, and may be read at a single sitting. {{right|''Stedman'', Vict. Poets, p. 177.}}}}\n\n{{smaller|'''Canonical age.''' See ''age''.—'''Canonical books,''' or '''canonical Scriptures,''' those books or writings which are received by the church as the rule of faith and practice. (See ''apocrypha'', 2.)—'''Canonical dissection,''' in ''math.'', a standard mode of cutting up a Riemann’s surface.—'''Canonical epistles,''' an appellation given to those epistles of the New Testament which are called ''general'' or ''catholic.'' They are the epistles of Peter, John, James, and Jude.—'''Canonical form,''' in ''alg.'', the simplest form to which a quantic can be reduced without loss of generality. Thus, a binary quantic of the (2 ''m'' + 1)th degree can be expressed as the sum of ''m'' + 1 powers.—'''Canonical hours,''' certain stated times of the day, fixed by ecclesiastical laws, appropriated to the offices of prayer and devotion. In the Roman Catholic Church the canonical hours are the seven periods of daily prayer, viz., matins (consisting of nocturns with lauds), prime, terce, sext, nones, evensong or vespers, and complin. In England the same name is also sometimes given to the hours from eight o’clock to twelve in the forenoon, before and after which marriage cannot be legally performed in a parish church.—'''Canonical letters,''' letters formerly interchanged by the orthodox clergy, as testimonials of their faith, to keep up the catholic communion, and to distinguish them from heretics.—'''Canonical life,''' the method or rule of living prescribed by the ancient clergy who lived in community. It was less rigid than the monastic life.—'''Canonical obedience,''' the obedience, as regulated by the canons, of an ecclesiastic of lower rank to his superior, as of a presbyter to his bishop.—'''Canonical punishments,''' such punishments as the church may inflict, as excommunication, degradation, penance, etc.—'''Canonical scholar,''' a scholar in a cathedral school who is supported upon an episcopal foundation.—'''Canonical sins,''' in the ancient church, those sins for which capital punishment was inflicted, as idolatry, murder, adultery, heresy, etc.}}\n\n'''II.''' ''n. pl.'' [Cf. ML. ''canonicæ vestes'', canonicals.] The dress or habit prescribed by canon to be worn by the clergy when they officiate; hence, the prescribed official costume or decoration of any functionary, as, in English usage, the pouch on the gown of an M.D., the coif of a serjeant-at-law, the lambskin on the hood of a B. A., the strings of an Oxford undergraduate, the tippet on a barrister’s gown, proctors’ and subproctors’ tippets, etc.\n{{smaller block|An ecclesiastic in full ''canonicals.''{{right|''Macaulay.''}}}}\n\n'''canonically''' (ka̤-non′i-ka̤l-i), ''adv.'' In conformity with a canon or rule; specifically, in conformity with, or in the manner prescribed by, the canons of a church: as, “''canonically'' admitted bishops,” ''Bp. Bale'', Apology, p. 23.\n\n'''canonicalness''' (ka̤-non′i-ka̤l-nes), ''n.'' The quality of being canonical.\n{{smaller block|The ''canonicalness'' of the Apostolic Constitutions.{{right|''Bp. Burnet'', Hist. Own Times, an. 1711.}}}}\n\n'''canonicate''' (ka̤-non′i-kāt), ''n.''   [= F. ''canonicat'', < ML. *''canonicatus'', n., office of a canon; cf. ''canonicatus'', pp. of ''canonicare'', make a canon, < ''canonicus'', a canon: see ''canonic'', ''canon''<sup>2</sup>.]   The office of a canon; a canonry.\n\n'''canonicity''' (kan-ọ-nis′i-ti), ''n.''   [= F. ''canonicité'', < ML. *''canonicita(t-)s'', < ''canonicus'', canonical.]   The quality of being canonical; canonicalness.\n{{smaller block|The ''canonicity'', that is, the divine authority, of the books of the New Testament.\n{{right|''J. H. Newman'', Development of Christ. Doct., iii. 4.}}}}\n\n'''canonisation, canonise,''' etc. See ''canonization'', ''canonize'', etc.\n\n'''canonism''' (kan′ọn-izm), ''n.''   [< ''canon''<sup>1</sup> + ''-ism.'']   Adherence to canon or rule.\n\n'''canonist''' (kan′ọn-ist), ''n.''   [= F. ''canoniste''; < ''canon''<sup>1</sup> + ''-ist.'']   One skilled in ecclesiastical or canon law.\n\n{{smaller block|He must be a ''canonist'': that is to say, one that is brought up in the study of the pope’s laws and decrees.\n{{right|''Latimer'', Sermon of the Plough.}}}}\n{{smaller block|West and Clark, the Bishops of Ely and of Bath, . . . were both celebrated ''canonists'' and devoted adherents of the old religion. {{right|''R. W. Dixon'', Hist. Church of Eng., i.}}}}\n{{smaller block|All through the Middle Ages the lawyer who was avowedly a priest held his own against the lawyer who professed to be a layman; and ours [England] is the only country in which, owing to the peculiar turn of our legal history, it is difficult to see that, on the whole, the ''canonist'' exercised as much influence on the course of legal development as the legist or civilian.\n{{right|''Maine'', Early Law and Custom, p. 27.}}}}\n\n'''canonistic''' (kan-ọ-nis′tik), ''a.''   [< ''canonist'' + ''-ic.'']   Of or pertaining to canonists.\n\n{{smaller block|They became the apt scholars of this ''canonistic'' exposition. {{right|''Milton'', Tetrachordon.}}}}\n\n'''canonizant''' (ka-non′i-za̤nt), ''n.''   [< ''canonize'' + ''-ant''<sup>1</sup>.]   In ''math.'', a certain covariant used in reducing quantics to the canonical forms. {{smaller|The canonizant of a quantic of odd order is the catalecticant of the penultimate emanant. Thus, the canonizant of the quantic <math>(a, b, c, d, e, f)(x, y)^5</math> is}}\n{{block center|<math>\\begin{array}{lll} ax+by, & bx+cy, & cx+dy \\\\ bx+cy, & cx+dy, & dx+ey \\\\ cx+dy, & dx+ey, & ex+fy. \\end{array}</math>}}\n\n'''canonizate†''' (ka-non′i-zāt), ''v. t.''   [< ML. ''canonizatus'', pp. of ''canonizare'', canonize: see ''canonize.'']   To canonize.\n\n'''canonization''' (kan″ọn-i-zā′shọn), ''n.''   [= F. ''canonisation'', < ML. ''canonizare'', canonize: see ''canonize''.]   In the ''Rom. Cath. Ch.'', the act of enrolling a beatified person among the saints. See ''beatification''. {{smaller|Originally each bishop was accustomed to declare that particular deceased persons should be regarded as saints; but the exercise of this power was gradually assumed by the popes, who since 1179 have exercised the exclusive right of canonization. In order to canonization, it must be shown that two miracles have been wrought by the candidate before beatification, and two more after it by his intercession. The pope, on application, resumes the case of the beatified person, with the view of testing his qualifications for the higher rank which is claimed for him. A secret consistory is summoned, at which three cardinals are appointed to inquire into the matter, who make their report at a second private meeting. In the third, which is a public consistory, one person, called the ''advocatus diaboli'', or devil’s advocate, attacks the person to be canonized, raises doubts as to the miracles said to have been wrought by him, and exposes any want of formality in the procedure; while another person, called ''advocatus Dei'', or God’s advocate, supports his claim. Lastly, a fourth consistory is held, in which the votes of the prelates are taken for or against the canonization. If a plurality of votes are cast in favor of the candidate, the pope announces the day appointed for the ceremony, which takes place at St. Peter’s. Also spelled ''canonisation''.}}\n\n'''canonize''' (kan′ọn-īz), ''v. t.''; pret. and pp. ''canonized'', ppr. ''canonizing''.   [= F. ''canoniser'', < ML. ''canonizare'', canonize, put into the canon or catalogue of the saints, < ''canon'', a canon, catalogue of the saints, etc.: see ''canon''<sup>1</sup>.]   '''1.''' To enroll officially in the canon or catalogue of the saints; declare to be a saint; regard as a saint. See ''canonization''.\n\n{{smaller block|The king, desirous to bring into the house of Lancaster celestial honour, became suitor to Pope Julius, to ''canonize'' King Henry VI. for a saint.{{right|''Bacon'', Hist. Hen. VII.}}}}\n\n{{smaller block|The best of them will never be ''canonized'' for a saint when she’s dead.{{right|''Goldsmith'', Good-Natured Man, i.}}}}\n\n{{smaller block|<poem>And has a Champion risen in arms to try\nHis Country’s virtue, fought, and breathes no more;\nHim in their hearts the people ''canonize.''</poem>{{right|''Wordsworth'', Eccles. Sonnets, i. 32.}}}}\n'''2.''' To admit into the canon, as of Scripture. [Rare.]\n\n{{smaller block|Bathsheba was so wise a woman that some of her counsels are ''canonized'' for divine.{{right|''Bp. Hall'', David’s End.}}}}\n'''3.''' To embody in canons. [Rare.]\n\n{{smaller block|Planting our faith one while in the old convocation house; and another while in the chapel at Westminster; when all the faith and religion that shall be there ''canonized'' is not sufficient without plain convincement, and the charity of patient instruction. {{right|''Milton'', Areopagitica, p. 55.}}}}\n\nAlso spelled ''canonise.''\n\n'''canonizer''' (kan′ọn-ī-zėr), ''n.'' One who canonizes. Also spelled ''canoniser.''\n\n'''canonly†''' (kan′ọn-li), ''a.''   [< ''canon''<sup>1</sup> + ''-ly''<sup>1</sup>.]   According to the canon; canonically.\n\n'''canonry''' (kan′ọn-ri), ''n.''; pl. ''canonries'' (-riz).   [< ''canon''<sup>2</sup> + ''-ry.'']   The benefice filled by a canon.\n\n{{smaller block|The patronage of the ''canonries'' was secured to the Archbishop of York by the Act 13 and 14 Vict., c. 98, s. 25.{{right|''N. and Q.'', 6th ser., IX. 479.}}}}\n\n'''canons†''' (kan′ọnz), ''n. pl.'' See ''cannon'', ''n.'', 7.\n\n'''canonship''' (kan′ọn-ship), ''n.''   [< ''canon''<sup>2</sup> + ''-ship.'']   The position or office of canon; canonry.\n\n'''canon-wise†''' (kan′ọn-wīz), ''a.'' Versed in the canon law: as, “''canon-wise'' prelate,” ''Milton'', Reformation in Eng., i.\n\n'''cañon-wren''' (kan′yọn-ren), ''n.'' A bird of the family ''Troglodytidæ'' and genus ''Catherpes'', as\n''C. mexicanus:'' so called from its frequenting cañons.   ''Coues.'' See ''Catherpes.''\n\n[[File:century v01 p0821 c3f1.png|center|256px]]\n{{c|{{smaller|Cañon-wren (''Catherpes mexicanus'').}}}}\n\n'''canooskie''' (ka-nös′ki), ''n.'' A local name in Alaska of the crested auklet, ''Simorhynchus cristatellus.''   ''H. W. Elliott.''\n\n'''can-opener''' (kan′ō″pn-ėr), ''n.'' An implement for cutting open one end of a sealed tin can.\n\n'''Canopic''' (ka-nō′pik), ''a.''   [< L. ''Canopicus'', < ''Canopus'': see ''Canopus''.]   Of or pertaining to Canopus, an ancient city of Egypt. Also written ''Canobic''. {{smaller|—'''Canopic vases''', vases of a special type, with tops in the form of heads of human beings or divinities, used in ancient Egypt to hold the entrails of embalmed bodies, four being provided for each body. They were made in large numbers at Canopus, whence their name. Their form is}}\n{{smaller|that of a reversed truncated cone rounded off above hemispherically, with the opening in the top, which is closed by the head as a lid. Their material is generally terra-cotta, but frequently some valuable stone. The name is also given to vases of similar form containing the ashes of the dead found in Etruscan tombs of the eighth and seventh centuries {{sc|b. c.}} The Etruscan examples have handles, and bear human arms as well as the head, represented either in low relief along the body of the vase, or in}} complete relief, and sometimes articulated to the handles.\n{{smaller block|Against the walls [of the mummy-chamber] were piled . . . libation jars of bronze and terra cotta, and ''canopic vases'' of precious Lycopolitan alabaster.\n{{right|''Harper’s Mag.'', LXV. 187.}}}}\n\n[[File:century v01 p0821 c3f2.png|center|273px]]\n{{c|{{smaller|Etruscan Canopic Vases.}}}}\n\n'''Canopus''' (ka-nō′pus), ''n.''   [L., the brightest star in the constellation Argo, named from ''Canopus'', < Gr. Κάνωπος, earlier Κάνωβος, a town in Lower Egypt.]   The brightest star but one in the heavens, one magnitude brighter than Arcturus and only half a magnitude fainter than Sirius. {{smaller|It is situated in one of the steering-paddles of Argo, about 35° south of Sirius and about the same distance east of Achenar; it is of a white or yellowish color, and is conspicuous in Florida in winter. Astronomers call it α or ''alpha Argus'', or α or ''alpha Carinæ''. See cut under ''Argo''.}}\n\n'''canopy''' (kan′ọ̄-pi), ''n.''; pl. ''canopies'' (-piz).   [Early mod. E. also ''canapy'', ''canapie''; = D. ''kanapee'' = G. ''canapee'', ''kanapee'', a canopied couch, sofa, < F. ''canapé'' (after It.), prop. ''conopée'' (Cotgrave) = OPg. ''ganapé'' = Sp. Pg. ''canape'' = It. ''canope'' = Wall. ''canapeu'', a canopy, canopied couch, < ML. ''canapeum'', ''canapeium'', ''canapium'', ''canopium'', prop. ''conopeum'', a mosquito-net, a tent, pavilion, < Gr. κωνωπεῖον, κωνωπεών, an Egyptian bed with mosquito-curtains, a pavilion, < κώνωψ (κωνωπ-), a gnat, mosquito, perhaps an accom. of a foreign (Egyptian?) word, but appar. ‘cone-faced,’ as if from some fancied likeness to a cone, < κῶνος, a cone, + ὦψ, face: see ''cone'' and ''optic''.]   '''1.''' In general, any suspended covering<noinclude><references/></noinclude>"
+}

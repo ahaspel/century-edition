@@ -1,0 +1,221 @@
+{
+ "volume": 1,
+ "page_number": 886,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n885.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n885.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 745,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     90,
+     156,
+     2305,
+     192
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     90,
+     192,
+     830,
+     1269
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     90,
+     1269,
+     830,
+     2255
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     90,
+     2255,
+     830,
+     3305
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     830,
+     188,
+     1574,
+     1167
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     830,
+     1167,
+     1574,
+     2125
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     830,
+     2125,
+     1574,
+     3209
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     830,
+     3209,
+     1574,
+     3305
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1574,
+     190,
+     2305,
+     1191
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1574,
+     1191,
+     2305,
+     2285
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1584,
+     1204,
+     2002,
+     1595
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1574,
+     2285,
+     2305,
+     3305
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|catechize|860|cater}}",
+   "c1s1": "'''2.''' To question; interrogate, especially in a minute or impertinent manner; examine or try by questions.\n{{smaller block|<poem>I’m stopp’d by all the fools I meet\nAnd ''catechised'' in every street.</poem>\n{{right|''Swift.''}}}}\n\nAlso spelled ''catechise.''\n\n'''catechize†''', ''n.'' [< ''catechize'', ''v.'' Cf. ''catechism.''] A catechism. [Colloq.]\n{{smaller block|They are carefull to instruct their children, that so when I come they might be ready to answer their ''Catechize.''\n{{right|''T. Shepard'', Clear Sunshine of the Gospel, p. 27.}}}}\n\n'''catechizer''' (kat′ẹ̄-kī-zėr), ''n.'' One who catechizes; one who instructs by question and answer, particularly in the rudiments of the Christian religion. Also spelled ''catechiser.''\n\n'''catechu''' (kat′e-chö), ''n.'' [NL. ''catechu'', Sp. ''catecu'', F. ''cachou'', etc. (cf. ''cutch''); of E. Ind. origin. Cf. Hind. ''katthā'', catechu.] A name common to several astringent extracts prepared from the wood, bark, and fruit of various plants. {{smaller|The true catechu, or cutch, of commerce is a dark-brown, hard, and brittle substance, extracted by decoction and evaporation from the wood of ''Acacia Catechu'' and ''A. suma'', East Indian trees. It is one of the best astringents to be found in the materia medica, and is largely used in tanning, calico-printing, etc. ''Pale'' or ''gambier catechu'' is obtained from a rubiaceous climber, ''Uncaria gambier'' (see ''gambier''). A kind of catechu is also made from the nut of the betel-palm, ''Areca Catechu'', but it is not an article of commerce. An artificial catechu, serviceable in dyeing, is obtainable from mahogany and similar woods. Also ''cashoo.''}}\n\n'''catechuic''' (kat-e-chö′ik), ''a.'' [< ''catechu'' + ''-ic.''] Pertaining to or derived from catechu.—'''Catechuic acid.''' {{smaller|Same as ''catechin.''}}\n\n'''catechuin''' (kat-e-chö′in), ''n.'' [< ''catechu'' + ''-in''<sup>2</sup>.]",
+   "c1s2": "Same as ''catechin.''\n\n'''catechumen''' (kat-ē-kū′men), ''n.'' [(Cf. ME. ''catecumeling'', simulating ''cumeling'', a comer) = F. ''catéchumène'' = Sp. ''catecúmeno'' = Pg. ''catechumeno'' = It. ''catecumeno'', < LL. ''catechumenus'', < Gr. κατηχούμενος, one instructed, ppr. pass. of κατηχεῖν, instruct: see ''catechize.''] '''1.''' One who is under instruction in the first rudiments of Christianity; a neophyte. {{smaller|In the primitive church catechumens were the children of believing parents, or Jews or pagans not fully initiated in the principles of the Christian religion. They were admitted to this state by the imposition of hands and the sign of the cross, were divided into two or more classes, and in public worship were dismissed or retired to an outer court of the church before the liturgical or communion service.}}\n{{smaller block|The heavens open, too, upon us; and the Holy Ghost descends, to sanctify the waters, and to hallow the ''catechumen.''\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 98.}}\nThe prayers of the church did not begin, in St. Austin’s time, till the ''catechumens'' were dismissed.\n{{right|''Stillingfleet.''}}\nOf these ''Catechumens'' there were two kinds, the Auditores, who had merely expressed a wish to become Christians, and the Competentes, who were thought worthy of holy Baptism.\n{{right|''J. M. Neale'', Eastern Church, i. 209.}}}}\n'''2.''' Figuratively, one who is beginning to acquire a knowledge of any doctrines or principles.\n{{smaller block|The same language is still held to the ''catechumens'' in Jacobitism.\n{{right|''Bolingbroke'', To Windham.}}}}\n\n'''catechumenal''' (kat-ē-kū′me-na̤l), ''a.'' [< ''catechumen'' + ''-al.''] Pertaining to a catechumen.\n{{smaller block|He had laid aside his white ''catechumenal'' robes.\n{{right|''C. C. Perkins'', Italian Sculpture, Int., p. liv.}}}}",
+   "c1s3": "¶\n'''catechumenate''' (kat-ē-kū′me-nāt), ''n.'' [< ''catechumen'' + ''-ate''<sup>3</sup>; = F. ''catéchuménat'' = Sp. ''catecumenado'' = Pg. ''catechumenado, -nato.''] The state or condition of a catechumen.\n\n'''catechumenical''' (kat″ē-kū-men′i-kal), ''a.'' [< ''catechumen'' + ''-ical.'' Cf. Sp. ''catecuménico.''] Belonging to catechumens; catechumenal.\n\n'''catechumenist†''' (kat-ē-kū′me-nist), ''n.'' [< ''catechumen'' + ''-ist.''] A catechumen. ''Bp. Morton.''\n\n'''categorem''' (kat′ē-gor-em), ''n.'' [= F. ''catégorème'' = Sp. ''categoremo,'' < Gr. κατηγόρημα, a predicate, < κατεγορεῖν, predicate, assert: see ''category.''] Originally, a predicate; in ''logic'' — (''a'') as used by the Stoics, a term which can be made the subject, or more especially the predicate, of a proposition; (''b'') as used by the Peripatetics, the thing corresponding to a category.\n\n'''categorema''' (kat-ē-gō-rē′mä̤), ''n.''; pl. ''categoremata'' (-ma-tä̤). Same as ''categorem.''\n\n'''categorematic''' (kat-ē-gor-ē-mat′ik), ''a.'' and ''n.'' [= F. ''catégorématique'' = Sp. ''categorematico,'' < Gr. κατηγόρημα(τ-), a predicate: see ''categorem.''] '''I.''' ''a.'' Conveying a whole term, that is, either the subject or the predicate of a proposition, in a single word. Sometimes incorrectly written ''categoreumatic'' or ''cathegreumatic.''\n{{smaller block|It is not every word that is ''categorematic,'' that is, capable of being employed by itself as a term.\n{{right|''Whately,'' Logic, II. i. § 3.}}}}\n'''II.''' ''n.'' In ''logic,'' a word which is capable of being employed by itself as a term.\n\n'''categorematical''' (kat-ē-gor-ē-mat′i-ka̤l), ''a.'' Same as ''categorematic.''",
+   "c2s1": "¶\n'''categorematically''' (kat-ẹ̄-gor-ẹ̄-mat′i-kạl-i), ''adv.'' In a categorematic manner; as a categorematic.\n\n'''categorical''' (kat-ẹ̄-gor′i-kạl), ''a.'' and ''n.'' [= F. ''catégorique'' = Sp. ''categórico'' = Pg. It. ''categorico'', < LL. ''categoricus'', < Gr. κατηγορικός, < κατηγορία, a category: see ''category'' and ''-ic'', ''-ical.''] '''I.''' ''a.'' '''1.''' Pertaining to a category or the categories: opposed to ''transcendental.''—'''2.''' Stated unconditionally; not limited to a hypothetical state of things: as, a ''categorical'' proposition (that is, a simple, unconditional proposition).—'''3.''' Applicable to the actual circumstances; stating the fact; pertinent; positive; precise; clear: as, a ''categorical'' answer (that is, an answer that clearly meets the question).—{{smaller|'''Categorical imperative,''' the unconditional command of conscience.—'''Categorical syllogism,''' a syllogism containing only categorical propositions.}}\n\n'''II.''' ''n.'' In ''logic'', a proposition which affirms a thing absolutely and without any hypothesis.\n{{smaller block|Categoricals are subdivided into ''pure'' and ''modal.'' A ''pure'' categorical asserts unconditionally and unreservedly: as, I live; man is mortal. A ''modal'' categorical asserts with a qualification: as, the wisest man may possibly be mistaken; a prejudiced historian will probably misrepresent facts.}}\n\n'''categorically''' (kat-ẹ̄-gor′i-kạl-i), ''adv.'' In a categorical manner; absolutely; directly; expressly; positively: as, to affirm ''categorically.''\n\n'''categoricalness''' (kat-ẹ̄-gor′i-kạl-nes), ''n.'' The quality of being categorical, positive, or absolute.",
+   "c2s2": "¶\n'''categorist''' (kat′ẹ̄-gọ̄-rist), ''n.'' [< ''category'' + ''-ist.''] One who classifies or arranges in categories. ''Emerson.''\n\n'''categorization''' (kat-ẹ̄-gor-i-zā′shon), ''n.'' [< ''categorize'' + ''-ation.''] The act or process of placing in a category or list; a classification. [Rare.]\n\n'''categorize''' (kat′ẹ̄-gọ̄-rīz), ''v. t.''; pret. and pp. ''categorized'', ppr. ''categorizing''. [< ''category'' + ''-ize''; = F. ''catégoriser''.] To place in a category or list; classify. [Rare.]\n\n'''category''' (kat′ẹ̄-gọ̄-ri), ''n.''; pl. ''categories'' (-riz). [= F. ''catégorie'' = Sp. ''categoría'' = Pg. It. ''categoria'', < LL. ''categoria'', < Gr. κατηγορία, an accusation, charge, later also a predicate or predicable, usually, in Aristotle and later writers, a category, predicament, head of predicables, < κατηγορεῖν, accuse, declare, assert, predicate, < κατά, against, + ἀγορεύειν, declaim, address an assembly, < ἀγορά, an assembly: see ''agora''.] '''1.''' In ''logic'', a highest notion, especially one derived from the logical analysis of the forms of proposition. {{smaller|The word was introduced by Aristotle, who applies it to his ten predicaments, things said, or summa genera, viz., substance, quantity, quality, relation, action, passion, where, when, posture or relative position of parts, habit or state. These are derived from such an analysis of the proposition as could be made before the developed study of grammar. The ''categories'' or highest intellectual concepts of Kant are: ''categories of quantity'' — unity, plurality, totality; ''categories of quality'' — reality, negation, limit between these; ''categories of relation'' — substance and accident, cause and effect, action and re-}}",
+   "c2s3": "{{smaller block|action; ''categories of modality''—possibility, impossibility, actuality, non-actuality, necessity, non-necessity. Modern formal logic furnishes this list: (1) qualities, or singular characters; (2) simple relations, or dual characters; (3) complex relations, or plural characters. Many lists of categories have been given not founded on formal logic.}}\n{{smaller block|The ''categories'', or forms and conditions of human understanding, though doubtless innate in the naturalist’s sense of the term, that is inherited, are only the ways and facilities of the higher exercise of the faculty of reflection.\n{{right|''C. Wright.''}}}}\n{{smaller block|The ''categories'' are not instruments which the mind uses, but elements in a whole, or the stages in a complex process, which in its unity the mind is. ''E. Caird'', Hegel, p. 157.}}\n'''2.''' A summum genus, or widest class.—'''3.''' Any very wide and distinctive class; any comprehensive division or class of persons or things.\n{{smaller block|Shakespeare is as much out of the ''category'' of eminent authors as he is out of the crowd. ''Emerson'', Shakespeare.}}\n\n'''catel†''', ''n.'' Middle English form of ''cattle.''\n\n'''catelectrode''' (kat-ẹ-lek′trōd), ''n.'' [< Gr. κατά, down, + ''electrode.''] Faraday’s name for the negative electrode or cathode of a voltaic battery. See ''cathode'' and ''electrode.''\n\n'''catelectrotonic''' (kat-ē-lek-trō-ton′ik), ''a.'' [< ''catelectrotonus'' + ''-ic.''] Pertaining to or exhibiting catelectrotonus.\n\n'''catelectrotonus''' (kat″ẹ-lek-trot′ọ-nus), ''n.'' [< ''cat(hode)'' + ''electrotonus.''] The changed physical and physiological condition in the neighborhood of the cathode when a constant electrical current is passed through a piece of nerve or muscle. Also ''cathelectrotonus.'' See ''electrotonus.''\n\n'''catena''' (ka-tē′nä), ''n.''; pl. ''catenæ'' (-nē). [L., a chain, > ult. E. ''chain'', q. v.] '''1.''' A chain; a connected series of notions, arguments, or objects",
+   "c2s4": "generally; a series of which each part or member has a close connection, like that of a link, with the preceding and following parts.",
+   "c3s1": "¶\n{{smaller block|We possess therefore a ''catena'' of evidence reaching back continuously from the date of the Moabite stone to that of the stone tables of the law.\n{{right|''Isaac Taylor'', The Alphabet, I. 139.}}}}\n\n{{smaller block|That great poem of aphoristic epigrams, the Essay on Man, that has never, perhaps, in any language been equalled as a ''catena'' of pithy wit and philosophic quotability.\n{{right|''N. and Q.'', 6th ser., IX. 287.}}}}\n'''2.''' A methodized series of selections from different authors to elucidate a doctrine or a system of doctrines; specifically, such a set of quotations from the church fathers to assist in the study of Christian dogmatics or biblical exegesis: as, the ''Catena'' Aurea of St. Thomas Aquinas.—'''3.''' An Italian measure of length, a chain, equal in Naples to 52.07 feet, and in Palermo to 26.09 feet.\n\n'''Catenaria''' (kat-ẹ̄-nā′ri-ä̤), ''n.'' [NL., fem. sing. of L. ''catenarius'': see ''catenary''.] The typical genus of ''Catenariidæ''.\n\n'''catenarian''' (kat-ẹ̄-nā′ri-a̤n), ''a.'' [< ''catenary'' + ''-an''.] Same as ''catenary''.\n{{smaller block|To say another word of the ''catenarian'' arch. . . . Its nature proves it to be in equilibrio in every point.\n{{right|''Jefferson'', Correspondence, II. 416.}}}}\n\n'''Catenariidæ''' (kat″ẹ̄-nā-rī′i-dē), ''n. pl.'' [NL., < ''Catenaria'' + ''-idæ''.] A family of ''Chilostomata'' with zoœcium radicate, segmented, and each internode (except at a bifurcation) formed of a single zoœcium. Also ''Catenicellidæ''.\n\n'''catenary''' (kat′ẹ̄-nā-ri), ''a.'' and ''n.'' [< L. ''catenarius'', < ''catena'', a chain: see ''chain''.] '''I.''' ''a.'' Re-",
+   "c3s2": "[[FIGURE]]\n{{c|{{smaller|The Catenary.}}}}\n{{c|{{smaller|The cord, ''a'', ''c'', ''b'', hangs in a portion of the common catenary.}}}}\nlating to a chain; like a chain. Also ''catenarian''. — {{smaller|'''Catenary''' or '''catenarian curve''', in ''geom.'', the curve of a perfectly flexible, inextensible, infinitely fine cord when at rest under the action of forces. The ''common catenary'' is what the catenary becomes when the forces are parallel and proportional to the length of the cord, as in the case of a heavy cord of uniform weight under the influence of gravitation. It is interesting on account of the light it throws on the theory of arches, and also by reason of its application to the construction of suspension-bridges.}}\n\n'''II.''' ''n.''; pl. ''catenaries'' (-riz). A catenary curve.\n\n'''catenate''' (kat′ẹ̄-nāt), ''v. t.''; pret. and pp. ''catenated'', ppr. ''catenating''. [< L. ''catenatus'', pp. of ''catenare'', chain, < ''catena'', a chain: see ''catena'' and ''chain''.] To chain, or connect in a series of links or ties; concatenate.\n\n'''catenate, catenated''' (kat′ẹ̄-nāt, -nā-ted), ''a.'' [< L. ''catenatus'', pp.: see the verb.] Having the structure or appearance of a chain: applied in zoölogy to impressed lines which are broken at regular intervals, to double striæ connected by numerous short lines, etc.\n\n'''catenation''' (kat-ẹ̄-nā′shọn), ''n.'' [= F. ''caténation'', < L. ''catenatio(n-)'', < ''catenare'': see ''catenate'', ''v.''] Connection of links; union of parts, as in a chain; regular connection; concatenation.",
+   "c3s3": "{{smaller block|Which ''catenation'' or conserving union.\n{{right|''Sir T. Browne'', Vulg. Err., v. 5.}}}}\n\n¶\n'''Catenipora''' (kat-ẹ̄-nip′ọ̄-rạ̈), ''n.'' [NL., < L. ''catena'', a chain, + ''porus'', a pore.] Chain-coral, occurring fossil in Paleozoic strata (in Great Britain only in the Silurian): so called from the chain-like arrangement of its pores or cells in polished specimens. Also called ''Halysites.''\n\n'''Catenula''' (ka-ten′ụ̄-lạ̈), ''n.'' [NL., dim. of L. ''catena'', a chain: see ''chain.''] The typical genus of the family ''Catenulidæ.'' ''C. lemnæ'' is an example.\n\n'''catenulate''' (ka-ten′ụ̄-lāt), ''a.'' [< L. ''catenula'', dim. of ''catena'', a chain. Cf. ''catenate.''] '''1.''' Consisting of little links or chains.—'''2.''' In ''bot.'', formed of parts united end to end, like the links of a chain.\n\n'''Catenulidæ''' (kat-ẹ̄-nū′li-dē), ''n. pl.'' [NL., < ''Catenula'' + ''-idæ.''] A family of aproctous rhabdocœlous turbellarians, in which reproduction takes place asexually by transverse fission. The animals when incompletely separated swim about in chains, whence the name.\n\n'''cater<sup>1</sup>†''' (kā′tėr), ''n.'' [By apheresis from ''acater'', as ''cate'', q. v., from ''acate'': see ''acater'', ''acate.''] A caterer; a purveyor; an acater.\n\n{{smaller block|I am cook myself and mine own ''cater.''\n{{right|''Fletcher'', Women Pleased.}}\n\n[He] has but a ''cater’s'' place on 't, and provides\nAll for another’s table.\n{{right|''Middleton'', Women Beware Women, iii. 3.}}}}\n\n'''cater<sup>1</sup>''' (kā′tėr), ''v. i.'' [< ''cater''<sup>1</sup>, ''n.''] To make provision, as of food, entertainment, etc.; act"
+  },
+  "figure_files": {
+   "c3f1": "century v01 p0886 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1596,
+     1216,
+     1990,
+     1583
+    ],
+    "caption": [
+     1594,
+     1593,
+     1994,
+     1663
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1604,
+     1214,
+     2013,
+     1613
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 4086,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9593,
+    "output_tokens": 10424,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f1": "left"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|catechize|860|cater}}</noinclude>'''2.''' To question; interrogate, especially in a minute or impertinent manner; examine or try by questions.\n{{smaller block|<poem>I’m stopp’d by all the fools I meet\nAnd ''catechised'' in every street.</poem>\n{{right|''Swift.''}}}}\n\nAlso spelled ''catechise.''\n\n'''catechize†''', ''n.''   [< ''catechize'', ''v.'' Cf. ''catechism.'']   A catechism. [Colloq.]\n{{smaller block|They are carefull to instruct their children, that so when I come they might be ready to answer their ''Catechize.''\n{{right|''T. Shepard'', Clear Sunshine of the Gospel, p. 27.}}}}\n\n'''catechizer''' (kat′ẹ̄-kī-zėr), ''n.'' One who catechizes; one who instructs by question and answer, particularly in the rudiments of the Christian religion. Also spelled ''catechiser.''\n\n'''catechu''' (kat′e-chö), ''n.''   [NL. ''catechu'', Sp. ''catecu'', F. ''cachou'', etc. (cf. ''cutch''); of E. Ind. origin. Cf. Hind. ''katthā'', catechu.]   A name common to several astringent extracts prepared from the wood, bark, and fruit of various plants. {{smaller|The true catechu, or cutch, of commerce is a dark-brown, hard, and brittle substance, extracted by decoction and evaporation from the wood of ''Acacia Catechu'' and ''A. suma'', East Indian trees. It is one of the best astringents to be found in the materia medica, and is largely used in tanning, calico-printing, etc. ''Pale'' or ''gambier catechu'' is obtained from a rubiaceous climber, ''Uncaria gambier'' (see ''gambier''). A kind of catechu is also made from the nut of the betel-palm, ''Areca Catechu'', but it is not an article of commerce. An artificial catechu, serviceable in dyeing, is obtainable from mahogany and similar woods. Also ''cashoo.''}}\n\n'''catechuic''' (kat-e-chö′ik), ''a.''   [< ''catechu'' + ''-ic.'']   Pertaining to or derived from catechu.—'''Catechuic acid.''' {{smaller|Same as ''catechin.''}}\n\n'''catechuin''' (kat-e-chö′in), ''n.''   [< ''catechu'' + ''-in''<sup>2</sup>.]   Same as ''catechin.''\n\n'''catechumen''' (kat-ē-kū′men), ''n.''   [(Cf. ME. ''catecumeling'', simulating ''cumeling'', a comer) = F. ''catéchumène'' = Sp. ''catecúmeno'' = Pg. ''catechumeno'' = It. ''catecumeno'', < LL. ''catechumenus'', < Gr. κατηχούμενος, one instructed, ppr. pass. of κατηχεῖν, instruct: see ''catechize.'']   '''1.''' One who is under instruction in the first rudiments of Christianity; a neophyte. {{smaller|In the primitive church catechumens were the children of believing parents, or Jews or pagans not fully initiated in the principles of the Christian religion. They were admitted to this state by the imposition of hands and the sign of the cross, were divided into two or more classes, and in public worship were dismissed or retired to an outer court of the church before the liturgical or communion service.}}\n{{smaller block|The heavens open, too, upon us; and the Holy Ghost descends, to sanctify the waters, and to hallow the ''catechumen.''\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 98.}}}}\n{{smaller block|The prayers of the church did not begin, in St. Austin’s time, till the ''catechumens'' were dismissed.\n{{right|''Stillingfleet.''}}}}\n{{smaller block|Of these ''Catechumens'' there were two kinds, the Auditores, who had merely expressed a wish to become Christians, and the Competentes, who were thought worthy of holy Baptism.\n{{right|''J. M. Neale'', Eastern Church, i. 209.}}}}\n'''2.''' Figuratively, one who is beginning to acquire a knowledge of any doctrines or principles.\n{{smaller block|The same language is still held to the ''catechumens'' in Jacobitism.\n{{right|''Bolingbroke'', To Windham.}}}}\n\n'''catechumenal''' (kat-ē-kū′me-na̤l), ''a.''   [< ''catechumen'' + ''-al.'']   Pertaining to a catechumen.\n{{smaller block|He had laid aside his white ''catechumenal'' robes.\n{{right|''C. C. Perkins'', Italian Sculpture, Int., p. liv.}}}}\n\n'''catechumenate''' (kat-ē-kū′me-nāt), ''n.''   [< ''catechumen'' + ''-ate''<sup>3</sup>; = F. ''catéchuménat'' = Sp. ''catecumenado'' = Pg. ''catechumenado, -nato.'']   The state or condition of a catechumen.\n\n'''catechumenical''' (kat″ē-kū-men′i-kal), ''a.''   [< ''catechumen'' + ''-ical.'' Cf. Sp. ''catecuménico.'']   Belonging to catechumens; catechumenal.\n\n'''catechumenist†''' (kat-ē-kū′me-nist), ''n.''   [< ''catechumen'' + ''-ist.'']   A catechumen.   ''Bp. Morton.''\n\n'''categorem''' (kat′ē-gor-em), ''n.''   [= F. ''catégorème'' = Sp. ''categoremo,'' < Gr. κατηγόρημα, a predicate, < κατεγορεῖν, predicate, assert: see ''category.'']   Originally, a predicate; in ''logic'' — (''a'') as used by the Stoics, a term which can be made the subject, or more especially the predicate, of a proposition; (''b'') as used by the Peripatetics, the thing corresponding to a category.\n\n'''categorema''' (kat-ē-gō-rē′mä̤), ''n.''; pl. ''categoremata'' (-ma-tä̤). Same as ''categorem.''\n\n'''categorematic''' (kat-ē-gor-ē-mat′ik), ''a.'' and ''n.''   [= F. ''catégorématique'' = Sp. ''categorematico,'' < Gr. κατηγόρημα(τ-), a predicate: see ''categorem.'']   '''I.''' ''a.'' Conveying a whole term, that is, either the subject or the predicate of a proposition, in a single word. Sometimes incorrectly written ''categoreumatic'' or ''cathegreumatic.''\n{{smaller block|It is not every word that is ''categorematic,'' that is, capable of being employed by itself as a term.\n{{right|''Whately,'' Logic, II. i. § 3.}}}}\n'''II.''' ''n.'' In ''logic,'' a word which is capable of being employed by itself as a term.\n\n'''categorematical''' (kat-ē-gor-ē-mat′i-ka̤l), ''a.'' Same as ''categorematic.''\n\n'''categorematically''' (kat-ẹ̄-gor-ẹ̄-mat′i-kạl-i), ''adv.'' In a categorematic manner; as a categorematic.\n\n'''categorical''' (kat-ẹ̄-gor′i-kạl), ''a.'' and ''n.''   [= F. ''catégorique'' = Sp. ''categórico'' = Pg. It. ''categorico'', < LL. ''categoricus'', < Gr. κατηγορικός, < κατηγορία, a category: see ''category'' and ''-ic'', ''-ical.'']   '''I.''' ''a.'' '''1.''' Pertaining to a category or the categories: opposed to ''transcendental.''—'''2.''' Stated unconditionally; not limited to a hypothetical state of things: as, a ''categorical'' proposition (that is, a simple, unconditional proposition).—'''3.''' Applicable to the actual circumstances; stating the fact; pertinent; positive; precise; clear: as, a ''categorical'' answer (that is, an answer that clearly meets the question).—{{smaller|'''Categorical imperative,''' the unconditional command of conscience.—'''Categorical syllogism,''' a syllogism containing only categorical propositions.}}\n\n'''II.''' ''n.'' In ''logic'', a proposition which affirms a thing absolutely and without any hypothesis.\n{{smaller block|Categoricals are subdivided into ''pure'' and ''modal.'' A ''pure'' categorical asserts unconditionally and unreservedly: as, I live; man is mortal. A ''modal'' categorical asserts with a qualification: as, the wisest man may possibly be mistaken; a prejudiced historian will probably misrepresent facts.}}\n\n'''categorically''' (kat-ẹ̄-gor′i-kạl-i), ''adv.'' In a categorical manner; absolutely; directly; expressly; positively: as, to affirm ''categorically.''\n\n'''categoricalness''' (kat-ẹ̄-gor′i-kạl-nes), ''n.'' The quality of being categorical, positive, or absolute.\n\n'''categorist''' (kat′ẹ̄-gọ̄-rist), ''n.''   [< ''category'' + ''-ist.'']   One who classifies or arranges in categories.   ''Emerson.''\n\n'''categorization''' (kat-ẹ̄-gor-i-zā′shon), ''n.''   [< ''categorize'' + ''-ation.'']   The act or process of placing in a category or list; a classification. [Rare.]\n\n'''categorize''' (kat′ẹ̄-gọ̄-rīz), ''v. t.''; pret. and pp. ''categorized'', ppr. ''categorizing''.   [< ''category'' + ''-ize''; = F. ''catégoriser''.]   To place in a category or list; classify. [Rare.]\n\n'''category''' (kat′ẹ̄-gọ̄-ri), ''n.''; pl. ''categories'' (-riz).   [= F. ''catégorie'' = Sp. ''categoría'' = Pg. It. ''categoria'', < LL. ''categoria'', < Gr. κατηγορία, an accusation, charge, later also a predicate or predicable, usually, in Aristotle and later writers, a category, predicament, head of predicables, < κατηγορεῖν, accuse, declare, assert, predicate, < κατά, against, + ἀγορεύειν, declaim, address an assembly, < ἀγορά, an assembly: see ''agora''.]   '''1.''' In ''logic'', a highest notion, especially one derived from the logical analysis of the forms of proposition. {{smaller|The word was introduced by Aristotle, who applies it to his ten predicaments, things said, or summa genera, viz., substance, quantity, quality, relation, action, passion, where, when, posture or relative position of parts, habit or state. These are derived from such an analysis of the proposition as could be made before the developed study of grammar. The ''categories'' or highest intellectual concepts of Kant are: ''categories of quantity'' — unity, plurality, totality; ''categories of quality'' — reality, negation, limit between these; ''categories of relation'' — substance and accident, cause and effect, action and reaction; ''categories of modality''—possibility, impossibility, actuality, non-actuality, necessity, non-necessity. Modern formal logic furnishes this list: (1) qualities, or singular characters; (2) simple relations, or dual characters; (3) complex relations, or plural characters. Many lists of categories have been given not founded on formal logic.}}\n{{smaller block|The ''categories'', or forms and conditions of human understanding, though doubtless innate in the naturalist’s sense of the term, that is inherited, are only the ways and facilities of the higher exercise of the faculty of reflection.\n{{right|''C. Wright.''}}}}\n{{smaller block|The ''categories'' are not instruments which the mind uses, but elements in a whole, or the stages in a complex process, which in its unity the mind is.\n{{right|''E. Caird'', Hegel, p. 157.}}}}\n'''2.''' A summum genus, or widest class.—'''3.''' Any very wide and distinctive class; any comprehensive division or class of persons or things.\n{{smaller block|Shakespeare is as much out of the ''category'' of eminent authors as he is out of the crowd.\n{{right|''Emerson'', Shakespeare.}}}}\n\n'''catel†''', ''n.'' Middle English form of ''cattle.''\n\n'''catelectrode''' (kat-ẹ-lek′trōd), ''n.''   [< Gr. κατά, down, + ''electrode.'']   Faraday’s name for the negative electrode or cathode of a voltaic battery. See ''cathode'' and ''electrode.''\n\n'''catelectrotonic''' (kat-ē-lek-trō-ton′ik), ''a.''   [< ''catelectrotonus'' + ''-ic.'']   Pertaining to or exhibiting catelectrotonus.\n\n'''catelectrotonus''' (kat″ẹ-lek-trot′ọ-nus), ''n.''   [< ''cat(hode)'' + ''electrotonus.'']   The changed physical and physiological condition in the neighborhood of the cathode when a constant electrical current is passed through a piece of nerve or muscle. Also ''cathelectrotonus.'' See ''electrotonus.''\n\n'''catena''' (ka-tē′nä), ''n.''; pl. ''catenæ'' (-nē).   [L., a chain, > ult. E. ''chain'', q. v.]   '''1.''' A chain; a connected series of notions, arguments, or objects generally; a series of which each part or member has a close connection, like that of a link, with the preceding and following parts.\n\n{{smaller block|We possess therefore a ''catena'' of evidence reaching back continuously from the date of the Moabite stone to that of the stone tables of the law.\n{{right|''Isaac Taylor'', The Alphabet, I. 139.}}}}\n\n{{smaller block|That great poem of aphoristic epigrams, the Essay on Man, that has never, perhaps, in any language been equalled as a ''catena'' of pithy wit and philosophic quotability.\n{{right|''N. and Q.'', 6th ser., IX. 287.}}}}\n'''2.''' A methodized series of selections from different authors to elucidate a doctrine or a system of doctrines; specifically, such a set of quotations from the church fathers to assist in the study of Christian dogmatics or biblical exegesis: as, the ''Catena'' Aurea of St. Thomas Aquinas.—'''3.''' An Italian measure of length, a chain, equal in Naples to 52.07 feet, and in Palermo to 26.09 feet.\n\n'''Catenaria''' (kat-ẹ̄-nā′ri-ä̤), ''n.''   [NL., fem. sing. of L. ''catenarius'': see ''catenary''.]   The typical genus of ''Catenariidæ''.\n\n'''catenarian''' (kat-ẹ̄-nā′ri-a̤n), ''a.''   [< ''catenary'' + ''-an''.]   Same as ''catenary''.\n{{smaller block|To say another word of the ''catenarian'' arch. . . . Its nature proves it to be in equilibrio in every point.\n{{right|''Jefferson'', Correspondence, II. 416.}}}}\n\n'''Catenariidæ''' (kat″ẹ̄-nā-rī′i-dē), ''n. pl.''   [NL., < ''Catenaria'' + ''-idæ''.]   A family of ''Chilostomata'' with zoœcium radicate, segmented, and each internode (except at a bifurcation) formed of a single zoœcium. Also ''Catenicellidæ''.\n\n'''catenary''' (kat′ẹ̄-nā-ri), ''a.'' and ''n.''   [< L. ''catenarius'', < ''catena'', a chain: see ''chain''.]   '''I.''' ''a.'' Re{{img float|file=century v01 p0886 c3f1.png|width=202px|align=left|cap={{smaller|The Catenary.}} {{smaller|The cord, ''a'', ''c'', ''b'', hangs in a portion of the common catenary.}}}} lating to a chain; like a chain. Also ''catenarian''. — {{smaller|'''Catenary''' or '''catenarian curve''', in ''geom.'', the curve of a perfectly flexible, inextensible, infinitely fine cord when at rest under the action of forces. The ''common catenary'' is what the catenary becomes when the forces are parallel and proportional to the length of the cord, as in the case of a heavy cord of uniform weight under the influence of gravitation. It is interesting on account of the light it throws on the theory of arches, and also by reason of its application to the construction of suspension-bridges.}}\n\n'''II.''' ''n.''; pl. ''catenaries'' (-riz). A catenary curve.\n\n'''catenate''' (kat′ẹ̄-nāt), ''v. t.''; pret. and pp. ''catenated'', ppr. ''catenating''.   [< L. ''catenatus'', pp. of ''catenare'', chain, < ''catena'', a chain: see ''catena'' and ''chain''.]   To chain, or connect in a series of links or ties; concatenate.\n\n'''catenate, catenated''' (kat′ẹ̄-nāt, -nā-ted), ''a.''   [< L. ''catenatus'', pp.: see the verb.]   Having the structure or appearance of a chain: applied in zoölogy to impressed lines which are broken at regular intervals, to double striæ connected by numerous short lines, etc.\n\n'''catenation''' (kat-ẹ̄-nā′shọn), ''n.''   [= F. ''caténation'', < L. ''catenatio(n-)'', < ''catenare'': see ''catenate'', ''v.'']   Connection of links; union of parts, as in a chain; regular connection; concatenation. {{smaller block|Which ''catenation'' or conserving union.\n{{right|''Sir T. Browne'', Vulg. Err., v. 5.}}}}\n\n'''Catenipora''' (kat-ẹ̄-nip′ọ̄-rạ̈), ''n.''   [NL., < L. ''catena'', a chain, + ''porus'', a pore.]   Chain-coral, occurring fossil in Paleozoic strata (in Great Britain only in the Silurian): so called from the chain-like arrangement of its pores or cells in polished specimens. Also called ''Halysites.''\n\n'''Catenula''' (ka-ten′ụ̄-lạ̈), ''n.''   [NL., dim. of L. ''catena'', a chain: see ''chain.'']   The typical genus of the family ''Catenulidæ.'' ''C. lemnæ'' is an example.\n\n'''catenulate''' (ka-ten′ụ̄-lāt), ''a.''   [< L. ''catenula'', dim. of ''catena'', a chain. Cf. ''catenate.'']   '''1.''' Consisting of little links or chains.—'''2.''' In ''bot.'', formed of parts united end to end, like the links of a chain.\n\n'''Catenulidæ''' (kat-ẹ̄-nū′li-dē), ''n. pl.''   [NL., < ''Catenula'' + ''-idæ.'']   A family of aproctous rhabdocœlous turbellarians, in which reproduction takes place asexually by transverse fission. The animals when incompletely separated swim about in chains, whence the name.\n\n'''cater<sup>1</sup>†''' (kā′tėr), ''n.''   [By apheresis from ''acater'', as ''cate'', q. v., from ''acate'': see ''acater'', ''acate.'']   A caterer; a purveyor; an acater.\n\n{{smaller block|I am cook myself and mine own ''cater.''\n{{right|''Fletcher'', Women Pleased.}}}}\n{{smaller block|[He] has but a ''cater’s'' place on 't, and provides\nAll for another’s table.\n{{right|''Middleton'', Women Beware Women, iii. 3.}}}}\n\n'''cater<sup>1</sup>''' (kā′tėr), ''v. i.''   [< ''cater''<sup>1</sup>, ''n.'']   To make provision, as of food, entertainment, etc.; act<noinclude><references/></noinclude>"
+}

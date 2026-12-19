@@ -1,0 +1,260 @@
+{
+ "volume": 1,
+ "page_number": 876,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n875.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n875.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 740,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     106,
+     131,
+     2326,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     173,
+     855,
+     1215
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     1215,
+     855,
+     1592
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     1592,
+     855,
+     2661
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     194,
+     1683,
+     754,
+     2371
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     2661,
+     855,
+     3275
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     855,
+     163,
+     1597,
+     1143
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     855,
+     1143,
+     1597,
+     2231
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     855,
+     2231,
+     1597,
+     3275
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     163,
+     2326,
+     1215
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     1215,
+     2326,
+     1538
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     1538,
+     2326,
+     2572
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1635,
+     1679,
+     2289,
+     2277
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1597,
+     2572,
+     2326,
+     3275
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|casting-weight|850|castor}}",
+   "c1s1": "{{smaller block|<poem>A man’s true merit ’tis not hard to find;\nBut each man’s secret standard in his mind,\nThat ''casting-weight'' pride adds to emptiness,\nThis, who can gratify, for who can guess?</poem>\n{{right|''Pope'', Prol. to Satires, l. 177.}}}}\n\n¶\n'''cast-iron''' (kȧst′ī″ėrn), ''n.'' and ''a.'' '''I.''' ''n.'' Iron which has been cast, that is, melted and run into a mold in which it assumes the desired form. {{smaller|Most cast-iron is pig-iron which has been remelted in a cupola furnace; but some castings for special purposes are made by remelting in a reverberatory furnace, and occasionally direct from the blast-furnace. The iron made from ore by smelting in the blast-furnace is in fact cast-iron, and its properties are not altered by remelting, but it is commonly known as ''pig-iron'', or simply as ''pig''. See ''foundry'' and ''iron''.}}\n\n'''II.''' ''a.'' '''1.''' Made of cast-iron: as, a ''cast-iron'' pot.—'''2.''' Having the qualities of or resembling cast-iron; hence, inflexible; unyielding: as, a ''cast-iron'' rule.\n\n{{smaller block|His [Spenser’s] fine ear, abhorrent of barbarous dissonance, . . . made possible the transition from the ''cast-iron'' stiffness of “Ferrex and Porrex” to the Damascus pliancy of Fletcher and Shakespeare.\n{{right|''Lowell'', N. A. Rev., CXX. 361.}}}}\n\n'''cast-knitting''' (kȧst′nit″ing), ''n.'' That kind of knitting in which the needle is passed through the mesh from the inside of the piece of hosiery which is being knitted, and the yarn with which the new mesh is made is held on the outside.\n\n'''castle''' (kȧs′l), ''n.'' [< ME. ''castle'', ''castel'', a castle, village, < AS. ''castel'', a village, = D. ''kasteel'' = Icel. ''kastali'' = Sw. ''kastell'' = Dan. ''kastel'' = OF. ''castel'', ''chastel'', F. ''castel'', ''château'' (> E. ''chateau'')",
+   "c1s2": "= Pr. ''castelh'' = Cat. ''castell'' = Sp. ''castillo'' = Pg. It. ''castello'', < L. ''castellum'', a castle, fort, citadel, stronghold, dim. of ''castrum'', a castle, fort, fortified place, usually in pl. ''castra'', an encampment, a camp, a military station, a town of military origin (> AS. ''ceaster'': see ''-caster'' and ''chester''); connected with ''casa'', a cottage, hut: see ''casa'', ''casino'', ''cassock'', etc.] '''1.''' A building, or series of connected buildings, fortified for defense against an enemy; a fortified residence; a fortress. {{smaller|Castles, in the sense of fortified residences, were an outgrowth or institution of feudalism,}}",
+   "c1s3": "and were first brought to a high pitch of strength and completeness by the Normans. In England there were few\n[[FIGURE]]\n{{c|{{smaller|Castle of Coucy, Aisne, France. (From Viollet-le-Duc’s “Dict. de l’Architecture.”)}}}}\nor no castles, properly speaking, till the time of William the Conqueror, after which a great many were constructed on the Norman model. At first the donjon or keep was the only part of the castle of great strength, and the other buildings in connection with it were of a more or less temporary nature. In the thirteenth century, however, the design of the castle became more fully developed, and the keep formed only the central part of a group of buildings, all",
+   "c1s4": "{{smaller block|supporting one another, and mutually contributing to the strength and commodiousness of the whole. The cut shows the castle of Coucy, near Laon, France, built in the thirteenth century. In the foreground is the outer bailey or esplanade, fortified, and containing a chapel, stables, and other buildings. The outer entrance to this was formed by a barbican or antemural (see plan under ''antemural''). ''a'' is the foss, 20 yards broad; ''b'', the gate, approached by two swing-bridges, defended by two guard-rooms, and having a double portcullis within, giving entrance to vaulted guard-rooms with sleeping-apartments, etc., above, ''c''; ''d'', inner bailey or courtyard; ''e'', covered buildings for the men defending the walls or curtains; ''f'', apartments for the family, entered by the grand staircase, ''g''; ''h'', great hall, with storerooms and vaults below; ''i'', donjon or keep (the chapel is seen behind it), the strongest part of the castle, with walls of immense thickness, suited to form the last retreat of the garrison. At ''k'' is a postern leading from the donjon and communicating with an outer postern, drawbridge, etc.; ''l'', ''m'', ''n'', ''o'' are the chief towers flanking the outer walls.}}\n\n{{smaller block|At the foot of the Mount Syon is a faire ''Castelle'' and a strong, that the Soudan leet make.\n{{right|''Mandeville'', Travels, p. 92.}}}}",
+   "c2s1": "¶\n{{smaller block|<poem>Our ''castle’s'' strength\nWill laugh a siege to scorn.</poem>\n{{right|''Shak.'', Macbeth, v. 5.}}}}\n{{smaller block|The house of every one is to him as his ''castle'' and fortress, as well for defence against injury and violence as for his repose.\n{{right|''Sir E. Coke'', Reports, Semayne’s Case, v. fol. 91a.}}}}\n'''2.''' In ''her.'', a representation of two or more towers connected by curtains, often having a gateway in one of the curtains, and always embattled. {{smaller|When the towers are represented with the windows and the joints between the stones of colors different from that of the wall, they are said to be masoned or windowed ''gules'', ''or'', or the like. When the windows are shown of the color of the field, the castle is said to be ''voided of the field'', or sometimes ''ajouré''. The door is called the ''port''; if it has a portcullis, this and its color are mentioned in the blazon.}}\n'''3.''' The house or mansion of a person of rank or wealth: somewhat vaguely applied, but usually to a large and more or less imposing building.—'''4.''' A piece made in the form of a castle, donjon, or tower, used in the game of chess; the rook.—'''5.''' A kind of helmet.—'''6.''' ''Naut.'', a kind of fighting-tower formerly erected on war-galleys, etc., near the bow and stern, and called respectively ''forecastle'' and ''aftcastle''. See cut under ''cadenas''.—'''A castle in the air''', or '''in Spain''', {{smaller|a visionary project; a vague imagination of possible wealth, fame, happiness, or the like; a day-dream. (See below.)}}—'''To build castles in Spain''', {{smaller|to build castles in the air. (See below.) The origin of this phrase (which is traced back in French literature to the thirteenth century, and in English to the fourteenth) is doubtful. It has been attributed}}",
+   "c2s2": "{{smaller|to the boasting by Spanish adventurers in France of their lordly residences, which existed only in their imaginations; and less probably to a supposed prohibition at some time against the erection of fortifications in Spain. Littré thinks the idea is simply that of an imaginary castle in any foreign country, other names having been similarly used, and that of Spain prevailing as most familiar; to which may be added that its real origin is probably to be found in the notion, always prevalent, of the attainment of great wealth through emigration or foreign adventure.}}\n{{smaller block|<poem>Thou shalt make ''castels'' thanne ''in Spayne'',\nAnd dreme of joye, alle but in vayne.</poem>\n{{right|''Rom. of the Rose'', l. 2573.}}}}\n\n'''To build''' (or '''make†''') '''castles in the air,''' {{smaller|to form schemes that have no practical foundation; entertain projects that cannot be carried out; indulge, either seriously or in mere play of the imagination, in pleasing day-dreams, especially of great wealth or power.}}\n{{smaller block|When I ''build castles in the aire.''\n{{right|''Burton'', Anat. of Mel., Author’s Abstract.}}}}\n{{smaller block|<poem>I ''build'' great ''castles in the skies'',\n. . . rear’d and raz’d yet without hands.</poem>\n{{right|''E. of Stirling'', Sonnets, vi.}}}}\n{{smaller block|We had no right to ''build castles in the air'' without any material for building, and have no ground for complaint when the airy fabric tumbles about our ears.\n{{right|''H. N. Oxenham'', Short Studies, p. 21.}}}}\n\n='''Syn. 1.''' {{smaller|See ''fortification''.}}\n\n'''castle''' (kȧs′l), ''v. i.''; pret. and pp. ''castled'', ppr. ''castling''. [< ''castle'', ''n.'', 4.] In ''chess'', to move the king from his own square two squares to the right or left, and bring the rook or castle to the square the king has passed over. {{smaller|Castling is allowed only when neither the king nor the castle has moved, when there is no piece between them, and when the king is not in check and does not, in castling, move over or to a square which is attacked by an enemy’s man, that is, through or into check.}}\n\n'''castle-builder''' (kȧs′l-bil″dėr), ''n.'' '''1.''' One",
+   "c2s3": "who builds castles.—'''2.''' Especially, one who builds castles in the air; a visionary; a day-dreamer.\n\n{{smaller block|I . . . am one of that species of men who are properly denominated ''castle-builders'', who scorn to be beholden to the earth for a foundation. {{right|''Steele'', Spectator, No. 167.}}}}\n\n¶\n'''castle-building''' (kȧs′l-bil″ding), ''n.'' '''1.''' The act of building castles.—'''2.''' Especially, building castles in the air; day-dreaming.\n\n{{smaller block|The pleasant languor, the dreamy tranquillity, the airy ''castle-building'' which in Asia stand in lieu of the vigorous, intensive, passionate life of Europe.\n{{right|''R. F. Burton'', El-Medinah, p. 23.}}}}\n\n'''castled''' (kȧs′ld), ''a.'' [< ''castle'' + ''-ed''<sup>2</sup>.] Furnished with a castle or castles.\n\n{{smaller block|<poem>The ''castled'' crag of Drachenfels\nFrowns o’er the wide and winding Rhine.</poem>\n{{right|''Byron'', Childe Harold, iii. 55.}}}}\n\n'''castle-garth†''' (kȧs′l-gärth), ''n.'' The precincts of a castle; a castle-yard.\n\n'''castle-guard''' (kȧs′l-gärd), ''n.'' '''1.''' The guard which defends a castle.—'''2.''' A feudal charge or duty due from a tenant to his lord, payable either in personal service in defending the lord’s castle or by commutations in money in certain cases. Hence—'''3.''' The tenure or hold which such a tenant had on the land granted him by his lord.—'''4.''' The circuit around a castle subject to taxation for its maintenance.\n\nAlso called ''castle-ward''.\n\n'''castlery, castelry†''' (kȧs′l-ri, -tel-ri), ''n.''; pl. ''castleries, castelries†'' (-riz). [< OF. ''castellerie'', < ML. ''castellaria'', equiv. to ''castellania'': see ''castel-''",
+   "c3s1": "lany.] '''1.''' The government of a castle; tenure of a castle.\n{{smaller block|The said Robert and his heirs . . . are chief banner-bearers of London in fee, for the ''castelry'' which he and his ancestors have, of Baynard’s castle in the said city.\n{{right|''Blount'', Ancient Tenures, p. 116.}}}}\n'''2.''' A demain or fief maintaining a castle.\n\n'''castle-stead''' (kȧs′l-sted), ''n.'' A castle and the buildings belonging to it.\n\n'''castlet''' (kast′let), ''n.'' Same as ''castellet.''\n\n'''castle-town''' (kȧs′l-toun), ''n.'' [ME. ''casteltun'', < ''castel'', castle, + ''tun'', town.] The hamlet close by or under the walls or protection of a castle: hence ''Castletown'', ''Castleton'', the names of several towns and villages in Great Britain and Ireland.\n\n'''castle-ward''' (kȧs′l-wârd), ''n.'' Same as ''castle-guard.''\n\n'''castlewick''' (kȧs′l-wik), ''n.'' The territory attached to or under the jurisdiction of a castle.\n\n'''castling†''' (kȧst′ling), ''n.'' and ''a.'' [< ''cast''<sup>1</sup>, ''v.'', I., 16, + dim. ''-ling''<sup>1</sup>.] '''I.''' ''n.'' An abortion.\n{{smaller block|We should rather rely on the urine of a ''castling’s'' bladder.\n{{right|''Sir T. Browne'', Vulg. Err.}}}}\n\n'''II.''' ''a.'' Abortive. ''S. Butler'', Hudibras.\n\n'''Castnia''' (kast′ni-ä̤), ''n.'' [NL. (Fabricius, 1807).] The typical genus of moths of the family ''Castniidæ.''\n\n'''castnian''' (kast′ni-an), ''a.'' and ''n.'' [< NL. ''Castnia'' + ''-an''.] '''I.''' ''a.'' Pertaining to or having the characters of the genus ''Castnia.''\n\n'''II.''' ''n.'' A member of the genus ''Castnia'' or family ''Castniidæ.''",
+   "c3s2": "¶\n'''Castniidæ''' (kast-nī′i-dē), ''n. pl.'' [NL., < ''Castnia'' + ''-idæ''.] A family of ''Lepidoptera'', comprising the moths which connect the sphinxes with the butterflies, typified by the genus ''Castnia''. They are sometimes called ''moth-sphinxes''.\n\n'''castnioid''' (kast′ni-oid), ''a.'' and ''n.'' [< ''Castnia'' + ''-oid''.] '''I.''' ''a.'' Resembling a moth of the genus ''Castnia'': as, a ''castnioid'' butterfly.\n\n'''II.''' ''n.'' A hesperian butterfly of the tribe ''Castnioides''.",
+   "c3s3": "¶\n'''Castnioides''' (kast-ni-oi′dēz), ''n. pl.'' [NL., < ''Castnia'' + ''-oides''.] A tribe of hesperian lepidopterous insects combining in some respects the characters both of moths and of butterflies,\n[[FIGURE]]\n{{c|{{smaller|Yucca-borer (''Megathymus yuccæ'').<br>''a'', egg, enlarged; ''b'', ''b'', ''b'', eggs, natural size; ''c'', larva, just hatched (line shows natural size); ''d'', female moth.}}}}\nbut justly regarded as having most affinities with the latter. {{smaller|They are characterized by a small head, a very large abdomen, unarmed front tibiæ, and very small spurs of the middle and hind tibiæ. The tribe is typified by the yucca-borer, ''Megathymus yuccæ'', formerly ''Castnia yuccæ'', and includes the genus ''Ægiale''.}}\n\n'''castock''' (kas′tok), ''n.'' Same as ''custock''.",
+   "c3s4": "¶\n'''cast-off'''<sup>1</sup> (kȧst′ôf), ''a.'' [< ''cast''<sup>1</sup> (pp.) + ''off.''] Laid aside; rejected: as, ''cast-off'' livery.\n{{smaller block|We are gathering up the old ''cast-off'' clothes of others intellectually above us, it is said.\n{{right|''G. S. Hall'', German Culture, p. 154.}}}}\n\n'''cast-off'''<sup>2</sup> (kȧst′ôf), ''n.'' [< ''cast''<sup>1</sup> (inf.) + ''off.''] '''1.''' In ''firearms'', the outward bend of a gun-stock, by which the line of sight is brought inward to meet the eye more readily.—'''2.''' In ''printing'', the computation of the particular space to be allowed for each column or division of a table, a piece of music, or the like: as, to pass the ''cast-off'' (that is, to communicate to other compositors the result of such a computation).\n\n'''caston†''', ''n.'' An obsolete form of ''capstan.''\n\n'''castor'''<sup>1</sup> (kȧs′tor), ''n.'' and ''a.'' [= F. Sp. Pg. ''castor'' = It. ''castro'', ''castore'', < L. ''castor'', a beaver (for which the native L. is ''fiber'' = E. ''beaver''<sup>1</sup>), < Gr. κάστωρ, a beaver, a word of Eastern origin: cf. Skt. ''kastūri'', > Hind. Malay ''kastūri'', musk; Pers. ''khāz'', a beaver.] '''I.''' ''n.'' '''1.''' A beaver.—'''2.''' [''cap.''] Among French Canadians, one of the"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0876 c1f1.png",
+   "c3f1": "century v01 p0876 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     206,
+     1695,
+     742,
+     2359
+    ],
+    "caption": [
+     130,
+     2379,
+     838,
+     2421
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     119,
+     1647,
+     858,
+     2373
+    ]
+   },
+   {
+    "box": [
+     1647,
+     1691,
+     2277,
+     2265
+    ],
+    "caption": [
+     1621,
+     2278,
+     2317,
+     2348
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1620,
+     1693,
+     2309,
+     2289
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 6056,
+    "output_tokens": 185,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 9591,
+    "output_tokens": 8759,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|casting-weight|850|castor}}</noinclude><poem>A man’s true merit ’tis not hard to find;\nBut each man’s secret standard in his mind,\nThat ''casting-weight'' pride adds to emptiness,\nThis, who can gratify, for who can guess?</poem>\n{{smaller block|{{right|''Pope'', Prol. to Satires, l. 177.}}}}\n\n'''cast-iron''' (kȧst′ī″ėrn), ''n.'' and ''a.'' '''I.''' ''n.'' Iron which has been cast, that is, melted and run into a mold in which it assumes the desired form. {{smaller|Most cast-iron is pig-iron which has been remelted in a cupola furnace; but some castings for special purposes are made by remelting in a reverberatory furnace, and occasionally direct from the blast-furnace. The iron made from ore by smelting in the blast-furnace is in fact cast-iron, and its properties are not altered by remelting, but it is commonly known as ''pig-iron'', or simply as ''pig''. See ''foundry'' and ''iron''.}}\n\n'''II.''' ''a.'' '''1.''' Made of cast-iron: as, a ''cast-iron'' pot.—'''2.''' Having the qualities of or resembling cast-iron; hence, inflexible; unyielding: as, a ''cast-iron'' rule.\n\n{{smaller block|His [Spenser’s] fine ear, abhorrent of barbarous dissonance, . . . made possible the transition from the ''cast-iron'' stiffness of “Ferrex and Porrex” to the Damascus pliancy of Fletcher and Shakespeare.\n{{right|''Lowell'', N. A. Rev., CXX. 361.}}}}\n\n'''cast-knitting''' (kȧst′nit″ing), ''n.'' That kind of knitting in which the needle is passed through the mesh from the inside of the piece of hosiery which is being knitted, and the yarn with which the new mesh is made is held on the outside.\n\n'''castle''' (kȧs′l), ''n.''   [< ME. ''castle'', ''castel'', a castle, village, < AS. ''castel'', a village, = D. ''kasteel'' = Icel. ''kastali'' = Sw. ''kastell'' = Dan. ''kastel'' = OF. ''castel'', ''chastel'', F. ''castel'', ''château'' (> E. ''chateau'') = Pr. ''castelh'' = Cat. ''castell'' = Sp. ''castillo'' = Pg. It. ''castello'', < L. ''castellum'', a castle, fort, citadel, stronghold, dim. of ''castrum'', a castle, fort, fortified place, usually in pl. ''castra'', an encampment, a camp, a military station, a town of military origin (> AS. ''ceaster'': see ''-caster'' and ''chester''); connected with ''casa'', a cottage, hut: see ''casa'', ''casino'', ''cassock'', etc.]   '''1.''' A building, or series of connected buildings, fortified for defense against an enemy; a fortified residence; a fortress. {{smaller|Castles, in the sense of fortified residences, were an outgrowth or institution of feudalism,}} and were first brought to a high pitch of strength and completeness by the Normans. In England there were few\nor no castles, properly speaking, till the time of William the Conqueror, after which a great many were constructed on the Norman model. At first the donjon or keep was the only part of the castle of great strength, and the other buildings in connection with it were of a more or less temporary nature. In the thirteenth century, however, the design of the castle became more fully developed, and the keep formed only the central part of a group of buildings, all {{smaller block|supporting one another, and mutually contributing to the strength and commodiousness of the whole. The cut shows the castle of Coucy, near Laon, France, built in the thirteenth century. In the foreground is the outer bailey or esplanade, fortified, and containing a chapel, stables, and other buildings. The outer entrance to this was formed by a barbican or antemural (see plan under ''antemural''). ''a'' is the foss, 20 yards broad; ''b'', the gate, approached by two swing-bridges, defended by two guard-rooms, and having a double portcullis within, giving entrance to vaulted guard-rooms with sleeping-apartments, etc., above, ''c''; ''d'', inner bailey or courtyard; ''e'', covered buildings for the men defending the walls or curtains; ''f'', apartments for the family, entered by the grand staircase, ''g''; ''h'', great hall, with storerooms and vaults below; ''i'', donjon or keep (the chapel is seen behind it), the strongest part of the castle, with walls of immense thickness, suited to form the last retreat of the garrison. At ''k'' is a postern leading from the donjon and communicating with an outer postern, drawbridge, etc.; ''l'', ''m'', ''n'', ''o'' are the chief towers flanking the outer walls.}}\n\n[[File:century v01 p0876 c1f1.png|center|272px]]\n{{c|{{smaller|Castle of Coucy, Aisne, France. (From Viollet-le-Duc’s “Dict. de l’Architecture.”)}}}}\n\n{{smaller block|At the foot of the Mount Syon is a faire ''Castelle'' and a strong, that the Soudan leet make.\n{{right|''Mandeville'', Travels, p. 92.}}}}\n\n{{smaller block|<poem>Our ''castle’s'' strength\nWill laugh a siege to scorn.</poem>\n{{right|''Shak.'', Macbeth, v. 5.}}}}\n{{smaller block|The house of every one is to him as his ''castle'' and fortress, as well for defence against injury and violence as for his repose.\n{{right|''Sir E. Coke'', Reports, Semayne’s Case, v. fol. 91a.}}}}\n'''2.''' In ''her.'', a representation of two or more towers connected by curtains, often having a gateway in one of the curtains, and always embattled. {{smaller|When the towers are represented with the windows and the joints between the stones of colors different from that of the wall, they are said to be masoned or windowed ''gules'', ''or'', or the like. When the windows are shown of the color of the field, the castle is said to be ''voided of the field'', or sometimes ''ajouré''. The door is called the ''port''; if it has a portcullis, this and its color are mentioned in the blazon.}}\n'''3.''' The house or mansion of a person of rank or wealth: somewhat vaguely applied, but usually to a large and more or less imposing building.—'''4.''' A piece made in the form of a castle, donjon, or tower, used in the game of chess; the rook.—'''5.''' A kind of helmet.—'''6.''' ''Naut.'', a kind of fighting-tower formerly erected on war-galleys, etc., near the bow and stern, and called respectively ''forecastle'' and ''aftcastle''. See cut under ''cadenas''.—'''A castle in the air''', or '''in Spain''', {{smaller|a visionary project; a vague imagination of possible wealth, fame, happiness, or the like; a day-dream. (See below.)}}—'''To build castles in Spain''', {{smaller|to build castles in the air. (See below.) The origin of this phrase (which is traced back in French literature to the thirteenth century, and in English to the fourteenth) is doubtful. It has been attributed to the boasting by Spanish adventurers in France of their lordly residences, which existed only in their imaginations; and less probably to a supposed prohibition at some time against the erection of fortifications in Spain. Littré thinks the idea is simply that of an imaginary castle in any foreign country, other names having been similarly used, and that of Spain prevailing as most familiar; to which may be added that its real origin is probably to be found in the notion, always prevalent, of the attainment of great wealth through emigration or foreign adventure.}}\n{{smaller block|<poem>Thou shalt make ''castels'' thanne ''in Spayne'',\nAnd dreme of joye, alle but in vayne.</poem>\n{{right|''Rom. of the Rose'', l. 2573.}}}}\n\n'''To build''' (or '''make†''') '''castles in the air,''' {{smaller|to form schemes that have no practical foundation; entertain projects that cannot be carried out; indulge, either seriously or in mere play of the imagination, in pleasing day-dreams, especially of great wealth or power.}}\n{{smaller block|When I ''build castles in the aire.''\n{{right|''Burton'', Anat. of Mel., Author’s Abstract.}}}}\n{{smaller block|<poem>I ''build'' great ''castles in the skies'',\n. . . rear’d and raz’d yet without hands.</poem>\n{{right|''E. of Stirling'', Sonnets, vi.}}}}\n{{smaller block|We had no right to ''build castles in the air'' without any material for building, and have no ground for complaint when the airy fabric tumbles about our ears.\n{{right|''H. N. Oxenham'', Short Studies, p. 21.}}}}\n\n='''Syn. 1.''' {{smaller|See ''fortification''.}}\n\n'''castle''' (kȧs′l), ''v. i.''; pret. and pp. ''castled'', ppr. ''castling''.   [< ''castle'', ''n.'', 4.]   In ''chess'', to move the king from his own square two squares to the right or left, and bring the rook or castle to the square the king has passed over. {{smaller|Castling is allowed only when neither the king nor the castle has moved, when there is no piece between them, and when the king is not in check and does not, in castling, move over or to a square which is attacked by an enemy’s man, that is, through or into check.}}\n\n'''castle-builder''' (kȧs′l-bil″dėr), ''n.'' '''1.''' One who builds castles.—'''2.''' Especially, one who builds castles in the air; a visionary; a day-dreamer.\n\n{{smaller block|I . . . am one of that species of men who are properly denominated ''castle-builders'', who scorn to be beholden to the earth for a foundation. {{right|''Steele'', Spectator, No. 167.}}}}\n\n'''castle-building''' (kȧs′l-bil″ding), ''n.'' '''1.''' The act of building castles.—'''2.''' Especially, building castles in the air; day-dreaming.\n\n{{smaller block|The pleasant languor, the dreamy tranquillity, the airy ''castle-building'' which in Asia stand in lieu of the vigorous, intensive, passionate life of Europe.\n{{right|''R. F. Burton'', El-Medinah, p. 23.}}}}\n\n'''castled''' (kȧs′ld), ''a.''   [< ''castle'' + ''-ed''<sup>2</sup>.]   Furnished with a castle or castles.\n\n<poem>The ''castled'' crag of Drachenfels\nFrowns o’er the wide and winding Rhine.</poem>\n{{smaller block|{{right|''Byron'', Childe Harold, iii. 55.}}}}\n\n'''castle-garth†''' (kȧs′l-gärth), ''n.'' The precincts of a castle; a castle-yard.\n\n'''castle-guard''' (kȧs′l-gärd), ''n.'' '''1.''' The guard which defends a castle.—'''2.''' A feudal charge or duty due from a tenant to his lord, payable either in personal service in defending the lord’s castle or by commutations in money in certain cases. Hence—'''3.''' The tenure or hold which such a tenant had on the land granted him by his lord.—'''4.''' The circuit around a castle subject to taxation for its maintenance.\n\nAlso called ''castle-ward''.\n\n'''castlery, castelry†''' (kȧs′l-ri, -tel-ri), ''n.''; pl. ''castleries, castelries†'' (-riz).   [< OF. ''castellerie'', < ML. ''castellaria'', equiv. to ''castellania'': see ''castellany''.]   '''1.''' The government of a castle; tenure of a castle.\n{{smaller block|The said Robert and his heirs . . . are chief banner-bearers of London in fee, for the ''castelry'' which he and his ancestors have, of Baynard’s castle in the said city.\n{{right|''Blount'', Ancient Tenures, p. 116.}}}}\n'''2.''' A demain or fief maintaining a castle.\n\n'''castle-stead''' (kȧs′l-sted), ''n.'' A castle and the buildings belonging to it.\n\n'''castlet''' (kast′let), ''n.'' Same as ''castellet.''\n\n'''castle-town''' (kȧs′l-toun), ''n.''   [ME. ''casteltun'', < ''castel'', castle, + ''tun'', town.]   The hamlet close by or under the walls or protection of a castle: hence ''Castletown'', ''Castleton'', the names of several towns and villages in Great Britain and Ireland.\n\n'''castle-ward''' (kȧs′l-wârd), ''n.'' Same as ''castle-guard.''\n\n'''castlewick''' (kȧs′l-wik), ''n.'' The territory attached to or under the jurisdiction of a castle.\n\n'''castling†''' (kȧst′ling), ''n.'' and ''a.''   [< ''cast''<sup>1</sup>, ''v.'', I., 16, + dim. ''-ling''<sup>1</sup>.]   '''I.''' ''n.'' An abortion.\n{{smaller block|We should rather rely on the urine of a ''castling’s'' bladder.\n{{right|''Sir T. Browne'', Vulg. Err.}}}}\n\n'''II.''' ''a.'' Abortive.   ''S. Butler'', Hudibras.\n\n'''Castnia''' (kast′ni-ä̤), ''n.''   [NL. (Fabricius, 1807).]   The typical genus of moths of the family ''Castniidæ.''\n\n'''castnian''' (kast′ni-an), ''a.'' and ''n.''   [< NL. ''Castnia'' + ''-an''.]   '''I.''' ''a.'' Pertaining to or having the characters of the genus ''Castnia.''\n\n'''II.''' ''n.'' A member of the genus ''Castnia'' or family ''Castniidæ.''\n\n'''Castniidæ''' (kast-nī′i-dē), ''n. pl.''   [NL., < ''Castnia'' + ''-idæ''.]   A family of ''Lepidoptera'', comprising the moths which connect the sphinxes with the butterflies, typified by the genus ''Castnia''. They are sometimes called ''moth-sphinxes''.\n\n'''castnioid''' (kast′ni-oid), ''a.'' and ''n.''   [< ''Castnia'' + ''-oid''.]   '''I.''' ''a.'' Resembling a moth of the genus ''Castnia'': as, a ''castnioid'' butterfly.\n\n'''II.''' ''n.'' A hesperian butterfly of the tribe ''Castnioides''.\n\n'''Castnioides''' (kast-ni-oi′dēz), ''n. pl.''   [NL., < ''Castnia'' + ''-oides''.]   A tribe of hesperian lepidopterous insects combining in some respects the characters both of moths and of butterflies,\nbut justly regarded as having most affinities with the latter. {{smaller|They are characterized by a small head, a very large abdomen, unarmed front tibiæ, and very small spurs of the middle and hind tibiæ. The tribe is typified by the yucca-borer, ''Megathymus yuccæ'', formerly ''Castnia yuccæ'', and includes the genus ''Ægiale''.}}\n\n[[File:century v01 p0876 c3f1.png|center|318px]]\n{{c|{{smaller|Yucca-borer (''Megathymus yuccæ''). ''a'', egg, enlarged; ''b'', ''b'', ''b'', eggs, natural size; ''c'', larva, just hatched (line shows natural size); ''d'', female moth.}}}}\n\n'''castock''' (kas′tok), ''n.'' Same as ''custock''.\n\n'''cast-off'''<sup>1</sup> (kȧst′ôf), ''a.''   [< ''cast''<sup>1</sup> (pp.) + ''off.'']   Laid aside; rejected: as, ''cast-off'' livery.\n{{smaller block|We are gathering up the old ''cast-off'' clothes of others intellectually above us, it is said.\n{{right|''G. S. Hall'', German Culture, p. 154.}}}}\n\n'''cast-off'''<sup>2</sup> (kȧst′ôf), ''n.''   [< ''cast''<sup>1</sup> (inf.) + ''off.'']   '''1.''' In ''firearms'', the outward bend of a gun-stock, by which the line of sight is brought inward to meet the eye more readily.—'''2.''' In ''printing'', the computation of the particular space to be allowed for each column or division of a table, a piece of music, or the like: as, to pass the ''cast-off'' (that is, to communicate to other compositors the result of such a computation).\n\n'''caston†''', ''n.'' An obsolete form of ''capstan.''\n\n'''castor'''<sup>1</sup> (kȧs′tor), ''n.'' and ''a.''   [= F. Sp. Pg. ''castor'' = It. ''castro'', ''castore'', < L. ''castor'', a beaver (for which the native L. is ''fiber'' = E. ''beaver''<sup>1</sup>), < Gr. κάστωρ, a beaver, a word of Eastern origin: cf. Skt. ''kastūri'', > Hind. Malay ''kastūri'', musk; Pers. ''khāz'', a beaver.]   '''I.''' ''n.'' '''1.''' A beaver.—'''2.''' [''cap.''] Among French Canadians, one of the<noinclude><references/></noinclude>"
+}

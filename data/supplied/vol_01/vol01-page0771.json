@@ -1,0 +1,230 @@
+{
+ "volume": 1,
+ "page_number": 771,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n770.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n770.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 741,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     52,
+     209,
+     2266,
+     254
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     251,
+     796,
+     1310
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     120,
+     1113,
+     724,
+     1199
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     1310,
+     796,
+     2301
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     2301,
+     796,
+     3332
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     796,
+     254,
+     1537,
+     1283
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     796,
+     1283,
+     1537,
+     2383
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     796,
+     2383,
+     1537,
+     3332
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1537,
+     250,
+     2266,
+     1338
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1537,
+     1338,
+     2266,
+     2355
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1537,
+     2355,
+     2266,
+     3332
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "",
+   "c1s2": "the angle made by the two component lines, and the rounding of this angle. The hard or ''k''-sound which belonged to this character in early Latin belonged to it also in Anglo-Saxon (which, like Latin, made little or no use of ''k''). But this ''k''-sound, as being a guttural or back-palatal mute, is particularly likely to be shifted forward along the tongue and to be changed into front-palatal and sibilant sounds, especially before vowels like ''e'', ''i'', ''y'', which favor the front-palatal position. Hence it comes that ''c'', still so written, is pronounced as ''s'' in English before ''e'', ''i'', ''y'', and elsewhere as ''k''. But this “soft” or sibilant ''c'' belongs to the French part of our language; the Anglo-Saxon ''c'', when softened, gets the sound usually represented in English by ''ch'', and is so written: for example, in ''chicken'', ''cheese'', ''church'', ''birch'', ''teach''. (See ''ch'', and ''assibilation''.) No word containing ''c'' pronounced ''s'' is of Anglo-Saxon origin, except a few misspelled, as ''cinder'' for ''sinder'', and ''once'', ''twice'', etc., ''pence'', ''mice'', etc., having ''-ce'' for original ''-es'', ''-s''. (See '''-ce'''<sup>1</sup>.) For the sounds of ''ch'', see ''ch''.\n\n'''2.''' As a numeral, in the Roman system, C stands for 100, and is repeated up to CCCC, 400 (followed by D, 500). This symbol, originally ⊙, that is, the Greek theta (Θ), was afterward reduced to C and understood to stand for ''centum'', a hundred.\n\n'''3.''' As a symbol: (''a'') In ''music'': (1) Used in English and German to designate the key-note of the natural scale. See ''natural'' and ''scale''. (2) When placed on the staff immediately after the clef, a sign of common time, each measure containing 4 quarter notes or their equivalent. When a vertical line is drawn through it, it indicates alla breve time, each measure containing 2 or 4 half notes, played more quickly than in common time. (3) On the keyboard of the organ or pianoforte, the white key or digital next to the left of each group of two black keys. The ''middle C'' of the keyboard is a usual starting-point in the reckoning of both keys, tones, and notes; it is also known as ''alto C'', or ''c′''; the next C below is called ''tenor C'', or ''c''; the second C below, ''bass c'', or ''C''; and the next C",
+   "c1s3": "{{smaller|above, ''treble C'', or ''c''″, etc. The present pitch of ''middle C'' is from 250 to 265 vibrations per second; it is often theoretically fixed in Germany at 264, in England at 256, and in France at 251. About 1700 it was actually about 240, and in recent times as high as 275. The major scale of C, because it comprises all the white keys and none of the black ones, is taken as the normal or standard scale of the keyboard. (''b'') In the mnemonic names of moods of syllogism, the symbol of reduction ''per impossibile''. (''c'') In ''math.'', C is used to denote a constant of integration. See also ''A'', 2 (''c''), (''d''), (''e''). (''d'') In ''chem.'', the symbol for ''carbon''.}}\n\n'''4.''' As an abbreviation, ''c.'' or ''C.'' stands, in dental formulas of zoölogy (''c.''), for ''canine tooth;'' in United States money (''c.''), for ''cent;'' in thermometer-readings (''C.''), for ''centigrade;'' in French money (''c.''), for ''centime;'' in references (''c.''), for ''chapter'' (or Latin ''capitulum''); in dates, before the number (''c.''), for Latin ''circa'', about; in meteorology (''c.''), for ''cirrus;'' in a ship’s log-book (''c.''), for ''cloudy;'' and in measures of volume (''c.''), for ''cubic''.—'''Middle C''', {{smaller|in ''music'', the note on the first leger-line above the bass or below the treble staff. (See above.)}}\n\n'''ca'''<sup>1</sup>, '''ca’'''<sup>1</sup> (kâ), ''v.'' [Sc., = E. ''call''<sup>1</sup>; so ''a’'', ''fa’'', ''fou'', ''’oo'', etc., for E. ''all'', ''fall'', ''full'', ''wool'', etc.] A Scotch contraction of ''call''<sup>1</sup>.\n\n'''ca'''<sup>2</sup>, '''ca’'''<sup>2</sup>, '''caa''' (kâ), ''v. t.'' [Prob. < Gael. ''calc'' = Ir. ''calcam'', drive with a hammer, calk: see ''calk''<sup>1</sup>.] To drive; impel; push; knock: as, to ''ca’'' a man ower (over). [Scotch.]\n{{smaller block|<poem>But ''ca’'' them out to park or hill,\nAnd let them wander at their will.</poem>\n{{right|''Burns'', Death of Mailie.}}}}\n\n'''Ca’ cannie.''' {{smaller|See ''canny''.}}",
+   "c2s1": "",
+   "c2s2": "can be driven like cattle.] A large round-headed cetacean, ''Globicephalus svineval'', of the family ''Delphinidæ'', resembling a porpoise in form, but of greater dimensions than those usually attained by the dolphin family, sometimes reaching a length of upward of 20 feet. {{smaller|It especially resorts to the shores of the Orkney, Shetland, and Faroë islands, Iceland, etc., appearing in herds of from 100 to 1,000 individuals. Though closely related to the killers of the genus ''Orca'', caaing-whales are timid and inoffensive, feeding on small fish, mollusks, and especially cephalopods. Also ''ca’ing-whale.''}}\n\n'''caama''' (kä′mä), ''n.'' '''1.''' A name of a small South African fox, ''Vulpes caama.''—'''2.''' A name of a large bubaline antelope, ''Alcelaphus caama'', the hartbeest.\n\n'''caas†''', ''n.'' A Middle English form of ''case''<sup>1</sup>.\n\n'''cab<sup>1</sup>''' (kab), ''n.'' [Short for ''cabriolet'', q. v.] '''1.''' A hackney carriage with either two or four wheels, drawn by one horse; a cabriolet.\n{{smaller block|A ''cab'' came clattering up.\n{{right|''Thackeray.''}}\nWith great difficulty Messrs. Bradshaw & Rotch (the latter a member of Parliament) obtained licences for eight cabriolets in 1823, and started them at fares one third lower than those of hackney coaches. The new vehicles were hooded chaises, drawn by one horse, and carrying only one passenger besides the driver, who sat in the cabriolet (or, as more commonly called for brevity, the ''cab'') with his fare. . . . The name ''cab'' is still commonly applied to all hackney carriages drawn by one horse, whether on two or four wheels.\n{{right|''Penny Cyc.''}}}}\n'''2.''' The hooded or covered part of a locomotive, which protects the engineer and fireman from the weather. [U. S.]\n\n'''cab<sup>1</sup>''' (kab), ''v. t.''; pret. and pp. ''cabbed'', ppr. ''cabbing.'' [< ''cab''<sup>1</sup>, ''n.''] To pass over in a cab: as, to ''cab'' the distance: often used with an in-",
+   "c2s3": "definite ''it:'' as, I’ll ''cab it'' to Whitehall. [Colloq., Eng.]\n\n'''cab'''<sup>2</sup> (kab), ''n.'' Any sticky substance. [Prov. Eng.]\n\n'''cab'''<sup>3</sup> (kab), ''n.'' [Appar. abbr. of ''cabal''<sup>1</sup>.] A small number of persons secretly united in the performance of some undertaking. ''Halliwell.'' [Prov. Eng.]\n\n'''cab'''<sup>4</sup>, '''kab''' (kab), ''n.'' [= Gr. κάβος, LL. ''cabus'', < Heb. and Chal. ''kab'', a hollow, < ''kabab'', hollow out.] A Hebrew measure of capacity, for both dry and liquid matter. {{smaller|It was equal to 2.021 liters, or 4¼ United States pints. Other statements appear to be due to confusion of different measures by Greek metrologists; but a ''great cab'', of 5/4 the ordinary size, is mentioned in the Talmud.}}\n{{smaller block|They besieged it [Samaria] until an ass’s head was sold for fourscore pieces of silver, and the fourth part of a ''cab'' of dove’s dung for five pieces of silver.\n{{right|2 Ki. vi. 25.}}}}\n\n'''cab'''<sup>5</sup> (kab), ''n.'' See ''capel''<sup>2</sup>.\n\n'''caba''' (kab′ä̤), ''n.'' Same as ''cabas'', 2 and 3.\n\n'''caback†''', ''n.'' [Russ. ''kabakŭ.''] A tavern; pothouse; dram-shop. [Russian.]\n\n'''cabaged''' (ka-bājd′), ''a.'' Same as ''caboshed.''\n\n'''cabal'''<sup>1</sup> (ka-bal′), ''n.'' [= D. ''kabaal'' = G. ''cabale'' = Dan. ''kabale'' = Sw. ''kabal'', a cabal (defs. 3 and 4), < F. ''cabale'' = Sp. ''cábala'' = Pg. It. ''cabala'', an intrigue, a cabal, the cabala: see ''cabala.''] '''1†.''' The cabala (which see).—'''2†.''' A secret. [Rare.]\n\n{{c|745}}",
+   "c3s1": "",
+   "c3s2": "{{smaller|ciples or common interests which they consider of fundamental importance: as, the Low Church ''party'', the Republican ''party''; but the term is more loosely used where organization is wanting: as, the Free-trade ''party''. ''Combination'' and ''party'' may express that which is entirely reputable; the other words are chiefly unfavorable in their signification. A ''faction'' is commonly a section of a party; it is generally a comparatively small number of individuals, whose principles and objects are often of a captious, frivolous, or selfish nature, but advocated so persistently as to be annoying, and with so little regard to the general interest as sometimes to be dangerous. ''Cabal'' and ''junto'' express a union less comprehensive than ''party'' or even ''faction''; the intrigues of a ''cabal'' or ''junto'' are usually conducted mainly for the personal aggrandizement of its members. ''Junto'' has almost entirely given place to ''cabal'' in modern use. A ''camarilla'' is a more or less united body of secret counselors of a ruler, acting generally in opposition to his official advisers, and constituting a “power behind the throne.”}}\n{{smaller block|After numerous abortive attempts and unsuccessful ''combinations'' in which Newcastle bore the chief part, it became evident . . . that the union . . . of Newcastle . . . and Pitt was absolutely necessary.\n{{right|''Lecky'', Eng. in 18th Cent., viii.}}}}\n{{smaller block|If I could not go to heaven but with a ''party'', I would not go there at all. Therefore I protest to you I am not of the ''party'' of federalists.\n{{right|''Jefferson'', Correspondence, II. 439.}}}}\n{{smaller block|By a ''faction'', I understand a number of citizens, whether amounting to a majority or minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens, or to the permanent and aggregate interests of the community.\n{{right|''Madison'', Federalist, No. 10.}}}}\n{{smaller block|In a simple monarchy, the ministers of state can never know their friends from their enemies; secret ''cabals'' undermine their influence and blast their reputation.\n{{right|''J. Adams'', Works, IV. 289.}}}}",
+   "c3s3": "¶\n'''cabal<sup>1</sup>''' (ka-bal′), ''v. i.''; pret. and pp. ''caballed'', ppr. ''caballing''. [< ''cabal''<sup>1</sup>, ''n.''] To form a cabal; intrigue conjointly; unite in secret artifices to effect some design.\n{{smaller block|<poem>Base rivals, who true wit and merit hate,\n''Caballing'' still against it with the great.</poem>\n{{right|''Dryden'', Art of Poetry, iv. 972.}}\nIt [pride] may prevent the nobles from ''caballing'' with the people. {{right|''J. Adams'', Works, IV. 395.}}}}\n\n'''cabal<sup>2</sup>†''', ''n.'' [Also written ''caball''; = F. ''cheval'' = Pr. ''cavalh'' = Cat. ''caball'' = Sp. ''caballo'' = Pg. It. ''cavallo'', a horse, < L. ''caballus'' (> Gr. καβάλλης), an inferior horse, a pack-horse, nag; later, in general sense (superseding L. ''equus''), a horse. Hence ult. (from L.) ''capel''<sup>1</sup>, ''cheval'', ''chival'', ''cavalier'', ''chevalier'', ''cavalry'', ''chivalry'', etc.] A horse.\n\n'''cabala, kabala''' (kab′a̤-lä̤), ''n.'' [ML. ''cabbala'' (It. Pg. ''cabala'' = Sp. ''cábala'' = F. ''cabale'' = G. Dan. Sw. ''kabbala''), a transcription of Heb. ''qabbālāh'', reception, the cabala or mysterious doctrine received traditionally, < ''qābal'', receive, take, in the Piel conjugation ''qibbēl'', receive (a doctrine). Hence ''cabal''<sup>1</sup>.] '''1.''' The theosophy or mystic philosophy of the Hebrew religion, which grew up mainly after the beginning of the tenth century, and flourished for many generations. {{smaller|The cabala employed itself first in a mystic explanation of Deity and cosmogony, and in the creation of hidden meanings for the sacred Hebrew writings, thus drawing into its province all the Hebrew law and philosophy. Later cabalists pretended to find wonderful meanings even in the}}"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0771 c1f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     132,
+     1125,
+     712,
+     1187
+    ],
+    "caption": [
+     104,
+     1199,
+     742,
+     1241
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     128,
+     1127,
+     726,
+     1196
+    ]
+   }
+  ],
+  "across": [
+   [
+    1134,
+    3309,
+    1177,
+    3336
+   ]
+  ],
+  "refused": [],
+  "unread": {
+   "c2s1": "1 figure mark(s) for 0 figure(s)",
+   "c3s1": "1 figure mark(s) for 0 figure(s)",
+   "c1s1": "2 figure mark(s) for 1 figure(s)"
+  },
+  "rejected": {
+   "c2s1": "¶\n[[FIGURE]]\n\n'''ca<sup>3</sup>, ka''' (kâ), ''v. t.'' [Appar. a particular use, with only phrasal meaning, of ''ca''<sup>2</sup> or ''ca''<sup>1</sup>: see def.] A word of no definite individual meaning, occurring in the proverbial phrase ''ca me, ca thee'' (now also ''claw me, claw thee''), help (or serve) me and I’ll help you.\n{{smaller block|''Ca me, ca thee'': conceale this from my wife,<br>And I’ll keep all thy knauery from thine vncle.\n{{right|''T. Heywood'', If you Know not me, ii.}}}}\n\n'''ca<sup>4</sup>†''', ''n.'' See ''coe''<sup>1</sup>.\n\n'''ca<sup>5</sup>''' (kä), ''n.'' A Babylonian measure of capacity, identified with the Hebrew bath or ephah.\n\n'''Ca.''' In ''chem.'', the symbol for ''calcium''.\n\n'''ca.''' In dates, a contraction of Latin ''circa'', about: as, ''ca.'' 1300, about 1300.\n\n'''C. A.''' An abbreviation of ''chief accountant'', of ''controller of accounts'', and in Great Britain of ''chartered accountant''.\n\n'''Caaba''', ''n.'' See ''Kaaba''.\n\n'''caaing-whale''' (kâ′ing-hwāl), ''n.'' [Sc., < ''caaing'' (< ''ca''<sup>2</sup>, ''caa'', drive) + ''whale''; because these whales",
+   "c3s1": "[[FIGURE]]\n\n{{smaller block|The measuring of the temple, a ''cabal'' found out but lately.\n{{right|''B. Jonson.''}}}}\n\n'''3.''' Conjoint intrigue; secret artifices of a few persons united in some design: as, “curs’d ''cabals'' of women,” ''Dryden.''\n\n{{smaller block|Centuries glide away in the same unvaried round of ''cabals'' at court.\n{{right|''Brougham.''}}}}\n\n'''4.''' A number of persons united in some close design, usually to promote their private views in church or state by intrigue; a junto. {{smaller|The name of “the ''Cabal''” was given to an unpopular ministry of Charles II., consisting of Clifford, Ashley, Buckingham, Arlington, and Lauderdale, the initials of whose names happened to compose the word.}}\n\n{{smaller block|These ministers were therefore emphatically called the ''Cabal;'' and . . . it has never since their time been used except as a term of reproach.\n{{right|''Macaulay,'' Hist. Eng., ii.}}}}\n\n{{smaller|='''Syn. 4.''' ''Combination, Party, Faction, Cabal, Camarilla, Junto. Combination'' is the most general of these words, but it expresses least of permanence in organization; it often denotes the union for special ends of individuals or parties otherwise antagonistic: as, the Democrats and Greenbackers entered into a ''combination'' to secure the election. A ''party'' is strictly a more close and permanent union of individuals, organized to promote certain prin-}}",
+   "c1s1": "¶\n[[FIGURE]]\n\n'''C''' '''1.''' The third letter and second consonant in the English, as in general in the other alphabets derived from the Phenician. {{smaller|The value of the sign, however, in Phenician as in Greek, was that of a hard ''g'' (in ''go'', ''give''); and so also originally in Latin, beside the sign ''k'', which had the proper ''k''-sound. But the Latins gave up for a time the written distinction of the ''k''-sound from the ''g''-sound, writing both with the same character, ''C''; and when later they readopted the distinction, instead of reducing ''C'' to its original value, and restoring ''k'', they retained the ''k''-value for the ''c'', and added a tag to the same character for the ''g''-sound, thus turning ''C'' into ''G''. The comparative table of forms, like that given for the other letters (compare ''A'' and ''B''), is as follows:}}\n[[FIGURE]]\n{{c|{{smaller|Egyptian. Hieroglyphic. Hieratic. Phenician. Early Greek and Latin.}}}}\n{{smaller|Great as is the apparent difference between Greek Γ and our C, it is due only to a shifting of the position of}}"
+  },
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ],
+   "3": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 3721,
+    "output_tokens": 376,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12559,
+    "output_tokens": 13261,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" /></noinclude>the angle made by the two component lines, and the rounding of this angle. The hard or ''k''-sound which belonged to this character in early Latin belonged to it also in Anglo-Saxon (which, like Latin, made little or no use of ''k''). But this ''k''-sound, as being a guttural or back-palatal mute, is particularly likely to be shifted forward along the tongue and to be changed into front-palatal and sibilant sounds, especially before vowels like ''e'', ''i'', ''y'', which favor the front-palatal position. Hence it comes that ''c'', still so written, is pronounced as ''s'' in English before ''e'', ''i'', ''y'', and elsewhere as ''k''. But this “soft” or sibilant ''c'' belongs to the French part of our language; the Anglo-Saxon ''c'', when softened, gets the sound usually represented in English by ''ch'', and is so written: for example, in ''chicken'', ''cheese'', ''church'', ''birch'', ''teach''. (See ''ch'', and ''assibilation''.) No word containing ''c'' pronounced ''s'' is of Anglo-Saxon origin, except a few misspelled, as ''cinder'' for ''sinder'', and ''once'', ''twice'', etc., ''pence'', ''mice'', etc., having ''-ce'' for original ''-es'', ''-s''. (See '''-ce'''<sup>1</sup>.) For the sounds of ''ch'', see ''ch''.\n\n[[File:century v01 p0771 c1f1.png|center|293px]]\n\n'''2.''' As a numeral, in the Roman system, C stands for 100, and is repeated up to CCCC, 400 (followed by D, 500). This symbol, originally ⊙, that is, the Greek theta (Θ), was afterward reduced to C and understood to stand for ''centum'', a hundred.\n\n'''3.''' As a symbol: (''a'') In ''music'': (1) Used in English and German to designate the key-note of the natural scale. See ''natural'' and ''scale''. (2) When placed on the staff immediately after the clef, a sign of common time, each measure containing 4 quarter notes or their equivalent. When a vertical line is drawn through it, it indicates alla breve time, each measure containing 2 or 4 half notes, played more quickly than in common time. (3) On the keyboard of the organ or pianoforte, the white key or digital next to the left of each group of two black keys. The ''middle C'' of the keyboard is a usual starting-point in the reckoning of both keys, tones, and notes; it is also known as ''alto C'', or ''c′''; the next C below is called ''tenor C'', or ''c''; the second C below, ''bass c'', or ''C''; and the next C {{smaller|above, ''treble C'', or ''c''″, etc. The present pitch of ''middle C'' is from 250 to 265 vibrations per second; it is often theoretically fixed in Germany at 264, in England at 256, and in France at 251. About 1700 it was actually about 240, and in recent times as high as 275. The major scale of C, because it comprises all the white keys and none of the black ones, is taken as the normal or standard scale of the keyboard. (''b'') In the mnemonic names of moods of syllogism, the symbol of reduction ''per impossibile''. (''c'') In ''math.'', C is used to denote a constant of integration. See also ''A'', 2 (''c''), (''d''), (''e''). (''d'') In ''chem.'', the symbol for ''carbon''.}}\n\n'''4.''' As an abbreviation, ''c.'' or ''C.'' stands, in dental formulas of zoölogy (''c.''), for ''canine tooth;'' in United States money (''c.''), for ''cent;'' in thermometer-readings (''C.''), for ''centigrade;'' in French money (''c.''), for ''centime;'' in references (''c.''), for ''chapter'' (or Latin ''capitulum''); in dates, before the number (''c.''), for Latin ''circa'', about; in meteorology (''c.''), for ''cirrus;'' in a ship’s log-book (''c.''), for ''cloudy;'' and in measures of volume (''c.''), for ''cubic''.—'''Middle C''', {{smaller|in ''music'', the note on the first leger-line above the bass or below the treble staff. (See above.)}}\n\n'''ca'''<sup>1</sup>, '''ca’'''<sup>1</sup> (kâ), ''v.''   [Sc., = E. ''call''<sup>1</sup>; so ''a’'', ''fa’'', ''fou'', ''’oo'', etc., for E. ''all'', ''fall'', ''full'', ''wool'', etc.]   A Scotch contraction of ''call''<sup>1</sup>.\n\n'''ca'''<sup>2</sup>, '''ca’'''<sup>2</sup>, '''caa''' (kâ), ''v. t.''   [Prob. < Gael. ''calc'' = Ir. ''calcam'', drive with a hammer, calk: see ''calk''<sup>1</sup>.]   To drive; impel; push; knock: as, to ''ca’'' a man ower (over). [Scotch.]\n{{smaller block|<poem>But ''ca’'' them out to park or hill,\nAnd let them wander at their will.</poem>\n{{right|''Burns'', Death of Mailie.}}}}\n\n'''Ca’ cannie.''' {{smaller|See ''canny''.}} can be driven like cattle.] A large round-headed cetacean, ''Globicephalus svineval'', of the family ''Delphinidæ'', resembling a porpoise in form, but of greater dimensions than those usually attained by the dolphin family, sometimes reaching a length of upward of 20 feet. {{smaller|It especially resorts to the shores of the Orkney, Shetland, and Faroë islands, Iceland, etc., appearing in herds of from 100 to 1,000 individuals. Though closely related to the killers of the genus ''Orca'', caaing-whales are timid and inoffensive, feeding on small fish, mollusks, and especially cephalopods. Also ''ca’ing-whale.''}}\n\n'''caama''' (kä′mä), ''n.'' '''1.''' A name of a small South African fox, ''Vulpes caama.''—'''2.''' A name of a large bubaline antelope, ''Alcelaphus caama'', the hartbeest.\n\n'''caas†''', ''n.'' A Middle English form of ''case''<sup>1</sup>.\n\n'''cab<sup>1</sup>''' (kab), ''n.''   [Short for ''cabriolet'', q. v.]   '''1.''' A hackney carriage with either two or four wheels, drawn by one horse; a cabriolet.\n{{smaller block|A ''cab'' came clattering up.\n{{right|''Thackeray.''}}}}\n{{smaller block|With great difficulty Messrs. Bradshaw & Rotch (the latter a member of Parliament) obtained licences for eight cabriolets in 1823, and started them at fares one third lower than those of hackney coaches. The new vehicles were hooded chaises, drawn by one horse, and carrying only one passenger besides the driver, who sat in the cabriolet (or, as more commonly called for brevity, the ''cab'') with his fare. . . . The name ''cab'' is still commonly applied to all hackney carriages drawn by one horse, whether on two or four wheels.\n{{right|''Penny Cyc.''}}}}\n'''2.''' The hooded or covered part of a locomotive, which protects the engineer and fireman from the weather. [U. S.]\n\n'''cab<sup>1</sup>''' (kab), ''v. t.''; pret. and pp. ''cabbed'', ppr. ''cabbing.''   [< ''cab''<sup>1</sup>, ''n.'']   To pass over in a cab: as, to ''cab'' the distance: often used with an indefinite ''it:'' as, I’ll ''cab it'' to Whitehall. [Colloq., Eng.]\n\n'''cab'''<sup>2</sup> (kab), ''n.'' Any sticky substance. [Prov. Eng.]\n\n'''cab'''<sup>3</sup> (kab), ''n.''   [Appar. abbr. of ''cabal''<sup>1</sup>.]   A small number of persons secretly united in the performance of some undertaking.   ''Halliwell.'' [Prov. Eng.]\n\n'''cab'''<sup>4</sup>, '''kab''' (kab), ''n.''   [= Gr. κάβος, LL. ''cabus'', < Heb. and Chal. ''kab'', a hollow, < ''kabab'', hollow out.]   A Hebrew measure of capacity, for both dry and liquid matter. {{smaller|It was equal to 2.021 liters, or 4¼ United States pints. Other statements appear to be due to confusion of different measures by Greek metrologists; but a ''great cab'', of 5/4 the ordinary size, is mentioned in the Talmud.}}\n{{smaller block|They besieged it [Samaria] until an ass’s head was sold for fourscore pieces of silver, and the fourth part of a ''cab'' of dove’s dung for five pieces of silver.\n{{right|2 Ki. vi. 25.}}}}\n\n'''cab'''<sup>5</sup> (kab), ''n.'' See ''capel''<sup>2</sup>.\n\n'''caba''' (kab′ä̤), ''n.'' Same as ''cabas'', 2 and 3.\n\n'''caback†''', ''n.''   [Russ. ''kabakŭ.'']   A tavern; pothouse; dram-shop. [Russian.]\n\n'''cabaged''' (ka-bājd′), ''a.'' Same as ''caboshed.''\n\n'''cabal'''<sup>1</sup> (ka-bal′), ''n.''   [= D. ''kabaal'' = G. ''cabale'' = Dan. ''kabale'' = Sw. ''kabal'', a cabal (defs. 3 and 4), < F. ''cabale'' = Sp. ''cábala'' = Pg. It. ''cabala'', an intrigue, a cabal, the cabala: see ''cabala.'']   '''1†.''' The cabala (which see).—'''2†.''' A secret. [Rare.]\n\n{{c|745 ciples or common interests which they consider of fundamental importance: as, the Low Church ''party'', the Republican ''party''; but the term is more loosely used where organization is wanting: as, the Free-trade ''party''. ''Combination'' and ''party'' may express that which is entirely reputable; the other words are chiefly unfavorable in their signification. A ''faction'' is commonly a section of a party; it is generally a comparatively small number of individuals, whose principles and objects are often of a captious, frivolous, or selfish nature, but advocated so persistently as to be annoying, and with so little regard to the general interest as sometimes to be dangerous. ''Cabal'' and ''junto'' express a union less comprehensive than ''party'' or even ''faction''; the intrigues of a ''cabal'' or ''junto'' are usually conducted mainly for the personal aggrandizement of its members. ''Junto'' has almost entirely given place to ''cabal'' in modern use. A ''camarilla'' is a more or less united body of secret counselors of a ruler, acting generally in opposition to his official advisers, and constituting a “power behind the throne.”}}\n{{smaller block|After numerous abortive attempts and unsuccessful ''combinations'' in which Newcastle bore the chief part, it became evident . . . that the union . . . of Newcastle . . . and Pitt was absolutely necessary.\n{{right|''Lecky'', Eng. in 18th Cent., viii.}}}}\n{{smaller block|If I could not go to heaven but with a ''party'', I would not go there at all. Therefore I protest to you I am not of the ''party'' of federalists.\n{{right|''Jefferson'', Correspondence, II. 439.}}}}\n{{smaller block|By a ''faction'', I understand a number of citizens, whether amounting to a majority or minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens, or to the permanent and aggregate interests of the community.\n{{right|''Madison'', Federalist, No. 10.}}}}\n{{smaller block|In a simple monarchy, the ministers of state can never know their friends from their enemies; secret ''cabals'' undermine their influence and blast their reputation.\n{{right|''J. Adams'', Works, IV. 289.}}}}\n\n'''cabal<sup>1</sup>''' (ka-bal′), ''v. i.''; pret. and pp. ''caballed'', ppr. ''caballing''.   [< ''cabal''<sup>1</sup>, ''n.'']   To form a cabal; intrigue conjointly; unite in secret artifices to effect some design.\n{{smaller block|<poem>Base rivals, who true wit and merit hate,\n''Caballing'' still against it with the great.</poem>\n{{right|''Dryden'', Art of Poetry, iv. 972.}}}}\n{{smaller block|It [pride] may prevent the nobles from ''caballing'' with the people. {{right|''J. Adams'', Works, IV. 395.}}}}\n\n'''cabal<sup>2</sup>†''', ''n.''   [Also written ''caball''; = F. ''cheval'' = Pr. ''cavalh'' = Cat. ''caball'' = Sp. ''caballo'' = Pg. It. ''cavallo'', a horse, < L. ''caballus'' (> Gr. καβάλλης), an inferior horse, a pack-horse, nag; later, in general sense (superseding L. ''equus''), a horse. Hence ult. (from L.) ''capel''<sup>1</sup>, ''cheval'', ''chival'', ''cavalier'', ''chevalier'', ''cavalry'', ''chivalry'', etc.]   A horse.\n\n'''cabala, kabala''' (kab′a̤-lä̤), ''n.''   [ML. ''cabbala'' (It. Pg. ''cabala'' = Sp. ''cábala'' = F. ''cabale'' = G. Dan. Sw. ''kabbala''), a transcription of Heb. ''qabbālāh'', reception, the cabala or mysterious doctrine received traditionally, < ''qābal'', receive, take, in the Piel conjugation ''qibbēl'', receive (a doctrine). Hence ''cabal''<sup>1</sup>.]   '''1.''' The theosophy or mystic philosophy of the Hebrew religion, which grew up mainly after the beginning of the tenth century, and flourished for many generations. {{smaller|The cabala employed itself first in a mystic explanation of Deity and cosmogony, and in the creation of hidden meanings for the sacred Hebrew writings, thus drawing into its province all the Hebrew law and philosophy. Later cabalists pretended to find wonderful meanings even in the}}<noinclude><references/></noinclude>"
+}

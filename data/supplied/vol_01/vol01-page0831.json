@@ -1,0 +1,271 @@
+{
+ "volume": 1,
+ "page_number": 831,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n830.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n830.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 739,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     67,
+     147,
+     2274,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     185,
+     811,
+     1270
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     1270,
+     811,
+     1930
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     1930,
+     811,
+     2980
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     148,
+     1964,
+     745,
+     2700
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     2980,
+     811,
+     3294
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     811,
+     184,
+     1549,
+     1264
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     811,
+     1264,
+     1549,
+     2348
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     811,
+     2348,
+     1549,
+     3294
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1549,
+     191,
+     2274,
+     1239
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1549,
+     1239,
+     2274,
+     2100
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1549,
+     2100,
+     2274,
+     3179
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1555,
+     2233,
+     1881,
+     2635
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1549,
+     3179,
+     2274,
+     3294
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|capital|805|capitibranchiate}}",
+   "c1s1": "dividual wealth, is available for further production; an accumulation of the products of past labor capable of being used in the support of present or future labor.\n\n{{smaller block|What ''capital'' does for production is to afford the shelter, protection, tools, and materials which the work requires, and to feed and otherwise maintain the laborers during the process. . . . Whatever things are destined for this use—destined to supply productive labor with these various prerequisites—are ''capital''.\n{{right|''J. S. Mill'', Pol. Econ., I. iv. § 1.}}\n''Capital'' . . . is that part of wealth, excluding unimproved land and natural agents, . . . which is devoted to the production of wealth.\n{{right|''F. A. Walker'', Pol. Econ., § 73.}}}}\n\n'''2.''' Specifically, the wealth employed in carrying on a particular trade, manufacture, business, or undertaking; stock in trade; the actual estate, whether in money or property, which is owned and employed by an individual, firm, or corporation in business. {{smaller|As commonly used to indicate financial resources, it implies ownership, and does not, without qualification, include borrowed money. With reference to a corporation, it is the aggregate of the sum subscribed and paid in, or secured to be paid in, by the shareholders, with the addition of all undivided gains or profits realized in the use and investment of those sums; or if losses have been incurred, then it is the residue after deducting such losses. See ''stock''.}}\n\n'''3.''' Figuratively, productive resources of any kind, whether physical or moral; means of influence or of increasing one’s power.\n\n{{smaller block|The Lords have no constituents to talk to, and no speeches to make merely as political ''capital''.\n{{right|''Quart. Rev.''}}}}\n\n{{smaller block|'''Active capital.''' See ''active''.—'''Circulating capital,''' that part of capital which is consumed in, or assumes a new form by the effect of, a single use, or, having been once used, ceases to be directly available for the same service, as the wages of laborers, or the raw materials used}}",
+   "c1s2": "in the manufacture of any article.\n\n{{smaller block|Capital which . . . fulfils the whole of its office in the production in which it is engaged, by a single use, is called ''Circulating Capital.''\n{{right|''J. S. Mill'', Pol. Econ., I. vi. § 1.}}}}\n\n{{smaller|'''Fixed capital,''' capital which is of a permanent character and is available for more than a single use, as the buildings in which and the machinery by which articles are manufactured.}}\n\n{{smaller block|Capital which exists in any of these durable shapes, and the return to which is spread over a period of corresponding duration, is called ''Fixed Capital.''\n{{right|''J. S. Mill'', Pol. Econ., I. vi. § 1.}}}}\n\n{{smaller|'''To make capital of,''' to seize and use for the furtherance of private advantage or party purposes.}}\n\n'''capital<sup>3</sup>''' (kap′i-tal), ''n.'' [< ME. ''capitale'', prop. *''capitel'', = OF. ''chapitel'', F. ''chapiteau'' = Pr. Sp. Pg. ''capitel'' = It. ''capitello'' = G. ''capitäl'', ''kapitäl'' = D. ''kapiteel'' = Dan. ''kapitæl'' = Sw. ''kapitäl'', < L. ''capitellum'', the head of a column or pillar, also lit. a little head (see ''capitellum'' and ''cadet''), dim. of ''caput'' (''capit-''), head: see ''capital''<sup>1</sup>, ''caput.''] '''1.''' The head or uppermost member of anything. {{smaller|Specifically, in ''arch.'', the uppermost part of a column,}}",
+   "c1s3": "pillar, or pilaster, which serves as the crown of the shaft,\n[[FIGURE]]\n{{c|{{smaller|Medieval Capital.— Abbey of Vézelay, 13th century. (From Viollet-le-Duc’s “Dict. de l’Architecture.”)}}}}\nand as a member of transition between it and the entablature, or other portion of the structure above the pillar. In classical architecture the different orders have their respective appropriate capitals; but in the Egyptian, Indian, Moorish, Byzantine, and medieval styles the capitals are endlessly diversified. —'''2.''' In ''fort.'', the line which bisects the salient angle of a ravelin.—'''3.''' The head of a still, a",
+   "c1s4": "{{smaller|chimney, etc.—'''Angular capital''', a term applied to the modern Ionic capital, which has four similar sides and all its volutes placed at an angle of 135° with the plane of the frieze. See ''angle-capital.''—'''Axis of the Ionic capital.''' See ''axis''<sup>1</sup>.}}\n\n¶\n'''capital'''<sup>3</sup> (kap′i-tal), ''v. t.''; pret. and pp. ''capitaled'' or ''capitalled'', ppr. ''capitaling'' or ''capitalling''. [< ''capital''<sup>3</sup>, ''n.''] To furnish or crown with a capital, as a pillar or column. [Rare.]\n{{smaller block|The white column ''capitalled'' with gilding.\n{{right|''Charlotte Brontë'', Villette, xx.}}}}",
+   "c2s1": "¶\n'''capital'''<sup>4</sup>'''†''' (kap′i-tạl), ''n.'' [< ME. ''capitel'', ''capitle'' (partly < AS. ''capitul''), also assibilated ''chapitel'', ''chapitle'', ''chapitre'', < OF. ''capitle'', ''chapitle'', ''chapitre'', F. ''chapitre'' = Sp. ''capítulo'' = Pg. ''capitulo'' = It. ''capitolo'' = D. ''kappitel'' = G. ''capitel'' = Dan. ''kapitel'' = Sw. ''capitel'', < L. ''capitulum'', a chapter, lit. a little head, dim. of ''caput'' (''capit-''), head: see ''caput'', and cf. ''chapter'', ''chapiter'', doublets of ''capital''<sup>4</sup>.] A chapter or section of a book.\n\n'''capitalisation, capitalise.''' See ''capitalization'', ''capitalize''.\n\n'''capitalism''' (kap′i-tạl-izm), ''n.'' [< ''capital''<sup>2</sup> + ''-ism''.] '''1.''' The state of having capital or property; possession of capital.\n{{smaller block|The sense of ''capitalism'' sobered and dignified Paul de Florac.\n{{right|''Thackeray'', Newcomes, xlvi.}}}}\n'''2.''' The concentration or massing of capital in the hands of a few; also, the power or influence of large or combined capital.\n{{smaller block|Industry is carried on by the concentration of large sums of capital; it is there [in England] that ''capitalism'' has developed most largely, and has thus prepared the causes of its own destruction.\n{{right|''Orpen'', tr. of Lavelaye’s Socialism, p. 209.}}\nThe working-men find the journals out of sympathy with their aims and aspirations, and have learnt to regard them as hopelessly subservient to what they call ''capitalism''.\n{{right|''N. A. Rev.'', CXLIII. 312.}}}}\n\n'''capitalist''' (kap′i-tạl-ist), ''n.'' [< ''capital''<sup>2</sup> + ''-ist''; = F. ''capitaliste''.] One who has capital; especially, a man of large property which is or may be employed in business.\n{{smaller block|I take the expenditure of the ''capitalist'', not the value}}",
+   "c2s2": "{{smaller block|of the capital, as my standard. {{right|''Burke'', A Regicide Peace.}}}}\n\n{{smaller block|I wish to see workmen becoming by degrees their own ''capitalists'',— sharers in all the profits and all the advantages which capital confers. {{right|''Jevons'', Social Reform, p. 119.}}}}\n\n'''capitalistic''' (kap″i-ta̤-lis′tik), ''a.'' [< ''capitalist'' + ''-ic.''] Of or pertaining to capital or capitalists; representing or carried on by capital or capitalists; founded on or believing in capitalism: as, ''capitalistic'' production; ''capitalistic'' opinions.\n{{smaller block|He [Lassalle] tells the workingmen . . . that the great industrial centres are the germs of the future state, in which the ''capitalistic'' shall be superseded by the socialistic method of production. {{right|''G. S. Hall'', German Culture, p. 63.}}\n\nThe characteristic feature of the ''capitalistic'' system of production is that industry is controlled by capitalists employing free wage-labour; that is, while the capitalist owns and controls the means of production, the free labourer has lost all ownership in land and capital and has nothing to depend on but his wage. {{right|''Encyc. Brit.'', XXII. 212.}}}}\n\n'''capitalization<sup>1</sup>''' (kap″i-ta̤l-i-zā′shọn), ''n.'' [< ''capitalize''<sup>1</sup> + ''-ation.''] The use of capital letters at the beginning of words in writing or printing. Also spelled ''capitalisation.''\n\n'''capitalization<sup>2</sup>''' (kap″i-ta̤l-i-zā′shọn), ''n.'' [< ''capitalize''<sup>2</sup> + ''-ation''; = F. ''capitalisation.''] The act of capitalizing. {{smaller|(''a'') The application of wealth as capital, especially in large amounts, to the purposes of trade, manufactures, etc.}}\n{{smaller block|Economics, then, is not solely the science of Exchange or Value: it is also the science of ''Capitalisation.'' {{right|''Jevons'', Pol. Econ., p. 241.}}}}\n{{smaller|(''b'') The act of computing or realizing the present value of a periodical payment. (''c'') Conversion into capital: as, the creditors consented to the ''capitalization'' of half their claims. Also spelled ''capitalisation.''}}",
+   "c2s3": "¶\n'''capitalize<sup>1</sup>''' (kap′i-tal-īz), ''v. t.''; pret. and pp. ''capitalized'', ppr. ''capitalizing''. [< ''capital''<sup>1</sup> + ''-ize''.] To begin with a capital letter: as, to ''capitalize'' the first word of a sentence. Also spelled ''capitalise'', and abbreviated to ''cap''.\n\n'''capitalize<sup>2</sup>''' (kap′i-tạl-īz), ''v. t.''; pret. and pp. ''capitalized'', ppr. ''capitalizing''. [< ''capital''<sup>2</sup> + ''-ize''; = F. ''capitaliser''.] To convert into capital or into an equivalent capital sum. {{smaller|(''a'') To convert (wealth or other property) into capital which may be used for purposes of trade, manufactures, etc. (''b'') To compute or realize the present value of in money: applied to the conversion of a periodical payment for a definite or an indefinite length of time into a single payment or capital sum: as, to ''capitalize'' a pension; to ''capitalize'' rents.}}\n{{smaller block|As to the project of ''capitalizing'' incomes, that is another affair.\n{{right|''London Times'', Jan. 22, 1856.}}}}\n{{smaller|(''c'') To convert (floating debt) into stock or shares. Also spelled ''capitalise''.}}\n\n'''capitally''' (kap′i-tạl-i), ''adv.'' '''1.''' By the loss of one’s head or life.\n{{smaller block|He was punished ''capitally''.\n{{right|''Bp. Patrick'', Paraphrases and Com., Gen. xliii. 15.}}}}\n'''2.''' In a capital manner; in a preëminent degree; excellently; finely: as, she sang ''capitally''.\n{{smaller block|Away here in the wild Balkan mountains, there is old Mr. Somebodypoff’s son, . . . who talks English ''capitally''.\n{{right|''J. Baker'', Turkey, p. 221.}}}}\n\n'''capitalness''' (kap′i-tạl-nes), ''n.'' The state or quality of being capital; preëminence. [Rare.]",
+   "c3s1": "¶\n'''capitan-pacha''', ''n.'' See ''captain-pasha.''\n\n'''capitata''', ''n.'' Plural of ''capitatum.''\n\n'''capitate''' (kap′i-tāt), ''a.'' [< L. ''capitatus'', having a head, < ''caput'' (''capit-''), head: see ''caput.''] '''1.''' In ''bot.'', head-shaped, or collected in a head, as a dense terminal cluster of sessile or nearly sessile flowers; having a rounded head: as, a ''capitate'' stigma.—'''2.''' In ''ornith.'', having an enlarged extremity: as, the ''capitate'' feather of a peacock’s tail.—'''3.''' In ''entom.'', suddenly enlarged at the end so as to form a ball or oval mass: applied to the antennæ of insects when this form is produced by several expanded terminal joints, as in most of the ''Curculionidæ.''\n\n'''capitation''' (kap-i-tā′shọn), ''n.'' [= F. ''capitation'', poll-tax, < LL. ''capitatio''(''n-''), the poll-tax, < L. ''caput'' (''capit-''), head: see ''caput.''] '''1.''' Numeration by the head; a numbering of persons, as the inhabitants of a city.\n{{smaller block|“Baptize all nations” must signify all that it can signify, all that are reckoned in the ''capitations'' and accounts of a nation. {{right|''Jer. Taylor'', Works (ed. 1835), I. 127.}}}}\n'''2.''' A tax or imposition upon each head or person; a poll-tax. ''Sir T. Browne.'' Also called a ''capitation-tax.''\n{{smaller block|No ''capitation'' or other direct tax shall be laid unless in proportion to the census or enumeration herein before directed to be taken. {{right|''Const. of U. S.''}}}}\n{{smaller|'''Capitation grant''', a grant of so much per head; specifically, in Great Britain, a grant annually paid by government to schools on account of each pupil who passes a certain test examination, and to volunteer military companies on account of such members as reach the stage of “efficients.”}}",
+   "c3s2": "¶\n'''capitatum''' (kap-i-tā′tum), ''n.''; pl. ''capitata'' (-tä). [NL., neut. of L. ''capitatus'', headed: see ''capitate.''] The large capitate bone of the carpus, more fully called ''os capitatum''; the os magnum. See cut under ''hand''.\n\n'''Capitella''' (kap-i-tel′ä̤), ''n.'' [NL., fem. dim. of L. ''caput'' (''capit-''), head: see ''caput.''] '''1.''' The typical genus of the family ''Capitellidæ'': synonymous with ''Lumbriconais.''—'''2.''' [''l. c.''] Plural of ''capitellum''.\n\n'''capitellar''' (kap-i-tel′ä̤r), ''a.'' [< L. ''capitellum'', a small head, the capital of a column, dim. of ''caput'' (''capit-''), head: see ''capitellum.''] Of or pertaining to a capitellum.\n\n'''capitellate''' (kap-i-tel′āt), ''a.'' [< NL. ''capitellatus'', < L. ''capitellum'', a little head: see ''capitellum.''] '''1.''' In ''bot.'', growing in small heads.—'''2.''' Having a capitellum or capitulum.\n\n'''Capitellidæ''' (kap-i-tel′i-dē), ''n. pl.'' [NL., < ''Capitella'' + ''-idæ.''] A family of marine polychætous annelids, typified by the genus ''Capitella'', lacking parapodia, and having the vascular system reduced or wanting. Other genera of this family are ''Notomastus'' and ''Dasybranchus''.\n\n'''capitelliform''' (kap-i-tel′i-fôrm), ''a.'' [< L. ''capitellum'' (see ''capitellum'') + ''forma'', form.] Same",
+   "c3s3": "as ''capituliform.''\n\n¶\n'''capitellum''' (kap-i-tel′um), ''n.''; pl. ''capitella'' (-ä̤). [L., a small head, dim. of ''caput'' (''capit-''), head: see ''caput'', ''capital''<sup>3</sup>, and ''cadet''<sup>1</sup>.] '''1.''' In ''anat.'':\n[[FIGURE]]\n{{c|{{smaller|Lower end of Left Human Humerus (front view). ''a'', internal epicondyle; ''b'', external epicondyle; ''c'', trochlea; ''d'', capitellum.}}}}\n(''a'') The rounded convex articular eminence upon the distal extremity of the humerus (''capitellum humeri''), which is received in the cup-shaped head of the radius. (''b'') The head of a rib (''capitellum costæ''), as distinguished from the tuberculum or shoulder. Also called ''capitulum.''—'''2.''' In ''zoöl.'', the tentacular portion of the body or the hydranth of a hydroid polyp; that part of the hydranth which bears tentacles and appears to be analogous to a head.\n{{smaller block|The aboral pole grows out into a stalk-like part, which carries the head, and is distinguished as the ''capitellum'' or hydranth.\n{{right|''Gegenbaur'', Comp. Anat. (trans.), p. 92.}}}}\n\n'''Capitibranchia, Capitibranchiata''' (kap″i-ti-brang′ki-ä̤, -brang-ki-ā′tä̤), ''n. pl.'' [NL.: see ''capitibranchiate.''] Same as ''Cephalobranchia.''\n\n'''capitibranchiate''' (kap″i-ti-brang′ki-āt), ''a.'' [< NL. ''capitibranchiatus'', also ''capitobranchiatus'', < L. ''caput'' (''capit-''), head, + ''branchiæ'', gills.] Same as ''cephalobranchiate.''\n{{smaller block|In the tubicolous ''capito-branchiate'' forms.}}",
+   "c3s4": "{{smaller block|{{right|''Claus'', Zoölogy (trans.), p. 377.}}\nIn some ''capito-branchiate'' Chætopods cartilage forms a skeletal support for the gill-plumes.\n{{right|''Encyc. Brit.'', XVI. 676.}}}}"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0831 c1f1.png",
+   "c3f1": "century v01 p0831 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     160,
+     1976,
+     733,
+     2688
+    ],
+    "caption": [
+     86,
+     2698,
+     796,
+     2741
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     155,
+     2008,
+     853,
+     2688
+    ]
+   },
+   {
+    "box": [
+     1567,
+     2245,
+     1869,
+     2623
+    ],
+    "caption": [
+     1565,
+     2630,
+     1874,
+     2740
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1565,
+     2305,
+     1880,
+     2624
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    1,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5751,
+    "output_tokens": 183,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 9476,
+    "output_tokens": 10009,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f1": "left"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|capital|805|capitibranchiate}}</noinclude>dividual wealth, is available for further production; an accumulation of the products of past labor capable of being used in the support of present or future labor.\n\n{{smaller block|What ''capital'' does for production is to afford the shelter, protection, tools, and materials which the work requires, and to feed and otherwise maintain the laborers during the process. . . . Whatever things are destined for this use—destined to supply productive labor with these various prerequisites—are ''capital''.\n{{right|''J. S. Mill'', Pol. Econ., I. iv. § 1.}}}}\n{{smaller block|''Capital'' . . . is that part of wealth, excluding unimproved land and natural agents, . . . which is devoted to the production of wealth.\n{{right|''F. A. Walker'', Pol. Econ., § 73.}}}}\n\n'''2.''' Specifically, the wealth employed in carrying on a particular trade, manufacture, business, or undertaking; stock in trade; the actual estate, whether in money or property, which is owned and employed by an individual, firm, or corporation in business. {{smaller|As commonly used to indicate financial resources, it implies ownership, and does not, without qualification, include borrowed money. With reference to a corporation, it is the aggregate of the sum subscribed and paid in, or secured to be paid in, by the shareholders, with the addition of all undivided gains or profits realized in the use and investment of those sums; or if losses have been incurred, then it is the residue after deducting such losses. See ''stock''.}}\n\n'''3.''' Figuratively, productive resources of any kind, whether physical or moral; means of influence or of increasing one’s power.\n\n{{smaller block|The Lords have no constituents to talk to, and no speeches to make merely as political ''capital''.\n{{right|''Quart. Rev.''}}}}\n\n{{smaller block|'''Active capital.''' See ''active''.—'''Circulating capital,''' that part of capital which is consumed in, or assumes a new form by the effect of, a single use, or, having been once used, ceases to be directly available for the same service, as the wages of laborers, or the raw materials used}} in the manufacture of any article.\n\n{{smaller block|Capital which . . . fulfils the whole of its office in the production in which it is engaged, by a single use, is called ''Circulating Capital.''\n{{right|''J. S. Mill'', Pol. Econ., I. vi. § 1.}}}}\n\n{{smaller|'''Fixed capital,''' capital which is of a permanent character and is available for more than a single use, as the buildings in which and the machinery by which articles are manufactured.}}\n\n{{smaller block|Capital which exists in any of these durable shapes, and the return to which is spread over a period of corresponding duration, is called ''Fixed Capital.''\n{{right|''J. S. Mill'', Pol. Econ., I. vi. § 1.}}}}\n\n{{smaller|'''To make capital of,''' to seize and use for the furtherance of private advantage or party purposes.}}\n\n'''capital<sup>3</sup>''' (kap′i-tal), ''n.''   [< ME. ''capitale'', prop. *''capitel'', = OF. ''chapitel'', F. ''chapiteau'' = Pr. Sp. Pg. ''capitel'' = It. ''capitello'' = G. ''capitäl'', ''kapitäl'' = D. ''kapiteel'' = Dan. ''kapitæl'' = Sw. ''kapitäl'', < L. ''capitellum'', the head of a column or pillar, also lit. a little head (see ''capitellum'' and ''cadet''), dim. of ''caput'' (''capit-''), head: see ''capital''<sup>1</sup>, ''caput.'']   '''1.''' The head or uppermost member of anything. {{smaller|Specifically, in ''arch.'', the uppermost part of a column,}} pillar, or pilaster, which serves as the crown of the shaft,\nand as a member of transition between it and the entablature, or other portion of the structure above the pillar. In classical architecture the different orders have their respective appropriate capitals; but in the Egyptian, Indian, Moorish, Byzantine, and medieval styles the capitals are endlessly diversified. —'''2.''' In ''fort.'', the line which bisects the salient angle of a ravelin.—'''3.''' The head of a still, a {{smaller|chimney, etc.—'''Angular capital''', a term applied to the modern Ionic capital, which has four similar sides and all its volutes placed at an angle of 135° with the plane of the frieze. See ''angle-capital.''—'''Axis of the Ionic capital.''' See ''axis''<sup>1</sup>.}}\n\n[[File:century v01 p0831 c1f1.png|center|291px]]\n{{c|{{smaller|Medieval Capital.— Abbey of Vézelay, 13th century. (From Viollet-le-Duc’s “Dict. de l’Architecture.”)}}}}\n\n'''capital'''<sup>3</sup> (kap′i-tal), ''v. t.''; pret. and pp. ''capitaled'' or ''capitalled'', ppr. ''capitaling'' or ''capitalling''.   [< ''capital''<sup>3</sup>, ''n.'']   To furnish or crown with a capital, as a pillar or column. [Rare.]\n{{smaller block|The white column ''capitalled'' with gilding.\n{{right|''Charlotte Brontë'', Villette, xx.}}}}\n\n'''capital'''<sup>4</sup>'''†''' (kap′i-tạl), ''n.''   [< ME. ''capitel'', ''capitle'' (partly < AS. ''capitul''), also assibilated ''chapitel'', ''chapitle'', ''chapitre'', < OF. ''capitle'', ''chapitle'', ''chapitre'', F. ''chapitre'' = Sp. ''capítulo'' = Pg. ''capitulo'' = It. ''capitolo'' = D. ''kappitel'' = G. ''capitel'' = Dan. ''kapitel'' = Sw. ''capitel'', < L. ''capitulum'', a chapter, lit. a little head, dim. of ''caput'' (''capit-''), head: see ''caput'', and cf. ''chapter'', ''chapiter'', doublets of ''capital''<sup>4</sup>.]   A chapter or section of a book.\n\n'''capitalisation, capitalise.''' See ''capitalization'', ''capitalize''.\n\n'''capitalism''' (kap′i-tạl-izm), ''n.''   [< ''capital''<sup>2</sup> + ''-ism''.]   '''1.''' The state of having capital or property; possession of capital.\n{{smaller block|The sense of ''capitalism'' sobered and dignified Paul de Florac.\n{{right|''Thackeray'', Newcomes, xlvi.}}}}\n'''2.''' The concentration or massing of capital in the hands of a few; also, the power or influence of large or combined capital.\n{{smaller block|Industry is carried on by the concentration of large sums of capital; it is there [in England] that ''capitalism'' has developed most largely, and has thus prepared the causes of its own destruction.\n{{right|''Orpen'', tr. of Lavelaye’s Socialism, p. 209.}}}}\n{{smaller block|The working-men find the journals out of sympathy with their aims and aspirations, and have learnt to regard them as hopelessly subservient to what they call ''capitalism''.\n{{right|''N. A. Rev.'', CXLIII. 312.}}}}\n\n'''capitalist''' (kap′i-tạl-ist), ''n.''   [< ''capital''<sup>2</sup> + ''-ist''; = F. ''capitaliste''.]   One who has capital; especially, a man of large property which is or may be employed in business.\n{{smaller block|I take the expenditure of the ''capitalist'', not the value of the capital, as my standard. {{right|''Burke'', A Regicide Peace.}}}}\n\n{{smaller block|I wish to see workmen becoming by degrees their own ''capitalists'',— sharers in all the profits and all the advantages which capital confers. {{right|''Jevons'', Social Reform, p. 119.}}}}\n\n'''capitalistic''' (kap″i-ta̤-lis′tik), ''a.''   [< ''capitalist'' + ''-ic.'']   Of or pertaining to capital or capitalists; representing or carried on by capital or capitalists; founded on or believing in capitalism: as, ''capitalistic'' production; ''capitalistic'' opinions.\n{{smaller block|He [Lassalle] tells the workingmen . . . that the great industrial centres are the germs of the future state, in which the ''capitalistic'' shall be superseded by the socialistic method of production. {{right|''G. S. Hall'', German Culture, p. 63.}}}}\n{{smaller block|The characteristic feature of the ''capitalistic'' system of production is that industry is controlled by capitalists employing free wage-labour; that is, while the capitalist owns and controls the means of production, the free labourer has lost all ownership in land and capital and has nothing to depend on but his wage. {{right|''Encyc. Brit.'', XXII. 212.}}}}\n\n'''capitalization<sup>1</sup>''' (kap″i-ta̤l-i-zā′shọn), ''n.''   [< ''capitalize''<sup>1</sup> + ''-ation.'']   The use of capital letters at the beginning of words in writing or printing. Also spelled ''capitalisation.''\n\n'''capitalization<sup>2</sup>''' (kap″i-ta̤l-i-zā′shọn), ''n.''   [< ''capitalize''<sup>2</sup> + ''-ation''; = F. ''capitalisation.'']   The act of capitalizing. {{smaller|(''a'') The application of wealth as capital, especially in large amounts, to the purposes of trade, manufactures, etc.}}\n{{smaller block|Economics, then, is not solely the science of Exchange or Value: it is also the science of ''Capitalisation.'' {{right|''Jevons'', Pol. Econ., p. 241.}}}}\n{{smaller|(''b'') The act of computing or realizing the present value of a periodical payment. (''c'') Conversion into capital: as, the creditors consented to the ''capitalization'' of half their claims. Also spelled ''capitalisation.''}}\n\n'''capitalize<sup>1</sup>''' (kap′i-tal-īz), ''v. t.''; pret. and pp. ''capitalized'', ppr. ''capitalizing''.   [< ''capital''<sup>1</sup> + ''-ize''.]   To begin with a capital letter: as, to ''capitalize'' the first word of a sentence. Also spelled ''capitalise'', and abbreviated to ''cap''.\n\n'''capitalize<sup>2</sup>''' (kap′i-tạl-īz), ''v. t.''; pret. and pp. ''capitalized'', ppr. ''capitalizing''.   [< ''capital''<sup>2</sup> + ''-ize''; = F. ''capitaliser''.]   To convert into capital or into an equivalent capital sum. {{smaller|(''a'') To convert (wealth or other property) into capital which may be used for purposes of trade, manufactures, etc. (''b'') To compute or realize the present value of in money: applied to the conversion of a periodical payment for a definite or an indefinite length of time into a single payment or capital sum: as, to ''capitalize'' a pension; to ''capitalize'' rents.}}\n{{smaller block|As to the project of ''capitalizing'' incomes, that is another affair.\n{{right|''London Times'', Jan. 22, 1856.}}}}\n{{smaller|(''c'') To convert (floating debt) into stock or shares. Also spelled ''capitalise''.}}\n\n'''capitally''' (kap′i-tạl-i), ''adv.'' '''1.''' By the loss of one’s head or life.\n{{smaller block|He was punished ''capitally''.\n{{right|''Bp. Patrick'', Paraphrases and Com., Gen. xliii. 15.}}}}\n'''2.''' In a capital manner; in a preëminent degree; excellently; finely: as, she sang ''capitally''.\n{{smaller block|Away here in the wild Balkan mountains, there is old Mr. Somebodypoff’s son, . . . who talks English ''capitally''.\n{{right|''J. Baker'', Turkey, p. 221.}}}}\n\n'''capitalness''' (kap′i-tạl-nes), ''n.'' The state or quality of being capital; preëminence. [Rare.]\n\n'''capitan-pacha''', ''n.'' See ''captain-pasha.''\n\n'''capitata''', ''n.'' Plural of ''capitatum.''\n\n'''capitate''' (kap′i-tāt), ''a.''   [< L. ''capitatus'', having a head, < ''caput'' (''capit-''), head: see ''caput.'']   '''1.''' In ''bot.'', head-shaped, or collected in a head, as a dense terminal cluster of sessile or nearly sessile flowers; having a rounded head: as, a ''capitate'' stigma.—'''2.''' In ''ornith.'', having an enlarged extremity: as, the ''capitate'' feather of a peacock’s tail.—'''3.''' In ''entom.'', suddenly enlarged at the end so as to form a ball or oval mass: applied to the antennæ of insects when this form is produced by several expanded terminal joints, as in most of the ''Curculionidæ.''\n\n'''capitation''' (kap-i-tā′shọn), ''n.''   [= F. ''capitation'', poll-tax, < LL. ''capitatio''(''n-''), the poll-tax, < L. ''caput'' (''capit-''), head: see ''caput.'']   '''1.''' Numeration by the head; a numbering of persons, as the inhabitants of a city.\n{{smaller block|“Baptize all nations” must signify all that it can signify, all that are reckoned in the ''capitations'' and accounts of a nation. {{right|''Jer. Taylor'', Works (ed. 1835), I. 127.}}}}\n'''2.''' A tax or imposition upon each head or person; a poll-tax.   ''Sir T. Browne.'' Also called a ''capitation-tax.''\n{{smaller block|No ''capitation'' or other direct tax shall be laid unless in proportion to the census or enumeration herein before directed to be taken. {{right|''Const. of U. S.''}}}}\n{{smaller|'''Capitation grant''', a grant of so much per head; specifically, in Great Britain, a grant annually paid by government to schools on account of each pupil who passes a certain test examination, and to volunteer military companies on account of such members as reach the stage of “efficients.”}}\n\n'''capitatum''' (kap-i-tā′tum), ''n.''; pl. ''capitata'' (-tä).   [NL., neut. of L. ''capitatus'', headed: see ''capitate.'']   The large capitate bone of the carpus, more fully called ''os capitatum''; the os magnum. See cut under ''hand''.\n\n'''Capitella''' (kap-i-tel′ä̤), ''n.''   [NL., fem. dim. of L. ''caput'' (''capit-''), head: see ''caput.'']   '''1.''' The typical genus of the family ''Capitellidæ'': synonymous with ''Lumbriconais.''—'''2.''' [''l. c.''] Plural of ''capitellum''.\n\n'''capitellar''' (kap-i-tel′ä̤r), ''a.''   [< L. ''capitellum'', a small head, the capital of a column, dim. of ''caput'' (''capit-''), head: see ''capitellum.'']   Of or pertaining to a capitellum.\n\n'''capitellate''' (kap-i-tel′āt), ''a.''   [< NL. ''capitellatus'', < L. ''capitellum'', a little head: see ''capitellum.'']   '''1.''' In ''bot.'', growing in small heads.—'''2.''' Having a capitellum or capitulum.\n\n'''Capitellidæ''' (kap-i-tel′i-dē), ''n. pl.''   [NL., < ''Capitella'' + ''-idæ.'']   A family of marine polychætous annelids, typified by the genus ''Capitella'', lacking parapodia, and having the vascular system reduced or wanting. Other genera of this family are ''Notomastus'' and ''Dasybranchus''.\n\n'''capitelliform''' (kap-i-tel′i-fôrm), ''a.''   [< L. ''capitellum'' (see ''capitellum'') + ''forma'', form.]   Same as ''capituliform.''\n\n'''capitellum''' (kap-i-tel′um), ''n.''; pl. ''capitella'' (-ä̤).   [L., a small head, dim. of ''caput'' (''capit-''), head: see ''caput'', ''capital''<sup>3</sup>, and ''cadet''<sup>1</sup>.]   '''1.''' In ''anat.'': {{img float|file=century v01 p0831 c3f1.png|width=159px|align=left|cap={{smaller|Lower end of Left Human Humerus (front view). ''a'', internal epicondyle; ''b'', external epicondyle; ''c'', trochlea; ''d'', capitellum.}}}} (''a'') The rounded convex articular eminence upon the distal extremity of the humerus (''capitellum humeri''), which is received in the cup-shaped head of the radius. (''b'') The head of a rib (''capitellum costæ''), as distinguished from the tuberculum or shoulder. Also called ''capitulum.''—'''2.''' In ''zoöl.'', the tentacular portion of the body or the hydranth of a hydroid polyp; that part of the hydranth which bears tentacles and appears to be analogous to a head.\n{{smaller block|The aboral pole grows out into a stalk-like part, which carries the head, and is distinguished as the ''capitellum'' or hydranth.\n{{right|''Gegenbaur'', Comp. Anat. (trans.), p. 92.}}}}\n\n'''Capitibranchia, Capitibranchiata''' (kap″i-ti-brang′ki-ä̤, -brang-ki-ā′tä̤), ''n. pl.''   [NL.: see ''capitibranchiate.'']   Same as ''Cephalobranchia.''\n\n'''capitibranchiate''' (kap″i-ti-brang′ki-āt), ''a.''   [< NL. ''capitibranchiatus'', also ''capitobranchiatus'', < L. ''caput'' (''capit-''), head, + ''branchiæ'', gills.]   Same as ''cephalobranchiate.''\n{{smaller block|In the tubicolous ''capito-branchiate'' forms. {{right|''Claus'', Zoölogy (trans.), p. 377.}}}}\n{{smaller block|In some ''capito-branchiate'' Chætopods cartilage forms a skeletal support for the gill-plumes.\n{{right|''Encyc. Brit.'', XVI. 676.}}}}<noinclude><references/></noinclude>"
+}

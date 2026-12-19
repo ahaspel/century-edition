@@ -1,0 +1,243 @@
+{
+ "volume": 1,
+ "page_number": 841,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n840.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n840.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 738,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     67,
+     153,
+     2278,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     190,
+     810,
+     1242
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     103,
+     656,
+     761,
+     1160
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     1242,
+     810,
+     2340
+    ]
+   },
+   {
+    "name": "c1f2",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     340,
+     1585,
+     810,
+     2133
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     2340,
+     810,
+     3299
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     810,
+     191,
+     1550,
+     1232
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     810,
+     1232,
+     1550,
+     2332
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     810,
+     2332,
+     1550,
+     3299
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1550,
+     191,
+     2278,
+     1204
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1550,
+     1204,
+     2278,
+     2269
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1550,
+     2269,
+     2278,
+     3299
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|caravan-boiler|815|carbon}}",
+   "c1s1": "¶\n'''caravan-boiler''' (kar′ạ-van-boi″lėr), ''n.'' An old form of steam-boiler, resembling a wagon.\n\n'''caravaneer''' (kar″ạ-van-ēr′), ''n.'' [< F. ''caravanier'' (= Sp. ''caravanero'' = Pg. ''caravaneiro''), < ''caravane'', caravan.] One who leads the camels, etc., of a caravan.\n\n'''caravansary''' (kar-ạ-van′sạ-ri), ''n.''; pl. ''caravansaries'' (-riz). [= F. ''caravanserai'', ''-serail'' = It. ''caravanserai'' = Sp. ''caravanserrallo'' = Pg. ''caravançara'' = Turk. ''kerwānsaray'' = Hind. ''kārwānsarā'', < Pers. ''kārwānsarāī'', < ''kārwān'', caravan, + ''sarāī'', a palace, a public edifice, an inn: see ''seraglio''.] In the East, a place appointed for receiving and lodging caravans; a kind of inn\n[[FIGURE]]\n{{c|{{smaller|Interior of Caravansary at Aleppo.}}}}\nwhere the caravans rest at night, being a large",
+   "c1s2": "square building, with a spacious court in the middle. {{smaller|Here travelers find shelter and accommodations, but are obliged, if they have not brought their own supplies, to procure provisions and all necessaries for both men and beasts at the neighboring bazaar. Also written ''caravanserai'', ''caravansera''.}}\n\n{{smaller block|It is a mere ''caravansary'', fit for a man of genius to lodge in, but not to live in.{{right|''O. W. Holmes'', Autocrat, i.}}}}\n\n'''caravel, carvel''' (kar′ạ-vel, kär′vel), ''n.'' [= D. ''karveel'' = G. ''krafeel'', ''cravel'' = F. ''caravelle'' = It. ''caravella'' (> Turk. ''qaravela''), < Sp. ''caravela''. also\n[[FIGURE]]\n{{c|{{smaller|Caravel, 15th century.}}}}\n''carabela'' (= Pg. ''caravela''), a caravel, dim. of ''caraba'' = Pg. ''caravo'', also ''carebo'', ''crevo'', a small vessel, < ML. ''carabus'', a kind of boat, < Gr. κάραβος, a kind of light ship (NGr. καράβι); prob. a particular use of κάραβος, a beetle, a sea-crawfish: see ''Carabus.''] ''Naut.'', the name of several kinds of vessels. {{smaller|One variety, used in Portugal, is a vessel of from 100 to 150 tons burden; another is a fishing-vessel of from 10 to 15 tons; and a third is a large Turkish ship of war. The name was also given to a small ship used by the Spaniards and Portuguese in the fifteenth and sixteenth centuries for long voyages. It was narrow at the poop}}",
+   "c1s3": "{{smaller block|and wide at the bow, and carried a double tower at its stern and a single one at its bows. It had four masts and a bowsprit, and the principal sails were lateen sails. Two of the vessels with which Columbus crossed the Atlantic and discovered America were of this description.}}\n\n{{smaller block|The king of Portingal minded to arme certaine ''Caruels'' to discouer this Spicerie. {{right|''Hakluyt’s Voyages'', I. 217.}}}}\n\n{{smaller block|The armament consisted of two ''caravels'', or light vessels without decks, and a third of larger burden.\n{{right|''Prescott'', Ferd. and Isa., i. 16.}}}}\n\n{{smaller block|<poem>The seas of our discovering over-roll\nHim and his gold; the frailer ''caravel'',\nWith what was mine, came happily to the shore.</poem>\n{{right|''Tennyson'', Columbus.}}}}\n\n¶\n'''carawala''' (kar-a-wä′lä), ''n.'' A venomous serpent of southern India and Ceylon, ''Hypnale nepa'', a viviparous species of the viperine series.\n\n'''caraway''' (kar′a-wā), ''n.'' [Also written ''carraway'', early mod. E. also ''caroway'', < Sp. ''alcarahueya'', caraway, < Ar. ''al'', the, + ''karwiyā'', ''karawiyā'', caraway-seeds, caraway-plant, prob. < Gr. κάρον, caraway, > L. ''careum'', NL. ''carum'' (> It. ''caro''—Florio), cumin, caraway. Another form is E. dial. and Sc. ''carvy'', ''carvey'', < F. ''carvi'' = It. ''carvi'' = D. ''karwei'' = MLG. ''karwe'', G. ''karve'', ''karbe'', ''karwei'' = Dan. ''karve'', < Sp. ''carvi'', short for ''alcaravea'' = Pg. ''alcaravia'', variants of the forms before mentioned, or directly from the Ar. without the article.] '''1.''' A biennial plant, ''Carum Carui'', of the natural order ''Umbelliferæ'', with a tapering root like a parsnip, which when young is used as food, but has a very strong flavor.",
+   "c2s1": "{{smaller block|It is a native of Europe and Asia, and is frequently cultivated for its fruit, or so-called seeds, which have an aromatic smell and a warm pungent taste. They are used as a carminative in medicine, and for flavoring cakes, etc., and a volatile oil is obtained from them by distillation.}}\n'''2.''' The ''Nigella sativa'' or black caraway, a ranunculaceous plant of southern Europe, the seeds of which are aromatic and used for the same purposes as common caraway.—'''3.''' Collectively, the seeds of the caraway.\n{{smaller block|Blaunderelle, or pepyns, with ''carawey'' in confite.\n{{right|''Babees Book'' (E. E. T. S.), p. 166.}}}}\n'''4†.''' A kind of sweet cake or comfit containing caraway-seeds.\n{{smaller block|<poem>Then cheese with fruite On the table set,\nWith Bisketes or ''Carowayes'', As you may get.</poem>\n{{right|''Babees Book'' (E. E. T. S.), p. 343.}}\nA dish of ''caraways.''\n{{right|''Shak.'', 2 Hen. IV., v. 3.}}}}\n'''5.''' A kind of apple. ''Mason.''\n\n¶\n'''carayne†''', ''n.'' An old form of ''carrion.''\n\n'''carbamate''' (kär′ba-māt), ''n.'' [< ''carbam(ic)'' + ''-ate''<sup>1</sup>.] A salt of carbamic acid.\n\n'''carbamic''' (kär-bam′ik), ''a.'' [< ''carb(onic)'' + ''am(ide)'' + ''-ic.''] Relating to a substituted carbonic acid containing the amide radical NH<sub>2</sub>.—'''Carbamic acid''', {{smaller|CONH<sub>2</sub>OH, an acid not known in the free state, but forming salts and ethers, as methyl carbamate, CONH<sub>2</sub>OCH<sub>3</sub>. Its ammonium salt occurs in commercial ammonium carbonate.}}\n\n'''carbamide''' (kär′ba-mid or -mīd), ''n.'' [< ''carb(on)'' + ''amide.''] '''1.''' A compound identical with urea, having the formula CO(NH<sub>2</sub>)<sub>2</sub>. {{smaller|It is found in many of the animal juices, and occurs most abundantly in urine.}}\n'''2.''' A general name for the derivatives of urea.",
+   "c2s2": "¶\n'''carbazotate''' (kär-baz′ọ̄-tāt), ''n.'' [< ''carbazot(ic)'' + ''-ate''<sup>1</sup>.] A salt formed by the union of carbazotic acid with a base.\n\n'''carbazotic''' (kär-bạ̄-zot′ik), ''a.'' [< ''carb(on)'' + ''azote'' + ''-ic.''] Composed of or pertaining to carbon and azote.—'''Carbazotic acid''', {{smaller|C<sub>6</sub>H<sub>2</sub>(NO<sub>2</sub>)<sub>3</sub>OH, picric acid; a crystallizable acid obtained by the action of nitric acid on phenol, indigo, and other animal and vegetable substances. It forms shining yellow crystals, sparingly soluble in cold water, and having an intensely bitter taste. It is used chiefly in dyeing. When silk which has been treated with a mordant of alum or cream of tartar is immersed in a solution of this acid, it is dyed a beautiful permanent yellow color; and by the use of indigo and picric acid together various shades of green are obtained. Its salts explode violently when struck.}}\n\n'''carberry''' (kär′ber″i), ''n.''; pl. ''carberries'' (-iz). The gooseberry. [North. Eng.]\n\n'''carbhydrate''' (kärb-hī′drāt), ''n.'' Same as ''carbohydrate.''\n\n'''carbide''' (kär′bid or -bīd), ''n.'' [< ''carb(on)'' + ''-ide''<sup>1</sup>.] A compound of carbon with a metal. Formerly called ''carburet.''\n\n'''carbine'''<sup>1</sup>† (kär′bīn), ''n.'' [Early mod. E. also ''carabine, carabin, carbeene,'' a musketeer, < F. ''carabin,'' “a carbine or curbeene [misprinted for ''carbeene''], an arquebuzier armed with a murrian and breastplate, and serving on horseback” (Cotgrave), mod. F. ''carabin,'' a surgeon’s apprentice, earlier OF. ''calabrin, calabrien,'' orig. one who worked a war-engine, < ''calabre,'' a war-engine: see ''calabre''<sup>2</sup>. In this sense obsolete, being replaced by ''carbineer.''] A soldier armed with a carbine; a carbineer; a musketeer.\n{{smaller block|<poem>Nay, I knew,\nHowever he wheel’d about like a loose ''carbine,''\nHe would charge home at length like a brave gentleman.</poem>}}",
+   "c2s3": "{{smaller block|{{right|''Fletcher'', Wit without Money, v. 1.}}}}\n\n¶\n'''carbine<sup>2</sup>''' (kär′bīn), ''n.'' [Formerly also ''carabine'', = D. ''karabijn'' = G. ''karabiner'' = Dan. ''karabin'' = Sw. ''karbin'', < F. ''carabine'', < It. ''carabina'' = Sp. Pg. ''carabina'' (> Ar. ''quarabīna'', ''qarbāna''), a carbine; from ''carbine''<sup>1</sup>.] '''1.''' In the sixteenth century, a firearm; one of the many names given to the lighter form of harquebuse.—'''2.''' In modern times, a short rifle, especially one adapted to the use of mounted troops.\n\n'''carbineer''' (kär-bi-nēr′), ''n.'' [= D. ''karabinier'' = Dan. ''karabiner'' = Sw. ''karbinerare'', < F. ''carabinier'' (= Sp. ''carabinero'' = Pg. ''carabineiro'' = It. ''carabiniere'', ''carabino''), < ''carabine'': see ''carbine''<sup>2</sup>.] A soldier armed with a carbine. Also formerly written ''carabineer''.\n\n'''carbine-thimble''' (kär′bīn-thim″bl), ''n.'' A stiff socket of leather fastened to a D-ring on the right side of a saddle, to hold the muzzle of a carbine.\n\n'''carbo''' (kär′bō), ''n.'' [NL. (L.); so called from their coal-black color: see ''carbon''.] A name of several black water-birds. {{smaller|(''a'') The black guillemot of the North Pacific, ''Uria carbo''. (''b'') The common cormorant, ''Phalacrocorax carbo''. (''c''†) [''cap.''] A genus of cormorants, giving name to the ''Carbonidæ''. ''Lacépède'', 1800.}}\n\n'''carbocle†''', ''n.'' A Middle English form of ''carbuncle''. ''Chaucer''.\n\n'''carbohydrate''' (kär-bō-hī′drāt), ''n.'' [< ''carbon'' + ''hydrate''.] A general name for a group of",
+   "c3s1": "organic bodies containing 6 carbon atoms or some multiple of 6, and hydrogen and oxygen in the proportion in which they form water (H<sub>2</sub>O), that is, twice as many hydrogen as oxygen atoms, as starch, sugar, and cellulose. Also ''carbhydrate''.\n\n¶\n'''carbohydrous''' (kär-bō-hī′drus), ''a.'' [< ''carbohydr(ate)'' + ''-ous''.] Pertaining to or of the nature of a carbohydrate.\n{{smaller block|Borodin . . . maintains . . . that the energy of the respiration in leafy shoots under constant external conditions is a function of the ''carbohydrous'' material which is present in the plant. {{right|''Smithsonian Report'', 1881, p. 393.}}}}\n\n'''carbolated''' (kär′bō-lā-ted), ''a.'' [< ''carbol(ic)'' + ''-ate''<sup>2</sup> + ''-ed''<sup>2</sup>.] Impregnated with carbolic acid.\n\n'''carbolic''' (kär-bol′ik), ''a.'' [< ''carb(on)'' + ''-ol'' + ''-ic''.] Pertaining to or derived from carbon or coal.—'''Carbolic acid''', {{smaller|a substance (C<sub>6</sub>H<sub>5</sub>OH) found in that part of the heavy oil of coal-tar which distils over between 329° and 374° F. From this product of coal-tar it is almost exclusively prepared. It has feeble acid properties, but in chemical structure is allied to the alcohols, and belongs to a class of compounds called ''phenols''. When pure it crystallizes in white or colorless needles, which have the odor of creosote and a burning taste. They deliquesce readily and become liquid. It is an irritant poison when taken in large doses, but in doses of from 1 to 3 grains it is used internally as a therapeutic agent. Its chief medicinal use, however, is as a disinfectant in antiseptic surgery, and as an external application to unhealthy sores, compound fractures, abscesses after they have been opened, and tissues that are exposed as a result of surgical operations. The action of the acid is not only to exclude germs that induce putrefaction, but also to destroy such as may have been admitted, for which reason it is introduced}}",
+   "c3s2": "{{smaller|into the interior of the wound. Also called ''phenic acid.''—'''Carbolic-acid paper,''' wrapping-paper saturated with stearin and carbolic acid, used for preserving meats, etc.}}\n\n'''carbolize''' (kär′bọl-īz), ''v. t.''; pret. and pp. ''carbolized'', ppr. ''carbolizing''. [< ''carbol-ic'' + ''-ize''.] To impregnate with carbolic acid. Also spelled ''carbolise''.\n\n'''carboluria''' (kär-bō-lū′ri-ä̤), ''n.'' [< ''carbolic'' + Gr. οὖρον, urine.] A condition of the urine characterized by dark discoloration, symptomatic of poisoning by carbolic acid.\n\n'''carbon''' (kär′bon), ''n.'' [= F. ''carbone'' = Sp. ''carbono'' = Pg. ''carbone'' = It. ''carbonio'', < NL. ''carbo(n-)'', carbon, mod. forms, in chem. sense; cf. F. ''charbon'' = Pr. ''carbo'' = Sp. ''carbon'' = Pg. ''carvão'' = It. ''carbone'', a coal, coal, older forms, in orig. sense; < L. ''carbo(n-)'', a coal, whether a glowing coal or a dead coal, charcoal.] '''1.''' Chemical symbol, C; atomic weight, 11.97. An element found in nature in two distinct forms: the diamond, which is extremely hard, of high specific gravity (3.5), usually colorless and transparent, with brilliant adamantine luster, and crystallizes in octahedrons; and graphite, which is very soft, of low specific gravity (2), black and opaque, with metallic luster, and crystallizes in hexagonal plates. See ''diamond'' and ''graphite''. {{smaller|Its physical properties vary greatly with its different forms. It is combustible, burning to carbonic acid (CO<sub>2</sub>). In combination it is universally distributed through the animal and vegetable kingdoms being a constituent of every living tissue. By the action of heat on such tissues, with partial or complete exclusion of air, carbon is procured in amorphous form more or less mixed with other matters. Such products are animal charcoal, lampblack, wood charcoal, coke, and gas-carbon. The number of its compounds with}}",
+   "c3s3": "{{smaller block|the other elements is endless; and at present more compounds of carbon are known, probably, than of all other elements taken together. It is present in the atmosphere as carbon dioxid, or carbonic-acid gas, and in the same form in some mineral waters; it also appears in the salts called carbonates, as calcium carbonate in coral, in the shells of many sea-animals, in the common mineral calcite, including chalk, limestone, marble, etc., and as iron carbonate in the mineral siderite, etc.}}\n\n'''2.''' The form of the diamond generally called ''carbonado''; the black diamond.—'''3.''' In ''electric lighting'', a carbon-point (see below).—{{smaller|'''Bisulphid of carbon.''' See ''bisulphid''.—'''Carbon dioxid.''' Same as ''carbonic acid'' (which see, under ''carbonic'').—'''Carbon-points,''' in ''electric lighting'', two rods of very hard, compact carbon, between which the electric arc is formed, producing a light of great brilliancy. See ''voltaic arc'', under ''arc'', and ''electric light'', under ''electric''.—'''Carbon process,''' in ''photog.'', a process of producing photographic positive pictures in a pigment composed of carbon, in order to insure their permanency. The thin paper on which the impression from the negative is taken is coated with gelatin colored with the carbon pigment, and sensitized, usually with bichromate of potash. After exposure to light under the negative it is affixed face downward upon another sheet of paper, and is plunged with it into a hot-water bath, which detaches the first paper and leaves the gelatin film uncovered. The water dissolves those portions of the film which have not been rendered insoluble by the action of light through the transparent portions of the negative upon the sensitizing medium, and the more or less insoluble portions of the film form a positive picture, which is, however, reversed in its relations of right and left. If a second transfer of the film from its support, to restore these relations in the finished print, is required, the first transfer is not made to a paper surface, but to a sheet of glass, zinc, or caoutchouc. The same end may be accomplished without the second transfer, by stripping the negative film from the glass, and printing with its face outward, by reversing the right and left of the negative by the use of a prism, or by other de-}}"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0841 c1f1.png",
+   "c1f2": "century v01 p0841 c1f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     115,
+     668,
+     749,
+     1148
+    ],
+    "caption": [
+     252,
+     1162,
+     615,
+     1185
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     114,
+     712,
+     812,
+     1152
+    ]
+   },
+   {
+    "box": [
+     352,
+     1597,
+     799,
+     2121
+    ],
+    "caption": [
+     459,
+     2135,
+     692,
+     2159
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     447,
+     1581,
+     803,
+     2127
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5611,
+    "output_tokens": 173,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 9453,
+    "output_tokens": 9720,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 39660
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|caravan-boiler|815|carbon}}</noinclude>{{nop}}'''caravan-boiler''' (kar′ạ-van-boi″lėr), ''n.'' An old form of steam-boiler, resembling a wagon.\n\n'''caravaneer''' (kar″ạ-van-ēr′), ''n.''   [< F. ''caravanier'' (= Sp. ''caravanero'' = Pg. ''caravaneiro''), < ''caravane'', caravan.]   One who leads the camels, etc., of a caravan.\n\n'''caravansary''' (kar-ạ-van′sạ-ri), ''n.''; pl. ''caravansaries'' (-riz).   [= F. ''caravanserai'', ''-serail'' = It. ''caravanserai'' = Sp. ''caravanserrallo'' = Pg. ''caravançara'' = Turk. ''kerwānsaray'' = Hind. ''kārwānsarā'', < Pers. ''kārwānsarāī'', < ''kārwān'', caravan, + ''sarāī'', a palace, a public edifice, an inn: see ''seraglio''.]   In the East, a place appointed for receiving and lodging caravans; a kind of inn\nwhere the caravans rest at night, being a large square building, with a spacious court in the middle. {{smaller|Here travelers find shelter and accommodations, but are obliged, if they have not brought their own supplies, to procure provisions and all necessaries for both men and beasts at the neighboring bazaar. Also written ''caravanserai'', ''caravansera''.}}\n\n[[File:century v01 p0841 c1f1.png|center|321px]]\n{{c|{{smaller|Interior of Caravansary at Aleppo.}}}}\n\n{{smaller block|It is a mere ''caravansary'', fit for a man of genius to lodge in, but not to live in.{{right|''O. W. Holmes'', Autocrat, i.}}}}\n\n'''caravel, carvel''' (kar′ạ-vel, kär′vel), ''n.''   [= D. ''karveel'' = G. ''krafeel'', ''cravel'' = F. ''caravelle'' = It. ''caravella'' (> Turk. ''qaravela''), < Sp. ''caravela''. also {{img float|file=century v01 p0841 c1f2.png|width=229px|align=right|cap={{smaller|Caravel, 15th century.}}}} ''carabela'' (= Pg. ''caravela''), a caravel, dim. of ''caraba'' = Pg. ''caravo'', also ''carebo'', ''crevo'', a small vessel, < ML. ''carabus'', a kind of boat, < Gr. κάραβος, a kind of light ship (NGr. καράβι); prob. a particular use of κάραβος, a beetle, a sea-crawfish: see ''Carabus.'']   ''Naut.'', the name of several kinds of vessels. {{smaller|One variety, used in Portugal, is a vessel of from 100 to 150 tons burden; another is a fishing-vessel of from 10 to 15 tons; and a third is a large Turkish ship of war. The name was also given to a small ship used by the Spaniards and Portuguese in the fifteenth and sixteenth centuries for long voyages. It was narrow at the poop and wide at the bow, and carried a double tower at its stern and a single one at its bows. It had four masts and a bowsprit, and the principal sails were lateen sails. Two of the vessels with which Columbus crossed the Atlantic and discovered America were of this description.}}\n\n{{smaller block|The king of Portingal minded to arme certaine ''Caruels'' to discouer this Spicerie. {{right|''Hakluyt’s Voyages'', I. 217.}}}}\n\n{{smaller block|The armament consisted of two ''caravels'', or light vessels without decks, and a third of larger burden.\n{{right|''Prescott'', Ferd. and Isa., i. 16.}}}}\n\n<poem>The seas of our discovering over-roll\nHim and his gold; the frailer ''caravel'',\nWith what was mine, came happily to the shore.</poem>\n{{smaller block|{{right|''Tennyson'', Columbus.}}}}\n\n'''carawala''' (kar-a-wä′lä), ''n.'' A venomous serpent of southern India and Ceylon, ''Hypnale nepa'', a viviparous species of the viperine series.\n\n'''caraway''' (kar′a-wā), ''n.''   [Also written ''carraway'', early mod. E. also ''caroway'', < Sp. ''alcarahueya'', caraway, < Ar. ''al'', the, + ''karwiyā'', ''karawiyā'', caraway-seeds, caraway-plant, prob. < Gr. κάρον, caraway, > L. ''careum'', NL. ''carum'' (> It. ''caro''—Florio), cumin, caraway. Another form is E. dial. and Sc. ''carvy'', ''carvey'', < F. ''carvi'' = It. ''carvi'' = D. ''karwei'' = MLG. ''karwe'', G. ''karve'', ''karbe'', ''karwei'' = Dan. ''karve'', < Sp. ''carvi'', short for ''alcaravea'' = Pg. ''alcaravia'', variants of the forms before mentioned, or directly from the Ar. without the article.]   '''1.''' A biennial plant, ''Carum Carui'', of the natural order ''Umbelliferæ'', with a tapering root like a parsnip, which when young is used as food, but has a very strong flavor. {{smaller block|It is a native of Europe and Asia, and is frequently cultivated for its fruit, or so-called seeds, which have an aromatic smell and a warm pungent taste. They are used as a carminative in medicine, and for flavoring cakes, etc., and a volatile oil is obtained from them by distillation.}}\n'''2.''' The ''Nigella sativa'' or black caraway, a ranunculaceous plant of southern Europe, the seeds of which are aromatic and used for the same purposes as common caraway.—'''3.''' Collectively, the seeds of the caraway.\n{{smaller block|Blaunderelle, or pepyns, with ''carawey'' in confite.\n{{right|''Babees Book'' (E. E. T. S.), p. 166.}}}}\n'''4†.''' A kind of sweet cake or comfit containing caraway-seeds.\n{{smaller block|<poem>Then cheese with fruite On the table set,\nWith Bisketes or ''Carowayes'', As you may get.</poem>\n{{right|''Babees Book'' (E. E. T. S.), p. 343.}}}}\n{{smaller block|A dish of ''caraways.''\n{{right|''Shak.'', 2 Hen. IV., v. 3.}}}}\n'''5.''' A kind of apple.   ''Mason.''\n\n'''carayne†''', ''n.'' An old form of ''carrion.''\n\n'''carbamate''' (kär′ba-māt), ''n.''   [< ''carbam(ic)'' + ''-ate''<sup>1</sup>.]   A salt of carbamic acid.\n\n'''carbamic''' (kär-bam′ik), ''a.''   [< ''carb(onic)'' + ''am(ide)'' + ''-ic.'']   Relating to a substituted carbonic acid containing the amide radical NH<sub>2</sub>.—'''Carbamic acid''', {{smaller|CONH<sub>2</sub>OH, an acid not known in the free state, but forming salts and ethers, as methyl carbamate, CONH<sub>2</sub>OCH<sub>3</sub>. Its ammonium salt occurs in commercial ammonium carbonate.}}\n\n'''carbamide''' (kär′ba-mid or -mīd), ''n.''   [< ''carb(on)'' + ''amide.'']   '''1.''' A compound identical with urea, having the formula CO(NH<sub>2</sub>)<sub>2</sub>. {{smaller|It is found in many of the animal juices, and occurs most abundantly in urine.}}\n'''2.''' A general name for the derivatives of urea.\n\n'''carbazotate''' (kär-baz′ọ̄-tāt), ''n.''   [< ''carbazot(ic)'' + ''-ate''<sup>1</sup>.]   A salt formed by the union of carbazotic acid with a base.\n\n'''carbazotic''' (kär-bạ̄-zot′ik), ''a.''   [< ''carb(on)'' + ''azote'' + ''-ic.'']   Composed of or pertaining to carbon and azote.—'''Carbazotic acid''', {{smaller|C<sub>6</sub>H<sub>2</sub>(NO<sub>2</sub>)<sub>3</sub>OH, picric acid; a crystallizable acid obtained by the action of nitric acid on phenol, indigo, and other animal and vegetable substances. It forms shining yellow crystals, sparingly soluble in cold water, and having an intensely bitter taste. It is used chiefly in dyeing. When silk which has been treated with a mordant of alum or cream of tartar is immersed in a solution of this acid, it is dyed a beautiful permanent yellow color; and by the use of indigo and picric acid together various shades of green are obtained. Its salts explode violently when struck.}}\n\n'''carberry''' (kär′ber″i), ''n.''; pl. ''carberries'' (-iz). The gooseberry.   [North. Eng.]\n\n'''carbhydrate''' (kärb-hī′drāt), ''n.'' Same as ''carbohydrate.''\n\n'''carbide''' (kär′bid or -bīd), ''n.''   [< ''carb(on)'' + ''-ide''<sup>1</sup>.]   A compound of carbon with a metal. Formerly called ''carburet.''\n\n'''carbine'''<sup>1</sup>† (kär′bīn), ''n.''   [Early mod. E. also ''carabine, carabin, carbeene,'' a musketeer, < F. ''carabin,'' “a carbine or curbeene [misprinted for ''carbeene''], an arquebuzier armed with a murrian and breastplate, and serving on horseback” (Cotgrave), mod. F. ''carabin,'' a surgeon’s apprentice, earlier OF. ''calabrin, calabrien,'' orig. one who worked a war-engine, < ''calabre,'' a war-engine: see ''calabre''<sup>2</sup>. In this sense obsolete, being replaced by ''carbineer.'']   A soldier armed with a carbine; a carbineer; a musketeer.\n{{smaller block|<poem>Nay, I knew,\nHowever he wheel’d about like a loose ''carbine,''\nHe would charge home at length like a brave gentleman.</poem> {{right|''Fletcher'', Wit without Money, v. 1.}}}}\n\n'''carbine<sup>2</sup>''' (kär′bīn), ''n.''   [Formerly also ''carabine'', = D. ''karabijn'' = G. ''karabiner'' = Dan. ''karabin'' = Sw. ''karbin'', < F. ''carabine'', < It. ''carabina'' = Sp. Pg. ''carabina'' (> Ar. ''quarabīna'', ''qarbāna''), a carbine; from ''carbine''<sup>1</sup>.]   '''1.''' In the sixteenth century, a firearm; one of the many names given to the lighter form of harquebuse.—'''2.''' In modern times, a short rifle, especially one adapted to the use of mounted troops.\n\n'''carbineer''' (kär-bi-nēr′), ''n.''   [= D. ''karabinier'' = Dan. ''karabiner'' = Sw. ''karbinerare'', < F. ''carabinier'' (= Sp. ''carabinero'' = Pg. ''carabineiro'' = It. ''carabiniere'', ''carabino''), < ''carabine'': see ''carbine''<sup>2</sup>.]   A soldier armed with a carbine. Also formerly written ''carabineer''.\n\n'''carbine-thimble''' (kär′bīn-thim″bl), ''n.'' A stiff socket of leather fastened to a D-ring on the right side of a saddle, to hold the muzzle of a carbine.\n\n'''carbo''' (kär′bō), ''n.''   [NL. (L.); so called from their coal-black color: see ''carbon''.]   A name of several black water-birds. {{smaller|(''a'') The black guillemot of the North Pacific, ''Uria carbo''. (''b'') The common cormorant, ''Phalacrocorax carbo''. (''c''†) [''cap.''] A genus of cormorants, giving name to the ''Carbonidæ''.   ''Lacépède'', 1800.}}\n\n'''carbocle†''', ''n.'' A Middle English form of ''carbuncle''.   ''Chaucer''.\n\n'''carbohydrate''' (kär-bō-hī′drāt), ''n.''   [< ''carbon'' + ''hydrate''.]   A general name for a group of organic bodies containing 6 carbon atoms or some multiple of 6, and hydrogen and oxygen in the proportion in which they form water (H<sub>2</sub>O), that is, twice as many hydrogen as oxygen atoms, as starch, sugar, and cellulose. Also ''carbhydrate''.\n\n'''carbohydrous''' (kär-bō-hī′drus), ''a.''   [< ''carbohydr(ate)'' + ''-ous''.]   Pertaining to or of the nature of a carbohydrate.\n{{smaller block|Borodin . . . maintains . . . that the energy of the respiration in leafy shoots under constant external conditions is a function of the ''carbohydrous'' material which is present in the plant. {{right|''Smithsonian Report'', 1881, p. 393.}}}}\n\n'''carbolated''' (kär′bō-lā-ted), ''a.''   [< ''carbol(ic)'' + ''-ate''<sup>2</sup> + ''-ed''<sup>2</sup>.]   Impregnated with carbolic acid.\n\n'''carbolic''' (kär-bol′ik), ''a.''   [< ''carb(on)'' + ''-ol'' + ''-ic''.]   Pertaining to or derived from carbon or coal.—'''Carbolic acid''', {{smaller|a substance (C<sub>6</sub>H<sub>5</sub>OH) found in that part of the heavy oil of coal-tar which distils over between 329° and 374° F. From this product of coal-tar it is almost exclusively prepared. It has feeble acid properties, but in chemical structure is allied to the alcohols, and belongs to a class of compounds called ''phenols''. When pure it crystallizes in white or colorless needles, which have the odor of creosote and a burning taste. They deliquesce readily and become liquid. It is an irritant poison when taken in large doses, but in doses of from 1 to 3 grains it is used internally as a therapeutic agent. Its chief medicinal use, however, is as a disinfectant in antiseptic surgery, and as an external application to unhealthy sores, compound fractures, abscesses after they have been opened, and tissues that are exposed as a result of surgical operations. The action of the acid is not only to exclude germs that induce putrefaction, but also to destroy such as may have been admitted, for which reason it is introduced into the interior of the wound. Also called ''phenic acid.''—'''Carbolic-acid paper,''' wrapping-paper saturated with stearin and carbolic acid, used for preserving meats, etc.}}\n\n'''carbolize''' (kär′bọl-īz), ''v. t.''; pret. and pp. ''carbolized'', ppr. ''carbolizing''.   [< ''carbol-ic'' + ''-ize''.]   To impregnate with carbolic acid. Also spelled ''carbolise''.\n\n'''carboluria''' (kär-bō-lū′ri-ä̤), ''n.''   [< ''carbolic'' + Gr. οὖρον, urine.]   A condition of the urine characterized by dark discoloration, symptomatic of poisoning by carbolic acid.\n\n'''carbon''' (kär′bon), ''n.''   [= F. ''carbone'' = Sp. ''carbono'' = Pg. ''carbone'' = It. ''carbonio'', < NL. ''carbo(n-)'', carbon, mod. forms, in chem. sense; cf. F. ''charbon'' = Pr. ''carbo'' = Sp. ''carbon'' = Pg. ''carvão'' = It. ''carbone'', a coal, coal, older forms, in orig. sense; < L. ''carbo(n-)'', a coal, whether a glowing coal or a dead coal, charcoal.]   '''1.''' Chemical symbol, C; atomic weight, 11.97. An element found in nature in two distinct forms: the diamond, which is extremely hard, of high specific gravity (3.5), usually colorless and transparent, with brilliant adamantine luster, and crystallizes in octahedrons; and graphite, which is very soft, of low specific gravity (2), black and opaque, with metallic luster, and crystallizes in hexagonal plates. See ''diamond'' and ''graphite''. {{smaller|Its physical properties vary greatly with its different forms. It is combustible, burning to carbonic acid (CO<sub>2</sub>). In combination it is universally distributed through the animal and vegetable kingdoms being a constituent of every living tissue. By the action of heat on such tissues, with partial or complete exclusion of air, carbon is procured in amorphous form more or less mixed with other matters. Such products are animal charcoal, lampblack, wood charcoal, coke, and gas-carbon. The number of its compounds with the other elements is endless; and at present more compounds of carbon are known, probably, than of all other elements taken together. It is present in the atmosphere as carbon dioxid, or carbonic-acid gas, and in the same form in some mineral waters; it also appears in the salts called carbonates, as calcium carbonate in coral, in the shells of many sea-animals, in the common mineral calcite, including chalk, limestone, marble, etc., and as iron carbonate in the mineral siderite, etc.}}\n\n'''2.''' The form of the diamond generally called ''carbonado''; the black diamond.—'''3.''' In ''electric lighting'', a carbon-point (see below).—{{smaller|'''Bisulphid of carbon.''' See ''bisulphid''.—'''Carbon dioxid.''' Same as ''carbonic acid'' (which see, under ''carbonic'').—'''Carbon-points,''' in ''electric lighting'', two rods of very hard, compact carbon, between which the electric arc is formed, producing a light of great brilliancy. See ''voltaic arc'', under ''arc'', and ''electric light'', under ''electric''.—'''Carbon process,''' in ''photog.'', a process of producing photographic positive pictures in a pigment composed of carbon, in order to insure their permanency. The thin paper on which the impression from the negative is taken is coated with gelatin colored with the carbon pigment, and sensitized, usually with bichromate of potash. After exposure to light under the negative it is affixed face downward upon another sheet of paper, and is plunged with it into a hot-water bath, which detaches the first paper and leaves the gelatin film uncovered. The water dissolves those portions of the film which have not been rendered insoluble by the action of light through the transparent portions of the negative upon the sensitizing medium, and the more or less insoluble portions of the film form a positive picture, which is, however, reversed in its relations of right and left. If a second transfer of the film from its support, to restore these relations in the finished print, is required, the first transfer is not made to a paper surface, but to a sheet of glass, zinc, or caoutchouc. The same end may be accomplished without the second transfer, by stripping the negative film from the glass, and printing with its face outward, by reversing the right and left of the negative by the use of a prism, or by other de-}}<noinclude><references/></noinclude>"
+}

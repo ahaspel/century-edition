@@ -1,0 +1,378 @@
+{
+ "volume": 1,
+ "page_number": 800,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n799.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n799.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 743,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     117,
+     149,
+     2337,
+     190
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     190,
+     861,
+     1253
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     384,
+     287,
+     851,
+     676
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     1253,
+     861,
+     2351
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     2351,
+     861,
+     3303
+    ]
+   },
+   {
+    "name": "c1f2",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     125,
+     2856,
+     576,
+     3255
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     861,
+     183,
+     1604,
+     1117
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     931,
+     793,
+     1520,
+     1083
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     861,
+     1117,
+     1604,
+     1578
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     861,
+     1578,
+     1604,
+     2528
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     861,
+     2528,
+     1604,
+     3303
+    ]
+   },
+   {
+    "name": "c2f2",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     902,
+     2576,
+     1518,
+     3014
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     185,
+     2337,
+     1215
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     1215,
+     2337,
+     2182
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1908,
+     1488,
+     2337,
+     1770
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     2182,
+     2337,
+     3144
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     3144,
+     2337,
+     3303
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Calypte|774|camaieu}}",
+   "c1s1": "as on the throat, and the gorget prolonged into a ruff. Two species, ''C. annæ'' and ''C. costæ'', inhabit California and Mexico.\n[[FIGURE]]\n{{c|{{smaller|Helmet Humming-bird (''Calypte costæ'').}}}}\n\n¶\n'''calypter''' (ka-lip′tėr), ''n.'' Same as ''calyptra'', 1.\n\n'''Calypteratæ''' (ka-lip-tẹ-rā′tē), ''n. pl.'' See ''Calyptratæ.''\n\n'''calypteria''' (kal-ip-tē′ri-ä), ''n. pl.'' [NL., < Gr. καλυπτήριον, a covering, < καλύπτειν, cover.] In ''ornith.'', tail-coverts; the feathers, usually small, at the base of a bird’s tail, underlying and overlying the rectrices. ''Illiger; Sundevall.'' See ''covert.''\n\n'''calypto-.''' [< Gr. καλυπτός, covered, verbal adj. of καλύπτειν, cover, hide.] An element in many compound words of Greek origin, meaning hidden, covered; specifically, hooped; hidden by being invested or covered over with a calyptra or something like one: synonymous with ''crypto-'', but more specific, ''crypto-'' denoting any mode of concealment.\n\n'''Calyptoblastea''' (ka-lip-tọ̄-blas′tē-ä), ''n. pl.'' [NL., < Gr. καλυπτός, covered, + βλαστός, germ.] An order of permanently attached hydroid hydrozoans, with a hydriform trophosome, and hy-",
+   "c1s2": "drothecæ and gonangia. {{smaller|The polypites are united by a cœnosarc, and are invested with a chitinous polypary or perisarc. Synonymous with ''Campanulariæ''.}}\n\n'''calyptoblastic''' (ka-lip-tō-blas′tik), ''a.'' [As ''Calyptoblast-ea'' + ''-ic''.] Of or pertaining to the ''Calyptoblastea''; having the generative buds in a capsule.—'''Calyptoblastic hydroids,''' {{smaller|those hydroids whose gonophores are covered with a gonotheca. They include the campanularian and sertularian hydroids and their allies, as distinguished from the tubularian hydroids.}}\n\n'''Calyptocephalus''' (ka-lip-tō-sef′a-lus), ''n.'' [NL., < Gr. καλυπτός, covered, + κεφαλή, head.] '''1.''' A genus of toads, of the family ''Cystignathidæ'', having the skull most extensively ossified, the ossification involving the derm and overarching the temporal fossæ, whence the name. ''C. gayi'', the type-form, is a large, green, web-footed Chilian species.—'''2.''' In ''entom.'', a genus of lampyrid beetles, founded by Gray in 1832, having the head entirely covered by the prothorax, and from 3 to 10 bipectinate antennal joints. {{smaller|The few species, averaging about 10 millimeters in length, inhabit the tropical and subtropical regions of the new world; one, ''C. bifarius'', is found in the United States.}}\n\n'''calyptocrinid''' (ka-lip-tō-krin′id), ''n.'' A crinoid of the family ''Calyptocrinidæ'' or ''Eucalyptocrinidæ''.\n\n'''Calyptocrinidæ''' (ka-lip-tō-krin′i-dē), ''n. pl.'' [NL., abbr. of ''Eucalyptocrinidæ''.] Same as ''Eucalyptocrinidæ''.\n\n'''Calyptomena''' (kal-ip-tom′e-nä), ''n.'' [NL. (so called because their green plumage hides them in the foliage), < Gr. καλυπτομένη, fem. of καλυπτόμενος, ppr. pass. of καλύπτειν, cover, hide.] A genus of birds, of the family ''Eurylæmidæ''. {{smaller|''C. viridis'', the only species, inhabits Java and Borneo. The genus is sometimes made the type of a subfamily ''Calypto-''}}",
+   "c1s3": "''meninæ.''\n\n¶\n'''Calyptomera''' (ka-lip-tọ̄-mē′rä̤), ''n. pl.'' [NL., < Gr. καλυπτός, covered, + μηρός, thigh.] A division of cladocerous crustaceans, a suborder of ''Cladocera'', having a well-developed shell including the limbs, and broad lamellar ambulatory feet, not distinctly segmented: contrasted with ''Gymnomera''. It contains such families as ''Daphniidæ'' and ''Lynceidæ''.\n\n'''calyptomerous''' (ka-lip-tọ̄-mē′rus), ''a.'' Of or pertaining to the ''Calyptomera''.\n\n'''calyptopis''' (ka-lip′tọ̄-pis), ''n.'' [NL., < Gr. καλυπτός, covered, + ὄψ, eye, face.] The zoëa-stage of a schizopodous crustacean, as in members of the genus ''Euphausia''. ''Dana.''\n\n'''Calyptorhynchus''' (ka-lip-tọ̄-ring′kus), ''n.'' [NL.,\n[[FIGURE]]\n{{c|{{smaller|Calyptras.<br>''a'', conical; ''b'', dimidiate; ''c'', mitriform.}}}}\n< Gr. καλυπτός, covered, + ῥύγχος, snout, beak, bill.] A genus of cockatoos having the beak buried in the feathers, whence the name. {{smaller|It contains the black cockatoos or cockateels of Australia, such as ''C. banksi'', ''C. funereus'', etc.}}",
+   "c2s1": "{{smaller block|The genus sometimes gives name to a subfamily ''Calyptorhynchinæ'', including the genus ''Callocephalon'' (which see).}}\n\n'''calyptra''' (ka-lip′trä̤), ''n.'' [NL., < Gr. καλύπτρα, a veil, < καλύπτειν, cover, hide.] '''1.''' A hood; a covering; a lid. {{smaller|Specifically, in ''bot.'': (''a'') The hood of the theca or capsule of mosses. It is the archegonium which has continued to grow and has been carried up by the elongation of the peduncle of the capsule. In liverworts the archegonium is burst through by the growing peduncle, and remains at its base. (''b'') Any hood-like body connected with the organs of fructification in flowering plants. In ''Pileanthus'' it covers over the flower and is formed of united bracts; in ''Eucalyptus'' and ''Eudesmia'' it is simply a lid or operculum to the stamens. Also called ''calypter''. See cut in preceding column.}} '''2.''' [''cap.''] In ''zoöl.'': (''a'') Same as ''Calyptræa''. (''b'') A genus of lepidopterous insects. (''c'') A genus of cœlenterates.\n\n'''Calyptræa''' (kal-ip-trē′ä̤), ''n.'' [NL., < Gr. καλύπτρα, a veil, < καλύπτειν, cover.] The typical genus of the family ''Calyptræidæ'', containing the\n[[FIGURE]]\n{{c|{{smaller|1. ''Calyptræa'' (''Trochita'') ''radians''. 2. ''Calyptræa dillwynni''.}}}}",
+   "c2s2": "cup-and-saucer limpets. ''Lamarck'', 1799. See also cut under ''limpet''.\n\n¶\n'''calyptræid''' (kal-ip-trē′id), ''n.'' A gastropod of the family ''Calyptræidæ.''\n\n'''Calyptræidæ''' (kal-ip-trē′i-dē), ''n. pl.'' [NL., < ''Calyptræa'' + ''-idæ.''] A family of prosobranchiate gastropodous mollusks, including the bonnet-shells, chambered limpets, slipper-limpets, and cup-and-saucer limpets.\n\n'''Calyptratæ''' (kal-ip-trā′tē), ''n. pl.'' [NL., fem. pl. of ''calyptratus'', < Gr. καλύπτρα, a veil.] A division of the family ''Muscidæ'', containing flies with tegulæ or membranous scales above the halteres: contrasted with ''Acalyptratæ.'' Also",
+   "c2s3": "''Calypteratæ.''\n\n'''calyptrate''' (ka-lip′trāt), ''a.'' [< ''calyptra'' + ''-ate''<sup>1</sup>.] '''1.''' In ''bot.'', furnished with a calyptra, as a capsule or a flower; resembling a calyptra, as a calyx that comes off like a lid or an extinguisher. See cut under ''calyptra.''—'''2.''' In ''zoöl.'', invested or covered with some part or organ like a calyptra or calyx; operculate.\n\n'''calyptriform''' (ka-lip′tri-fôrm), ''a.'' [< NL. ''calyptra'', q. v., + L. ''forma'', shape.] Having the form of a calyptra; opercular.\n\n'''calyptrimorphous''' (ka-lip-tri-môr′fus), ''a.'' [< Gr. καλύπτρα, a veil, + μορφή, shape.] Having the form of a hood or lid; calyptriform.\n\n'''calyptrogen''' (ka-lip′trō-jen), ''n.'' [< Gr. καλύπτρα, a veil, cover, + -γενής, producing: see ''-gen.''] In ''bot.'', the root-cap; a series of large cells forming a cap-like covering for the terminal growing-point of a root.\n\n'''calyx''' (kā′liks), ''n.''; pl. ''calyxes'', ''calyces'' (kā′lik-sez, kal′i-sēz). [< L. ''calyx'', pl. ''calyces'', < Gr. κάλυξ, pl. κάλυκες, the cup of a flower, the calyx, a husk, seed-vessel, < καλύπτειν, cover; cf. κύλιξ, a cup, and L. ''calix'', a cup (> E. ''calice'' and ''chalice'', q. v.). In modern use the L. ''calyx'', Gr. κάλυξ, a calyx, and its derivatives, are often confused with L. ''calix'', a cup, and its derivatives.] '''1.''' In ''bot.'', in general, the outer set of the envelops which form the perianth of a flower. {{smaller|It is usually more herbaceous and leaf-like than the corolla, but it is}}",
+   "c2s4": "often highly colored and corolla-like, and is sometimes the\n[[FIGURE]]\n{{c|{{smaller|Calyxes.<br>''a'', ''a'', ''a'', trisepalous calyx of ''Actæa;'' ''b'', gamosepalous calyx of ''Bryophyllum;'' ''c'', ''c'', bilabiate calyx of ''Salvia.''}}}}\nfirst to fall. It may form the entire perianth, no corolla being present; or when there are several whorls of envelops, they may so grade into each other that the calyx cannot be strictly separated from the bracts without and the petals within. The parts of a calyx when distinct are called sepals, and it is disepalous, trisepalous, etc., according to their number. When they are more or less co-",
+   "c3s1": "{{smaller|alescent into a cup or tube, it is said to be gamosepalous or monosepalous, and may be regular or irregular, or variously toothed, cleft, or divided, and either free from the ovary or adnate to it.}}\n\n'''2.''' In ''human anat.'', one of the cup-like or infundibuliform beginnings of the ureter in the pelvis of the kidney, surrounding the apices of the Malpighian pyramids, each receiving usually more than one pyramid. {{smaller|There are from seven to thirteen such calyces, converging and uniting in three infundibula, which in turn combine to form the pelvis. [In this sense ''calyx'' is generally found in the plural form, ''calyces'' or (incorrectly) ''calices''.]}}\n\n'''3.''' In ''zoöl.'': (''a'') The cup at the base of the ciliated tentacles on the lophophore or oral disk of polyzoans. See ''Plumatella.'' (''b'') The pedicellated Graafian follicle, ovarian capsule, or ovisac of a bird, consisting of two membranes of lax tissue and blood-vessels, rupturing at a point called the stigma to discharge the ovum, then collapsing, and finally becoming absorbed. (''c'') In crinoids, the cup at the summit of the stalk or stem, whence the brachia radiate and on the surface of which is the mouth. {{smaller|The base of the calyx is the summit of the stem, which may be a modified joint or ossicle composed of confluent joints. See cut under ''Crinoidea''.}} (''d'') In ''Hydrozoa'', a generative capsule developed in the axils of a branched hydroid stock, containing either medusa-buds or sexual organs. (''e'') Some other calyciform or cup-shaped part or organ of an animal.\n\n'''calzoons†''', ''n. pl.'' See ''calsons.''\n\n'''cam<sup>1</sup>''' (kam), ''n.'' [A dial. form of ''comb''<sup>1</sup>, < ME. ''camb'', < AS. ''camb'' = D. ''kam'' = G. ''kamm'' = Dan.",
+   "c3s2": "Sw. ''kam'', etc., a comb; also applied to several mechanical devices, as D. ''kam'', a bridge, sley, = G. ''kamm'', a cog (''kamm-rad'', a cog-wheel), = Dan. ''kam'', a cog, bit, ridge (''kam-hjul'', a cog-wheel): see ''comb''<sup>1</sup>.] '''1.''' A comb. [Prov. Eng.] —'''2.''' A ridge, hedge, or long earthen mound. [North. Eng.] —'''3.''' In ''mach.'', a device for converting a regular rotary motion into an irregular, fast and slow, intermittent rotary or reciprocating motion. {{smaller|It properly includes the cam-wheel, plain or geared, the cam-shaft, the heart-wheel, the wiper, the wiper-wheel, and the eccentric. The simplest form is that of a heart-shaped, lobe-shaped, or otherwise eccentric wheel, which imparts motion to another wheel either by means of gearing or by rolling contact. Instead of following the irregular face of the}}\n[[FIGURE]]\n{{c|{{smaller|Cams.}}}}\n{{smaller block|1. Elliptical cam, used for giving motion to the levers of punching- and shearing-machines. 2. The heart-cam or heart-wheel, much used in cotton-machinery to produce a regular ascent and descent of the rail on which the spindles are situated. 3. Form of cam much used in iron-works for setting in motion the tilt-hammers.}}\n{{smaller|cam-wheel, the friction-wheel may travel in a curved race or guiding path on the side of a cam-disk, as in the cam-wheel of a harvester. In another form of cam the face of the wheel is cut into gears or into projecting teeth that may engage another gear, or an arm or a pinion upon a shaft, to give a quickly changing rising and falling motion. Such cams are also called ''wiper-wheels'', and are used to}}",
+   "c3s3": "{{smaller block|operate stamps and tilt-hammers. The heart-wheel accomplishes the same object, but in a less abrupt manner, while eccentric cams of various shapes may impart a slow thrust and quick return, as in many machine-tools. The wiper, a cam-shaped arm, is very generally used to operate the valves of beam-engines. The cam in some of its forms appears in a great variety of machines, wherever an irregular speed or motion or a rapid reciprocating motion is required, as in the harvester, printing-press, sewing-machine, etc. A cam-shaft is a shaft having tumblers or wipers. The heart-wheel is a heart-shaped cam. (See ''eccentric.'') Cams for determining motion for cutting and tracing, as in certain machines, are called ''shaper-plates.''—'''Solid cam''', a form of cam employed when the series of changes in velocity and direction required are too numerous to be included in a single rotation of a cam-plate. The cam is formed on the surface of a cone, either parallel to the axis or spirally, and the cone as it revolves is made to travel also in the direction of its axis by means of a screw.}}\n\n'''cam<sup>2</sup>†''' (kam), ''a.'' [Also written ''kam;'' < W. Ir. Gael. ''cam'', crooked. Cf. ''gamb'', ''jamb''.] Crooked; bent or bending.—{{smaller|'''Clean cam''', wholly awry; entirely away from the purpose.}}\n{{smaller block|This is ''clean kam.''\n{{right|''Shak.'', Cor., iii. 1.}}}}\n\n'''Cama''', ''n.'' See ''Chama.''\n\n'''Camacea''' (ka-mā′sē-ä̤), ''n. pl.'' See ''Chamacea.''\n\n'''camaieu''' (kam′ī-ū), ''n.'' [Also written ''camayeu;'' < F. ''camaïeu'' = It. ''cammeo'', > E. ''cameo'', q. v.] '''1.''' A cameo.—'''2.''' In the ''arts:'' (''a'') A painting executed in a single color, varied only by shades, as of gray, when it is called ''en grisaille'', or in yellow, ''en cirage;'' a monochrome painting. (''b'') A painting in two or three tints, as of brown, red, yellow, or green, in which the natural hues",
+   "c3s4": "of the objects represented are not rendered. (''c'') A species of printing with several blocks, of uniform tint, or of two or three pale tints, and tones of different degrees of intensity, which produces the effect of a stump- or pencil-draw-"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0800 c1f1.png",
+   "c1f2": "century v01 p0800 c1f2.png",
+   "c2f1": "century v01 p0800 c2f1.png",
+   "c2f2": "century v01 p0800 c2f2.png",
+   "c3f1": "century v01 p0800 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     396,
+     299,
+     839,
+     664
+    ],
+    "caption": [
+     399,
+     685,
+     813,
+     709
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     452,
+     230,
+     849,
+     675
+    ]
+   },
+   {
+    "box": [
+     943,
+     805,
+     1508,
+     1071
+    ],
+    "caption": [
+     908,
+     1082,
+     1561,
+     1105
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     936,
+     796,
+     1574,
+     1100
+    ]
+   },
+   {
+    "box": [
+     1920,
+     1500,
+     2336,
+     1758
+    ],
+    "caption": [
+     1921,
+     1771,
+     2336,
+     1978
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1919,
+     1426,
+     2332,
+     1789
+    ]
+   },
+   {
+    "box": [
+     914,
+     2588,
+     1506,
+     3002
+    ],
+    "caption": [
+     902,
+     3012,
+     1562,
+     3085
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     908,
+     2590,
+     1574,
+     2989
+    ]
+   },
+   {
+    "box": [
+     137,
+     2868,
+     564,
+     3243
+    ],
+    "caption": [
+     169,
+     3241,
+     564,
+     3293
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     130,
+     2825,
+     662,
+     3247
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    2,
+    0
+   ],
+   "2": [
+    2,
+    1
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 9417,
+    "output_tokens": 423,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 9591,
+    "output_tokens": 10010,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right",
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Calypte|774|camaieu}}</noinclude>as on the throat, and the gorget prolonged into a ruff. Two species, ''C. annæ'' and ''C. costæ'', inhabit California and Mexico. {{img float|file=century v01 p0800 c1f1.png|width=226px|align=right|cap={{smaller|Helmet Humming-bird (''Calypte costæ'').}}}}\n\n'''calypter''' (ka-lip′tėr), ''n.'' Same as ''calyptra'', 1.\n\n'''Calypteratæ''' (ka-lip-tẹ-rā′tē), ''n. pl.'' See ''Calyptratæ.''\n\n'''calypteria''' (kal-ip-tē′ri-ä), ''n. pl.''   [NL., < Gr. καλυπτήριον, a covering, < καλύπτειν, cover.]   In ''ornith.'', tail-coverts; the feathers, usually small, at the base of a bird’s tail, underlying and overlying the rectrices.   ''Illiger; Sundevall.'' See ''covert.''\n\n'''calypto-.'''   [< Gr. καλυπτός, covered, verbal adj. of καλύπτειν, cover, hide.]   An element in many compound words of Greek origin, meaning hidden, covered; specifically, hooped; hidden by being invested or covered over with a calyptra or something like one: synonymous with ''crypto-'', but more specific, ''crypto-'' denoting any mode of concealment.\n\n'''Calyptoblastea''' (ka-lip-tọ̄-blas′tē-ä), ''n. pl.''   [NL., < Gr. καλυπτός, covered, + βλαστός, germ.]   An order of permanently attached hydroid hydrozoans, with a hydriform trophosome, and hydrothecæ and gonangia. {{smaller|The polypites are united by a cœnosarc, and are invested with a chitinous polypary or perisarc. Synonymous with ''Campanulariæ''.}}\n\n'''calyptoblastic''' (ka-lip-tō-blas′tik), ''a.''   [As ''Calyptoblast-ea'' + ''-ic''.]   Of or pertaining to the ''Calyptoblastea''; having the generative buds in a capsule.—'''Calyptoblastic hydroids,''' {{smaller|those hydroids whose gonophores are covered with a gonotheca. They include the campanularian and sertularian hydroids and their allies, as distinguished from the tubularian hydroids.}}\n\n'''Calyptocephalus''' (ka-lip-tō-sef′a-lus), ''n.''   [NL., < Gr. καλυπτός, covered, + κεφαλή, head.]   '''1.''' A genus of toads, of the family ''Cystignathidæ'', having the skull most extensively ossified, the ossification involving the derm and overarching the temporal fossæ, whence the name.   ''C. gayi'', the type-form, is a large, green, web-footed Chilian species.—'''2.''' In ''entom.'', a genus of lampyrid beetles, founded by Gray in 1832, having the head entirely covered by the prothorax, and from 3 to 10 bipectinate antennal joints. {{smaller|The few species, averaging about 10 millimeters in length, inhabit the tropical and subtropical regions of the new world; one, ''C. bifarius'', is found in the United States.}}\n\n'''calyptocrinid''' (ka-lip-tō-krin′id), ''n.'' A crinoid of the family ''Calyptocrinidæ'' or ''Eucalyptocrinidæ''.\n\n'''Calyptocrinidæ''' (ka-lip-tō-krin′i-dē), ''n. pl.''   [NL., abbr. of ''Eucalyptocrinidæ''.]   Same as ''Eucalyptocrinidæ''.\n\n'''Calyptomena''' (kal-ip-tom′e-nä), ''n.''   [NL. (so called because their green plumage hides them in the foliage), < Gr. καλυπτομένη, fem. of καλυπτόμενος, ppr. pass. of καλύπτειν, cover, hide.]   A genus of birds, of the family ''Eurylæmidæ''. {{smaller|''C. viridis'', the only species, inhabits Java and Borneo. The genus is sometimes made the type of a subfamily ''Calypto''meninæ''}}.''\n\n'''Calyptomera''' (ka-lip-tọ̄-mē′rä̤), ''n. pl.''   [NL., < Gr. καλυπτός, covered, + μηρός, thigh.]   A division of cladocerous crustaceans, a suborder of ''Cladocera'', having a well-developed shell including the limbs, and broad lamellar ambulatory feet, not distinctly segmented: contrasted with ''Gymnomera''. It contains such families as ''Daphniidæ'' and ''Lynceidæ''.\n\n'''calyptomerous''' (ka-lip-tọ̄-mē′rus), ''a.'' Of or pertaining to the ''Calyptomera''.\n\n'''calyptopis''' (ka-lip′tọ̄-pis), ''n.''   [NL., < Gr. καλυπτός, covered, + ὄψ, eye, face.]   The zoëa-stage of a schizopodous crustacean, as in members of the genus ''Euphausia''.   ''Dana.''\n\n'''Calyptorhynchus''' (ka-lip-tọ̄-ring′kus), ''n.''   [NL.,\n< Gr. καλυπτός, covered, + ῥύγχος, snout, beak, bill.]   A genus of cockatoos having the beak buried in the feathers, whence the name. {{smaller|It contains the black cockatoos or cockateels of Australia, such as ''C. banksi'', ''C. funereus'', etc. The genus sometimes gives name to a subfamily ''Calyptorhynchinæ'', including the genus ''Callocephalon'' (which see).}}\n\n[[File:century v01 p0800 c1f2.png|center|219px]]\n{{c|{{smaller|Calyptras. ''a'', conical; ''b'', dimidiate; ''c'', mitriform.}}}}\n\n'''calyptra''' (ka-lip′trä̤), ''n.''   [NL., < Gr. καλύπτρα, a veil, < καλύπτειν, cover, hide.]   '''1.''' A hood; a covering; a lid. {{smaller|Specifically, in ''bot.'': (''a'') The hood of the theca or capsule of mosses. It is the archegonium which has continued to grow and has been carried up by the elongation of the peduncle of the capsule. In liverworts the archegonium is burst through by the growing peduncle, and remains at its base. (''b'') Any hood-like body connected with the organs of fructification in flowering plants. In ''Pileanthus'' it covers over the flower and is formed of united bracts; in ''Eucalyptus'' and ''Eudesmia'' it is simply a lid or operculum to the stamens. Also called ''calypter''. See cut in preceding column.}} '''2.''' [''cap.''] In ''zoöl.'': (''a'') Same as ''Calyptræa''. (''b'') A genus of lepidopterous insects. (''c'') A genus of cœlenterates.\n\n'''Calyptræa''' (kal-ip-trē′ä̤), ''n.''   [NL., < Gr. καλύπτρα, a veil, < καλύπτειν, cover.]   The typical genus of the family ''Calyptræidæ'', containing the cup-and-saucer limpets.   ''Lamarck'', 1799. See also cut under ''limpet''.\n\n[[File:century v01 p0800 c2f1.png|center|285px]]\n{{c|{{smaller|1. ''Calyptræa'' (''Trochita'') ''radians''. 2.   ''Calyptræa dillwynni''.}}}}\n\n'''calyptræid''' (kal-ip-trē′id), ''n.'' A gastropod of the family ''Calyptræidæ.''\n\n'''Calyptræidæ''' (kal-ip-trē′i-dē), ''n. pl.''   [NL., < ''Calyptræa'' + ''-idæ.'']   A family of prosobranchiate gastropodous mollusks, including the bonnet-shells, chambered limpets, slipper-limpets, and cup-and-saucer limpets.\n\n'''Calyptratæ''' (kal-ip-trā′tē), ''n. pl.''   [NL., fem. pl. of ''calyptratus'', < Gr. καλύπτρα, a veil.]   A division of the family ''Muscidæ'', containing flies with tegulæ or membranous scales above the halteres: contrasted with ''Acalyptratæ.'' Also ''Calypteratæ.''\n\n'''calyptrate''' (ka-lip′trāt), ''a.''   [< ''calyptra'' + ''-ate''<sup>1</sup>.]   '''1.''' In ''bot.'', furnished with a calyptra, as a capsule or a flower; resembling a calyptra, as a calyx that comes off like a lid or an extinguisher. See cut under ''calyptra.''—'''2.''' In ''zoöl.'', invested or covered with some part or organ like a calyptra or calyx; operculate.\n\n'''calyptriform''' (ka-lip′tri-fôrm), ''a.''   [< NL. ''calyptra'', q. v., + L. ''forma'', shape.]   Having the form of a calyptra; opercular.\n\n'''calyptrimorphous''' (ka-lip-tri-môr′fus), ''a.''   [< Gr. καλύπτρα, a veil, + μορφή, shape.]   Having the form of a hood or lid; calyptriform.\n\n'''calyptrogen''' (ka-lip′trō-jen), ''n.''   [< Gr. καλύπτρα, a veil, cover, + -γενής, producing: see ''-gen.'']   In ''bot.'', the root-cap; a series of large cells forming a cap-like covering for the terminal growing-point of a root.\n\n'''calyx''' (kā′liks), ''n.''; pl. ''calyxes'', ''calyces'' (kā′lik-sez, kal′i-sēz).   [< L. ''calyx'', pl. ''calyces'', < Gr. κάλυξ, pl. κάλυκες, the cup of a flower, the calyx, a husk, seed-vessel, < καλύπτειν, cover; cf. κύλιξ, a cup, and L. ''calix'', a cup (> E. ''calice'' and ''chalice'', q. v.). In modern use the L. ''calyx'', Gr. κάλυξ, a calyx, and its derivatives, are often confused with L. ''calix'', a cup, and its derivatives.]   '''1.''' In ''bot.'', in general, the outer set of the envelops which form the perianth of a flower. {{smaller|It is usually more herbaceous and leaf-like than the corolla, but it is}} often highly colored and corolla-like, and is sometimes the\nfirst to fall. It may form the entire perianth, no corolla being present; or when there are several whorls of envelops, they may so grade into each other that the calyx cannot be strictly separated from the bracts without and the petals within. The parts of a calyx when distinct are called sepals, and it is disepalous, trisepalous, etc., according to their number. When they are more or less co{{smaller|alescent into a cup or tube, it is said to be gamosepalous or monosepalous, and may be regular or irregular, or variously toothed, cleft, or divided, and either free from the ovary or adnate to it.}}\n\n[[File:century v01 p0800 c2f2.png|center|298px]]\n{{c|{{smaller|Calyxes. ''a'', ''a'', ''a'', trisepalous calyx of ''Actæa;'' ''b'', gamosepalous calyx of ''Bryophyllum;'' ''c'', ''c'', bilabiate calyx of ''Salvia.''}}}}\n\n'''2.''' In ''human anat.'', one of the cup-like or infundibuliform beginnings of the ureter in the pelvis of the kidney, surrounding the apices of the Malpighian pyramids, each receiving usually more than one pyramid. {{smaller|There are from seven to thirteen such calyces, converging and uniting in three infundibula, which in turn combine to form the pelvis. [In this sense ''calyx'' is generally found in the plural form, ''calyces'' or (incorrectly) ''calices''.]}}\n\n'''3.''' In ''zoöl.'': (''a'') The cup at the base of the ciliated tentacles on the lophophore or oral disk of polyzoans. See ''Plumatella.'' (''b'') The pedicellated Graafian follicle, ovarian capsule, or ovisac of a bird, consisting of two membranes of lax tissue and blood-vessels, rupturing at a point called the stigma to discharge the ovum, then collapsing, and finally becoming absorbed. (''c'') In crinoids, the cup at the summit of the stalk or stem, whence the brachia radiate and on the surface of which is the mouth. {{smaller|The base of the calyx is the summit of the stem, which may be a modified joint or ossicle composed of confluent joints. See cut under ''Crinoidea''.}} (''d'') In ''Hydrozoa'', a generative capsule developed in the axils of a branched hydroid stock, containing either medusa-buds or sexual organs. (''e'') Some other calyciform or cup-shaped part or organ of an animal.\n\n'''calzoons†''', ''n. pl.'' See ''calsons.''\n\n'''cam<sup>1</sup>''' (kam), ''n.''   [A dial. form of ''comb''<sup>1</sup>, < ME. ''camb'', < AS. ''camb'' = D. ''kam'' = G. ''kamm'' = Dan. Sw. ''kam'', etc., a comb; also applied to several mechanical devices, as D. ''kam'', a bridge, sley, = G. ''kamm'', a cog (''kamm-rad'', a cog-wheel), = Dan. ''kam'', a cog, bit, ridge (''kam-hjul'', a cog-wheel): see ''comb''<sup>1</sup>.]   '''1.''' A comb. [Prov. Eng.] —'''2.''' A ridge, hedge, or long earthen mound. [North. Eng.] —'''3.''' In ''mach.'', a device for converting a regular rotary motion into an irregular, fast and slow, intermittent rotary or reciprocating motion. {{smaller|It properly includes the cam-wheel, plain or geared, the cam-shaft, the heart-wheel, the wiper, the wiper-wheel, and the eccentric. The simplest form is that of a heart-shaped, lobe-shaped, or otherwise eccentric wheel, which imparts motion to another wheel either by means of gearing or by rolling contact. Instead of following the irregular face of the}} {{img float|file=century v01 p0800 c3f1.png|width=208px|align=right|cap={{smaller|Cams.}} {{smaller block|1. Elliptical cam, used for giving motion to the levers of punching- and shearing-machines. 2. The heart-cam or heart-wheel, much used in cotton-machinery to produce a regular ascent and descent of the rail on which the spindles are situated. 3. Form of cam much used in iron-works for setting in motion the tilt-hammers.}}}}\n{{smaller|cam-wheel, the friction-wheel may travel in a curved race or guiding path on the side of a cam-disk, as in the cam-wheel of a harvester. In another form of cam the face of the wheel is cut into gears or into projecting teeth that may engage another gear, or an arm or a pinion upon a shaft, to give a quickly changing rising and falling motion. Such cams are also called ''wiper-wheels'', and are used to operate stamps and tilt-hammers. The heart-wheel accomplishes the same object, but in a less abrupt manner, while eccentric cams of various shapes may impart a slow thrust and quick return, as in many machine-tools. The wiper, a cam-shaped arm, is very generally used to operate the valves of beam-engines. The cam in some of its forms appears in a great variety of machines, wherever an irregular speed or motion or a rapid reciprocating motion is required, as in the harvester, printing-press, sewing-machine, etc. A cam-shaft is a shaft having tumblers or wipers. The heart-wheel is a heart-shaped cam. (See ''eccentric.'') Cams for determining motion for cutting and tracing, as in certain machines, are called ''shaper-plates.''—'''Solid cam''', a form of cam employed when the series of changes in velocity and direction required are too numerous to be included in a single rotation of a cam-plate. The cam is formed on the surface of a cone, either parallel to the axis or spirally, and the cone as it revolves is made to travel also in the direction of its axis by means of a screw.}}\n\n'''cam<sup>2</sup>†''' (kam), ''a.''   [Also written ''kam;'' < W. Ir. Gael. ''cam'', crooked. Cf. ''gamb'', ''jamb''.]   Crooked; bent or bending.—{{smaller|'''Clean cam''', wholly awry; entirely away from the purpose.}}\n{{smaller block|This is ''clean kam.''\n{{right|''Shak.'', Cor., iii. 1.}}}}\n\n'''Cama''', ''n.'' See ''Chama.''\n\n'''Camacea''' (ka-mā′sē-ä̤), ''n. pl.'' See ''Chamacea.''\n\n'''camaieu''' (kam′ī-ū), ''n.''   [Also written ''camayeu;'' < F. ''camaïeu'' = It. ''cammeo'', > E. ''cameo'', q. v.]   '''1.''' A cameo.—'''2.''' In the ''arts:'' (''a'') A painting executed in a single color, varied only by shades, as of gray, when it is called ''en grisaille'', or in yellow, ''en cirage;'' a monochrome painting. (''b'') A painting in two or three tints, as of brown, red, yellow, or green, in which the natural hues of the objects represented are not rendered. (''c'') A species of printing with several blocks, of uniform tint, or of two or three pale tints, and tones of different degrees of intensity, which produces the effect of a stump- or pencil-draw-<noinclude><references/></noinclude>"
+}

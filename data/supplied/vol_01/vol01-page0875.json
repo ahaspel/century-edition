@@ -1,0 +1,259 @@
+{
+ "volume": 1,
+ "page_number": 875,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n874.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n874.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 737,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     52,
+     139,
+     2259,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     176,
+     795,
+     1262
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     1262,
+     795,
+     2362
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     66,
+     1964,
+     288,
+     2279
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     2362,
+     795,
+     3305
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     795,
+     180,
+     1534,
+     1255
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     795,
+     1255,
+     1534,
+     1988
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     795,
+     1988,
+     1534,
+     2845
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     886,
+     2029,
+     1438,
+     2525
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     795,
+     2845,
+     1534,
+     3305
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1534,
+     183,
+     2259,
+     1246
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1534,
+     1246,
+     2259,
+     2344
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1534,
+     2344,
+     2259,
+     3305
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|castellate|849|casting-weight}}",
+   "c1s1": "¶\n'''castellate''' (kas′te-lāt), ''n.'' [< ML. ''castellatum'', the precinct of a castle, < L. ''castellum'', a castle.] A lordship or castellany.\n{{smaller block|Here we entered into the province of Candia, and the ''castellate'' of Kenurio.\n{{right|''Pococke'', Description of the East, II. 249.}}}}\n\n'''castellated''' (kas′te-lā-ted), ''a.'' [< ML. ''castellatus'', pp. of ''castellare'', furnish with turrets or battlements, fortify, < L. ''castellum'', a castle: see ''castle''.] '''1.''' Furnished with turrets and battlements, like a castle; built in the style of a castle: as, a ''castellated'' mansion.\n{{smaller block|The room lay in a high turret of the ''castellated'' abbey.\n{{right|''Poe'', Tales, I. 461.}}}}\n'''2.''' Inclosed in a building, as a fountain or cistern. ''Johnson.''\n\n'''castellation''' (kas-te-lā′shọn), ''n.'' [< ML. ''castellatio(n-)'', < ''castellare'': see ''castellated''.] '''1.''' The state of being castellated.—'''2.''' The act of fortifying a house and rendering it a castle, or of giving it the appearance of a castle by providing it with battlements, etc.\n\n'''castellet''' (kas′te-let), ''n.'' [< ME. ''castelet'', < OF. ''castelet'', F. ''châtelet'' = Pr. ''castelet'' = Sp. ''castillejo'' = Pg. ''castellejo'', ''castellete'' = It. ''castelletto'', < ML. ''castelletum'', like ''castellulum'', dim. of L. ''castellum'', a castle: see ''castle'' and ''-et''.] A small castle; a peel-tower or other fortified residence too small to rank as a castle. Also written ''castlet''. [Rare.]\n\n'''castelry†''', ''n.'' See ''castlery''.\n\n'''casten†'''. Obsolete past participle of ''cast''<sup>1</sup>. ''Chaucer''.\n\n'''caster''' (kȧs′tėr), ''n.'' [< ME. ''castere''; < ''cast''<sup>1</sup>, ''v.'',",
+   "c1s2": "+ ''-er''<sup>1</sup>.] '''1.''' One who casts. {{smaller|(''a'') One who throws dice; a gambler.}}\n{{smaller block|The jovial ''caster’s'' set, and seven’s the nick,<br>Or—done!—a thousand on the coming trick.\n{{right|''Byron'', Eng. Bards and Scotch Reviewers.}}}}\n{{smaller|(''b'') One who computes; a calculator; especially, a calculator of nativities.}}\n{{smaller block|In licnesse of a deuynour and of a fals ''castere'' he eymeth that he knowith not.\n{{right|''Wyclif'', Prov. xxiii. 7 (Oxf.).}}}}\n{{smaller|(''c'') One who assigns the parts of a play to the actors. (''d'') One who makes castings; a founder.}}\n\n'''2.''' A vessel used to contain things in a powdered, liquid, or vaporous form, and to cast them out when needed; specifically, a bottle, vial, cruet, or other small vessel used to contain condiments for the table; also, a stand containing a set of such vessels. See ''casting-bottle'', ''pepper-caster'', etc.\n{{smaller block|''Thuribulus'', a ''castere'' of cense.\n{{right|''A. S. and Old Eng. Vocab.'' (2d ed. Wright),}}\n{{right|[col. 616, l. 21.}}}}\n\n'''3.''' A small wheel on a swivel, attached to the leg of a piece of furniture, in order to facilitate\n[[FIGURE]]\n{{c|{{smaller|Table-leg Caster, having antifriction rollers, ''c'', ''c''.}}}}\nmoving about without lifting. In this sense also improperly spelled ''castor''.—'''4†.''' A cloak. ''Dekker''.—'''5.''' A horse sold out of a regiment as useless. [Anglo-Ind.]\n\n¶\n'''-caster.''' A suffix in place-names, appearing in several other forms, as ''-cester'', ''-chester''. See ''chester''.\n\n'''caster-wheel''' (kȧs′tėr-hwēl), ''n.'' A wheel which turns about an axis held in a stock, which itself",
+   "c1s3": "turns on a pivot or vertical spindle placed at a considerable distance in front of the bearing-point of the face of the wheel: a construction which enables the wheel to swerve readily to either side of the line of draft. It is a very common attachment to agricultural implements, as plows, harvesters, etc.\n\n'''castete†''', ''n.'' A Middle English form of ''chastity''.\n\n'''cast-gate''' (kȧst′gāt), ''n.'' In ''founding'', the channel through which the metal is poured into a mold.\n\n'''castice''' (kas′tis), ''n.'' [= F. ''castice'' = Sp. ''castizo'', < Pg. ''castiço'', prop. an adj., ''castiço'', fem. ''castiça'', of good birth, < ''casta'', race, family: see ''caste''<sup>2</sup>.] A person of Portuguese parentage born and living in the East Indies. Compare ''creole''. Also spelled ''castees''.\n\n'''castification†''' (kas″ti-fi-kā′shọn), ''n.'' [< LL. as if *''castificatio''(''n''-), < ''castificare'', pp. ''castificatus'', purify, < L. ''castus'', pure, chaste, + ''-ficare'', < ''facere'', make.] The process of making chaste; purification in a moral sense; chastity; purity.\n{{smaller block|Let no impure spirit defile the virgin purities and “''castifications'' of the soul,” as St. Peter’s phrase is.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 708.}}}}\n\n'''castigate''' (kas′ti-gāt), ''v. t.''; pret. and pp. ''castigated'', ppr. ''castigating''. [< L. ''castigatus'', pp. of ''castigare'', purify, correct, chastise, < ''castus'', pure (> E. ''chaste''), + ''agere'', do, make; cf. ''pur-''",
+   "c2s1": "gare (> E. ''purge''), < ''purus'', pure, + ''agere''. Older E. forms from ''castigare'' are ''chasten'' and ''chastise'', q. v.] '''1.''' To chastise; punish by stripes; correct or punish, in general.\n{{smaller block|If thou didst put this sour-cold habit on<br>To ''castigate'' thy pride, ’t were well.\n{{right|''Shak.'', T. of A., iv. 3.}}}}\n'''2.''' To subject to a severe and critical scrutiny; criticize for the purpose of correcting; emend: as, to ''castigate'' the text of an author.\n{{smaller block|He had adjusted and ''castigated'' the then Latin Vulgate.\n{{right|''Bentley'', Letters, p. 237.}}\nA ''castigated'' copy of it [a work of Cervantes] was printed by Arrieta.\n{{right|''Ticknor'', Span. Lit., II. 122.}}}}\n\n'''castigation''' (kas-ti-gā′shọn), ''n.'' [< ''castigate'': see ''-ation''.] The act of castigating. {{smaller|(''a'') Punishment by whipping; correction; chastisement; discipline.}}\n{{smaller block|Violent events do not always argue the anger of God; even death itself is, to his servants, a fatherly ''castigation''.\n{{right|''Bp. Hall'', The Seduced Prophet.}}\nThe keenest ''castigation'' of her slanderers.\n{{right|''Irving''.}}}}\n{{smaller|(''b'') Critical scrutiny and emendation; correction of textual errors.}}\n\n'''castigator''' (kas′ti-gā-tọr), ''n.'' [= Pr. ''castigador'' = Sp. Pg. ''castigador'', < L. ''castigator'', < ''castigare'': see ''castigate''.] One who castigates or corrects.\n\n'''castigatory''' (kas′ti-gā-tọ̄-ri), ''a.'' and ''n.'' [< L. ''castigatorius'', < ''castigator'', a corrector: see ''castigator''.] '''I.''' ''a.'' Serving to castigate; tending to correction; corrective; punitive.\n{{smaller block|Penalties . . . either probatory, ''castigatory'', or exemplary.\n{{right|''Abp. Bramhall'', Against Hobbes.}}}}\n\n'''II.''' ''n.''; pl. ''castigatories'' (-riz). Something that serves to castigate; specifically, an apparatus formerly used in punishing scolds. Also called",
+   "c2s2": "''ducking-stool'' and ''trebucket.''\n\n¶\n'''Castile soap.''' See ''soap.''\n\n'''Castilian''' (kas-til′ia̤n), ''a.'' and ''n.'' [= F. ''Castillan'' = Pg. ''Castelhano'', < Sp. ''Castellano'', < ''Castilla'', Castile; so called from the numerous forts (''castillos'': see ''castle'') erected on the frontiers.] '''I.''' ''a.'' Pertaining to Castile (formerly written ''Castille''), a former kingdom in the central part of Spain, now divided into the provinces of Old and New Castile.—{{smaller|'''Castilian furnace.''' See ''furnace.''}}\n\n'''II.''' ''n.'' An inhabitant or a native of Castile.\n\n'''Castilleia''' (kas-ti-lē′yä̤), ''n.'' [NL., < ''Castillejo'', a Spanish botanist.] A large genus of herbaceous plants, natural order ''Scrophulariaceæ'', mostly perennials, natives of North America and Asia. {{smaller|There are about 25 species in the United States. Their yellow, purple, or scarlet flowers are in terminal spikes, with large colored bracts often more showy than the flowers. ''C. coccinea'', the common species of the Atlantic States, is popularly known as ''painted-cup''.}}\n\n'''Castilloa''' (kas-ti-lō′ä̤), ''n.'' [NL., < Sp. ''Castilla'', Castile: see ''Castilian''.] A genus of plants, of one or two arboreous species, natives of tropical America, of the natural order ''Urticaceæ'', and",
+   "c2s3": "allied to the breadfruit. {{smaller|''C. elastica'' is valuable as\n[[FIGURE]]\n{{c|{{smaller|Flowering Branch of ''Castilloa elastica''.}}}}\nthe source of the india-rubber of Central America. The milky juice of the tree is obtained by incisions in the bark, and is coagulated by the addition of alum or of a decoction of the moon-plant, ''Calonyction speciosum''. A large tree is said to yield eight gallons of milk when first cut, each gallon making about two pounds of rubber.}}\n\n¶\n'''casting''' (kȧs′ting), ''n.'' [ME. ''casting''; verbal n. of ''cast''<sup>1</sup>, ''v.''] '''1.''' The act or process of founding.\n{{smaller block|<poem>It is no coining, sir,\nIt is but ''casting''.</poem>\n{{right|''B. Jonson'', Alchemist, iii. 2.}}}}",
+   "c2s4": "'''2.''' In the ''fine arts'', the process of taking casts or impressions of statues, medals, etc., in clay, pitch, plaster, or fused metal.—'''3.''' That which has been cast, or formed by running melted metal into a mold of any desired form. When used without qualification, the word usually denotes a casting of iron.—'''4.''' Anything appearing as if cast in a mold: specifically, a string-shaped mass of earth voided by an earthworm; a worm-cast.\n{{smaller block|I resolved . . . to weigh all the ''castings'' thrown up within a given time in a measured space, instead of ascertaining the rate at which objects left on the surface were buried by worms.\n{{right|''Darwin'', The Earth-worm.}}}}",
+   "c3s1": "'''5†.''' Vomiting; vomit.\n{{smaller block|The hound turnyde agen to his ''castyng.''\n{{right|''Wyclif'', 2 Pet. ii. 22.}}}}\n'''6.''' Same as ''cast''<sup>1</sup>, 18.—'''7†.''' A purge consisting of pellets of hemp, cotton, feathers, or the like, given to hawks.\n{{smaller block|''Ric.'' We have been used too long like hawks already.<br>''Ubald.'' We are not so high in our flesh now to need ''casting.''\n{{right|''Massinger'', The Picture, v. 1.}}}}\n'''8†.''' Contrivance; distribution; arrangement.\n{{smaller block|Distributio is that useful ''casting'' of all rooms for office, entertainment, or pleasure.\n{{right|''Wotton'', Elem. of Architecture.}}}}\n'''9.''' In ''sail-making'', the calculated dimensions and shape of each cloth in a sail.—'''10†.''' Luck, as in dealing cards.\n{{smaller block|''Tai.'' I’d beastly ''casting'', Jack.<br>''Jack.'' O, abominable, sir! you had the scurviest hand.\n{{right|''Middleton'', Your Five Gallants, iv. 2.}}}}\n{{smaller|'''Chilled casting,''' a metal casting the surface of which has been hardened either by casting in an iron mold or by exposure while red-hot to sudden cooling by air or water, or by contact with any good conductor which is at a comparatively low temperature. The effect is to give a surface of extreme hardness. Such castings are used for a multitude of purposes, as for rolls, anvils, plowshares, moldboards, stamps, etc., wherever much attrition is to be sustained.—'''Cliché casting.''' See ''cliché''.—'''Compression casting,''' a method of casting in molds of potters’ clay, with sufficient pressure to force the metal into the most delicate tracery left by the pattern. It is used in casting stamps, letters and numbers for houses, house-builders’ hardware, etc.—'''Dry casting,''' a method of casting in which the molds are made of sand and afterward dried.}}\n\n'''casting-bottle†''' (kȧs′ting-bot″l), ''n.'' A small vial for holding or for sprinkling perfumes; a caster. Also called ''casting-glass.''",
+   "c3s2": "¶\n{{smaller block|Enter Secco with a ''casting-bottle'', sprinkling his hat and face, and a little looking-glass at his girdle, setting his countenance.\n{{right|''Ford'', Fancies, i. 2.}}}}\n\n{{smaller block|Hast thou no perfumes and sweet bags, or any handsome ''casting bottles'' of the newest mode?\n{{right|''Scott'', Kenilworth, II. 6.}}}}\n\n'''casting-box''' (kȧs′ting-boks), ''n.'' '''1.''' In ''founding'', a flask which holds the mold.—'''2†.''' Probably, a small box used like a casting-bottle.\n\n{{smaller block|<poem>They have a chain,\nMy rings, my ''casting-box'' of gold, my purse too.</poem>\n{{right|''Fletcher and Shirley'', Night-Walker, iii. 5.}}}}\n\n'''casting-glass†''' (kȧs′ting-glȧs), ''n.'' Same as ''casting-bottle.''\n\n{{smaller block|<poem>His civet and his ''casting-glass''\nHave helpt him to a place amongst the rest.</poem>\n{{right|''B. Jonson'', Every Man out of his Humour, iv. 4.}}}}\n\n'''casting-ladle''' (kȧs′ting-lā″dl), ''n.'' An iron ladle with handles, used to pour molten metal into a mold.\n\n'''casting-net''' (kȧs′ting-net), ''n.'' A net which is cast and immediately drawn, in distinction from one which is set.\n\n{{smaller block|We Govern this War as an unskilful Man does a ''Casting-Net.''\n{{right|''Selden'', Table-Talk, p. 116.}}}}\n\n'''casting-pit''' (kȧs′ting-pit), ''n.'' The space in a foundry in which the molds are placed and the castings made.\n\n{{smaller block|In the centre of the [Bessemer] ''casting-pit'' is fixed a hydraulic crane. . . . The crane, after the ladle has received the charge of molten steel from the converter, is rotated in a horizontal plane over the tops of the moulds around the periphery of the pit, and the taphole of the ladle is thus brought successively over the centre of each mould, into which the metal from the ladle is tapped.\n{{right|''W. H. Greenwood'', Iron and Steel, p. 469.}}}}",
+   "c3s3": "¶\n'''casting-pot''' (kȧs′ting-pot), ''n.'' A pot or crucible of plumbago, fire-clay, or other material, in which metals or other fusible substances are melted.\n\n'''casting-press''' (kȧs′ting-pres), ''n.'' A press in which metal is cast under pressure.\n\n'''casting-slab''' (kȧs′ting-slab), ''n.'' In ''glass-manuf.'', the slab or plate of a casting-table.\n\n'''casting-table''' (kȧs′ting-tā″bl), ''n.'' In ''glass-manuf.'', a table on which molten glass is poured in making plate-glass. {{smaller|Its top is a large polished plate of metal, commonly iron, having metal flanges of the same depth as the thickness of the glass, to keep the glass from running off at the sides. A massive copper cylinder extends entirely across the table, resting on the side flanges, and this, being set in motion, spreads the glass out into a sheet of uniform breadth and thickness.}}\n\n'''casting-vote''' (kȧs′ting-vōt′), ''n.'' The vote of a presiding officer in an assembly or council, thrown to decide a question when the votes cast by the members are equally divided. {{smaller|If the presiding officer is a member of the body, he may give the casting-vote, although he has, by already voting as a member, created the tie or equal division. [Commonly written as two words.]}}\n{{smaller block|In the time of Hastings the Governor had only one vote in council, and, in case of an equal division, a ''casting vote.''\n{{right|''Macaulay'', Warren Hastings.}}}}\n\n'''casting-weight''' (kȧs′ting-wāt), ''n.'' A weight that turns the scale of a balance, or makes one side preponderate."
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0875 c1f1.png",
+   "c2f1": "century v01 p0875 c2f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     78,
+     1976,
+     276,
+     2267
+    ],
+    "caption": [
+     70,
+     2279,
+     278,
+     2342
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     73,
+     1974,
+     230,
+     2275
+    ]
+   },
+   {
+    "box": [
+     898,
+     2041,
+     1426,
+     2513
+    ],
+    "caption": [
+     950,
+     2522,
+     1368,
+     2547
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     908,
+     2003,
+     1380,
+     2510
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    1,
+    0
+   ],
+   "2": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5499,
+    "output_tokens": 177,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9505,
+    "output_tokens": 9535,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "left"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|castellate|849|casting-weight}}</noinclude>{{nop}}'''castellate''' (kas′te-lāt), ''n.''   [< ML. ''castellatum'', the precinct of a castle, < L. ''castellum'', a castle.]   A lordship or castellany.\n{{smaller block|Here we entered into the province of Candia, and the ''castellate'' of Kenurio.\n{{right|''Pococke'', Description of the East, II. 249.}}}}\n\n'''castellated''' (kas′te-lā-ted), ''a.''   [< ML. ''castellatus'', pp. of ''castellare'', furnish with turrets or battlements, fortify, < L. ''castellum'', a castle: see ''castle''.]   '''1.''' Furnished with turrets and battlements, like a castle; built in the style of a castle: as, a ''castellated'' mansion.\n{{smaller block|The room lay in a high turret of the ''castellated'' abbey.\n{{right|''Poe'', Tales, I. 461.}}}}\n'''2.''' Inclosed in a building, as a fountain or cistern.   ''Johnson.''\n\n'''castellation''' (kas-te-lā′shọn), ''n.''   [< ML. ''castellatio(n-)'', < ''castellare'': see ''castellated''.]   '''1.''' The state of being castellated.—'''2.''' The act of fortifying a house and rendering it a castle, or of giving it the appearance of a castle by providing it with battlements, etc.\n\n'''castellet''' (kas′te-let), ''n.''   [< ME. ''castelet'', < OF. ''castelet'', F. ''châtelet'' = Pr. ''castelet'' = Sp. ''castillejo'' = Pg. ''castellejo'', ''castellete'' = It. ''castelletto'', < ML. ''castelletum'', like ''castellulum'', dim. of L. ''castellum'', a castle: see ''castle'' and ''-et''.]   A small castle; a peel-tower or other fortified residence too small to rank as a castle. Also written ''castlet''. [Rare.]\n\n'''castelry†''', ''n.'' See ''castlery''.\n\n'''casten†'''. Obsolete past participle of ''cast''<sup>1</sup>.   ''Chaucer''.\n\n'''caster''' (kȧs′tėr), ''n.''   [< ME. ''castere''; < ''cast''<sup>1</sup>, ''v.'', + ''-er''<sup>1</sup>.]   '''1.''' One who casts. {{smaller|(''a'') One who throws dice; a gambler.}}\n{{smaller block|<poem>The jovial ''caster’s'' set, and seven’s the nick,\nOr—done!—a thousand on the coming trick.</poem>\n{{right|''Byron'', Eng. Bards and Scotch Reviewers.}}}}\n{{smaller|(''b'') One who computes; a calculator; especially, a calculator of nativities.}}\n{{smaller block|In licnesse of a deuynour and of a fals ''castere'' he eymeth that he knowith not.\n{{right|''Wyclif'', Prov. xxiii. 7 (Oxf.).}}}}\n{{smaller|(''c'') One who assigns the parts of a play to the actors. (''d'') One who makes castings; a founder.}}\n\n'''2.''' A vessel used to contain things in a powdered, liquid, or vaporous form, and to cast them out when needed; specifically, a bottle, vial, cruet, or other small vessel used to contain condiments for the table; also, a stand containing a set of such vessels. See ''casting-bottle'', ''pepper-caster'', etc.\n{{smaller block|''Thuribulus'', a ''castere'' of cense.\n{{right|''A. S. and Old Eng. Vocab.'' (2d ed. Wright),}}\n{{right|[col. 616, l. 21.}}}}\n\n'''3.''' A small wheel on a swivel, attached to the leg of a piece of furniture, in order to facilitate {{img float|file=century v01 p0875 c1f1.png|width=108px|align=left|cap={{smaller|Table-leg Caster, having antifriction rollers, ''c'', ''c''.}}}} moving about without lifting. In this sense also improperly spelled ''castor''.—'''4†.''' A cloak. ''Dekker''.—'''5.''' A horse sold out of a regiment as useless. [Anglo-Ind.]\n\n'''-caster.''' A suffix in place-names, appearing in several other forms, as ''-cester'', ''-chester''. See ''chester''.\n\n'''caster-wheel''' (kȧs′tėr-hwēl), ''n.'' A wheel which turns about an axis held in a stock, which itself turns on a pivot or vertical spindle placed at a considerable distance in front of the bearing-point of the face of the wheel: a construction which enables the wheel to swerve readily to either side of the line of draft. It is a very common attachment to agricultural implements, as plows, harvesters, etc.\n\n'''castete†''', ''n.'' A Middle English form of ''chastity''.\n\n'''cast-gate''' (kȧst′gāt), ''n.'' In ''founding'', the channel through which the metal is poured into a mold.\n\n'''castice''' (kas′tis), ''n.''   [= F. ''castice'' = Sp. ''castizo'', < Pg. ''castiço'', prop. an adj., ''castiço'', fem. ''castiça'', of good birth, < ''casta'', race, family: see ''caste''<sup>2</sup>.]   A person of Portuguese parentage born and living in the East Indies. Compare ''creole''. Also spelled ''castees''.\n\n'''castification†''' (kas″ti-fi-kā′shọn), ''n.''   [< LL. as if *''castificatio''(''n''-), < ''castificare'', pp. ''castificatus'', purify, < L. ''castus'', pure, chaste, + ''-ficare'', < ''facere'', make.]   The process of making chaste; purification in a moral sense; chastity; purity.\n{{smaller block|Let no impure spirit defile the virgin purities and “''castifications'' of the soul,” as St. Peter’s phrase is.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 708.}}}}\n\n'''castigate''' (kas′ti-gāt), ''v. t.''; pret. and pp. ''castigated'', ppr. ''castigating''.   [< L. ''castigatus'', pp. of ''castigare'', purify, correct, chastise, < ''castus'', pure (> E. ''chaste''), + ''agere'', do, make; cf. ''purgare'' (> E. ''purge''), < ''purus'', pure, + ''agere''. Older E. forms from ''castigare'' are ''chasten'' and ''chastise'', q. v.]   '''1.''' To chastise; punish by stripes; correct or punish, in general.\n{{smaller block|<poem>If thou didst put this sour-cold habit on\nTo ''castigate'' thy pride, ’t were well.</poem>\n{{right|''Shak.'', T. of A., iv. 3.}}}}\n'''2.''' To subject to a severe and critical scrutiny; criticize for the purpose of correcting; emend: as, to ''castigate'' the text of an author.\n{{smaller block|He had adjusted and ''castigated'' the then Latin Vulgate.\n{{right|''Bentley'', Letters, p. 237.}}}}\n{{smaller block|A ''castigated'' copy of it [a work of Cervantes] was printed by Arrieta.\n{{right|''Ticknor'', Span. Lit., II. 122.}}}}\n\n'''castigation''' (kas-ti-gā′shọn), ''n.''   [< ''castigate'': see ''-ation''.]   The act of castigating. {{smaller|(''a'') Punishment by whipping; correction; chastisement; discipline.}}\n{{smaller block|Violent events do not always argue the anger of God; even death itself is, to his servants, a fatherly ''castigation''.\n{{right|''Bp. Hall'', The Seduced Prophet.}}}}\n{{smaller block|The keenest ''castigation'' of her slanderers.\n{{right|''Irving''.}}}}\n{{smaller|(''b'') Critical scrutiny and emendation; correction of textual errors.}}\n\n'''castigator''' (kas′ti-gā-tọr), ''n.''   [= Pr. ''castigador'' = Sp. Pg. ''castigador'', < L. ''castigator'', < ''castigare'': see ''castigate''.]   One who castigates or corrects.\n\n'''castigatory''' (kas′ti-gā-tọ̄-ri), ''a.'' and ''n.''   [< L. ''castigatorius'', < ''castigator'', a corrector: see ''castigator''.]   '''I.''' ''a.'' Serving to castigate; tending to correction; corrective; punitive.\n{{smaller block|Penalties . . . either probatory, ''castigatory'', or exemplary.\n{{right|''Abp. Bramhall'', Against Hobbes.}}}}\n\n'''II.''' ''n.''; pl. ''castigatories'' (-riz). Something that serves to castigate; specifically, an apparatus formerly used in punishing scolds. Also called ''ducking-stool'' and ''trebucket.''\n\n'''Castile soap.''' See ''soap.''\n\n'''Castilian''' (kas-til′ia̤n), ''a.'' and ''n.''   [= F. ''Castillan'' = Pg. ''Castelhano'', < Sp. ''Castellano'', < ''Castilla'', Castile; so called from the numerous forts (''castillos'': see ''castle'') erected on the frontiers.]   '''I.''' ''a.'' Pertaining to Castile (formerly written ''Castille''), a former kingdom in the central part of Spain, now divided into the provinces of Old and New Castile.—{{smaller|'''Castilian furnace.''' See ''furnace.''}}\n\n'''II.''' ''n.'' An inhabitant or a native of Castile.\n\n'''Castilleia''' (kas-ti-lē′yä̤), ''n.''   [NL., < ''Castillejo'', a Spanish botanist.]   A large genus of herbaceous plants, natural order ''Scrophulariaceæ'', mostly perennials, natives of North America and Asia. {{smaller|There are about 25 species in the United States. Their yellow, purple, or scarlet flowers are in terminal spikes, with large colored bracts often more showy than the flowers. ''C. coccinea'', the common species of the Atlantic States, is popularly known as ''painted-cup''.}}\n\n'''Castilloa''' (kas-ti-lō′ä̤), ''n.''   [NL., < Sp. ''Castilla'', Castile: see ''Castilian''.]   A genus of plants, of one or two arboreous species, natives of tropical America, of the natural order ''Urticaceæ'', and allied to the breadfruit. {{smaller|''C. elastica'' is valuable as\nthe source of the india-rubber of Central America. The milky juice of the tree is obtained by incisions in the bark, and is coagulated by the addition of alum or of a decoction of the moon-plant, ''Calonyction speciosum''. A large tree is said to yield eight gallons of milk when first cut, each gallon making about two pounds of rubber.}}\n\n[[File:century v01 p0875 c2f1.png|center|270px]]\n{{c|{{smaller|Flowering Branch of ''Castilloa elastica''.}}}}\n\n'''casting''' (kȧs′ting), ''n.''   [ME. ''casting''; verbal n. of ''cast''<sup>1</sup>, ''v.'']   '''1.''' The act or process of founding.\n{{smaller block|<poem>It is no coining, sir,\nIt is but ''casting''.</poem>\n{{right|''B. Jonson'', Alchemist, iii. 2.}}}} '''2.''' In the ''fine arts'', the process of taking casts or impressions of statues, medals, etc., in clay, pitch, plaster, or fused metal.—'''3.''' That which has been cast, or formed by running melted metal into a mold of any desired form. When used without qualification, the word usually denotes a casting of iron.—'''4.''' Anything appearing as if cast in a mold: specifically, a string-shaped mass of earth voided by an earthworm; a worm-cast.\n{{smaller block|I resolved . . . to weigh all the ''castings'' thrown up within a given time in a measured space, instead of ascertaining the rate at which objects left on the surface were buried by worms.\n{{right|''Darwin'', The Earth-worm.}}}} '''5†.''' Vomiting; vomit.\n{{smaller block|The hound turnyde agen to his ''castyng.''\n{{right|''Wyclif'', 2 Pet. ii. 22.}}}}\n'''6.''' Same as ''cast''<sup>1</sup>, 18.—'''7†.''' A purge consisting of pellets of hemp, cotton, feathers, or the like, given to hawks.\n{{smaller block|<poem>''Ric.'' We have been used too long like hawks already.\n''Ubald.'' We are not so high in our flesh now to need ''casting.''</poem>\n{{right|''Massinger'', The Picture, v. 1.}}}}\n'''8†.''' Contrivance; distribution; arrangement.\n{{smaller block|Distributio is that useful ''casting'' of all rooms for office, entertainment, or pleasure.\n{{right|''Wotton'', Elem. of Architecture.}}}}\n'''9.''' In ''sail-making'', the calculated dimensions and shape of each cloth in a sail.—'''10†.''' Luck, as in dealing cards.\n{{smaller block|<poem>''Tai.'' I’d beastly ''casting'', Jack.\n''Jack.'' O, abominable, sir! you had the scurviest hand.</poem>\n{{right|''Middleton'', Your Five Gallants, iv. 2.}}}}\n{{smaller|'''Chilled casting,''' a metal casting the surface of which has been hardened either by casting in an iron mold or by exposure while red-hot to sudden cooling by air or water, or by contact with any good conductor which is at a comparatively low temperature. The effect is to give a surface of extreme hardness. Such castings are used for a multitude of purposes, as for rolls, anvils, plowshares, moldboards, stamps, etc., wherever much attrition is to be sustained.—'''Cliché casting.''' See ''cliché''.—'''Compression casting,''' a method of casting in molds of potters’ clay, with sufficient pressure to force the metal into the most delicate tracery left by the pattern. It is used in casting stamps, letters and numbers for houses, house-builders’ hardware, etc.—'''Dry casting,''' a method of casting in which the molds are made of sand and afterward dried.}}\n\n'''casting-bottle†''' (kȧs′ting-bot″l), ''n.'' A small vial for holding or for sprinkling perfumes; a caster. Also called ''casting-glass.''\n\n{{smaller block|Enter Secco with a ''casting-bottle'', sprinkling his hat and face, and a little looking-glass at his girdle, setting his countenance.\n{{right|''Ford'', Fancies, i. 2.}}}}\n\n{{smaller block|Hast thou no perfumes and sweet bags, or any handsome ''casting bottles'' of the newest mode?\n{{right|''Scott'', Kenilworth, II. 6.}}}}\n\n'''casting-box''' (kȧs′ting-boks), ''n.'' '''1.''' In ''founding'', a flask which holds the mold.—'''2†.''' Probably, a small box used like a casting-bottle.\n\n<poem>They have a chain,\nMy rings, my ''casting-box'' of gold, my purse too.</poem>\n{{smaller block|{{right|''Fletcher and Shirley'', Night-Walker, iii. 5.}}}}\n\n'''casting-glass†''' (kȧs′ting-glȧs), ''n.'' Same as ''casting-bottle.''\n\n<poem>His civet and his ''casting-glass''\nHave helpt him to a place amongst the rest.</poem>\n{{smaller block|{{right|''B. Jonson'', Every Man out of his Humour, iv. 4.}}}}\n\n'''casting-ladle''' (kȧs′ting-lā″dl), ''n.'' An iron ladle with handles, used to pour molten metal into a mold.\n\n'''casting-net''' (kȧs′ting-net), ''n.'' A net which is cast and immediately drawn, in distinction from one which is set.\n\n{{smaller block|We Govern this War as an unskilful Man does a ''Casting-Net.''\n{{right|''Selden'', Table-Talk, p. 116.}}}}\n\n'''casting-pit''' (kȧs′ting-pit), ''n.'' The space in a foundry in which the molds are placed and the castings made.\n\n{{smaller block|In the centre of the [Bessemer] ''casting-pit'' is fixed a hydraulic crane. . . . The crane, after the ladle has received the charge of molten steel from the converter, is rotated in a horizontal plane over the tops of the moulds around the periphery of the pit, and the taphole of the ladle is thus brought successively over the centre of each mould, into which the metal from the ladle is tapped.\n{{right|''W. H. Greenwood'', Iron and Steel, p. 469.}}}}\n\n'''casting-pot''' (kȧs′ting-pot), ''n.'' A pot or crucible of plumbago, fire-clay, or other material, in which metals or other fusible substances are melted.\n\n'''casting-press''' (kȧs′ting-pres), ''n.'' A press in which metal is cast under pressure.\n\n'''casting-slab''' (kȧs′ting-slab), ''n.'' In ''glass-manuf.'', the slab or plate of a casting-table.\n\n'''casting-table''' (kȧs′ting-tā″bl), ''n.'' In ''glass-manuf.'', a table on which molten glass is poured in making plate-glass. {{smaller|Its top is a large polished plate of metal, commonly iron, having metal flanges of the same depth as the thickness of the glass, to keep the glass from running off at the sides. A massive copper cylinder extends entirely across the table, resting on the side flanges, and this, being set in motion, spreads the glass out into a sheet of uniform breadth and thickness.}}\n\n'''casting-vote''' (kȧs′ting-vōt′), ''n.'' The vote of a presiding officer in an assembly or council, thrown to decide a question when the votes cast by the members are equally divided. {{smaller|If the presiding officer is a member of the body, he may give the casting-vote, although he has, by already voting as a member, created the tie or equal division. [Commonly written as two words.]}}\n{{smaller block|In the time of Hastings the Governor had only one vote in council, and, in case of an equal division, a ''casting vote.''\n{{right|''Macaulay'', Warren Hastings.}}}}\n\n'''casting-weight''' (kȧs′ting-wāt), ''n.'' A weight that turns the scale of a balance, or makes one side preponderate.<noinclude><references/></noinclude>"
+}

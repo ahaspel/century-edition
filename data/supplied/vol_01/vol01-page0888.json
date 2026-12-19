@@ -1,0 +1,366 @@
+{
+ "volume": 1,
+ "page_number": 888,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n887.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n887.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 748,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     85,
+     127,
+     2309,
+     174
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     174,
+     826,
+     1216
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     145,
+     480,
+     745,
+     998
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     1216,
+     826,
+     2297
+    ]
+   },
+   {
+    "name": "c1f2",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     196,
+     1552,
+     725,
+     2149
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     2297,
+     826,
+     3285
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     826,
+     166,
+     1573,
+     1220
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     826,
+     1220,
+     1573,
+     2183
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1097,
+     1219,
+     1567,
+     1679
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     826,
+     2183,
+     1573,
+     3220
+    ]
+   },
+   {
+    "name": "c2f2",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     853,
+     2324,
+     1307,
+     2839
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     826,
+     3220,
+     1573,
+     3285
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1573,
+     166,
+     2309,
+     1173
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1573,
+     1173,
+     2309,
+     2254
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1840,
+     1168,
+     2309,
+     1847
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1573,
+     2254,
+     2309,
+     3285
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|catharize|862|Catherpes}}",
+   "c1s1": "< καθαρός, clean, pure: see ''cathartic''.] To render absolutely clean, as a glass vessel, by the use of solvents.\n\n'''catharma''' (ka-thär′mä̤), ''n.'' [NL., < Gr. κάθαρμα, refuse, residuum, < καθαίρειν, cleanse, purge: see ''cathartic''.] In ''med.'', excrement; anything purged from the body, naturally or by art.\n\n'''cat-harpin, cat-harping''' (kat′här″pin, -ping), ''n.'' [Origin obscure.] ''Naut.'', one of the short\n[[FIGURE]]\n{{c|{{smaller|Cat-harpins, ''a a''.}}}}\nropes or (now more commonly) iron cramps used to bind in the shrouds at the masthead, so that the yards may be braced up sharply.\n{{smaller block|Our ship was nothing but a mass of hides, from the ''cat-harpins'' to the water’s edge.\n{{right|''R. H. Dana, Jr.'', Before the Mast, p. 264.}}}}",
+   "c1s2": "¶\n'''catharsis''' (ka-thär′sis), ''n.'' [NL., < Gr. ''κάθαρσις'', purification, purgation, < ''καθαίρειν'', cleanse, purify: see ''cathartic.''] In ''med.'', a natural or artificial purgation of any passage, especially the bowels. Also called ''apocatharsis.''\n\n'''cathartate''' (ka-thär′tāt), ''n.'' [< ''cathart(ic)'' + ''-ate''<sup>1</sup>.] A salt of cathartic acid.\n\n'''Cathartes''' (ka-thär′tēz), ''n.'' [NL. (> F. ''cathartе''), < Gr. ''καθαρτής'', a cleanser, < ''καθαίρειν'', cleanse: see ''cathartic.''] A genus of American\n[[FIGURE]]\n{{c|{{smaller|Turkey-buzzard (''Cathartes aura'').}}}}\nvultures, giving name to the family ''Cathartidæ.''\n{{smaller block|Formerly applied to all the species indiscriminately; now usually restricted to the turkey-buzzard, ''C. aura'', and its immediate congeners.}}",
+   "c1s3": "¶\n'''cathartic''' (ka-thär′tik), ''a.'' and ''n.'' [= F. ''cathartique'', < Gr. καθαρτικός, cleansing, purgative, < καθαίρειν, cleanse, purify, < καθαρός, pure, clean, akin to L. ''castus'', pure, > E. ''chaste'', q. v.] '''I.''' ''a.'' '''1.''' Purgative; purifying. {{smaller|In medicine often restricted to the second grade of purgation, ''laxative'' being used for the first, and ''drastic'' for the third. Also ''apocathartic.''}}\n{{smaller block|The civil virtues — wisdom, courage, temperance, and justice — are retained; but higher than these are placed the purifying or ''cathartic'' virtues, by which the soul emancipates itself from subjection to sense.\n{{right|''G. P. Fisher'', Begin. of Christianity, p. 179.}}}}\n'''2.''' Pertaining to or derived from cathartin.—{{smaller|'''Cathartic acid''', a glucoside of weak acid character, black and uncrystallizable. It is the active purgative principle of senna.}}\n\n'''II.''' ''n.'' A cathartic medicine; a purge; a purgative.\n\n'''cathartical''' (ka-thär′ti-kạl), ''a.'' Same as ''cathartic.''\n\n'''cathartically''' (ka-thär′ti-kạl-i), ''adv.'' In the manner of a cathartic.\n\n'''catharticalness''' (ka-thär′ti-kal-nes), ''n.'' The quality of promoting discharges from the bowels.\n\n'''Cathartidæ''' (ka-thär′ti-dē), ''n. pl.'' [NL., < ''Cathartes'' + ''-idæ.''] A family of vultures, of the order ''Raptores'' and suborder ''Cathartides.'' {{smaller|They are confined to America, and chiefly inhabit its warmer parts. The Andean condor (''Sarcorhamphus gryphus''), the Californian condor (''Pseudogryphus californianus''), the king-vulture (''Sarcorhamphus papa''), the turkey-buzzard (''Cathartes aura''), and the carrion-crow (''Catharista atrata'') are the leading species. They are characterized by hav-}}",
+   "c2s1": "{{smaller|ing the head and part of the neck more or less completely bare of feathers, and sometimes caruncular; the eyes flush with the side of the head and without superciliary shield; the plumage somber in color; the wings long and ample; the tail moderate; the plumage without aftershafts; two carotids and a large crop; the beak toothless, contracted in the continuity, with large perforate nostrils; the index-digit clawed; the oil-gland tuftless; no syrinx nor cæca; and diurnal habits and gressorial gait. They subsist entirely on carrion. See cut under ''Cathartes.''}}\n\n'''Cathartides''' (ka-thär′ti-dēs), ''n. pl.'' [NL., < ''Cathartes'' + ''-ides.''] A superfamily or suborder of raptorial birds, conterminous with the family ''Cathartidæ;'' the American vultures.\n\n'''Cathartinæ''' (kath-är-tī′nē), ''n. pl.'' [NL., < ''Cathartes'' + ''-inæ.''] The American vultures as a subfamily of the family ''Vulturidæ.'' [Not in use.]\n\n'''cathartogenic''' (ka-thär-tō-jen′ik), ''a.'' [< ''cathart-ic'' + ''-genic,'' < L. √ *''gen,'' produce.] Derived from cathartic acid.—'''Cathartogenic acid''', {{smaller|a yellowish-brown powder produced from cathartic acid by boiling with acids.}}\n\n'''cathartomannit''' (ka-thär-tọ̄-man′it), ''n.'' [< ''cathart-ic'' + ''manna.''] A peculiar non-fermentable crystalline saccharine principle found in senna.\n\n'''Catharus''' (kath′a-rus), ''n.'' [NL. (Bonaparte, 1850), < Gr. καθαρός, clear, pure, clean: see ''cathartic.''] A genus of thrushes, of the family ''Turdidæ,'' containing a number of species peculiar to the warmer parts of America. ''C. melpomene'' is an example.\n\n'''cat-haws''' (kat′hâz), ''n. pl.'' The fruit of the whitethorn. ''Brockett.'' [Prov. Eng.]\n\n'''cat-head''' (kat′hed), ''n.'' '''1.''' A large timber or",
+   "c2s2": "heavy iron beam projecting from each bow of a ship, and having sheaves in its outer end. {{smaller|Its use is to afford a support by which to lift the anchor after it has been raised to the water’s edge by the chain. The inner end of the cat-head, which is fastened to the ship’s beam or frame, is called the ''cat-tail''.}}\n[[FIGURE]]\n{{c|{{smaller|''A'', Cat-head; ''B'', Cat-block; ''C'', Cat-fall.}}}}\n{{smaller block|We pulled a long, heavy, silent pull, and . . . the anchor came to the ''cat-head'' pretty slowly.\n{{right|''R. H. Dana, Jr.'', Before the Mast, p. 123.}}}}\n'''2.''' In ''mining'', a small capstan.—'''3.''' Nodular or ball ironstone. [North. Eng.]\n{{smaller block|The nodules with leaves in them, called ''cat-heads'', seem to consist of a sort of ironstone. {{right|''Woodward'', Fossils.}}}}\n\n{{smaller|'''Cat-head stopper''' (''naut.''), a piece of rope or chain by which the anchor is hung at the cat-head. Also called ''cat-stopper''.}}\n\n'''cathead''' (kat′hed), ''v. t.'' ''Naut.'', to attach to the cat-head.\n\n'''cathedra''' (kath′ẹ̄-drä̤ or ka-thē′drä̤), ''n.''; pl. ''cathedræ'' (-drē). [= Sp. ''cátedra'' = Pg. ''cathedra'' = It. ''cattedra'' = D. G. Dan. ''katheder'' = Sw.",
+   "c2s3": "''kateder'', < L. (ML.) ''cathedra'', < Gr. καθέδρα, a seat, bench, pulpit, < κατά, down, + ἕδρα, a seat, < ἕζεσθαι (√ *ἑδ) = L. ''sedere'' = E. ''sit'', q. v. Hence (from L. ''cathedra'', through F.) E. ''chair''\n[[FIGURE]]\n{{c|{{smaller|Cathedra in the Cathedral of Augsburg, Germany. Probably of 9th century. (From Viollet-le-Duc’s “Dict. de l’Architecture.”)}}}}\nand ''chaise'': see ''chair''. Cf. ''cathedral''.] '''1.''' The throne or seat of a bishop in the cathedral or episcopal church of his diocese. {{smaller|Formerly the bishop’s throne or cathedra was generally situated at the east end of the apse, behind the altar, and was often approached by a flight of steps; but it is now almost universally placed on one side of the choir, usually the south side. That of St. Peter’s at Rome is especially honored as reputed to have been the chair of St. Peter, and it is now inclosed in a bronze covering.}} Hence—'''2.''' The official chair of any one entitled or professing to teach with authority, as a professor.—{{smaller|'''Ex cathedra,''' literally, from the chair; hence, with authority; authoritatively.}}\n\n'''cathedral''' (ka̤-thē′dral), ''a.'' and ''n.'' [First in the phrase ''cathedral church'' (so in ME.), translating ML. ''ecclesia cathedralis'', a church con-",
+   "c2s4": "taining the bishop’s throne: L. ''ecclesia'', an assembly, ML. a church; ML. ''cathedralis'', adj.,",
+   "c3s1": "< ''cathedra'', a chair, esp. a bishop’s throne, also applied to the cathedral church itself: see ''cathedra.''] '''I.''' ''a.'' '''1.''' Containing a bishop’s seat, or used especially for episcopal services; serving or adapted for use as a cathedral: as, a ''cathedral'' church.\n{{smaller block|The parish church of those days has become the ''cathedral'' church of the new diocese of Newcastle.\n{{right|''Churchman'' (New York), Dec. 17, 1887.}}}}\n'''2.''' Pertaining to a cathedral; connected with or suggesting a cathedral; characteristic of cathedrals: as, a ''cathedral'' service; ''cathedral'' music; the ''cathedral'' walks of a forest.\n{{smaller block|<poem>Huge ''cathedral'' fronts of every age,\nGrave, florid, stern, as far as eye could see.</poem>\n{{right|''Tennyson'', Sea Dreams.}}}}\n'''3.''' Emanating from or relating to a chair of office or official position; hence, having or displaying authority; authoritative.\n{{smaller block|<poem>Hood an ass in rev’rend purple,\nSo you can hide his two ambitious ears,\nAnd he shall pass for a ''cathedral'' doctor.</poem>\n{{right|''B. Jonson.''}}\nA writer must be enviably confident of his own perceptive inerrancy, thus to set up, with scornful air and ''cathedral'' dogmatism, his individual aversion and approbation as criteria for the decisions of his fellow-beings.\n{{right|''F. Hall'', Mod. Eng., p. 196.}}}}\n{{smaller|'''Cathedral beard†''', a style of beard worn by clergymen in the sixteenth century in England, long, full, and flowing on the breast. ''Fairholt.''—'''Cathedral church.''' See II.—'''Cathedral music''', music composed to suit the form of service used in cathedrals.}}\n\n'''II.''' ''n.'' The principal church in a diocese, which",
+   "c3s2": "[[FIGURE]]\n{{c|{{smaller|Plan of Wells Cathedral, England.}}}}\n{{smaller block|''A'', apse or apsis; ''B'', altar, altar-platform, and altar-steps; ''D'', ''E'', eastern or lesser transept; ''F'', ''G'', western or greater transept; ''H'', central tower; ''I'', ''J'', western towers; ''K'', north porch; ''L'', library or register; ''M'', principal or western doorway; ''N'', ''N'', western side doors; ''O'', cloister-yard or garth; ''P'', ''Q'', north and south aisles of choir; ''S'', ''S'', east and west aisles of transept; ''T'', ''U'', north and south aisles of nave; ''R'', ''R'', chapels; ''V'', rood-screen or organ-loft; ''W'', altar of lady chapel.}}\nis specially the church of the bishop: so called from the fact that it contains the episcopal chair or cathedra. {{smaller|Many cathedrals, particularly the French and Italian, furnish the most magnificent examples of the architecture of the middle ages. Those in England are among the most interesting, though, unlike the continental cathedrals, they were designed originally, almost without exception, not as metropolitan, but as monastic churches. The cut shows the arrangement of the various parts in Wells cathedral, one of the most beautiful in England. For the official establishment of a cathedral, see ''chapter'', 2.}}\n\n¶\n'''cathedralic''' (kath-ẹ̄-dral′ik), ''a.'' [< ''cathedral'' + ''-ic.''] Pertaining to a cathedral.\n\n'''cathedrated†''' (kath′ẹ̄-drā-ted), ''a.'' [< ML. ''cathedratus'', placed in the cathedra, < ''cathedra'': see",
+   "c3s3": "''cathedra.''] Pertaining to or vested in the chair or office of a teacher.\n{{smaller block|With the ''cathedrated'' authority of a prælector or publick reader. {{right|''Whitlock'', Manners of Eng. People, p. 385.}}}}\n\n¶\n'''cathedratic''' (kath-ẹ̄-drat′ik), ''a.'' and ''n.'' [< ML. ''cathedraticus'', belonging to the cathedra, < ''cathedra'': see ''cathedra.''] '''I.''' ''a.'' Promulgated ex cathedra, or as if with high authority. [Rare.]\n{{smaller block|There is the prestige of antiquity which adds the authority of venerability to ''cathedratic'' precepts. {{right|''Frazer’s Mag.''}}}}\n\n'''II.''' ''n.'' [< ML. ''cathedraticum.''] A sum of two shillings paid to the bishop by the inferior clergy in token of subjection and respect. ''E. Phillips'', 1706.\n\n'''cathegumen''' (kath-ẹ̄-gū′men), ''n.'' [< Eccl. Gr. καθηγούμενος, an abbot: see ''hegumen.''] Same as ''hegumen.''\n\n'''cathelectrotonus''' (kath″ẹ̄-lek-trot′ọ̄-nus), ''n.'' Same as ''catelectrotonus.''\n\n'''catheretic''' (kath-ẹ̄-ret′ik), ''n.'' [= F. ''cathérétique'', < Gr. καθαιρετικός, destructive, < καθαιρεῖν, destroy, < κατά, down, + αἱρεῖν, grasp.] A substance used as a mild caustic in eating down or removing warts, exuberant granulations, etc.\n\n'''catherine-wheel''', ''n.'' See ''catharine-wheel.''\n\n'''Catherpes''' (ka-thėr′pēz), ''n.'' [NL. (S. F. Baird, 1858), < Gr. καθέρπειν, creep, steal down, < κατά, down, + ἕρπειν, creep.] A genus of cañon-wrens, of the subfamily ''Campylorhynchinæ'', family ''Troglodytidæ'', found in the southwestern United States and southward. ''C. mexicanus'' is an example. See cut under ''cañon-wren.''"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0888 c1f1.png",
+   "c1f2": "century v01 p0888 c1f2.png",
+   "c2f1": "century v01 p0888 c2f1.png",
+   "c2f2": "century v01 p0888 c2f2.png",
+   "c3f1": "century v01 p0888 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     157,
+     492,
+     733,
+     986
+    ],
+    "caption": [
+     359,
+     994,
+     537,
+     1015
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     155,
+     440,
+     685,
+     986
+    ]
+   },
+   {
+    "box": [
+     1109,
+     1231,
+     1555,
+     1667
+    ],
+    "caption": [
+     1119,
+     1677,
+     1556,
+     1705
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1091,
+     1205,
+     1565,
+     1677
+    ]
+   },
+   {
+    "box": [
+     208,
+     1564,
+     713,
+     2137
+    ],
+    "caption": [
+     269,
+     2147,
+     642,
+     2170
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     260,
+     1552,
+     639,
+     2133
+    ]
+   },
+   {
+    "box": [
+     865,
+     2336,
+     1295,
+     2827
+    ],
+    "caption": [
+     855,
+     2835,
+     1309,
+     2905
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     881,
+     2305,
+     1374,
+     2829
+    ]
+   },
+   {
+    "box": [
+     1852,
+     1180,
+     2306,
+     1835
+    ],
+    "caption": [
+     1850,
+     1860,
+     2311,
+     2109
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1924,
+     1168,
+     2289,
+     1841
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    2,
+    0
+   ],
+   "2": [
+    2,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 10533,
+    "output_tokens": 420,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9593,
+    "output_tokens": 8392,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c2f1": "right",
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|catharize|862|Catherpes}}</noinclude>< καθαρός, clean, pure: see ''cathartic''.] To render absolutely clean, as a glass vessel, by the use of solvents.\n\n'''catharma''' (ka-thär′mä̤), ''n.''   [NL., < Gr. κάθαρμα, refuse, residuum, < καθαίρειν, cleanse, purge: see ''cathartic''.]   In ''med.'', excrement; anything purged from the body, naturally or by art.\n\n'''cat-harpin, cat-harping''' (kat′här″pin, -ping), ''n.''   [Origin obscure.]   ''Naut.'', one of the short\nropes or (now more commonly) iron cramps used to bind in the shrouds at the masthead, so that the yards may be braced up sharply.\n{{smaller block|Our ship was nothing but a mass of hides, from the ''cat-harpins'' to the water’s edge.\n{{right|''R. H. Dana, Jr.'', Before the Mast, p. 264.}}}}\n\n[[File:century v01 p0888 c1f1.png|center|289px]]\n{{c|{{smaller|Cat-harpins, ''a a''.}}}}\n\n'''catharsis''' (ka-thär′sis), ''n.''   [NL., < Gr. ''κάθαρσις'', purification, purgation, < ''καθαίρειν'', cleanse, purify: see ''cathartic.'']   In ''med.'', a natural or artificial purgation of any passage, especially the bowels. Also called ''apocatharsis.''\n\n'''cathartate''' (ka-thär′tāt), ''n.''   [< ''cathart(ic)'' + ''-ate''<sup>1</sup>.]   A salt of cathartic acid.\n\n'''Cathartes''' (ka-thär′tēz), ''n.''   [NL. (> F. ''cathartе''), < Gr. ''καθαρτής'', a cleanser, < ''καθαίρειν'', cleanse: see ''cathartic.'']   A genus of American\nvultures, giving name to the family ''Cathartidæ.''\n{{smaller block|Formerly applied to all the species indiscriminately; now usually restricted to the turkey-buzzard, ''C. aura'', and its immediate congeners.}}\n\n[[File:century v01 p0888 c1f2.png|center|255px]]\n{{c|{{smaller|Turkey-buzzard (''Cathartes aura'').}}}}\n\n'''cathartic''' (ka-thär′tik), ''a.'' and ''n.''   [= F. ''cathartique'', < Gr. καθαρτικός, cleansing, purgative, < καθαίρειν, cleanse, purify, < καθαρός, pure, clean, akin to L. ''castus'', pure, > E. ''chaste'', q. v.]   '''I.''' ''a.'' '''1.''' Purgative; purifying. {{smaller|In medicine often restricted to the second grade of purgation, ''laxative'' being used for the first, and ''drastic'' for the third. Also ''apocathartic.''}}\n{{smaller block|The civil virtues — wisdom, courage, temperance, and justice — are retained; but higher than these are placed the purifying or ''cathartic'' virtues, by which the soul emancipates itself from subjection to sense.\n{{right|''G. P. Fisher'', Begin. of Christianity, p. 179.}}}}\n'''2.''' Pertaining to or derived from cathartin.—{{smaller|'''Cathartic acid''', a glucoside of weak acid character, black and uncrystallizable. It is the active purgative principle of senna.}}\n\n'''II.''' ''n.'' A cathartic medicine; a purge; a purgative.\n\n'''cathartical''' (ka-thär′ti-kạl), ''a.'' Same as ''cathartic.''\n\n'''cathartically''' (ka-thär′ti-kạl-i), ''adv.'' In the manner of a cathartic.\n\n'''catharticalness''' (ka-thär′ti-kal-nes), ''n.'' The quality of promoting discharges from the bowels.\n\n'''Cathartidæ''' (ka-thär′ti-dē), ''n. pl.''   [NL., < ''Cathartes'' + ''-idæ.'']   A family of vultures, of the order ''Raptores'' and suborder ''Cathartides.'' {{smaller|They are confined to America, and chiefly inhabit its warmer parts. The Andean condor (''Sarcorhamphus gryphus''), the Californian condor (''Pseudogryphus californianus''), the king-vulture (''Sarcorhamphus papa''), the turkey-buzzard (''Cathartes aura''), and the carrion-crow (''Catharista atrata'') are the leading species. They are characterized by having the head and part of the neck more or less completely bare of feathers, and sometimes caruncular; the eyes flush with the side of the head and without superciliary shield; the plumage somber in color; the wings long and ample; the tail moderate; the plumage without aftershafts; two carotids and a large crop; the beak toothless, contracted in the continuity, with large perforate nostrils; the index-digit clawed; the oil-gland tuftless; no syrinx nor cæca; and diurnal habits and gressorial gait. They subsist entirely on carrion. See cut under ''Cathartes.''}}\n\n'''Cathartides''' (ka-thär′ti-dēs), ''n. pl.''   [NL., < ''Cathartes'' + ''-ides.'']   A superfamily or suborder of raptorial birds, conterminous with the family ''Cathartidæ;'' the American vultures.\n\n'''Cathartinæ''' (kath-är-tī′nē), ''n. pl.''   [NL., < ''Cathartes'' + ''-inæ.'']   The American vultures as a subfamily of the family ''Vulturidæ.'' [Not in use.]\n\n'''cathartogenic''' (ka-thär-tō-jen′ik), ''a.''   [< ''cathart-ic'' + ''-genic,'' < L. √ *''gen,'' produce.]   Derived from cathartic acid.—'''Cathartogenic acid''', {{smaller|a yellowish-brown powder produced from cathartic acid by boiling with acids.}}\n\n'''cathartomannit''' (ka-thär-tọ̄-man′it), ''n.''   [< ''cathart-ic'' + ''manna.'']   A peculiar non-fermentable crystalline saccharine principle found in senna.\n\n'''Catharus''' (kath′a-rus), ''n.''   [NL. (Bonaparte, 1850), < Gr. καθαρός, clear, pure, clean: see ''cathartic.'']   A genus of thrushes, of the family ''Turdidæ,'' containing a number of species peculiar to the warmer parts of America. ''C. melpomene'' is an example.\n\n'''cat-haws''' (kat′hâz), ''n. pl.'' The fruit of the whitethorn.   ''Brockett.'' [Prov. Eng.]\n\n'''cat-head''' (kat′hed), ''n.'' '''1.''' A large timber or heavy iron beam projecting from each bow of a ship, and having sheaves in its outer end. {{smaller|Its use is to afford a support by which to lift the anchor after it has been raised to the water’s edge by the chain. The inner end of the cat-head, which is fastened to the ship’s beam or frame, is called the ''cat-tail''.}} {{img float|file=century v01 p0888 c2f1.png|width=226px|align=right|cap={{smaller|''A'', Cat-head;   ''B'', Cat-block;   ''C'', Cat-fall.}}}} {{smaller block|We pulled a long, heavy, silent pull, and . . . the anchor came to the ''cat-head'' pretty slowly.\n{{right|''R. H. Dana, Jr.'', Before the Mast, p. 123.}}}}\n'''2.''' In ''mining'', a small capstan.—'''3.''' Nodular or ball ironstone. [North. Eng.]\n{{smaller block|The nodules with leaves in them, called ''cat-heads'', seem to consist of a sort of ironstone. {{right|''Woodward'', Fossils.}}}}\n\n{{smaller|'''Cat-head stopper''' (''naut.''), a piece of rope or chain by which the anchor is hung at the cat-head. Also called ''cat-stopper''.}}\n\n'''cathead''' (kat′hed), ''v. t.''   ''Naut.'', to attach to the cat-head.\n\n'''cathedra''' (kath′ẹ̄-drä̤ or ka-thē′drä̤), ''n.''; pl. ''cathedræ'' (-drē).   [= Sp. ''cátedra'' = Pg. ''cathedra'' = It. ''cattedra'' = D. G. Dan. ''katheder'' = Sw. ''kateder'', < L. (ML.) ''cathedra'', < Gr. καθέδρα, a seat, bench, pulpit, < κατά, down, + ἕδρα, a seat, < ἕζεσθαι (√ *ἑδ) = L. ''sedere'' = E. ''sit'', q. v. Hence (from L. ''cathedra'', through F.) E. ''chair''\nand ''chaise'': see ''chair''. Cf. ''cathedral''.]   '''1.''' The throne or seat of a bishop in the cathedral or episcopal church of his diocese. {{smaller|Formerly the bishop’s throne or cathedra was generally situated at the east end of the apse, behind the altar, and was often approached by a flight of steps; but it is now almost universally placed on one side of the choir, usually the south side. That of St. Peter’s at Rome is especially honored as reputed to have been the chair of St. Peter, and it is now inclosed in a bronze covering.}} Hence—'''2.''' The official chair of any one entitled or professing to teach with authority, as a professor.—{{smaller|'''Ex cathedra,''' literally, from the chair; hence, with authority; authoritatively.}}\n\n[[File:century v01 p0888 c2f2.png|center|219px]]\n{{c|{{smaller|Cathedra in the Cathedral of Augsburg, Germany. Probably of 9th century. (From Viollet-le-Duc’s “Dict. de l’Architecture.”)}}}}\n\n'''cathedral''' (ka̤-thē′dral), ''a.'' and ''n.''   [First in the phrase ''cathedral church'' (so in ME.), translating ML. ''ecclesia cathedralis'', a church containing the bishop’s throne: L. ''ecclesia'', an assembly, ML. a church; ML. ''cathedralis'', adj., < ''cathedra'', a chair, esp. a bishop’s throne, also applied to the cathedral church itself: see ''cathedra.'']   '''I.''' ''a.'' '''1.''' Containing a bishop’s seat, or used especially for episcopal services; serving or adapted for use as a cathedral: as, a ''cathedral'' church.\n{{smaller block|The parish church of those days has become the ''cathedral'' church of the new diocese of Newcastle.\n{{right|''Churchman'' (New York), Dec. 17, 1887.}}}}\n'''2.''' Pertaining to a cathedral; connected with or suggesting a cathedral; characteristic of cathedrals: as, a ''cathedral'' service; ''cathedral'' music; the ''cathedral'' walks of a forest.\n{{smaller block|<poem>Huge ''cathedral'' fronts of every age,\nGrave, florid, stern, as far as eye could see.</poem>\n{{right|''Tennyson'', Sea Dreams.}}}}\n'''3.''' Emanating from or relating to a chair of office or official position; hence, having or displaying authority; authoritative.\n{{smaller block|<poem>Hood an ass in rev’rend purple,\nSo you can hide his two ambitious ears,\nAnd he shall pass for a ''cathedral'' doctor.</poem>\n{{right|''B. Jonson.''}}}}\n{{smaller block|A writer must be enviably confident of his own perceptive inerrancy, thus to set up, with scornful air and ''cathedral'' dogmatism, his individual aversion and approbation as criteria for the decisions of his fellow-beings.\n{{right|''F. Hall'', Mod. Eng., p. 196.}}}}\n{{smaller|'''Cathedral beard†''', a style of beard worn by clergymen in the sixteenth century in England, long, full, and flowing on the breast.   ''Fairholt.''—'''Cathedral church.''' See II.—'''Cathedral music''', music composed to suit the form of service used in cathedrals.}}\n\n'''II.''' ''n.'' The principal church in a diocese, which {{img float|file=century v01 p0888 c3f1.png|width=226px|align=right|cap={{smaller|Plan of Wells Cathedral, England.}} {{smaller block|''A'', apse or apsis; ''B'', altar, altar-platform, and altar-steps; ''D'', ''E'', eastern or lesser transept; ''F'', ''G'', western or greater transept; ''H'', central tower; ''I'', ''J'', western towers; ''K'', north porch; ''L'', library or register; ''M'', principal or western doorway; ''N'', ''N'', western side doors; ''O'', cloister-yard or garth; ''P'', ''Q'', north and south aisles of choir; ''S'', ''S'', east and west aisles of transept; ''T'', ''U'', north and south aisles of nave; ''R'', ''R'', chapels; ''V'', rood-screen or organ-loft; ''W'', altar of lady chapel.}}}} is specially the church of the bishop: so called from the fact that it contains the episcopal chair or cathedra. {{smaller|Many cathedrals, particularly the French and Italian, furnish the most magnificent examples of the architecture of the middle ages. Those in England are among the most interesting, though, unlike the continental cathedrals, they were designed originally, almost without exception, not as metropolitan, but as monastic churches. The cut shows the arrangement of the various parts in Wells cathedral, one of the most beautiful in England. For the official establishment of a cathedral, see ''chapter'', 2.}}\n\n'''cathedralic''' (kath-ẹ̄-dral′ik), ''a.''   [< ''cathedral'' + ''-ic.'']   Pertaining to a cathedral.\n\n'''cathedrated†''' (kath′ẹ̄-drā-ted), ''a.''   [< ML. ''cathedratus'', placed in the cathedra, < ''cathedra'': see ''cathedra.'']   Pertaining to or vested in the chair or office of a teacher.\n{{smaller block|With the ''cathedrated'' authority of a prælector or publick reader. {{right|''Whitlock'', Manners of Eng. People, p. 385.}}}}\n\n'''cathedratic''' (kath-ẹ̄-drat′ik), ''a.'' and ''n.''   [< ML. ''cathedraticus'', belonging to the cathedra, < ''cathedra'': see ''cathedra.'']   '''I.''' ''a.'' Promulgated ex cathedra, or as if with high authority. [Rare.]\n{{smaller block|There is the prestige of antiquity which adds the authority of venerability to ''cathedratic'' precepts. {{right|''Frazer’s Mag.''}}}}\n\n'''II.''' ''n.'' [< ML. ''cathedraticum.''] A sum of two shillings paid to the bishop by the inferior clergy in token of subjection and respect.   ''E. Phillips'', 1706.\n\n'''cathegumen''' (kath-ẹ̄-gū′men), ''n.''   [< Eccl. Gr. καθηγούμενος, an abbot: see ''hegumen.'']   Same as ''hegumen.''\n\n'''cathelectrotonus''' (kath″ẹ̄-lek-trot′ọ̄-nus), ''n.'' Same as ''catelectrotonus.''\n\n'''catheretic''' (kath-ẹ̄-ret′ik), ''n.''   [= F. ''cathérétique'', < Gr. καθαιρετικός, destructive, < καθαιρεῖν, destroy, < κατά, down, + αἱρεῖν, grasp.]   A substance used as a mild caustic in eating down or removing warts, exuberant granulations, etc.\n\n'''catherine-wheel''', ''n.'' See ''catharine-wheel.''\n\n'''Catherpes''' (ka-thėr′pēz), ''n.''   [NL. (S. F. Baird, 1858), < Gr. καθέρπειν, creep, steal down, < κατά, down, + ἕρπειν, creep.]   A genus of cañon-wrens, of the subfamily ''Campylorhynchinæ'', family ''Troglodytidæ'', found in the southwestern United States and southward. ''C. mexicanus'' is an example. See cut under ''cañon-wren.''<noinclude><references/></noinclude>"
+}

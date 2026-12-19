@@ -1,0 +1,310 @@
+{
+ "volume": 1,
+ "page_number": 904,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n903.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n903.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 744,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     114,
+     138,
+     2332,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     181,
+     857,
+     1195
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     1195,
+     857,
+     2097
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     2097,
+     857,
+     3136
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     3136,
+     857,
+     3286
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     177,
+     1600,
+     1155
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     1155,
+     1600,
+     2137
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     2137,
+     1600,
+     3201
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     963,
+     2562,
+     1487,
+     2918
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     3201,
+     1600,
+     3286
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1600,
+     176,
+     2332,
+     1216
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1600,
+     1216,
+     2332,
+     2304
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1617,
+     1606,
+     2061,
+     2069
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1600,
+     2304,
+     2332,
+     3286
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1912,
+     2416,
+     2313,
+     2878
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|celestial|878|cell}}",
+   "c1s1": "{{smaller|star at the point.—'''Celestial globe, magic''', etc. See the nouns.—'''The Celestial Empire''', a common name for China, probably due to the Chinese custom of speaking of the reigning dynasty as ''Tien-chao'', or Heavenly Dynasty, a designation based no doubt on the claim of the founder of each successive dynasty to have received the command of Heaven to punish and supersede a line of wicked rulers, he and his successors thus becoming ''Tien-tsu'', or Sons of Heaven.}}\n\n'''II.''' ''n.'' '''1.''' An inhabitant of heaven.\n{{smaller block|The unknown ''celestial.''{{right|''Pope'', Odyssey, i. 166.}}}}\n'''2.''' [''cap.''] A popular name for a native of China, the “Celestial Empire.”\n\n'''celestialize''' (sẹ̄-les′t̮ial-īz), ''v. t.'' [< ''celestial'' + ''-ize.''] To make celestial. ''Quarterly Rev.'' [Rare.]\n\n'''celestially''' (sẹ̄-les′t̮ial-i), ''adv.'' In a celestial or heavenly manner.\n\n'''celestialness''' (sẹ̄-les′t̮ial-nes), ''n.'' [< ''celestial'' + ''-ness.''] The quality of being celestial.\n\n'''celestify†''' (sẹ̄-les′ti-fī), ''v. t.'' [< OF. ''celestifier'', make heavenly or divine, < L. ''cœlestis'', heavenly (see ''celest''), + ''-ficare'', < ''facere'', make: see ''-fy.''] To communicate something of a heavenly nature to; make heavenly. [Rare.]\n{{smaller block|Heaven but earth ''celestified'', and earth but heaven terrestrified.{{right|''Sir T. Browne'', Vulg. Err., iv. 13.}}}}\n\n'''celestina''' (sel-es-tī′nä), ''n.'' [< L. ''cœlestinus'', heavenly: see ''Celestine.''] Same as ''bifara''.\n\n'''Celestine''' (sel′es-tin), ''n.'' [< L. ''Cœlestinus'', pertaining to ''Cœlestius'', a proper name; lit. heavenly, < ''cœlestis'': see ''celestial.''] '''1.''' An adherent of Pelagianism: so called from Cælestius, one of",
+   "c1s2": "the early supporters of Pelagius.—'''2.''' One of an order of Benedictine monks, now nearly extinct, so named when their founder became pope as Celestine V. in 1294. {{smaller|He was Pietro Angelerier, and was known as Pietro da Murrone, from the mountain he inhabited as a hermit, whence the monks (organized about 1254) were originally called Murronians. The brethren rise two hours after midnight to say matins, eat no flesh, fast often, and wear a white gown and a black capouch and scapular. For several centuries the Celestines were very numerous and prosperous, especially in Italy and France.}}\n\n'''3.''' A member of an extinct order of Franciscan hermits.\n\n'''Celestinian''' (sel-es-tin′i-a̤n), ''n.'' Same as ''Celestine.''\n\n'''celestite''' (sel′es-tīt), ''n.'' [< L. ''cœlestis'', of heaven (see ''celest''), + ''-ite''<sup>2</sup>.] In ''mineral.'', native strontium sulphate. {{smaller|It is found in orthorhombic crystals resembling those of barite in form, also massive and fibrous. The color is white, or a delicate blue (whence the name). It occurs finely crystallized in Sicily, with native sulphur, at many other localities in Europe, and in America on Strontian island in Lake Erie, at Lockport in New York, etc. Also ''celestin'', ''celestine'', ''cœlestin'', ''cœlestine''.}}\n\n'''celestive†''', ''a.'' [ME. ''celestif'', < OF. ''celestif'', celestial; as ''celest'' + ''-ive''.] Celestial.\n{{smaller block|<poem>Full gladly thay wold I shold use my life\nHere as for to pray our lord ''celestif''\nFor thaim and for you in especiall,\nThat in paradise he vs do put all.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 3288.}}}}",
+   "c1s3": "¶\n'''Celeus''' (sel′ẹ̄-us), ''n.'' [NL. (Boie, 1831), < Gr. κελεός, the green woodpecker, ''Picus viridis.''] A genus of South American woodpeckers, containing such as ''C. flavus'' and ''C. flavescens'' of Brazil. It gives name to the ''Celeomorphæ.''\n\n'''celia''', ''n.'' See ''cœlia.''\n\n'''celiac, cœliac''' (sē′li-ak), ''a.'' [< L. ''cœliacus,'' < Gr. κοιλιακός, < κοιλία, the belly, < κοῖλος, hollow.] '''1.''' Pertaining to the cavity of the abdomen; abdominal or ventricular. Now chiefly used in the phrase ''celiac axis.''—'''2.''' Same as ''cœlian.''—'''3.''' In ''med.'', an old term applied, in the phrase ''celiac passion,'' to a flux or diarrhea.—'''Celiac axis.''' {{smaller|See ''axis''<sup>1</sup>.—'''Celiac canal,''' in crinoids, a continuation of the cœloma or body-cavity into the arms, separated by a transverse partition from the subtentacular canal, as in species of ''Antedon'' or ''Comatula.''}}\n\n'''celiadelphus''', ''n.'' See ''cœliadelphus.''\n\n'''celiagra''', ''n.'' See ''cœliagra.''\n\n'''celialgia''', ''n.'' See ''cœlialgia.''\n\n'''celian''', ''a.'' See ''cœlian.''\n\n'''celibacy''' (sel′i-bā-si), ''n.'' [< ''celibate:'' see ''-acy.''] The state of being celibate or unmarried; a single life; voluntary abstention from marriage: as, the ''celibacy'' of the clergy.\n{{smaller block|[St. Patrick] informs us that his father was a Deacon, and his grandfather a Priest—a sufficient proof that the ''Celibacy,'' which Rome now enforces on her Clergy in Ireland, was no part of Ecclesiastical discipline in the age and country of Ireland’s Apostle.\n{{right|''Bp. Chr. Wordsworth,'' Church of Ireland, p. 32.}}\nA Monk (Ra’hib) must have submitted to a long trial of his patience and piety, and made a vow of ''celibacy,'' before his admission into the monastic order.\n{{right|''E. W. Lane,'' Modern Egyptians, II. 316.}}}}",
+   "c1s4": "¶\n{{smaller block|No part of the old system had been more detested by the Reformers than the honours paid to ''celibacy''.\n{{right|''Macaulay.''}}}}\n\n'''celibatarian†''' (sel″i-bā-tā′ri-a̤n), ''n.'' [< ''celibate'' + ''-arian''.] Same as ''celibate'', 2.",
+   "c2s1": "¶\n'''celibate''' (sel′i-bāt), ''n.'' and ''a.'' [= F. ''célibat'' = Sp. Pg. It. ''celibato'', < L. ''cælibatus'', celibacy, a single life, < ''cælebs'' (''cælib-''), unmarried: see ''cælebs''.] '''I.''' ''n.'' '''1†.''' A single life; celibacy.\n{{smaller block|The forced ''celibate'' of the English clergy.\n{{right|''Bp. Hall'', Honour of Married Clergy, p. 312.}}\nHe . . . preferreth holy ''celibate'' before the estate of marriage.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 273.}}}}\n\n'''2.''' One who adheres to or practises celibacy; a bachelor, especially a confirmed bachelor.\n\n'''II.''' ''a.'' Unmarried; single: as, a ''celibate'' life.\n\n'''celibate''' (sel′i-bāt), ''v. i.''; pret. and pp. ''celibated'', ppr. ''celibating''. [< ''celibate'', ''n.''] To lead a single life. ''Fortnightly Rev.''\n\n'''celibatist''' (sel′i-bā-tist), ''n.'' [< ''celibate'' + ''-ist''.] One who lives unmarried; a celibate. [Rare.]\n\n'''celibian''' (sē-lib′i-an), ''a.'' [Also spelled ''cœlibian'', < L. ''cælebs'', ''cœlebs'', a bachelor, + ''-i-an''.] Unmarried; celibate. [Rare.]\n\n'''celidography''' (sel-i-dog′ra̤-fi), ''n.'' [< Gr. κηλίς (κηλιδ-), a spot, + -γραφία, < γράφειν, write.] A description of the spots on the disk of the sun or on planets.\n\n'''celine''', ''a.'' See ''cœline''.\n\n'''cell''' (sel), ''n.'' [< ME. ''celle'', ''selle'' = D. ''cel'' = G. ''celle'', ''zelle'' = Dan. ''celle'' = Sw. ''cell'', < OF. ''celle'', mod. F. ''celle'' = Pr. ''cella'' = Sp. ''celda'' = Pg. ''cella'' = It. ''cella'', < L. ''cella'', a small room, a hut, barn, granary (NL., in anatomy, biology, etc., a cell), = AS. ''heall'', E. ''hall'', a room, house, etc., = Gr.",
+   "c2s2": "''καλιά'', a hut, barn, granary, = Skt. ''kal'', ''çālā'', a hut, house, room, stable (cf. ''çarana'', a shed, hut, as adj. protecting), and related to L. ''celare'' = AS. ''helan'', cover, conceal, = Skt. *''çar'', *''çal'', cover, protect: see ''hall'', ''hele''<sup>1</sup>, ''hole'', and ''conceal''.] '''1.''' A small or close apartment, as in a convent or a prison.\n{{smaller block|<poem>It was more dark and lone that vault,\nThan the worst dungeon ''cell''.</poem>\n{{right|''Scott'', Marmion, ii. 17.}}}}\n'''2.''' A small or mean place of residence, such as a cave or hermitage; a hut.\n{{smaller block|<poem>Then did religion in a lazy ''cell'',\nIn empty airy contemplations dwell.</poem>\n{{right|''Sir J. Denham.''}}\n<poem>In cottages and lowly ''cells''\nTrue piety neglected dwells.</poem>\n{{right|''Somerville'', Epitaph upon H. Lumber.}}}}\n'''3.''' In ''eccles. hist.'', a dependent religious house founded on the estate of an abbey under the jurisdiction of the abbot of the mother church.\n{{smaller block|About the middle of the eleventh century, owing to the creation of a new dignitary (the prior, in the abbey of Cluny), such establishments received the designation of ''priories''. ''Walcott'', Sacred Archæology.\n<poem>This lord was kepere of the ''selle''.</poem>\n{{right|''Chaucer'', Gen. Prol. to C. T., l. 172.}}\nA place called Woodkirk, where there was a ''cell'' of Austin Friars, in dependance on the great house of St. Oswald at Nostel. {{right|''A. W. Ward'', Eng. Dram. Lit., I. 35.}}}}\n'''4.''' In ''arch.'' See ''cella'', 1.—'''5.''' In ''biol.'': (''a'') The fundamental form-element of every organized",
+   "c2s3": "body. {{smaller|It is a bioplastic mass of protoplasm, varying in size and shape, generally of microscopic dimensions, capable under proper conditions of performing the functions of sensation, nutrition, reproduction, and automatic or spontaneous motion, and constituting in itself an entire organism, or being capable of entering into the structure of one. Such a cell as a rule has a nucleus, and is usually also provided with a wall or definite boundary; but neither cell-nucleus nor cell-wall necessarily enters into its structure. In ultimate morphological analysis, all organized tissue is resolvable into cells or cell-products. See ''protoplasm'', and ''cell theory'', below.}} (''b'') Specifically, a nucleated capsulated form-element of any structure or tissue; one of the independent protoplasmic bodies which build up an animal fab-\n[[FIGURE]]\n{{c|{{smaller|Cells.}}}}\n{{c|{{smaller|''A'', a few cells from the chorda dorsalis of the lamprey: ''a'', cell-wall; ''b'', cell-contents; ''c'', nucleus; ''d'', nucleolus. ''B'', multipolar nerve-cell (with many processes) from human spinal cord: ''c'', nucleus and nucleolus. ''C'', an oval nerve-cell. ''D'', cartilage-cell. ''E'', hepatic or liver cells. ''F'', pigmentary cell, from skin of frog. (All magnified.)}}}}\nric; a body consisting of cell-substance, cell-wall, and cell-nucleus: as, bone-''cells'', cartilage-''cells'', muscle-''cells'', nerve-''cells'', fat-''cells'', ''cells'' of connective tissue, of mucous and serous mem-",
+   "c2s4": "brane, etc., of the blood, lymph, etc. {{smaller|This is the usual character of cells in animals, and is the ordinary technical anatomical sense of the word.}}",
+   "c3s1": "¶\n{{smaller block|If a single ''cell'', under appropriate conditions, becomes a man in the space of a few years, there can surely be no difficulty in understanding how, under appropriate conditions, a ''cell'' may in the course of untold millions of years give origin to the human race.\n{{right|''H. Spencer'', Prin. of Biol., § 118.}}\n\nHowever complicated one of the higher animals or plants may be, it begins its separate existence under the form of a nucleated ''cell''. {{right|''Huxley'', Anat. Invert., p. 19.}}}}\n(''c'') In ''Polyzoa'', one of the cases or cups of the ectocyst or exoskeleton of a polyzoarium, containing an individual zoöid or polypid. See cuts under ''Plumatella'' and ''Polyzoa''.—'''6.''' In ''anat.'' and ''zoöl.'', some little cavity, compartment, camera, or hollow place; a cella or cellula; a vesicle; a capsule; a follicle; a corpuscle, etc.: as, the ''cells'' of honeycomb; the ''cells'' (not osteoblasts) of cancellous bone-tissue; the ''cells'' (compartments, not form-elements) of cellular or connective tissue; the ''cells'', or cancelli, of the reticulated structure of an insect’s wing (that is, the spaces between the nervures or veins); the ''cells'' of a foraminiferous or radiolarian shell; the ''cells'' (ventricles, cavities) of the brain; specifically, in ''entom.'', the basal inclosed space of the wing of a lepidopterous insect, bounded by the subcostal and median veins, which are joined exteriorly.—'''7.''' A division of the brain as the seat or abode of a particular faculty. [Poetical.]\n{{smaller block|<poem>Manye [mania]\nEngendered of humour malencolyk\nByforen in his ''selle'' fantastyk.</poem>\n{{right|''Chaucer'', Knight’s Tale, l. 518.}}}}",
+   "c3s2": "{{smaller block|<poem>Mine eyes he closed, but open left the ''cell''\nOf fancy, my internal sight. {{right|''Milton'', P. L., viii. 469.}}</poem>}}\n\n'''8.''' In ''elect.'', a single jar or element of a voltaic battery. {{smaller|A ''simple cell'' ordinarily consists of plates of two different metals joined by a wire and immersed in a liquid (called the exciting liquid) which acts chemically upon one plate; this, the positive or generating plate, at the expense of which the electrical current is maintained, is usually zinc; the negative plate is often copper, but may be platinum, carbon, silver, etc. The exciting liquid is commonly dilute sulphuric acid, but solutions of sal ammoniac, common salt, etc., are also used. The current flows through the liquid from the positive plate (zinc) to the copper, and through the wire from the positive pole to the negative}}\n[[FIGURE]]\n{{c|{{smaller|Simple Voltaic Cell.<br>''C'', copper plate; ''Z'', zinc plate.}}}}\n{{smaller|pole. (See figure.) The current from a simple voltaic cell soon loses its strength, because hydrogen bubbles, liberated in the chemical action on the negative plate, form a film over it. This polarization of the negative plate (see ''polarization'') may be partially avoided by mechanical means in a ''single-fluid cell'', by using platinum, or silver covered with finely divided platinum, as in the ''Smee cell'', or platinized carbon, as in the ''Walker cell''. It is more effectually prevented in a ''two-fluid cell'' by the addition of a second liquid (the depolarizing liquid), with which the hydrogen combines chemically. In the ''Grenet cell'', or ''bottle-cell'', bichromate of potash is mixed with the sulphuric acid (being hence called a ''bichromate cell'') in a vessel of bottle form, and}}",
+   "c3s3": "the zinc and carbon are immersed in them; the zinc, however, is raised out of the liquid when the cell is not in use. Practically, the depolarizing liquid is usually separated from the exciting liquid, as in the ''compound cell.'' One of\n[[FIGURE]]\n{{c|{{smaller|Daniell Cell.<br>''Z'', zinc plate; ''P'', porous vessel; ''C'', copper plate; ''R'', receptacle for crystals of copper sulphate.}}}}\nthe best of these is the ''Daniell cell'', which consists of a zinc plate immersed in dilute sulphuric acid contained in a porous vessel, outside of which is a perforated copper plate surrounded by a solution of copper sulphate. The action is as follows: The reaction between the zinc and sulphuric acid produces zinc sulphate and hydrogen; the latter, however, instead of collecting on the copper plate, unites with the copper sulphate, forming sulphuric acid and metallic copper. The former goes to keep up the supply of acid in the inner vessel, and the latter is deposited on the copper plate. The consumption of copper sulphate is made good by a supply of crystals in a receptacle at the top. A modified form of the Daniell cell is the ''gravity cell'', in which the porous vessel is done away with, and the two liquids are separated by their specific gravities; the copper sulphate surrounds the copper plate at the bottom, and the zinc sulphate the zinc plate at the top. This is the form of cell most used for telegraphic purposes in the United States. Other forms of the compound cell are the ''Grove'', in which platinum and nitric"
+  },
+  "figure_files": {
+   "c2f1": "century v01 p0904 c2f1.png",
+   "c3f1": "century v01 p0904 c3f1.png",
+   "c3f2": "century v01 p0904 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1629,
+     1618,
+     2049,
+     2057
+    ],
+    "caption": [
+     1679,
+     2078,
+     2001,
+     2130
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1689,
+     1625,
+     2065,
+     2065
+    ]
+   },
+   {
+    "box": [
+     975,
+     2574,
+     1475,
+     2906
+    ],
+    "caption": [
+     879,
+     2912,
+     1587,
+     3044
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     954,
+     2594,
+     1460,
+     2902
+    ]
+   },
+   {
+    "box": [
+     1924,
+     2428,
+     2301,
+     2866
+    ],
+    "caption": [
+     1908,
+     2886,
+     2335,
+     2978
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1912,
+     2426,
+     2332,
+     2909
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    1,
+    0
+   ],
+   "3": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 7024,
+    "output_tokens": 263,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 9645,
+    "output_tokens": 10034,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f1": "left",
+   "c3f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|celestial|878|cell}}</noinclude>{{smaller|star at the point.—'''Celestial globe, magic''', etc. See the nouns.—'''The Celestial Empire''', a common name for China, probably due to the Chinese custom of speaking of the reigning dynasty as ''Tien-chao'', or Heavenly Dynasty, a designation based no doubt on the claim of the founder of each successive dynasty to have received the command of Heaven to punish and supersede a line of wicked rulers, he and his successors thus becoming ''Tien-tsu'', or Sons of Heaven.}}\n\n'''II.''' ''n.'' '''1.''' An inhabitant of heaven.\n{{smaller block|The unknown ''celestial.''{{right|''Pope'', Odyssey, i. 166.}}}}\n'''2.''' [''cap.''] A popular name for a native of China, the “Celestial Empire.”\n\n'''celestialize''' (sẹ̄-les′t̮ial-īz), ''v. t.''   [< ''celestial'' + ''-ize.'']   To make celestial.   ''Quarterly Rev.'' [Rare.]\n\n'''celestially''' (sẹ̄-les′t̮ial-i), ''adv.'' In a celestial or heavenly manner.\n\n'''celestialness''' (sẹ̄-les′t̮ial-nes), ''n.''   [< ''celestial'' + ''-ness.'']   The quality of being celestial.\n\n'''celestify†''' (sẹ̄-les′ti-fī), ''v. t.''   [< OF. ''celestifier'', make heavenly or divine, < L. ''cœlestis'', heavenly (see ''celest''), + ''-ficare'', < ''facere'', make: see ''-fy.'']   To communicate something of a heavenly nature to; make heavenly. [Rare.]\n{{smaller block|Heaven but earth ''celestified'', and earth but heaven terrestrified.{{right|''Sir T. Browne'', Vulg. Err., iv. 13.}}}}\n\n'''celestina''' (sel-es-tī′nä), ''n.''   [< L. ''cœlestinus'', heavenly: see ''Celestine.'']   Same as ''bifara''.\n\n'''Celestine''' (sel′es-tin), ''n.''   [< L. ''Cœlestinus'', pertaining to ''Cœlestius'', a proper name; lit. heavenly, < ''cœlestis'': see ''celestial.'']   '''1.''' An adherent of Pelagianism: so called from Cælestius, one of the early supporters of Pelagius.—'''2.''' One of an order of Benedictine monks, now nearly extinct, so named when their founder became pope as Celestine V. in 1294. {{smaller|He was Pietro Angelerier, and was known as Pietro da Murrone, from the mountain he inhabited as a hermit, whence the monks (organized about 1254) were originally called Murronians. The brethren rise two hours after midnight to say matins, eat no flesh, fast often, and wear a white gown and a black capouch and scapular. For several centuries the Celestines were very numerous and prosperous, especially in Italy and France.}}\n\n'''3.''' A member of an extinct order of Franciscan hermits.\n\n'''Celestinian''' (sel-es-tin′i-a̤n), ''n.'' Same as ''Celestine.''\n\n'''celestite''' (sel′es-tīt), ''n.''   [< L. ''cœlestis'', of heaven (see ''celest''), + ''-ite''<sup>2</sup>.]   In ''mineral.'', native strontium sulphate. {{smaller|It is found in orthorhombic crystals resembling those of barite in form, also massive and fibrous. The color is white, or a delicate blue (whence the name). It occurs finely crystallized in Sicily, with native sulphur, at many other localities in Europe, and in America on Strontian island in Lake Erie, at Lockport in New York, etc. Also ''celestin'', ''celestine'', ''cœlestin'', ''cœlestine''.}}\n\n'''celestive†''', ''a.''   [ME. ''celestif'', < OF. ''celestif'', celestial; as ''celest'' + ''-ive''.]   Celestial.\n{{smaller block|<poem>Full gladly thay wold I shold use my life\nHere as for to pray our lord ''celestif''\nFor thaim and for you in especiall,\nThat in paradise he vs do put all.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 3288.}}}}\n\n'''Celeus''' (sel′ẹ̄-us), ''n.''   [NL. (Boie, 1831), < Gr. κελεός, the green woodpecker, ''Picus viridis.'']   A genus of South American woodpeckers, containing such as ''C. flavus'' and ''C. flavescens'' of Brazil. It gives name to the ''Celeomorphæ.''\n\n'''celia''', ''n.'' See ''cœlia.''\n\n'''celiac, cœliac''' (sē′li-ak), ''a.''   [< L. ''cœliacus,'' < Gr. κοιλιακός, < κοιλία, the belly, < κοῖλος, hollow.]   '''1.''' Pertaining to the cavity of the abdomen; abdominal or ventricular. Now chiefly used in the phrase ''celiac axis.''—'''2.''' Same as ''cœlian.''—'''3.''' In ''med.'', an old term applied, in the phrase ''celiac passion,'' to a flux or diarrhea.—'''Celiac axis.''' {{smaller|See ''axis''<sup>1</sup>.—'''Celiac canal,''' in crinoids, a continuation of the cœloma or body-cavity into the arms, separated by a transverse partition from the subtentacular canal, as in species of ''Antedon'' or ''Comatula.''}}\n\n'''celiadelphus''', ''n.'' See ''cœliadelphus.''\n\n'''celiagra''', ''n.'' See ''cœliagra.''\n\n'''celialgia''', ''n.'' See ''cœlialgia.''\n\n'''celian''', ''a.'' See ''cœlian.''\n\n'''celibacy''' (sel′i-bā-si), ''n.''   [< ''celibate:'' see ''-acy.'']   The state of being celibate or unmarried; a single life; voluntary abstention from marriage: as, the ''celibacy'' of the clergy.\n{{smaller block|[St. Patrick] informs us that his father was a Deacon, and his grandfather a Priest—a sufficient proof that the ''Celibacy,'' which Rome now enforces on her Clergy in Ireland, was no part of Ecclesiastical discipline in the age and country of Ireland’s Apostle.\n{{right|''Bp. Chr. Wordsworth,'' Church of Ireland, p. 32.}}}}\n{{smaller block|A Monk (Ra’hib) must have submitted to a long trial of his patience and piety, and made a vow of ''celibacy,'' before his admission into the monastic order.\n{{right|''E. W. Lane,'' Modern Egyptians, II. 316.}}}}\n\n{{smaller block|No part of the old system had been more detested by the Reformers than the honours paid to ''celibacy''.\n{{right|''Macaulay.''}}}}\n\n'''celibatarian†''' (sel″i-bā-tā′ri-a̤n), ''n.''   [< ''celibate'' + ''-arian''.]   Same as ''celibate'', 2.\n\n'''celibate''' (sel′i-bāt), ''n.'' and ''a.''   [= F. ''célibat'' = Sp. Pg. It. ''celibato'', < L. ''cælibatus'', celibacy, a single life, < ''cælebs'' (''cælib-''), unmarried: see ''cælebs''.]   '''I.''' ''n.'' '''1†.''' A single life; celibacy.\n{{smaller block|The forced ''celibate'' of the English clergy.\n{{right|''Bp. Hall'', Honour of Married Clergy, p. 312.}}}}\n{{smaller block|He . . . preferreth holy ''celibate'' before the estate of marriage.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 273.}}}}\n\n'''2.''' One who adheres to or practises celibacy; a bachelor, especially a confirmed bachelor.\n\n'''II.''' ''a.'' Unmarried; single: as, a ''celibate'' life.\n\n'''celibate''' (sel′i-bāt), ''v. i.''; pret. and pp. ''celibated'', ppr. ''celibating''.   [< ''celibate'', ''n.'']   To lead a single life.   ''Fortnightly Rev.''\n\n'''celibatist''' (sel′i-bā-tist), ''n.''   [< ''celibate'' + ''-ist''.]   One who lives unmarried; a celibate. [Rare.]\n\n'''celibian''' (sē-lib′i-an), ''a.''   [Also spelled ''cœlibian'', < L. ''cælebs'', ''cœlebs'', a bachelor, + ''-i-an''.]   Unmarried; celibate. [Rare.]\n\n'''celidography''' (sel-i-dog′ra̤-fi), ''n.''   [< Gr. κηλίς (κηλιδ-), a spot, + -γραφία, < γράφειν, write.]   A description of the spots on the disk of the sun or on planets.\n\n'''celine''', ''a.'' See ''cœline''.\n\n'''cell''' (sel), ''n.''   [< ME. ''celle'', ''selle'' = D. ''cel'' = G. ''celle'', ''zelle'' = Dan. ''celle'' = Sw. ''cell'', < OF. ''celle'', mod. F. ''celle'' = Pr. ''cella'' = Sp. ''celda'' = Pg. ''cella'' = It. ''cella'', < L. ''cella'', a small room, a hut, barn, granary (NL., in anatomy, biology, etc., a cell), = AS. ''heall'', E. ''hall'', a room, house, etc., = Gr. ''καλιά'', a hut, barn, granary, = Skt. ''kal'', ''çālā'', a hut, house, room, stable (cf. ''çarana'', a shed, hut, as adj. protecting), and related to L. ''celare'' = AS. ''helan'', cover, conceal, = Skt. *''çar'', *''çal'', cover, protect: see ''hall'', ''hele''<sup>1</sup>, ''hole'', and ''conceal''.]   '''1.''' A small or close apartment, as in a convent or a prison.\n{{smaller block|<poem>It was more dark and lone that vault,\nThan the worst dungeon ''cell''.</poem>\n{{right|''Scott'', Marmion, ii. 17.}}}}\n'''2.''' A small or mean place of residence, such as a cave or hermitage; a hut.\n{{smaller block|<poem>Then did religion in a lazy ''cell'',\nIn empty airy contemplations dwell.</poem>\n{{right|''Sir J. Denham.''}}}}\n{{smaller block|<poem>In cottages and lowly ''cells''\nTrue piety neglected dwells.</poem>\n{{right|''Somerville'', Epitaph upon H. Lumber.}}}}\n'''3.''' In ''eccles. hist.'', a dependent religious house founded on the estate of an abbey under the jurisdiction of the abbot of the mother church.\n{{smaller block|About the middle of the eleventh century, owing to the creation of a new dignitary (the prior, in the abbey of Cluny), such establishments received the designation of ''priories''. ''Walcott'', Sacred Archæology.\n<poem>This lord was kepere of the ''selle''.</poem>\n{{right|''Chaucer'', Gen. Prol. to C. T., l. 172.}}}}\n{{smaller block|A place called Woodkirk, where there was a ''cell'' of Austin Friars, in dependance on the great house of St. Oswald at Nostel. {{right|''A. W. Ward'', Eng. Dram. Lit., I. 35.}}}}\n'''4.''' In ''arch.'' See ''cella'', 1.—'''5.''' In ''biol.'': (''a'') The fundamental form-element of every organized body. {{smaller|It is a bioplastic mass of protoplasm, varying in size and shape, generally of microscopic dimensions, capable under proper conditions of performing the functions of sensation, nutrition, reproduction, and automatic or spontaneous motion, and constituting in itself an entire organism, or being capable of entering into the structure of one. Such a cell as a rule has a nucleus, and is usually also provided with a wall or definite boundary; but neither cell-nucleus nor cell-wall necessarily enters into its structure. In ultimate morphological analysis, all organized tissue is resolvable into cells or cell-products. See ''protoplasm'', and ''cell theory'', below.}} (''b'') Specifically, a nucleated capsulated form-element of any structure or tissue; one of the independent protoplasmic bodies which build up an animal fabric; a body consisting of cell-substance, cell-wall, and cell-nucleus: as, bone-''cells'', cartilage-''cells'', muscle-''cells'', nerve-''cells'', fat-''cells'', ''cells'' of connective tissue, of mucous and serous membrane, etc., of the blood, lymph, etc. {{smaller|This is the usual character of cells in animals, and is the ordinary technical anatomical sense of the word.}}\n\n[[File:century v01 p0904 c2f1.png|center|254px]]\n{{c|{{smaller|Cells.}}}}\n{{c|{{smaller|''A'', a few cells from the chorda dorsalis of the lamprey: ''a'', cell-wall; ''b'', cell-contents; ''c'', nucleus; ''d'', nucleolus. ''B'', multipolar nerve-cell (with many processes) from human spinal cord: ''c'', nucleus and nucleolus. ''C'', an oval nerve-cell. ''D'', cartilage-cell. ''E'', hepatic or liver cells. ''F'', pigmentary cell, from skin of frog. (All magnified.)}}}}\n\n{{smaller block|If a single ''cell'', under appropriate conditions, becomes a man in the space of a few years, there can surely be no difficulty in understanding how, under appropriate conditions, a ''cell'' may in the course of untold millions of years give origin to the human race.\n{{right|''H. Spencer'', Prin. of Biol., § 118.}}}}\n{{smaller block|However complicated one of the higher animals or plants may be, it begins its separate existence under the form of a nucleated ''cell''. {{right|''Huxley'', Anat. Invert., p. 19.}}}}\n(''c'') In ''Polyzoa'', one of the cases or cups of the ectocyst or exoskeleton of a polyzoarium, containing an individual zoöid or polypid. See cuts under ''Plumatella'' and ''Polyzoa''.—'''6.''' In ''anat.'' and ''zoöl.'', some little cavity, compartment, camera, or hollow place; a cella or cellula; a vesicle; a capsule; a follicle; a corpuscle, etc.: as, the ''cells'' of honeycomb; the ''cells'' (not osteoblasts) of cancellous bone-tissue; the ''cells'' (compartments, not form-elements) of cellular or connective tissue; the ''cells'', or cancelli, of the reticulated structure of an insect’s wing (that is, the spaces between the nervures or veins); the ''cells'' of a foraminiferous or radiolarian shell; the ''cells'' (ventricles, cavities) of the brain; specifically, in ''entom.'', the basal inclosed space of the wing of a lepidopterous insect, bounded by the subcostal and median veins, which are joined exteriorly.—'''7.''' A division of the brain as the seat or abode of a particular faculty. [Poetical.]\n{{smaller block|<poem>Manye [mania]\nEngendered of humour malencolyk\nByforen in his ''selle'' fantastyk.</poem>\n{{right|''Chaucer'', Knight’s Tale, l. 518.}}}}\n<poem>Mine eyes he closed, but open left the ''cell''\nOf fancy, my internal sight. {{right|''Milton'', P. L., viii. 469.}}</poem>\n\n'''8.''' In ''elect.'', a single jar or element of a voltaic battery. {{smaller|A ''simple cell'' ordinarily consists of plates of two different metals joined by a wire and immersed in a liquid (called the exciting liquid) which acts chemically upon one plate; this, the positive or generating plate, at the expense of which the electrical current is maintained, is usually zinc; the negative plate is often copper, but may be platinum, carbon, silver, etc. The exciting liquid is commonly dilute sulphuric acid, but solutions of sal ammoniac, common salt, etc., are also used. The current flows through the liquid from the positive plate (zinc) to the copper, and through the wire from the positive pole to the negative}} {{img float|file=century v01 p0904 c3f1.png|width=215px|align=left|cap={{smaller|Simple Voltaic Cell. ''C'', copper plate; ''Z'', zinc plate.}}}}\n{{smaller|pole. (See figure.) The current from a simple voltaic cell soon loses its strength, because hydrogen bubbles, liberated in the chemical action on the negative plate, form a film over it. This polarization of the negative plate (see ''polarization'') may be partially avoided by mechanical means in a ''single-fluid cell'', by using platinum, or silver covered with finely divided platinum, as in the ''Smee cell'', or platinized carbon, as in the ''Walker cell''. It is more effectually prevented in a ''two-fluid cell'' by the addition of a second liquid (the depolarizing liquid), with which the hydrogen combines chemically. In the ''Grenet cell'', or ''bottle-cell'', bichromate of potash is mixed with the sulphuric acid (being hence called a ''bichromate cell'') in a vessel of bottle form, and}} the zinc and carbon are immersed in them; the zinc, however, is raised out of the liquid when the cell is not in use. Practically, the depolarizing liquid is usually separated from the exciting liquid, as in the ''compound cell.'' One of {{img float|file=century v01 p0904 c3f2.png|width=194px|align=right|cap={{smaller|Daniell Cell. ''Z'', zinc plate; ''P'', porous vessel; ''C'', copper plate; ''R'', receptacle for crystals of copper sulphate.}}}} the best of these is the ''Daniell cell'', which consists of a zinc plate immersed in dilute sulphuric acid contained in a porous vessel, outside of which is a perforated copper plate surrounded by a solution of copper sulphate. The action is as follows: The reaction between the zinc and sulphuric acid produces zinc sulphate and hydrogen; the latter, however, instead of collecting on the copper plate, unites with the copper sulphate, forming sulphuric acid and metallic copper. The former goes to keep up the supply of acid in the inner vessel, and the latter is deposited on the copper plate. The consumption of copper sulphate is made good by a supply of crystals in a receptacle at the top. A modified form of the Daniell cell is the ''gravity cell'', in which the porous vessel is done away with, and the two liquids are separated by their specific gravities; the copper sulphate surrounds the copper plate at the bottom, and the zinc sulphate the zinc plate at the top. This is the form of cell most used for telegraphic purposes in the United States. Other forms of the compound cell are the ''Grove'', in which platinum and nitric<noinclude><references/></noinclude>"
+}

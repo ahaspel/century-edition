@@ -1,0 +1,225 @@
+{
+ "volume": 1,
+ "page_number": 789,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n788.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n788.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 737,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     56,
+     140,
+     2258,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     183,
+     785,
+     1196
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     1196,
+     785,
+     3107
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     373,
+     1204,
+     781,
+     1791
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     3107,
+     785,
+     3285
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     785,
+     179,
+     1521,
+     1276
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     785,
+     1276,
+     1521,
+     2342
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     785,
+     2342,
+     1521,
+     3285
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1521,
+     176,
+     2258,
+     1254
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1521,
+     1254,
+     2258,
+     2108
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1521,
+     2108,
+     2258,
+     3169
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1521,
+     3169,
+     2258,
+     3285
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|calendar|763|calf}}",
+   "c1s1": "{{smaller block|<poem>Let this pernicious hour\nStand aye accursed in the ''calendar!''</poem>\n{{right|''Shak.'', Macbeth, iv. 1.}}}}\n{{smaller block|The Egyptians were the first to institute a sacred ''calendar'', in which every day — almost every hour — had its special religious ceremony. {{right|''Faiths of the World'', p. 140.}}}}\n'''2.''' A system of reckoning time, especially the method of fixing the length and divisions of the year.—'''3.''' A table or tables of the days of each month in a year, with their numbers, for use in fixing dates.—'''4.''' A table or catalogue of persons, events, etc., made out in order of time, as a list of saints with the dates of their festivals, or of the causes to be tried in a court; specifically, in British universities, a chronological statement of the exercises, lectures, examinations, etc., of a year or of a course of study.\n{{smaller block|The care I have had to even your content, I wish might be found in the ''calendar'' of my past endeavours.\n{{right|''Shak.'', All’s Well, i. 3.}}}}\n{{smaller block|He keeps a ''calendar'' of all the famous dishes of meat that have been in the court ever since our great-grandfather’s time. {{right|''Beau. and Fl.'', Woman-Hater, i. 1.}}}}\n{{smaller block|Rhadamanthus, who tries the lighter causes below, leaving to his two brethren the heavy ''calendars''.\n{{right|''Lamb'', To the Shade of Elliston.}}}}\n'''5†.''' A guide; anything set up to regulate one’s conduct.\n{{smaller block|<poem>''Kalender'' is she\nTo any woman that wol lover be.</poem>\n{{right|''Chaucer'', Good Women, l. 542.}}}}\n'''6.''' A series of emblematic pictures of the months: a common motive of decoration during the mid-",
+   "c1s2": "[[FIGURE]]\n{{c|{{smaller|Part of a Calendar of the 13th century (July).—From portal of Amiens Cathedral.}}}}\ndle ages, in sculpture, painted glass, earthenware tiles, and the like. {{smaller|For each month the zodiacal sign is represented, with one or more persons engaged in labors or sports characteristic of the month.—'''Calendar-amendment Act''', an English statute of 1751, which took effect in 1752, establishing January 1st as the beginning of each year (instead of Lady-day, March 25th), adopting the Gregorian or “new style” in place of the Julian or “old style” calendar, and canceling the then existing excess of 11 days by making the 3d of September, 1752, the 14th. Also known as ''Lord Chesterfield’s Act.''—'''Calendar month''', a solar month as it stands in almanacs.—'''Calendar moon.''' Same as ''ecclesiastical moon'' (which see, under ''ecclesiastical'').—'''Ecclesiastical calendar''', an arrangement of the civil year employed by the liturgical churches to designate the days set apart for particular religious celebration. As many feasts of the church depend upon Easter, the date of which varies from year to year, either the calendar must vary every year or must contain simply the matter from which a true calendar can be computed for each year. In the Roman Catholic Church, special circumstances in the history of each nation affect its liturgical calendar; hence every nation, and to some extent every religious order and even every ecclesiastical province, has its own calendar. The German Lutheran Church retained at the Reformation the Roman Catholic calendar, with the saints’ days then observed. The Church of England still retains in its calendar certain festivals, called black-letter days, for which no service is prescribed, and which have been omitted by the Protestant Episcopal Church of America. See ''Easter''.—'''Gregorian calendar''', the reformed Julian calendar introduced by the bull of Pope Gregory XIII. in February, 1582, and adopted in England in September, 1752; the “new style” of distributing and naming time. The length of the year of the Gregorian calendar is regulated by the Gregorian rule of intercalation, which is that every year whose number in the common reckoning since Christ is not divisible by 4, as well as every year whose number is divisible by 100 but not by 400, shall have 365 days, and that all other years, namely, those whose numbers are divisible by 400, and those divisible by 4 and not by 100, shall have 366 days. The Gregorian year, or the mean length of the years of the Gregorian calendar, is 365 days, 5 hours, 49 minutes, and 12 seconds, and is too long by 26 seconds. The Gregorian rule has sometimes been stated as if the year 4000 and its multiples were to be common years: this, however, is not the rule enunciated by Gregory. The Gregorian calendar also regulates the time of Easter, upon which that of the other movable feasts of the church depend; and this it does by establishing a fictitious moon, which is purposely made to depart from the place of the true moon in order to prevent the coincidence of the Christian Paschal feast with that of the Jews.—'''Hebrew calendar''', the luni-solar calendar used by the Jews since the second century of the Christian era. The years, numbered from the creation, are either ordinary, containing 12 lunar months and 353, 354, or 355 days, or embolismic, containing 13 lunar months and 383, 384, or 385 days. In every cycle of 19 years 7 are embolismic, to bring lunar and solar time into agreement. To find the number of the}}",
+   "c1s3": "Hebrew year beginning in the course of a given Gregorian year, add 3761 to the number of the latter.—'''Julian calendar,''' the solar calendar as adjusted by Julius Cæsar, in which the chronological reckoning was first made definite and invariable, and the average length of the year fixed at 365¼ days. This average year (called the ''Julian year'') being too long by a few minutes, the error was rectified in",
+   "c2s1": "{{smaller|the Gregorian calendar. The Julian calendar, or “old style,” is still retained in Russia and Greece, whose dates consequently are now 12 days in arrear of those of other Christian countries.—'''Mohammedan calendar,''' the lunar calendar employed in all Mohammedan countries, though there is another peculiar to Persia. The years consist of 354 or 355 days, in the mean <math>354\\tfrac{11}{30}</math>. The beginning of the year thus retrogrades through different seasons, completing their circuit in about 33 years. They are numbered from the hejira (which see), the first day of the first year being July 16th, {{sc|a. d.}} 622. The 1300th year began Sunday, November 12th, 1882.—'''Republican calendar,''' the calendar of the first French republic. The year consisted of 365 days, to which a 366th was to be added “according as the position of the equinox requires it,” so that the year should always begin at the midnight of the Paris observatory preceding the true autumnal equinox. The numbers of the years were written in Roman numerals. The year I. began September 22d, 1792, but the calendar was not introduced until October 5th, 1793. Every period of four years was called a ''franciade''. The years of 366 days were called ''sextile''. There were 12 months of 30 days each, and 5 or 6 extra days at the end called ''sansculottides''. The names of the months, beginning at the autumnal equinox, were Vendémiaire, Brumaire, Frimaire, Nivose, Pluviose, Ventose, Germinal, Floréal, Prairial, Messidor, Thermidor, and Fructidor.}}\n\n'''calendar''' (kal′en-där), ''v. t.'' [< ''calendar'', ''n.''] To enter or write in a calendar; register.\n{{smaller block|Twelve have been martyrs for religion, of whom ten are ''calendared'' for saints.\n{{right|''Waterhouse'', Apol. for Learning, p. 237.}}\nAnd do you not recall that life was then ''calendared'' by moments, threw itself into nervous knots or glittering hours, even as now, and not spread itself abroad an equable felicity? ''Emerson'', Works and Days.\nThe greater and increasing treasures of the Record-Office . . . lately ''calendared'' and indexed.\n{{right|''N. A. Rev.'', CXXVI. 540.}}}}\n\n'''calendar-clock''' (kal′en-där-klok), ''n.'' A large hall- or wall-clock having dials or other appli-",
+   "c2s2": "ances for indicating the days of the week, month, or year, with sometimes the phases of the moon, as well as the hours and minutes.\n\n¶'''calendarial''' (kal-en-dā′ri-a̤l), ''a.'' [< ''calendary'' + ''-al''.] Same as ''calendary''.\n\n'''calendary''' (kal′en-dā-ri), ''a.'' [< L. ''calendarius'', ''kalendarius'': see ''calendar'', ''n.''] Belonging to the calendar.\n{{smaller block|The usual or ''calendary'' month.\n{{right|''Sir T. Browne'', Vulg. Err., iv. 12.}}}}\n\n'''calender<sup>1</sup>''' (kal′en-dėr), ''n.'' [< F. ''calandre'', < ML. ''celendra'', a calender, a corruption of L. ''cylindrus'', a roller, cylinder: see ''cylinder''.] '''1.''' A machine consisting of two or more cylinders or rolls revolving very nearly in contact, between which are passed woven fabrics, paper, etc., for preparation or finishing by means of great pressure, often aided by heat communicated from the interior of the cylinders. {{smaller|The object of the calender for cloth and paper is to give the material a perfectly smooth and equal surface, and sometimes to produce a superficial glaze, as in certain cotton and linen fabrics and what is specifically called ''calendered paper'', or a wavy sheen, as in watered silk, etc. The larger rolls in such a calender are usually made of solidified paper or pasteboard turned exactly true, with intermediate cast-iron cylinders. Calenders are attached to paper-making machines for expressing the water from the felted web of paper, and for the finishing processes of smoothing and glazing. They are also used for spreading india-rubber into sheets suitable for making rubber fabrics, etc.}} '''2.''' An establishment in which woven fabrics are prepared for market by the use of the calender and the other necessary processes.\n{{smaller block|It is as usual to say that goods are packed as that goods are dressed at a ''calender''. {{right|''Encyc. Brit.'', IV. 682.}}}}",
+   "c2s3": "'''3.''' [Prop. ''calendrer'', q. v.] A calendrer.\n\n'''calender<sup>1</sup>''' (kal′en-dėr), ''v. t.'' [= F. ''calandrer''; from the noun.] To press in a calender, as cloth or paper.\n\n'''calender<sup>2</sup>†''' (kal′en-dėr), ''n.'' [< F. ''calendre'', ''calandre'', ''calande'', now only ''calandre'', a kind of lark, also a weevil: see ''calandra''.] '''1.''' A lark. See ''calandra'', 1.—'''2.''' A weevil.\n\n'''Calender<sup>3</sup>, Kalender''' (kal′en-dėr), ''n.'' [= F. ''calender'', < Ar. ''qalandar'', > Turk. ''qalander'', Hind. ''qalandar''.] One of an order of dervishes founded in the fourteenth century by an Andalusian Arab named Yusuf, who was expelled from the order of Bektashis on account of his extreme arrogance. {{smaller|The Calenders are wanderers who preach in the market-places and live by alms. Though the title ''Calender'' asserts for its bearers a life of great purity, the members of this order, even before the death of its founder, fell into the grossest licentiousness and debauchery, and have not hesitated at assassination. They hold that salvation is as little affected by vice and crime as by virtue and holiness, and that sin stains the body only and can be removed by ablutions.}}\n{{smaller block|On the road I caused my beard and eyebrows to be shaven, and assumed a ''calender’s'' habit.\n{{right|''Arabian Nights'', Hist. of Third Calender.}}}}\n\n'''calender<sup>4</sup>†''', ''n.'' An obsolete corrupt form of ''coliander'' for ''coriander''.\n\n'''calenderer''', ''n.'' See ''calendrer''.\n\n'''calendering-rubber''' (kal′en-dėr-ing-rub″ėr), ''n.'' A utensil formerly used for calendering.",
+   "c3s1": "¶\n'''calendographer''' (kal-en-dog′ra-fėr), ''n.'' [Irreg. < ML. ''calend(arium)'', a calendar, + Gr. γράφειν, write.] One who makes calendars. ''Boyle.'' [Rare.]\n\n'''calendrer, calenderer''' (kal′en-drėr, -dėr-ėr), ''n.'' [Also contr. ''calender''; < ''calender''<sup>1</sup>, ''v.'', + ''-er''<sup>1</sup>.] A person who calenders cloth, paper, etc.\n\n'''calendric, calendrical''' (ka-len′drik, -dri-kal), ''a.'' [Irreg. < ''calendar'' + ''-ic'', ''-ical''.] Pertaining to a calendar. [Rare.]\n\n'''calends, kalends''' (kal′endz), ''n. pl.'' [< ME. ''kalendes'', rarely sing., the first day of the month, < AS. ''calend'', a month, < L. ''calendæ'', in classical L. usually ''kalendæ'', pl., the first day of the month, also by extension a month, < *''calere'', ''calare'' = Gr. καλεῖν, call, summon (not connected with E. ''call''<sup>1</sup>). The reason of the name is uncertain.] '''1.''' In the Roman calendar, the first day of the month. {{smaller|From this the days of the preceding month were counted backward to the ides, which in March, May, July, and October corresponded to the 15th, and in all the other months to the 13th day of the month. Thus the 16th day of March by our reckoning was in the Roman calendar the 17th day before the calends of April (the first of April being included), or more briefly 17th calends; the 14th day of January was the 19th day before the calends of February; the 14th day of any month with thirty days being the 18th before the calends of the succeeding month.}} '''2†.''' The beginning or first period.\n{{smaller block|Now of hope the ''kalendes'' bigynne.\n{{right|''Chaucer'', Troilus, ii. 7.}}}}\n\n'''On or at the Greek calends''' {{smaller|(Latin ''ad kalendas Græcas''), at no time; never: an ancient Roman phrase alluding to the fact that the Greeks had nothing corresponding to the Roman calends; hence, to say that a debt would be paid ''at the Greek calends'' meant that the debt would never be paid.}}",
+   "c3s2": "¶\n'''Calendula<sup>1</sup>''' (ka-len′d̮ū-lä), ''n.'' [NL., dim., < L. ''calendæ'', the first day of the month; from its producing flowers almost all the year round.] A genus of plants, natural order ''Compositæ'', with yellow or orange flowers, having a powerful but not pleasant odor, natives of the Mediterranean region; the marigolds. {{smaller|The common or pot marigold, ''C. officinalis'', is an old ornament of country gardens. Its flowers are used to give a yellow color to cheese, and to adulterate saffron. In medicine it has had repute as a remedy for cancer and other diseases, and its tincture is used as a cure for wounds and bruises.}}\n\n'''calendula<sup>2</sup>''' (ka-len′d̮ū-lä), ''n.'' [NL., for *''calandula'', *''calandrula'', dim. of ''calandra'', a lark: see ''calandra'' and ''calender''<sup>2</sup>.] In ''ornith.'': (''a''†) An old and disused name of the crested wren of Europe, ''Regulus cristatus''. ''Brisson'', 1760. (''b'') The specific name of the ruby-crowned kinglet of North America, ''Regulus calendula''. ''Linnæus'', 1766. (''c'') [''cap.''] [NL.] A genus of African larks, of which ''C. crassirostris'' is an example. ''Swainson'', 1837.\n\n'''calendulin, calenduline''' (ka-len′d̮ū-lin), ''n.'' [< ''Calendula''<sup>1</sup> + ''-in''<sup>2</sup>, ''-ine''<sup>2</sup>.] A mucilaginous substance or gum obtained from the leaves and flowers of the common marigold.\n\n'''calentes''' (ka-len′tēz), ''n.'' Given by Sir W. Hamilton as another name for ''camenes'' (which see).",
+   "c3s3": "Probably a mistake for ''celantes.''\n\n'''calenture''' (kal′en-t̮ūr), ''n.'' [< F. ''calenture,'' < Sp. (Pg.) ''calentura,'' heat, a calenture, < ''calentar,'' heat, < L. ''calere,'' ppr. ''calen(t-)s,'' be hot: see ''calid, calefacient,'' etc.] A kind of delirium sometimes caused, especially within the tropics, by exposure to excessive heat, particularly on board ship.\n{{smaller block|<poem>Now I am made up of fire, to the full height\nOf a deadly ''calenture.''</poem>\n{{right|''Fletcher (and another),'' Fair Maid of the Inn, v. 1.}}\nInterest divides the church, and the ''calentures'' of men breathe out in problems and unactive discourses.\n{{right|''Jer. Taylor,'' Works (ed. 1835), Ded., I. 3.}}\nThis ''calenture'' which shows me the maple-shadowed plains of Berkshire, . . . beneath the salt waves which come feeling their way along the wall at my feet.\n{{right|''O. W. Holmes,'' Autocrat, x.}}}}\n\n'''calescence''' (ka-les′ẹns), ''n.'' [< L. ''calescen(t-)s,'' ppr. of ''calescere,'' grow warm or hot, inchoative of ''calere,'' be warm or hot: see ''calid.''] Growing warmth; increasing heat.\n\n'''calevile†''', ''n.'' An obsolete form of ''calville.''\n\n'''caleweis†''', ''n.'' [ME., appar. a corrupt form of OF. ''cailloel.''] A fine variety of pear. ''Rom. of the Rose.''\n\n'''calf<sup>1</sup>''' (käf), ''n.''; pl. ''calves'' (kävz). [E. dial. also ''cauf''; early mod. E. also ''calve,'' < ME. ''calf,'' < AS. ''cealf'' (pl. ''cealfas,'' masc., ''cealferu, cealfru,'' neut.) = OS. ''kalf'' = D. ''kalf'' = MLG. LG. ''kalf'' = Icel. ''kālfr'' = Sw. ''kalf'' = Dan. ''kalv'' = OHG. ''calb, chalb'' (pl. ''chelbir''), MHG. ''kalp'' (pl. ''kelber''), G. ''kalb,'' neut., OHG. ''chalbā,'' MHG. ''kalbe,'' f., a calf, = Goth. ''kalbō,'' f., a heifer; related to AS. ''cilfor'' (''-lomb''), E. dial. ''chilver,'' = OHG. ''chilburra,'' MHG. ''kilbere,''",
+   "c3s4": "a female lamb, G. dial. (Swiss) ''kilber'', a young ram; cf. Ir. ''colpa'', ''colpach'', cow, heifer, bullock; the Lapp. ''kalbe'', Finn. ''kalpe'', are borrowed"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0789 c1f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     385,
+     1216,
+     769,
+     1779
+    ],
+    "caption": [
+     384,
+     1791,
+     776,
+     1853
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     381,
+     1216,
+     689,
+     1798
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 4254,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 9591,
+    "output_tokens": 8771,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|calendar|763|calf}}</noinclude>{{smaller block|<poem>Let this pernicious hour\nStand aye accursed in the ''calendar!''</poem>\n{{right|''Shak.'', Macbeth, iv. 1.}}}}\n{{smaller block|The Egyptians were the first to institute a sacred ''calendar'', in which every day — almost every hour — had its special religious ceremony. {{right|''Faiths of the World'', p. 140.}}}}\n'''2.''' A system of reckoning time, especially the method of fixing the length and divisions of the year.—'''3.''' A table or tables of the days of each month in a year, with their numbers, for use in fixing dates.—'''4.''' A table or catalogue of persons, events, etc., made out in order of time, as a list of saints with the dates of their festivals, or of the causes to be tried in a court; specifically, in British universities, a chronological statement of the exercises, lectures, examinations, etc., of a year or of a course of study.\n{{smaller block|The care I have had to even your content, I wish might be found in the ''calendar'' of my past endeavours.\n{{right|''Shak.'', All’s Well, i. 3.}}}}\n{{smaller block|He keeps a ''calendar'' of all the famous dishes of meat that have been in the court ever since our great-grandfather’s time. {{right|''Beau. and Fl.'', Woman-Hater, i. 1.}}}}\n{{smaller block|Rhadamanthus, who tries the lighter causes below, leaving to his two brethren the heavy ''calendars''.\n{{right|''Lamb'', To the Shade of Elliston.}}}}\n'''5†.''' A guide; anything set up to regulate one’s conduct.\n{{smaller block|<poem>''Kalender'' is she\nTo any woman that wol lover be.</poem>\n{{right|''Chaucer'', Good Women, l. 542.}}}}\n'''6.''' A series of emblematic pictures of the months: a common motive of decoration during the mid{{img float|file=century v01 p0789 c1f1.png|width=199px|align=right|cap={{smaller|Part of a Calendar of the 13th century (July).—From portal of Amiens Cathedral.}}}} dle ages, in sculpture, painted glass, earthenware tiles, and the like. {{smaller|For each month the zodiacal sign is represented, with one or more persons engaged in labors or sports characteristic of the month.—'''Calendar-amendment Act''', an English statute of 1751, which took effect in 1752, establishing January 1st as the beginning of each year (instead of Lady-day, March 25th), adopting the Gregorian or “new style” in place of the Julian or “old style” calendar, and canceling the then existing excess of 11 days by making the 3d of September, 1752, the 14th. Also known as ''Lord Chesterfield’s Act.''—'''Calendar month''', a solar month as it stands in almanacs.—'''Calendar moon.''' Same as ''ecclesiastical moon'' (which see, under ''ecclesiastical'').—'''Ecclesiastical calendar''', an arrangement of the civil year employed by the liturgical churches to designate the days set apart for particular religious celebration. As many feasts of the church depend upon Easter, the date of which varies from year to year, either the calendar must vary every year or must contain simply the matter from which a true calendar can be computed for each year. In the Roman Catholic Church, special circumstances in the history of each nation affect its liturgical calendar; hence every nation, and to some extent every religious order and even every ecclesiastical province, has its own calendar. The German Lutheran Church retained at the Reformation the Roman Catholic calendar, with the saints’ days then observed. The Church of England still retains in its calendar certain festivals, called black-letter days, for which no service is prescribed, and which have been omitted by the Protestant Episcopal Church of America. See ''Easter''.—'''Gregorian calendar''', the reformed Julian calendar introduced by the bull of Pope Gregory XIII. in February, 1582, and adopted in England in September, 1752; the “new style” of distributing and naming time. The length of the year of the Gregorian calendar is regulated by the Gregorian rule of intercalation, which is that every year whose number in the common reckoning since Christ is not divisible by 4, as well as every year whose number is divisible by 100 but not by 400, shall have 365 days, and that all other years, namely, those whose numbers are divisible by 400, and those divisible by 4 and not by 100, shall have 366 days. The Gregorian year, or the mean length of the years of the Gregorian calendar, is 365 days, 5 hours, 49 minutes, and 12 seconds, and is too long by 26 seconds. The Gregorian rule has sometimes been stated as if the year 4000 and its multiples were to be common years: this, however, is not the rule enunciated by Gregory. The Gregorian calendar also regulates the time of Easter, upon which that of the other movable feasts of the church depend; and this it does by establishing a fictitious moon, which is purposely made to depart from the place of the true moon in order to prevent the coincidence of the Christian Paschal feast with that of the Jews.—'''Hebrew calendar''', the luni-solar calendar used by the Jews since the second century of the Christian era. The years, numbered from the creation, are either ordinary, containing 12 lunar months and 353, 354, or 355 days, or embolismic, containing 13 lunar months and 383, 384, or 385 days. In every cycle of 19 years 7 are embolismic, to bring lunar and solar time into agreement. To find the number of the}} Hebrew year beginning in the course of a given Gregorian year, add 3761 to the number of the latter.—'''Julian calendar,''' the solar calendar as adjusted by Julius Cæsar, in which the chronological reckoning was first made definite and invariable, and the average length of the year fixed at 365¼ days. This average year (called the ''Julian year'') being too long by a few minutes, the error was rectified in {{smaller|the Gregorian calendar. The Julian calendar, or “old style,” is still retained in Russia and Greece, whose dates consequently are now 12 days in arrear of those of other Christian countries.—'''Mohammedan calendar,''' the lunar calendar employed in all Mohammedan countries, though there is another peculiar to Persia. The years consist of 354 or 355 days, in the mean <math>354\\tfrac{11}{30}</math>. The beginning of the year thus retrogrades through different seasons, completing their circuit in about 33 years. They are numbered from the hejira (which see), the first day of the first year being July 16th, {{sc|a. d.}} 622. The 1300th year began Sunday, November 12th, 1882.—'''Republican calendar,''' the calendar of the first French republic. The year consisted of 365 days, to which a 366th was to be added “according as the position of the equinox requires it,” so that the year should always begin at the midnight of the Paris observatory preceding the true autumnal equinox. The numbers of the years were written in Roman numerals. The year I. began September 22d, 1792, but the calendar was not introduced until October 5th, 1793. Every period of four years was called a ''franciade''. The years of 366 days were called ''sextile''. There were 12 months of 30 days each, and 5 or 6 extra days at the end called ''sansculottides''. The names of the months, beginning at the autumnal equinox, were Vendémiaire, Brumaire, Frimaire, Nivose, Pluviose, Ventose, Germinal, Floréal, Prairial, Messidor, Thermidor, and Fructidor.}}\n\n'''calendar''' (kal′en-där), ''v. t.''   [< ''calendar'', ''n.'']   To enter or write in a calendar; register.\n{{smaller block|Twelve have been martyrs for religion, of whom ten are ''calendared'' for saints.\n{{right|''Waterhouse'', Apol. for Learning, p. 237.}}}}\n{{smaller block|And do you not recall that life was then ''calendared'' by moments, threw itself into nervous knots or glittering hours, even as now, and not spread itself abroad an equable felicity? ''Emerson'', Works and Days.\nThe greater and increasing treasures of the Record-Office . . . lately ''calendared'' and indexed.\n{{right|''N. A. Rev.'', CXXVI. 540.}}}}\n\n'''calendar-clock''' (kal′en-där-klok), ''n.'' A large hall- or wall-clock having dials or other appliances for indicating the days of the week, month, or year, with sometimes the phases of the moon, as well as the hours and minutes.\n\n¶'''calendarial''' (kal-en-dā′ri-a̤l), ''a.''   [< ''calendary'' + ''-al''.]   Same as ''calendary''.\n\n'''calendary''' (kal′en-dā-ri), ''a.''   [< L. ''calendarius'', ''kalendarius'': see ''calendar'', ''n.'']   Belonging to the calendar.\n{{smaller block|The usual or ''calendary'' month.\n{{right|''Sir T. Browne'', Vulg. Err., iv. 12.}}}}\n\n'''calender<sup>1</sup>''' (kal′en-dėr), ''n.''   [< F. ''calandre'', < ML. ''celendra'', a calender, a corruption of L. ''cylindrus'', a roller, cylinder: see ''cylinder''.]   '''1.''' A machine consisting of two or more cylinders or rolls revolving very nearly in contact, between which are passed woven fabrics, paper, etc., for preparation or finishing by means of great pressure, often aided by heat communicated from the interior of the cylinders. {{smaller|The object of the calender for cloth and paper is to give the material a perfectly smooth and equal surface, and sometimes to produce a superficial glaze, as in certain cotton and linen fabrics and what is specifically called ''calendered paper'', or a wavy sheen, as in watered silk, etc. The larger rolls in such a calender are usually made of solidified paper or pasteboard turned exactly true, with intermediate cast-iron cylinders. Calenders are attached to paper-making machines for expressing the water from the felted web of paper, and for the finishing processes of smoothing and glazing. They are also used for spreading india-rubber into sheets suitable for making rubber fabrics, etc.}} '''2.''' An establishment in which woven fabrics are prepared for market by the use of the calender and the other necessary processes.\n{{smaller block|It is as usual to say that goods are packed as that goods are dressed at a ''calender''. {{right|''Encyc. Brit.'', IV. 682.}}}} '''3.''' [Prop. ''calendrer'', q. v.] A calendrer.\n\n'''calender<sup>1</sup>''' (kal′en-dėr), ''v. t.''   [= F. ''calandrer''; from the noun.]   To press in a calender, as cloth or paper.\n\n'''calender<sup>2</sup>†''' (kal′en-dėr), ''n.''   [< F. ''calendre'', ''calandre'', ''calande'', now only ''calandre'', a kind of lark, also a weevil: see ''calandra''.]   '''1.''' A lark. See ''calandra'', 1.—'''2.''' A weevil.\n\n'''Calender<sup>3</sup>, Kalender''' (kal′en-dėr), ''n.''   [= F. ''calender'', < Ar. ''qalandar'', > Turk. ''qalander'', Hind. ''qalandar''.]   One of an order of dervishes founded in the fourteenth century by an Andalusian Arab named Yusuf, who was expelled from the order of Bektashis on account of his extreme arrogance. {{smaller|The Calenders are wanderers who preach in the market-places and live by alms. Though the title ''Calender'' asserts for its bearers a life of great purity, the members of this order, even before the death of its founder, fell into the grossest licentiousness and debauchery, and have not hesitated at assassination. They hold that salvation is as little affected by vice and crime as by virtue and holiness, and that sin stains the body only and can be removed by ablutions.}}\n{{smaller block|On the road I caused my beard and eyebrows to be shaven, and assumed a ''calender’s'' habit.\n{{right|''Arabian Nights'', Hist. of Third Calender.}}}}\n\n'''calender<sup>4</sup>†''', ''n.'' An obsolete corrupt form of ''coliander'' for ''coriander''.\n\n'''calenderer''', ''n.'' See ''calendrer''.\n\n'''calendering-rubber''' (kal′en-dėr-ing-rub″ėr), ''n.'' A utensil formerly used for calendering.\n\n'''calendographer''' (kal-en-dog′ra-fėr), ''n.''   [Irreg. < ML. ''calend(arium)'', a calendar, + Gr. γράφειν, write.]   One who makes calendars.   ''Boyle.'' [Rare.]\n\n'''calendrer, calenderer''' (kal′en-drėr, -dėr-ėr), ''n.''   [Also contr. ''calender''; < ''calender''<sup>1</sup>, ''v.'', + ''-er''<sup>1</sup>.]   A person who calenders cloth, paper, etc.\n\n'''calendric, calendrical''' (ka-len′drik, -dri-kal), ''a.''   [Irreg. < ''calendar'' + ''-ic'', ''-ical''.]   Pertaining to a calendar. [Rare.]\n\n'''calends, kalends''' (kal′endz), ''n. pl.''   [< ME. ''kalendes'', rarely sing., the first day of the month, < AS. ''calend'', a month, < L. ''calendæ'', in classical L. usually ''kalendæ'', pl., the first day of the month, also by extension a month, < *''calere'', ''calare'' = Gr. καλεῖν, call, summon (not connected with E. ''call''<sup>1</sup>). The reason of the name is uncertain.]   '''1.''' In the Roman calendar, the first day of the month. {{smaller|From this the days of the preceding month were counted backward to the ides, which in March, May, July, and October corresponded to the 15th, and in all the other months to the 13th day of the month. Thus the 16th day of March by our reckoning was in the Roman calendar the 17th day before the calends of April (the first of April being included), or more briefly 17th calends; the 14th day of January was the 19th day before the calends of February; the 14th day of any month with thirty days being the 18th before the calends of the succeeding month.}} '''2†.''' The beginning or first period.\n{{smaller block|Now of hope the ''kalendes'' bigynne.\n{{right|''Chaucer'', Troilus, ii. 7.}}}}\n\n'''On or at the Greek calends''' {{smaller|(Latin ''ad kalendas Græcas''), at no time; never: an ancient Roman phrase alluding to the fact that the Greeks had nothing corresponding to the Roman calends; hence, to say that a debt would be paid ''at the Greek calends'' meant that the debt would never be paid.}}\n\n'''Calendula<sup>1</sup>''' (ka-len′d̮ū-lä), ''n.''   [NL., dim., < L. ''calendæ'', the first day of the month; from its producing flowers almost all the year round.]   A genus of plants, natural order ''Compositæ'', with yellow or orange flowers, having a powerful but not pleasant odor, natives of the Mediterranean region; the marigolds. {{smaller|The common or pot marigold, ''C. officinalis'', is an old ornament of country gardens. Its flowers are used to give a yellow color to cheese, and to adulterate saffron. In medicine it has had repute as a remedy for cancer and other diseases, and its tincture is used as a cure for wounds and bruises.}}\n\n'''calendula<sup>2</sup>''' (ka-len′d̮ū-lä), ''n.''   [NL., for *''calandula'', *''calandrula'', dim. of ''calandra'', a lark: see ''calandra'' and ''calender''<sup>2</sup>.]   In ''ornith.'': (''a''†) An old and disused name of the crested wren of Europe, ''Regulus cristatus''.   ''Brisson'', 1760. (''b'') The specific name of the ruby-crowned kinglet of North America, ''Regulus calendula''.   ''Linnæus'', 1766. (''c'') [''cap.''] [NL.] A genus of African larks, of which ''C. crassirostris'' is an example.   ''Swainson'', 1837.\n\n'''calendulin, calenduline''' (ka-len′d̮ū-lin), ''n.''   [< ''Calendula''<sup>1</sup> + ''-in''<sup>2</sup>, ''-ine''<sup>2</sup>.]   A mucilaginous substance or gum obtained from the leaves and flowers of the common marigold.\n\n'''calentes''' (ka-len′tēz), ''n.'' Given by Sir W. Hamilton as another name for ''camenes'' (which see). Probably a mistake for ''celantes.''\n\n'''calenture''' (kal′en-t̮ūr), ''n.''   [< F. ''calenture,'' < Sp. (Pg.) ''calentura,'' heat, a calenture, < ''calentar,'' heat, < L. ''calere,'' ppr. ''calen(t-)s,'' be hot: see ''calid, calefacient,'' etc.]   A kind of delirium sometimes caused, especially within the tropics, by exposure to excessive heat, particularly on board ship.\n{{smaller block|<poem>Now I am made up of fire, to the full height\nOf a deadly ''calenture.''</poem>\n{{right|''Fletcher (and another),'' Fair Maid of the Inn, v. 1.}}}}\n{{smaller block|Interest divides the church, and the ''calentures'' of men breathe out in problems and unactive discourses.\n{{right|''Jer. Taylor,'' Works (ed. 1835), Ded., I. 3.}}}}\n{{smaller block|This ''calenture'' which shows me the maple-shadowed plains of Berkshire, . . . beneath the salt waves which come feeling their way along the wall at my feet.\n{{right|''O. W. Holmes,'' Autocrat, x.}}}}\n\n'''calescence''' (ka-les′ẹns), ''n.''   [< L. ''calescen(t-)s,'' ppr. of ''calescere,'' grow warm or hot, inchoative of ''calere,'' be warm or hot: see ''calid.'']   Growing warmth; increasing heat.\n\n'''calevile†''', ''n.'' An obsolete form of ''calville.''\n\n'''caleweis†''', ''n.''   [ME., appar. a corrupt form of OF. ''cailloel.'']   A fine variety of pear.   ''Rom. of the Rose.''\n\n'''calf<sup>1</sup>''' (käf), ''n.''; pl. ''calves'' (kävz).   [E. dial. also ''cauf''; early mod. E. also ''calve,'' < ME. ''calf,'' < AS. ''cealf'' (pl. ''cealfas,'' masc., ''cealferu, cealfru,'' neut.) = OS. ''kalf'' = D. ''kalf'' = MLG. LG. ''kalf'' = Icel. ''kālfr'' = Sw. ''kalf'' = Dan. ''kalv'' = OHG. ''calb, chalb'' (pl. ''chelbir''), MHG. ''kalp'' (pl. ''kelber''), G. ''kalb,'' neut., OHG. ''chalbā,'' MHG. ''kalbe,'' f., a calf, = Goth. ''kalbō,'' f., a heifer; related to AS. ''cilfor'' (''-lomb''), E. dial. ''chilver,'' = OHG. ''chilburra,'' MHG. ''kilbere,'' a female lamb, G. dial. (Swiss) ''kilber'', a young ram; cf. Ir. ''colpa'', ''colpach'', cow, heifer, bullock; the Lapp. ''kalbe'', Finn. ''kalpe'', are borrowed<noinclude><references/></noinclude>"
+}

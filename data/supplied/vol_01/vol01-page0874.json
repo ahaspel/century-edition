@@ -1,0 +1,256 @@
+{
+ "volume": 1,
+ "page_number": 874,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n873.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n873.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 746,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     124,
+     145,
+     2332,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     183,
+     842,
+     1269
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     1269,
+     842,
+     2301
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     2301,
+     842,
+     3283
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     181,
+     1594,
+     1272
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     856,
+     738,
+     1223,
+     1040
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     1272,
+     1594,
+     2118
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     2118,
+     1594,
+     3159
+    ]
+   },
+   {
+    "name": "c2f2",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1309,
+     2192,
+     1585,
+     2612
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     3159,
+     1594,
+     3283
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1594,
+     181,
+     2332,
+     1274
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1594,
+     1274,
+     2332,
+     2317
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1594,
+     2317,
+     2332,
+     3283
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|cast|848|castellar}}",
+   "c1s1": "Hence —'''15.''' An impression in general; an imparted or derived appearance, character, or characteristic; stamp.\n{{smaller block|<poem>Weepest thou to take the ''cast''\nOf those dead lineaments that near thee lie?</poem>\n{{right|''Tennyson'', Sonnets to a Coquette, iii.}}}}\n'''16.''' One of the worm-like coils of sand produced by the lugworm.—'''17.''' In ''founding'': (''a'') A tube of wax fitted into a mold. (''b'') A hollow cylindrical piece of brass or copper, slit in two lengthwise, to form a canal or conduit in a mold for conveying metal. (''c'') A small brass funnel at one end of a mold for casting pipes, by means of which the melted metal is poured into the mold. (''d'') The type or plate made from melted type-metal by a type-founder or stereotyper. (''e'') The act of founding or making printing-types or electroplates.—'''18.''' A mass of feathers, fur, bones, or other indigestible matters ejected from the stomach by a hawk or other bird of prey. Also called ''casting''.\n{{smaller block|The coarser parts of the useless matters are probably rejected by the mouth, as a hawk or an owl rejects his ''casts''. {{right|''Huxley'', Crayfish, p. 67.}}\n<poem>And where the two contrived their daughter’s good,\nLies the hawk’s ''cast'', the mole has made his run.</poem>\n{{right|''Tennyson'', Aylmer’s Field.}}}}\n'''19.''' An assignment of the parts of a play to the several actors; the company of actors to whom the parts of a play are assigned: as, the play was produced with a very strong ''cast''.—'''20.''' An allowance; an amount given, as of food: as, a ''cast'' of hay for the horses.\n{{smaller block|I hope she’ll be ruled in time, . . . and not be carried away with a ''cast'' of manchets, a bottle of wine, or a cus-}}",
+   "c1s2": "{{smaller block|tard.{{right|''Middleton'', Michaelmas Term, ii. 3.}}}}\n'''21.''' A couple; a pair: used especially of hawks.\n{{smaller block|<poem>It sprung\nFrom a mere trifle first, a ''cast'' of hawks,\nWhose made the swifter flight, whose could mount highest.</poem>{{right|''Middleton and Rowley'', Spanish Gypsy, ii. 2.}}}}\n{{smaller block|Yonder’s a ''cast'' of coach-mares of the gentlewoman’s, the strangest cattle!{{right|''Beau. and Fl.'', Scornful Lady, ii. 1.}}}}\n'''22.''' Assistance; a lift; especially, a seat accorded a pedestrian or wayfarer in a vehicle or other conveyance for a part of the way.\n{{smaller block|We therefore bargained with the driver . . . to give us a ''cast'' to the next stage.{{right|''Smollett'', Roderick Random, xi.}}}}\n{{smaller block|In literature, quotation is good only when the writer whom I follow . . . gives me a ''cast''.{{right|''Emerson'', Quotation and Originality.}}}}\n'''23.''' In ''beer-making'', the amount of water used in preparing any given amount of beer, or in any stage of the process of brewing. {{smaller|The quantity of water in the mash-tun into which the crushed malt is thrown is the ''first cast;'' subsequent additions are the ''second cast, third cast'', etc.}}\n'''24.''' In ''apiculture'', an after-swarm of bees led by a maiden queen.—'''25.''' Yield: applied to grain-crops. [Prov. Eng.]—'''26.''' Four, as a unit of tale in counting herrings, haddocks, oysters, etc., as being the number lifted at once (two in each hand). [Scotch.]—'''27.''' An irregular unit of capacity, about 8 gallons.—'''28†.''' A breed; race; species.—'''Bridling cast,''' {{smaller|a stirrup-cup; a parting drink.}}\n{{smaller block|<poem>Let’s have a ''bridling cast'' before you go.\nFill ’s a new stoop.</poem>{{right|''Beau. and Fl.'', Scornful Lady, ii. 2.}}}}\n\n'''Cast after cast,''' {{smaller|a method of raising excavated material}}",
+   "c1s3": "{{smaller|from the bottom of a mine or other working, by shoveling it up from one platform to another.—'''Measuring cast,''' in a game, a cast or throw that requires to be measured, or that cannot be distinguished from another without measuring.}}\n{{smaller block|<poem>When lusty shepherds throw\nThe bar by turns, and none the rest outgo\nSo far, but that the best are ''measuring casts,''\nTheir emulation and their pastime lasts. ''Waller.''</poem>}}\n{{smaller|'''Renal''' or '''urinary cast,''' a microscopic subcylindrical cast of a portion of a uriniferous tubule, found in the urine in renal disease. Hyaline, granular, fatty, epithelial, blood, and waxy-looking casts are distinguished.—'''The last cast.''' (''a'') The last throw of the dice; the last stake; the venturing of all that remains to one on one throw or one effort; the last chance.}}\n{{smaller block|So Euphues, which at the first increasing of our familiaritie, was very zealous, is now at ''the last cast'' become most faithlesse. ''Lyly,'' Euphues, Anat. of Wit, p. 89.\nWill you turn recreant at ''the last cast?'' ''Dryden.''}}\n{{smaller|(''b''†) The last gasp; the last extremity.}}\n{{smaller block|<poem>Where’s this man now\nThat has took all this care and pains for nothing?\nThe use of him is at ''the last cast'' now.</poem>\n{{right|''Middleton,'' More Dissemblers besides Women, iv. 1.}}\nSir Thomas Bodley is even now at ''the last cast,'' and hath lain speechless and without knowledge since yesterday at noon. {{right|''Letter dated'' 1612.}}\n[Spenser uses ''utmost cast'' in the same sense.\n<poem>Whereas he last\nHad left that couple nere their ''utmost cast.''</poem>\n{{right|''Spenser,'' F. Q., VI. v. 9.]}}}}\n{{smaller|'''To make a cast,''' to search for the scent of game.}}\n{{smaller block|Notwithstanding the strong scent of the otter, he often escapes the hounds, and then a ''cast'' has to ''be made.''\n{{right|''Encyc. Brit.,'' XII. 396.}}}}",
+   "c2s1": "¶\n'''cast<sup>2</sup>†''' (kȧst), ''n.'' The older English spelling of ''caste''<sup>2</sup>.\n\n'''cast.''' Contracted form of ''casteth'', third person singular present tense of ''cast.''\n\n'''castaldy†''', ''n.'' [Also ''castaldie'' (Minsheu), and improp. ''castaldick'' (Kersey), < ML. *''castaldia'', ''gastaldia'' (> It. ''castaldia''), the office of a prefect or steward, < ''castaldus'', ''gastaldus'' (> It. ''castaldo'', dial. ''gastaldo''), also ''gastaldius'', ''castaldio''(''n''-), ''gastaldio''(''n''-) (> It. ''castaldione''), a prefect, steward, prob. < Goth. *''gastalds'', in comp. striving to obtain or possess (possessing), < ''gastaldan'', obtain, possess (cf. AS. ''gesteald'', an abode, dwelling), < ''ga''- (see ''ge''-) + *''staldan'' = AS. ''stealdan'', possess.] Stewardship.\n\n'''Castalia''' (kas-tā′li-ä̤), ''n.'' [NL.: see ''Castalian.''] '''1.''' A genus of bivalve mollusks, of the family\n[[FIGURE]]\n{{c|{{smaller|''Castalia ambigua.''}}}}\n''Iridinidæ'', confined to the fresh waters of South America. The best-known species is ''C. ambigua.'' The genus was founded by Lamarck in 1819.—'''2.''' A genus of chætopodous annelids, of the family ''Hesionidæ.''—'''3.''' A genus of coleopterous insects. ''Laporte'', 1838.—'''4.''' A genus of lepidopterous insects. ''Boisduval'', 1858.\n\n'''Castalian''' (kas-tā′lia̤n), ''a.'' [< L. ''Castalis'', belonging to ''Castalia'', Gr. Κασταλία, a mythical fountain of inspiration on Mount Parnassus, sacred to the Muses, whose waters had the",
+   "c2s2": "power of inspiring those who drank them; perhaps akin to καθαρός, L. ''castus'', pure: see ''caste''<sup>2</sup>.] Pertaining to Castalia.\n\n¶\n'''Castanea''' (kas-tā′nẹ̄-ä̤), ''n.'' [L., the chestnut-tree, a chestnut: see ''chesten'', ''chestnut''.] A genus of plants, natural order ''Cupuliferæ'', consisting of trees or shrubs with straight-veined leaves and naked unisexual flowers, the male in catkins and the female solitary. {{smaller|The nuts are contained in a prickly 4-valved envelop. Only two species are known, the common chestnut, ''C. vesca'', and the chinkapin, ''C. pumila''. See cut under ''chestnut''.}}\n\n'''Castanella''' (kas-ta̤-nel′ä), ''n.'' [NL., < L. ''castanea'', a chestnut, + dim. ''-ella''.] The typical genus of radiolarians of the family ''Castanellidæ''.\n\n'''Castanellidæ''' (kas-ta̤-nel′i-dē), ''n. pl.'' [NL., < ''Castanella'' + ''-idæ''.] A family of tripylean radiolarians with a fenestrated shell which is spherical, simple, and composed of solid rods, and has at one point a large principal opening, often armed with coronal spicules, and with or without radial spicules. It contains such genera as ''Castanella'', ''Castanidium'', etc.\n\n'''castaneous''' (kas-tā′nẹ̄-us), ''a.'' [< L. as if *''castaneus'', < ''castanea'', a chestnut: see ''Castanea''.] Chestnut-colored; of a reddish or brownish-red color.",
+   "c2s3": "¶\n'''castanet''' (kas′ta̤-net), ''n.'' [= F. ''castagnette'', < Sp. ''castañeta'' (= Pg. ''castanheta''), a castanet, < ''castaña'' = Pg. ''castanha'', < L.\n[[FIGURE]]\n{{c|{{smaller|Castanets.}}}}\n''castanea'', a chestnut; from the resemblance.] One of a pair of slightly concave spoon-shaped shells of ivory or hard wood, loosely fastened together at the base, and used (slung over the thumb) in beating time to music or dancing. {{smaller|Castanets are used by the Spaniards and Moors as an accompaniment to their dances and guitars, and are now widely introduced among other nations, with some variations of form.}}\n\n'''Castanopsis''' (kas-ta-nop′sis), ''n.'' [NL., < Gr. κάστανος, the chestnut-tree, + ὄψις, appearance.] A genus of shrubs and trees intermediate between the oak and chestnut, of a dozen species, natives of eastern Asia, with a single species on the Pacific slope of North America. See ''chinkapin'', 1.\n\n'''castaway''' (kȧst′a-wā), ''n.'' and ''a.'' [< ''cast'', pp. of ''cast''<sup>1</sup>, ''v.'', + ''away''.] '''I.''' ''n.'' '''1.''' One who or that which has been cast away or lost; specifically, a ship wrecked or lost on an unfrequented coast, or a person shipwrecked on such a coast.\n{{smaller block|A ''castaway''<br>Upon the lonely rocks of life.\n{{right|''William Morris'', Earthly Paradise, II. 331.}}}}\nHence—'''2.''' An outcast; a reprobate; one mor-",
+   "c2s4": "ally lost or ruined.\n{{smaller block|But I keep under my body, and bring it into subjection; lest that by any means, when I have preached to others, I myself should be a ''castaway.''\n{{right|1 Cor. ix. 27.}}}}",
+   "c3s1": "¶\n'''II.''' ''a.'' In or pertaining to the state of being a castaway; wrecked; ruined: as, a ''castaway'' ship.\n\n{{smaller block|We . . . only remember, at our ''castaway'' leisure, the imprisoned immortal soul.\n{{right|''Raleigh'', Hist. of World.}}}}\n\n'''cast-by''' (kȧst′bī), ''n.'' A discarded person or thing; a castaway. [Scotch.]\n\n{{smaller block|Wha could tak interest in sic a ''cast-by'' as I am now?\n{{right|''Scott'', Heart of Mid-Lothian, xx.}}}}\n\n'''caste<sup>1</sup>†''', ''a.'' A Middle English variant of ''chaste.''\n\n'''caste<sup>2</sup>''' (kȧst), ''n.'' [Formerly ''cast'', only recently as F. ''caste'', < Pg. ''casta'' (> Sp. ''casta''), breed, race, caste; first applied to the classes of the Hindus by the Portuguese, who were the earliest colonists in India; prop. fem. of ''casto'', < L. ''castus'', pure, > OF. ''chaste'', E. ''chaste'', q. v.] '''1.''' One of the artificial divisions or social classes into which the Hindus are rigidly separated according to the religious law of Brahmanism, and of which the privileges or disabilities are transmitted by inheritance. {{smaller|The principal castes are four in number: 1st, the Brahmans, or the sacerdotal caste; 2d, the Kshatriyas, modern Rajputs, or military caste; 3d, the Vaisyas, or husbandmen and merchants, who have now in many districts become merged in the second and fourth castes; 4th, the Sudras, or laborers and mechanics. The Brahmans are supposed to have sprung from the mouth of Brahma, the Kshatriyas from his arms, the Vaisyas from his belly and thighs, and the Sudras from his feet. The Brahman represents religion; the Kshatriya, war; the Vaisya, commerce and wealth; and the Sudra, labor. There are many subdivisions of caste, and although the Sudras are degraded far below the Brahmans, Kshatriyas, and Vaisyas, there are reckoned thirty-six subdivisions lower than the Sudras. Lowest of all are the Pariahs, who are supposed to be of no caste, and mere outcasts from humanity. Of the castes, the first three are the natural}}",
+   "c3s2": "{{smaller block|and gradually established divisions of the Aryan invaders and conquerors of India; the fourth was made up of the subjugated aborigines. The Sanskrit name for caste is ''varna'', color, the different castes having been at first marked by differences of complexion, according to race, and in some degree according to occupation and consequent exposure. Besides the original castes, numerous mixed classes or castes have sprung up in the progress of time, and are dependent upon trade, occupation, or profession; in fact, the essential principle in the system of caste is the confining of employments to hereditary classes. Castes are, according to Indian social standards, either “high” or “low.” The same term is also used of somewhat similar classes in other countries.}}\n{{smaller block|The system of ''caste'' involves the worst of all wrongs to humanity—that of hallowing evil by the authority and sanction of religion.\n{{right|''Faiths of the World'', p. 30.}}}}\n{{smaller block|To be subjugated by an inferior ''caste'' was a degradation beyond all other degradation.\n{{right|''Macaulay'', Hist. Eng.}}}}\n{{smaller block|Offensive as is the ''low-caste'' Indian, . . . I had rather see the lowest Pariahs of the low, than a single trim, smooth-faced, smooth-wayed, clever ''high-caste'' Hindoo on my lands or in my colony.\n{{right|''W. G. Palgrave'', in Fortnightly Rev.}}}}\nHence—'''2.''' A division of society, or the principle of grading society, according to external conditions; a class or grade separated from others by differences of wealth, hereditary rank or privileges, or by profession or employment.\n{{smaller block|Where the operations became hereditary, a system of ''castes'' arose. This system has never been rigid in Western Europe, however, as it has been in India and other countries of the East.\n{{right|''D. W. Ross'', German Land-holding, Notes, p. 134.}}}}\n{{smaller block|<poem>Her manner had not that repose\nWhich stamps the ''caste'' of Vere de Vere.</poem>\n{{right|''Tennyson'', Lady Clara Vere de Vere.}}}}",
+   "c3s3": "¶\n{{smaller block|The spirit of ''caste'' morally tortures its victims with as much coolness as the Indian tortures his enemy.\n{{right|''H. Spencer'', Social Statics, p. 221.}}}}\n\n{{smaller|'''To lose caste,''' to be degraded from the caste to which one belongs; lose social position.}}\n\n'''castellan''' (kas′te-lan), ''n.'' [< ME. ''castellain, castelein'', < OF. ''castellain, chastelain'', F. ''chatelain'' (cf. ''chatelaine'') = Pr. Sp. ''castellan'' = Cat. ''castellā'' = Pg. ''castellão'' = It. ''castellano'', < ML. ''castellanus'', keeper of a castle, < L. ''castellum'', a castle: see ''castle.''] A governor or constable of a castle. Also written ''castellain.''\n\n'''castellano''' (kas-tel-yä′nō), ''n.'' [Sp., an ancient Spanish coin, the fiftieth part of a mark of gold, etc., prop. adj., Castilian, Spanish. See ''Castilian.''] A South American weight for gold, equal to 71.07 grains.\n\n'''castellany''' (kas′te-lā-ni), ''n.''; pl. ''castellanies'' (-niz). [Same as ''chatellany'' (< F. ''chatellenie''); = Pr. Sp. Pg. It. ''castellania'', < ML. ''castellania'', < ''castellanus'', a castellan: see ''castellan.''] The jurisdiction of a castellan; the lordship belonging to a castle, or the extent of its land and jurisdiction. Also called ''chatellany.''\n{{smaller block|Earl Allan has within his ''castellany'', or the jurisdiction of his castle, 200 manors, all but one.\n{{right|''Kelham'', Domesday Book, p. 147.}}}}\n\n'''castellar''' (kas′te-lär), ''a.'' [< ML. as if *''castellaris'', < L. ''castellum'', castle: see ''castle.''] Belonging or pertaining to a castle.\n{{smaller block|Ancient ''castellar'' dungeons. {{right|''Walpole'', Letters, IV. 480.}}}}"
+  },
+  "figure_files": {
+   "c2f1": "century v01 p0874 c2f1.png",
+   "c2f2": "century v01 p0874 c2f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     868,
+     750,
+     1211,
+     1028
+    ],
+    "caption": [
+     927,
+     1039,
+     1137,
+     1060
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     867,
+     726,
+     1148,
+     1031
+    ]
+   },
+   {
+    "box": [
+     1321,
+     2204,
+     1573,
+     2600
+    ],
+    "caption": [
+     1397,
+     2621,
+     1507,
+     2639
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1234,
+     2236,
+     1577,
+     2608
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5380,
+    "output_tokens": 176,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 9612,
+    "output_tokens": 9675,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c2f1": "left",
+   "c2f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|cast|848|castellar}}</noinclude>Hence —'''15.''' An impression in general; an imparted or derived appearance, character, or characteristic; stamp.\n{{smaller block|<poem>Weepest thou to take the ''cast''\nOf those dead lineaments that near thee lie?</poem>\n{{right|''Tennyson'', Sonnets to a Coquette, iii.}}}}\n'''16.''' One of the worm-like coils of sand produced by the lugworm.—'''17.''' In ''founding'': (''a'') A tube of wax fitted into a mold. (''b'') A hollow cylindrical piece of brass or copper, slit in two lengthwise, to form a canal or conduit in a mold for conveying metal. (''c'') A small brass funnel at one end of a mold for casting pipes, by means of which the melted metal is poured into the mold. (''d'') The type or plate made from melted type-metal by a type-founder or stereotyper. (''e'') The act of founding or making printing-types or electroplates.—'''18.''' A mass of feathers, fur, bones, or other indigestible matters ejected from the stomach by a hawk or other bird of prey. Also called ''casting''.\n{{smaller block|The coarser parts of the useless matters are probably rejected by the mouth, as a hawk or an owl rejects his ''casts''. {{right|''Huxley'', Crayfish, p. 67.}}}}\n{{smaller block|<poem>And where the two contrived their daughter’s good,\nLies the hawk’s ''cast'', the mole has made his run.</poem>\n{{right|''Tennyson'', Aylmer’s Field.}}}}\n'''19.''' An assignment of the parts of a play to the several actors; the company of actors to whom the parts of a play are assigned: as, the play was produced with a very strong ''cast''.—'''20.''' An allowance; an amount given, as of food: as, a ''cast'' of hay for the horses.\n{{smaller block|I hope she’ll be ruled in time, . . . and not be carried away with a ''cast'' of manchets, a bottle of wine, or a custard.{{right|''Middleton'', Michaelmas Term, ii. 3.}}}}\n'''21.''' A couple; a pair: used especially of hawks.\n{{smaller block|<poem>It sprung\nFrom a mere trifle first, a ''cast'' of hawks,\nWhose made the swifter flight, whose could mount highest.</poem>{{right|''Middleton and Rowley'', Spanish Gypsy, ii. 2.}}}}\n{{smaller block|Yonder’s a ''cast'' of coach-mares of the gentlewoman’s, the strangest cattle!{{right|''Beau. and Fl.'', Scornful Lady, ii. 1.}}}}\n'''22.''' Assistance; a lift; especially, a seat accorded a pedestrian or wayfarer in a vehicle or other conveyance for a part of the way.\n{{smaller block|We therefore bargained with the driver . . . to give us a ''cast'' to the next stage.{{right|''Smollett'', Roderick Random, xi.}}}}\n{{smaller block|In literature, quotation is good only when the writer whom I follow . . . gives me a ''cast''.{{right|''Emerson'', Quotation and Originality.}}}}\n'''23.''' In ''beer-making'', the amount of water used in preparing any given amount of beer, or in any stage of the process of brewing. {{smaller|The quantity of water in the mash-tun into which the crushed malt is thrown is the ''first cast;'' subsequent additions are the ''second cast, third cast'', etc.}}\n'''24.''' In ''apiculture'', an after-swarm of bees led by a maiden queen.—'''25.''' Yield: applied to grain-crops. [Prov. Eng.]—'''26.''' Four, as a unit of tale in counting herrings, haddocks, oysters, etc., as being the number lifted at once (two in each hand). [Scotch.]—'''27.''' An irregular unit of capacity, about 8 gallons.—'''28†.''' A breed; race; species.—'''Bridling cast,''' {{smaller|a stirrup-cup; a parting drink.}}\n{{smaller block|<poem>Let’s have a ''bridling cast'' before you go.\nFill ’s a new stoop.</poem>{{right|''Beau. and Fl.'', Scornful Lady, ii. 2.}}}}\n\n'''Cast after cast,''' {{smaller|a method of raising excavated material from the bottom of a mine or other working, by shoveling it up from one platform to another.—'''Measuring cast,''' in a game, a cast or throw that requires to be measured, or that cannot be distinguished from another without measuring.}}\n{{smaller block|<poem>When lusty shepherds throw\nThe bar by turns, and none the rest outgo\nSo far, but that the best are ''measuring casts,''\nTheir emulation and their pastime lasts. ''Waller.''</poem>}}\n{{smaller|'''Renal''' or '''urinary cast,''' a microscopic subcylindrical cast of a portion of a uriniferous tubule, found in the urine in renal disease. Hyaline, granular, fatty, epithelial, blood, and waxy-looking casts are distinguished.—'''The last cast.''' (''a'') The last throw of the dice; the last stake; the venturing of all that remains to one on one throw or one effort; the last chance.}}\n{{smaller block|So Euphues, which at the first increasing of our familiaritie, was very zealous, is now at ''the last cast'' become most faithlesse. ''Lyly,'' Euphues, Anat. of Wit, p. 89.\nWill you turn recreant at ''the last cast?''\n{{right|''Dryden.''}}}}\n{{smaller|(''b''†) The last gasp; the last extremity.}}\n{{smaller block|<poem>Where’s this man now\nThat has took all this care and pains for nothing?\nThe use of him is at ''the last cast'' now.</poem>\n{{right|''Middleton,'' More Dissemblers besides Women, iv. 1.}}}}\n{{smaller block|Sir Thomas Bodley is even now at ''the last cast,'' and hath lain speechless and without knowledge since yesterday at noon. {{right|''Letter dated'' 1612.}}}}\n{{smaller block|[Spenser uses ''utmost cast'' in the same sense.\n<poem>Whereas he last\nHad left that couple nere their ''utmost cast.''</poem>\n{{right|''Spenser,'' F. Q., VI. v. 9.]}}}}\n{{smaller|'''To make a cast,''' to search for the scent of game.}}\n{{smaller block|Notwithstanding the strong scent of the otter, he often escapes the hounds, and then a ''cast'' has to ''be made.''\n{{right|''Encyc. Brit.,'' XII. 396.}}}}\n\n'''cast<sup>2</sup>†''' (kȧst), ''n.'' The older English spelling of ''caste''<sup>2</sup>.\n\n'''cast.''' Contracted form of ''casteth'', third person singular present tense of ''cast.''\n\n'''castaldy†''', ''n.''   [Also ''castaldie'' (Minsheu), and improp. ''castaldick'' (Kersey), < ML. *''castaldia'', ''gastaldia'' (> It. ''castaldia''), the office of a prefect or steward, < ''castaldus'', ''gastaldus'' (> It. ''castaldo'', dial. ''gastaldo''), also ''gastaldius'', ''castaldio''(''n''-), ''gastaldio''(''n''-) (> It. ''castaldione''), a prefect, steward, prob. < Goth. *''gastalds'', in comp. striving to obtain or possess (possessing), < ''gastaldan'', obtain, possess (cf. AS. ''gesteald'', an abode, dwelling), < ''ga''- (see ''ge''-) + *''staldan'' = AS. ''stealdan'', possess.]   Stewardship.\n\n'''Castalia''' (kas-tā′li-ä̤), ''n.''   [NL.: see ''Castalian.'']   '''1.''' A genus of bivalve mollusks, of the family {{img float|file=century v01 p0874 c2f1.png|width=177px|align=left|cap={{smaller|''Castalia ambigua.''}}}} ''Iridinidæ'', confined to the fresh waters of South America. The best-known species is ''C. ambigua.'' The genus was founded by Lamarck in 1819.—'''2.''' A genus of chætopodous annelids, of the family ''Hesionidæ.''—'''3.''' A genus of coleopterous insects.   ''Laporte'', 1838.—'''4.''' A genus of lepidopterous insects.   ''Boisduval'', 1858.\n\n'''Castalian''' (kas-tā′lia̤n), ''a.''   [< L. ''Castalis'', belonging to ''Castalia'', Gr. Κασταλία, a mythical fountain of inspiration on Mount Parnassus, sacred to the Muses, whose waters had the power of inspiring those who drank them; perhaps akin to καθαρός, L. ''castus'', pure: see ''caste''<sup>2</sup>.]   Pertaining to Castalia.\n\n'''Castanea''' (kas-tā′nẹ̄-ä̤), ''n.''   [L., the chestnut-tree, a chestnut: see ''chesten'', ''chestnut''.]   A genus of plants, natural order ''Cupuliferæ'', consisting of trees or shrubs with straight-veined leaves and naked unisexual flowers, the male in catkins and the female solitary. {{smaller|The nuts are contained in a prickly 4-valved envelop. Only two species are known, the common chestnut, ''C. vesca'', and the chinkapin, ''C. pumila''. See cut under ''chestnut''.}}\n\n'''Castanella''' (kas-ta̤-nel′ä), ''n.''   [NL., < L. ''castanea'', a chestnut, + dim. ''-ella''.]   The typical genus of radiolarians of the family ''Castanellidæ''.\n\n'''Castanellidæ''' (kas-ta̤-nel′i-dē), ''n. pl.''   [NL., < ''Castanella'' + ''-idæ''.]   A family of tripylean radiolarians with a fenestrated shell which is spherical, simple, and composed of solid rods, and has at one point a large principal opening, often armed with coronal spicules, and with or without radial spicules. It contains such genera as ''Castanella'', ''Castanidium'', etc.\n\n'''castaneous''' (kas-tā′nẹ̄-us), ''a.''   [< L. as if *''castaneus'', < ''castanea'', a chestnut: see ''Castanea''.]   Chestnut-colored; of a reddish or brownish-red color.\n\n'''castanet''' (kas′ta̤-net), ''n.''   [= F. ''castagnette'', < Sp. ''castañeta'' (= Pg. ''castanheta''), a castanet, < ''castaña'' = Pg. ''castanha'', < L. {{img float|file=century v01 p0874 c2f2.png|width=133px|align=right|cap={{smaller|Castanets.}}}} ''castanea'', a chestnut; from the resemblance.]   One of a pair of slightly concave spoon-shaped shells of ivory or hard wood, loosely fastened together at the base, and used (slung over the thumb) in beating time to music or dancing. {{smaller|Castanets are used by the Spaniards and Moors as an accompaniment to their dances and guitars, and are now widely introduced among other nations, with some variations of form.}}\n\n'''Castanopsis''' (kas-ta-nop′sis), ''n.''   [NL., < Gr. κάστανος, the chestnut-tree, + ὄψις, appearance.]   A genus of shrubs and trees intermediate between the oak and chestnut, of a dozen species, natives of eastern Asia, with a single species on the Pacific slope of North America. See ''chinkapin'', 1.\n\n'''castaway''' (kȧst′a-wā), ''n.'' and ''a.''   [< ''cast'', pp. of ''cast''<sup>1</sup>, ''v.'', + ''away''.]   '''I.''' ''n.'' '''1.''' One who or that which has been cast away or lost; specifically, a ship wrecked or lost on an unfrequented coast, or a person shipwrecked on such a coast.\n{{smaller block|<poem>A ''castaway''\nUpon the lonely rocks of life.</poem>\n{{right|''William Morris'', Earthly Paradise, II. 331.}}}}\nHence—'''2.''' An outcast; a reprobate; one morally lost or ruined.\n{{smaller block|But I keep under my body, and bring it into subjection; lest that by any means, when I have preached to others, I myself should be a ''castaway.''\n{{right|1 Cor. ix. 27.}}}}\n\n'''II.''' ''a.'' In or pertaining to the state of being a castaway; wrecked; ruined: as, a ''castaway'' ship.\n\n{{smaller block|We . . . only remember, at our ''castaway'' leisure, the imprisoned immortal soul.\n{{right|''Raleigh'', Hist. of World.}}}}\n\n'''cast-by''' (kȧst′bī), ''n.'' A discarded person or thing; a castaway. [Scotch.]\n\n{{smaller block|Wha could tak interest in sic a ''cast-by'' as I am now?\n{{right|''Scott'', Heart of Mid-Lothian, xx.}}}}\n\n'''caste<sup>1</sup>†''', ''a.'' A Middle English variant of ''chaste.''\n\n'''caste<sup>2</sup>''' (kȧst), ''n.''   [Formerly ''cast'', only recently as F. ''caste'', < Pg. ''casta'' (> Sp. ''casta''), breed, race, caste; first applied to the classes of the Hindus by the Portuguese, who were the earliest colonists in India; prop. fem. of ''casto'', < L. ''castus'', pure, > OF. ''chaste'', E. ''chaste'', q. v.]   '''1.''' One of the artificial divisions or social classes into which the Hindus are rigidly separated according to the religious law of Brahmanism, and of which the privileges or disabilities are transmitted by inheritance. {{smaller|The principal castes are four in number: 1st, the Brahmans, or the sacerdotal caste; 2d, the Kshatriyas, modern Rajputs, or military caste; 3d, the Vaisyas, or husbandmen and merchants, who have now in many districts become merged in the second and fourth castes; 4th, the Sudras, or laborers and mechanics. The Brahmans are supposed to have sprung from the mouth of Brahma, the Kshatriyas from his arms, the Vaisyas from his belly and thighs, and the Sudras from his feet. The Brahman represents religion; the Kshatriya, war; the Vaisya, commerce and wealth; and the Sudra, labor. There are many subdivisions of caste, and although the Sudras are degraded far below the Brahmans, Kshatriyas, and Vaisyas, there are reckoned thirty-six subdivisions lower than the Sudras. Lowest of all are the Pariahs, who are supposed to be of no caste, and mere outcasts from humanity. Of the castes, the first three are the natural and gradually established divisions of the Aryan invaders and conquerors of India; the fourth was made up of the subjugated aborigines. The Sanskrit name for caste is ''varna'', color, the different castes having been at first marked by differences of complexion, according to race, and in some degree according to occupation and consequent exposure. Besides the original castes, numerous mixed classes or castes have sprung up in the progress of time, and are dependent upon trade, occupation, or profession; in fact, the essential principle in the system of caste is the confining of employments to hereditary classes. Castes are, according to Indian social standards, either “high” or “low.” The same term is also used of somewhat similar classes in other countries.}}\n{{smaller block|The system of ''caste'' involves the worst of all wrongs to humanity—that of hallowing evil by the authority and sanction of religion.\n{{right|''Faiths of the World'', p. 30.}}}}\n{{smaller block|To be subjugated by an inferior ''caste'' was a degradation beyond all other degradation.\n{{right|''Macaulay'', Hist. Eng.}}}}\n{{smaller block|Offensive as is the ''low-caste'' Indian, . . . I had rather see the lowest Pariahs of the low, than a single trim, smooth-faced, smooth-wayed, clever ''high-caste'' Hindoo on my lands or in my colony.\n{{right|''W. G. Palgrave'', in Fortnightly Rev.}}}}\nHence—'''2.''' A division of society, or the principle of grading society, according to external conditions; a class or grade separated from others by differences of wealth, hereditary rank or privileges, or by profession or employment.\n{{smaller block|Where the operations became hereditary, a system of ''castes'' arose. This system has never been rigid in Western Europe, however, as it has been in India and other countries of the East.\n{{right|''D. W. Ross'', German Land-holding, Notes, p. 134.}}}}\n{{smaller block|<poem>Her manner had not that repose\nWhich stamps the ''caste'' of Vere de Vere.</poem>\n{{right|''Tennyson'', Lady Clara Vere de Vere.}}}}\n\n{{smaller block|The spirit of ''caste'' morally tortures its victims with as much coolness as the Indian tortures his enemy.\n{{right|''H. Spencer'', Social Statics, p. 221.}}}}\n\n{{smaller|'''To lose caste,''' to be degraded from the caste to which one belongs; lose social position.}}\n\n'''castellan''' (kas′te-lan), ''n.''   [< ME. ''castellain, castelein'', < OF. ''castellain, chastelain'', F. ''chatelain'' (cf. ''chatelaine'') = Pr. Sp. ''castellan'' = Cat. ''castellā'' = Pg. ''castellão'' = It. ''castellano'', < ML. ''castellanus'', keeper of a castle, < L. ''castellum'', a castle: see ''castle.'']   A governor or constable of a castle. Also written ''castellain.''\n\n'''castellano''' (kas-tel-yä′nō), ''n.''   [Sp., an ancient Spanish coin, the fiftieth part of a mark of gold, etc., prop. adj., Castilian, Spanish. See ''Castilian.'']   A South American weight for gold, equal to 71.07 grains.\n\n'''castellany''' (kas′te-lā-ni), ''n.''; pl. ''castellanies'' (-niz).   [Same as ''chatellany'' (< F. ''chatellenie''); = Pr. Sp. Pg. It. ''castellania'', < ML. ''castellania'', < ''castellanus'', a castellan: see ''castellan.'']   The jurisdiction of a castellan; the lordship belonging to a castle, or the extent of its land and jurisdiction. Also called ''chatellany.''\n{{smaller block|Earl Allan has within his ''castellany'', or the jurisdiction of his castle, 200 manors, all but one.\n{{right|''Kelham'', Domesday Book, p. 147.}}}}\n\n'''castellar''' (kas′te-lär), ''a.''   [< ML. as if *''castellaris'', < L. ''castellum'', castle: see ''castle.'']   Belonging or pertaining to a castle.\n{{smaller block|Ancient ''castellar'' dungeons. {{right|''Walpole'', Letters, IV. 480.}}}}<noinclude><references/></noinclude>"
+}

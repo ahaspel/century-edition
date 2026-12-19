@@ -1,0 +1,146 @@
+{
+ "volume": 1,
+ "page_number": 910,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n909.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n909.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.15,
+  "column_width": 2405,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2405,
+     218
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     89,
+     801,
+     1756
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1756,
+     801,
+     3423
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     801,
+     209,
+     1262,
+     1276
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     801,
+     1276,
+     1262,
+     3423
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1262,
+     218,
+     2405,
+     1820
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1262,
+     1820,
+     2405,
+     3423
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "",
+   "c1s2": "Series 94",
+   "c2s1": "",
+   "c2s2": "82",
+   "c3s1": "¶\n'''BRARY'''\n\n'''F CALIFORNIA'''\n\n'''Barbara'''\n\n'''ON THE LAST DATE D BELOW.'''",
+   "c3s2": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "head": "empty",
+   "c3s2": "empty",
+   "c2s1": "too short for its ink (52 characters for 7 printed lines)",
+   "c1s1": "empty"
+  },
+  "rejected": {
+   "c2s1": "'''THE LI'''\n'''UNIVERSITY O'''\n'''Santa B'''\n\n'''THIS BOOK IS DUE'''\n'''STAMPE'''"
+  },
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2673,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 16650,
+    "output_tokens": 1695,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" /></noinclude>Series 94 82\n\n'''BRARY'''\n\n'''F CALIFORNIA'''\n\n'''Barbara'''\n\n'''ON THE LAST DATE D BELOW.'''<noinclude><references/></noinclude>"
+}

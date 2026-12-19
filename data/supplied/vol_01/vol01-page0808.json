@@ -1,0 +1,416 @@
+{
+ "volume": 1,
+ "page_number": 808,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n807.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n807.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 745,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     123,
+     119,
+     2345,
+     160
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     160,
+     869,
+     1254
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     389,
+     407,
+     855,
+     1164
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     1254,
+     869,
+     2331
+    ]
+   },
+   {
+    "name": "c1f2",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     165,
+     1420,
+     817,
+     1658
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     2331,
+     869,
+     3267
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     152,
+     1613,
+     952
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     952,
+     1613,
+     1818
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     1818,
+     1613,
+     2795
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     937,
+     1817,
+     1525,
+     2191
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     2795,
+     1613,
+     3267
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1613,
+     154,
+     2345,
+     1022
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1686,
+     156,
+     2223,
+     878
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1613,
+     1022,
+     2345,
+     2017
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1628,
+     1395,
+     1801,
+     1582
+    ]
+   },
+   {
+    "name": "c3f3",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     2076,
+     1162,
+     2330,
+     1544
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1613,
+     2017,
+     2345,
+     3104
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1613,
+     3104,
+     2345,
+     3267
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|campophagine|782|can}}",
+   "c1s1": "¶\n'''campophagine''' (kam-pof′a-jin), ''a.'' [< ''Campophaga'' + ''-ine''<sup>1</sup>.] Feeding upon caterpillars; specifically, of or pertaining to the ''Campophaginæ'' or ''Campophagidæ''. Also written ''campephagine''.\n\n'''Campophilus''' (kam-pof′i-lus), ''n.'' [NL. (first ''Campephilus''—G. R. Gray, 1840), < Gr. κάμπη, a caterpillar, + φίλος, loving.] A genus of woodpeckers of the largest size, of the family ''Picidæ'', inhabiting the warmer parts of America; the ivory-billed woodpeckers. {{smaller|They have a long, straight, truncate, beveled and ridged bill of ivory-like hardness and whiteness, a very slender neck, the head crested, and the coloration black, white, and scarlet. The best-known species is ''C. principalis'' of the southern United States, about 20 inches long and 30 or more in extent of wings. Another,\n[[FIGURE]]\n{{c|{{smaller|Ivory-billed Woodpecker (''Campophilus principalis'').}}}}\n''C. imperialis'', is still larger.}} See ''ivorybill''. Also written",
+   "c1s2": "''Campephilus.''\n\n'''Campostoma''' (kam-pos′tọ̄-mä̤), ''n.'' [NL. (Agassiz, 1855), < Gr. καμπή, a bending, + στόμα, mouth.] A genus of American cyprinoid fishes, of the family ''Cyprinidæ'', characterized\n[[FIGURE]]\n{{c|{{smaller|Stone-roller (''Campostoma anomalum'').}}}}\nby the enormous length of the intestine, which is six or seven times as long as the body, and is wound in many spiral coils around the air-bladder. {{smaller|The species swarm in the spring in brooks of the southern and western United States, and are known as ''stone-rollers''. The genus is the type of the ''Campostominæ''.}}\n\n'''Campostominæ''' (kam-pos-tọ̄-mī′nē), ''n. pl.'' [NL., < ''Campostoma'' + ''-inæ''.] A subfamily of ''Cyprinidæ'', typified by the genus ''Campostoma''.\n\n'''campostomine''' (kam-pos′tọ̄-min), ''a.'' and ''n.'' '''I.''' ''a.'' Pertaining to or having the characters of the ''Campostominæ''.\n\n'''II.''' ''n.'' A cyprinoid fish of the subfamily ''Campostominæ''.\n\n'''camp-sheathing''' (kamp′shē″ᴛ̵ʜing), ''n.'' [Also in modified forms ''camp-sheeting'', ''campsheet'', ''campshed'', ''campshot''; < ''camp'' (perhaps a corruption of ''cam'', Dan. ''kam'', a ridge: see ''cam''<sup>1</sup>) + ''sheathing'' (or ''sheeting'', or ''shed'', taken in the same sense).] A structure consisting of a guide-",
+   "c1s3": "pile, a wale, or a horizontal piece of timber, and a series of planks about three inches thick and placed vertically, erected at the foot of an embankment or a soft cutting to resist the outward thrust of the earthwork.\n\n¶\n'''campsheet, campshed, campshot, campsheeting''' (kamp′shēt, -shed, -shot, -shē″ting), ''n.'' Same as ''camp-sheathing.''\n\n'''camp-stool''' (kamp′stöl), ''n.'' A seat or stool with cross-legs and a flexible seat, so made as to be folded up and packed away when not in use.\n\n'''campterium''' (kamp-tē′ri-um), ''n.''; pl. ''campteria'' (-ạ̈). [NL., < Gr. καμπτήρ, a bending, turning (cf. καμπτός, bent), < κάμπτειν, bend.] In ''ornith.'', the bend of the wing; the fore and outer border of the wing, as far as the bones extend. ''Coues.''\n\n'''Camptolæmus''' (kamp-tō-lē′mus), ''n.'' [NL. (first ''Camptolaimus''—G. R. Gray, 1841), < Gr. καμπτός, flexible, + λαιμός, the throat.] A notable genus of sea-ducks, of the subfamily ''Fuligulinæ'', having as type the pied or Labrador duck, ''C. labradorius.'' {{smaller|They have a leathery expansion of the edges of the upper mandible, a distinct nail, slight frontal angles, slight teeth in the upper mandible (those of the lower being prominent and vertical), bristly cheeks, short and vaulted wings, a short and 14-feathered tail, and the coloration of the male entirely black and white. The genus is supposed to be on the point of extinction. The steamer-duck of South America is sometimes placed in this genus.}}",
+   "c2s1": "¶\n'''Camptosorus''' (kamp-tọ̄-sō′rus), ''n.'' [NL., < Gr. καμπτός, bent, + σωρός, a heap, mound (fruit-dot): see ''sorus''.] A genus of ferns, of the tribe ''Asplenieæ'', comprising two species, one of which is found in eastern North America, the other in eastern Asia; the walking-fern. {{smaller|It has fruit-dots both parallel and oblique to the midrib, and the tip of the frond bends over and takes root, giving origin to a new plant.}}\n\n'''camptotropal''' (kamp-tot′rọ̄-pal), ''a.'' [< Gr. καμπτός, flexible, taken as equiv. to καμπύλος, bent, curved, + τρέπειν, turn. Cf. ''campylotropal''.] In ''bot.'', same as ''campylotropal''.\n\n'''camptulicon''' (kamp-tū′li-kon), ''n.'' [An artificial trade-name, < Gr. καμπτός, flexible, + οὖλος, woolly, thick, crisp, curled.] A kind of cloth resembling india-rubber, made of a compound of inferior india-rubber and powdered cork. {{smaller|It is used for various purposes, such as facings for knife-boards, floor-mats for steamers, shields on door-steps, and the like.}}\n\n'''campulitropal, campulitropous''' (kam-pụ̄-lit′-rọ̄-pal, -pus), ''a.'' Same as ''campylotropal''.\n\n'''cam-pump''' (kam′pump), ''n.'' A steam-pump in which the motion is regulated by the action of cams.",
+   "c2s2": "¶\n'''campus''' (kam′pus), ''n.'' [L., a field: see ''camp''<sup>2</sup>.] The green upon or about which the buildings of an American college or university generally stand; the college-yard.\n\n'''camp-vinegar''' (kamp′vin″ẹ̄-gär), ''n.'' A mixture of vinegar with Cayenne pepper, soy, walnut-catchup, anchovies, and garlic.\n\n'''campylite''' (kam′pi-līt), ''n.'' [< Gr. καμπύλος, bent, curved (connected with κάμπτειν, bend, curve), + ''-ite''<sup>2</sup>.] A mineral, a variety of mimetite or arsenate of lead, in which phosphorus largely replaces arsenic. It is found in Cumberland, England. The crystals are curved; hence the name.\n\n'''campylometer''' (kam-pi-lom′e-tėr), ''n.'' [< Gr. καμπύλος, bent, curved, + μέτρον, a measure.] An instrument for measuring the length of lines, straight or curved, on maps or plans. It is so divided that the actual length, corresponding to the given scale, may be read from it.\n\n'''Campyloneura''' (kam″pi-lọ̄-nū′rä), ''n.'' [NL. (Fieber, 1861), < Gr. καμπύλος, curved, + νεῦρον, vein.] A genus of true bugs, or ''Heteroptera'', of the family ''Phytocoridæ''. {{smaller|The ''Phytocoridæ'', as the name indicates, feed on vegetables, but ''Campyloneura'' and some allied genera form an exception to this rule. ''C. vitripennis'' (Say), the glassy-winged soldier-bug, is known}}",
+   "c2s3": "[[FIGURE]]\n{{c|{{smaller|Glassy-winged Soldier-bug and Pupa (''Campyloneura vitripennis''). (Vertical lines show natural sizes.)}}}}\n{{smaller|to be predaceous and to attack leaf-hoppers. It is pale greenish-yellow, and has delicately transparent wing-covers ornamented with a rose-colored or brownish cross. The larva and pupa are more opaque, and are of a uniform bluish-white color.}}\n\n'''Campylorhynchinæ''' (kam″pi-lọ̄-ring-kī′nē), ''n. pl.'' [NL., < ''Campylorhynchus'' + ''-inæ.''] A group of oscine passerine birds, commonly referred to the family ''Troglodytidæ'' or wrens. {{smaller|The feet are not strictly laminiplantar, the lateral tarsal plates being divided or not perfectly fused in one, and the tail is broad and fan-shaped, with the individual feathers widening toward the end, whence the name ''fan-tailed wrens'', which is applied to the group. It is confined to the warmer parts of America, and is represented chiefly by the genera ''Campylorhynchus'', ''Salpinctes'', and ''Catherpes''. The species are numerous, especially those of the first-named genus, and are known as ''cactus-wrens'', ''cañon-wrens'', and ''rock-wrens''. See cuts under ''Campylorhynchus'' and ''cañon-wren''.}}",
+   "c2s4": "¶\n'''campylorhynchine''' (kam″pi-lọ̄-ring′kin), ''a.'' In ''ornith.'', having the bill bent; specifically, of or pertaining to the ''Campylorhynchinæ''.\n\n'''Campylorhynchus''' (kam″pi-lọ̄-ring′kus), ''n.'' [NL. (Spix, 1824), < Gr. καμπύλος, bent, curved, + ῥύγχος, snout, beak.] The typical and largest genus of the ''Campylorhynchinæ'' or fan-tailed wrens, including the numerous species of cactus-wrens which inhabit the warmer parts of America. {{smaller|They are of large size, having a length of 7 or 8 inches, with the tarsus scutellate behind, the lateral toes of equal length, the wings and tail of about equal length, and the tail broad with plane feathers. The upper parts are brown, with sharp white streaks; the under parts white, boldly spotted with black; and the tail-feathers barred with black and white. Two species occur}}",
+   "c3s1": "[[FIGURE]]\n{{c|{{smaller|Brown-headed Cactus-wren (''Campylorhynchus brunneicapillus'').}}}}\nin the southwestern United States, ''C. brunneicapillus'', the brown-headed cactus-wren, and ''C. affinis'', the St. Lucas cactus-wren.",
+   "c3s2": "¶\n'''campylospermate''' (kam″pi-lọ̄-spėr′māt), ''a.'' In ''bot.'', same as ''campylospermous.''\n\n'''campylospermous''' (kam″pi-lọ̄-spėr′mus), ''a.'' [< Gr. καμπύλος, curved, + σπέρμα, a seed: see\n[[FIGURE]]\n{{c|{{smaller|Transverse Section of Campylospermous Fruit of ''Conium maculatum''. ''a'', ''a'', seeds, channeled upon the inner face.}}}}\n''sperm.''] In ''bot.'', having the albumen of the seed curved at the margin so as to form longitudinal furrows, as the fruits of some umbelliferous plants, as in sweet cicely.\n\n'''campylotropal''' (kam-pi-lot′rọ̄-pa̤l), ''a.''\n[[FIGURE]]\n{{c|{{smaller|Campylotropal Seed of ''Capparis''.}}}}\n[< Gr. καμπύλος, curved, + τρέπειν, turn.] In ''bot.'', curved in such a manner as to bring the true apex close to the base: applied to an ovule or seed. Also ''camptotropal'', ''campulitropal'', ''campulitropous'', ''campylotropous.''\n\n'''campylotropous''' (kam-pi-lot′rọ̄-pus), ''a.'' Same as ''campylotropal.''\n\n'''cam-shaft''' (kam′shȧft), ''n.'' A shaft with cams or wipers used to lift the pestles of stamping-mills.\n\n'''camsterie''' (kam-stē′ri), ''a.'' [Also ''camsteary'', ''camsteerie'', ''camstairie'', ''camstrairy''; cf. ''camstrudgeous'', of same sense; perhaps corruptions of Gael. ''comh-strī'', ''-strīgh'', ''-strīth'', strife, broil,",
+   "c3s3": "quarrel (''comh-stritheach'', contentious), < ''comh-'' (= L. ''con-'', ''com-''), together, + ''strī'', strife, contention.] Froward; perverse; unmanageable. [Scotch.]\n\n{{smaller block|He’s a ''camsteary'' chield, and fasheous about marches, . . . but deil o’ me if I wad wrang Jock o’ Dawston neither.\n{{right|''Scott'', Guy Mannering, II. xvii.}}}}\n\n'''camstrudgeous''' (kam-struj′us), ''a.'' Same as ''camsterie.'' [Scotch, colloq.]\n\n'''camus<sup>1</sup>†''', '''camused†''', ''a.'' See ''camous'', ''camoused.''\n\n'''camus<sup>2</sup>†''', ''n.'' See ''camis.''\n\n'''cam-wheel''' (kam′hwēl), ''n.'' A wheel formed so as to move eccentrically and produce a reciprocating rectilinear and interrupted motion in some other part of the machinery connected with it. See ''cam''<sup>1</sup>, 3.\n\n'''camwood''' (kam′wu̇d), ''n.'' [< native name ''kambe'' + E. ''wood.''] A dyewood closely allied to barwood, from the same region, and apparently the product of another species of ''Baphia.''\n\n'''can<sup>1</sup>''' (kan), ''v.''; pret. ''could.'' [The forms are: (1) Ind. pres. 1st pers. ''can'', 2d ''canst'', 3d ''can'', pl. ''can'', < ME. ''can'', ''canst'', ''can'' (also ''con'', etc.), pl. ''cunnen'', ''cunne'' (also ''connen'', ''conne''), < AS. ''cann'' or ''can'', ''canst'', ''cann'' or ''can'' (also ''conn'', etc.), pl. ''cunnon.'' (2) Pret. ''could'' (the ''l'' being inserted in ignorant imitation of ''should'' and ''would'', where the ''l'' is radical), < ME. ''coude'', ''couthe'', earlier ''cuthe'', pl. ''coude'', ''couden'', ''couthe'', ''couthen'', earlier ''cuthen'', < AS. ''cūthe'', pl. ''cūthon'' (for *''cunthe'', *''cunthon'', the ''n'' being lost, as in ''mūth'', mouth, ''tōth'', tooth, etc.). (3) Inf. ''can'' (''to can''), assumed from the ind. form, occasionally used in mod. E. as a convenient substitute for ''to be''",
+   "c3s4": "''able'', or, as in the example cited from Bacon, analogously with ''will'' as an independent verb; ME. inf. ''cunnen'', ''cunne'', also ''connen'', ''conne'' (usually ‘to know,’ rarely ‘to can’), < AS. ''cunnan'', scarcely used. (4) The ppr., ME. ''cunning'', ''kun-''"
+  },
+  "figure_files": {
+   "c1f1": "century v01 p0808 c1f1.png",
+   "c1f2": "century v01 p0808 c1f2.png",
+   "c2f1": "century v01 p0808 c2f1.png",
+   "c3f1": "century v01 p0808 c3f1.png",
+   "c3f2": "century v01 p0808 c3f2.png",
+   "c3f3": "century v01 p0808 c3f3.png"
+  },
+  "figures": [
+   {
+    "box": [
+     401,
+     419,
+     843,
+     1152
+    ],
+    "caption": [
+     414,
+     1159,
+     836,
+     1202
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     463,
+     424,
+     803,
+     1159
+    ]
+   },
+   {
+    "box": [
+     177,
+     1432,
+     805,
+     1646
+    ],
+    "caption": [
+     277,
+     1656,
+     707,
+     1679
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     171,
+     1428,
+     849,
+     1638
+    ]
+   },
+   {
+    "box": [
+     949,
+     1829,
+     1513,
+     2179
+    ],
+    "caption": [
+     889,
+     2188,
+     1599,
+     2242
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     977,
+     1821,
+     1538,
+     2172
+    ]
+   },
+   {
+    "box": [
+     1698,
+     168,
+     2211,
+     866
+    ],
+    "caption": [
+     1630,
+     891,
+     2345,
+     916
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1689,
+     160,
+     2323,
+     890
+    ]
+   },
+   {
+    "box": [
+     1640,
+     1407,
+     1789,
+     1570
+    ],
+    "caption": [
+     1641,
+     1606,
+     1796,
+     1668
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1638,
+     1392,
+     1803,
+     1609
+    ]
+   },
+   {
+    "box": [
+     2088,
+     1174,
+     2318,
+     1532
+    ],
+    "caption": [
+     2084,
+     1539,
+     2349,
+     1640
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2079,
+     1164,
+     2341,
+     1531
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    2,
+    0
+   ],
+   "2": [
+    1,
+    0
+   ],
+   "3": [
+    3,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 11209,
+    "output_tokens": 1217,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 9564,
+    "output_tokens": 7227,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f2": "left",
+   "c3f3": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|campophagine|782|can}}</noinclude>{{nop}}'''campophagine''' (kam-pof′a-jin), ''a.''   [< ''Campophaga'' + ''-ine''<sup>1</sup>.]   Feeding upon caterpillars; specifically, of or pertaining to the ''Campophaginæ'' or ''Campophagidæ''. Also written ''campephagine''.\n\n'''Campophilus''' (kam-pof′i-lus), ''n.''   [NL. (first ''Campephilus''—G. R. Gray, 1840), < Gr. κάμπη, a caterpillar, + φίλος, loving.]   A genus of woodpeckers of the largest size, of the family ''Picidæ'', inhabiting the warmer parts of America; the ivory-billed woodpeckers. {{smaller|They have a long, straight, truncate, beveled and ridged bill of ivory-like hardness and whiteness, a very slender neck, the head crested, and the coloration black, white, and scarlet. The best-known species is ''C. principalis'' of the southern United States, about 20 inches long and 30 or more in extent of wings. Another,\n''C. imperialis'', is still larger.}} See ''ivorybill''. Also written ''Campephilus.''\n\n[[File:century v01 p0808 c1f1.png|center|225px]]\n{{c|{{smaller|Ivory-billed Woodpecker (''Campophilus principalis'').}}}}\n\n'''Campostoma''' (kam-pos′tọ̄-mä̤), ''n.''   [NL. (Agassiz, 1855), < Gr. καμπή, a bending, + στόμα, mouth.]   A genus of American cyprinoid fishes, of the family ''Cyprinidæ'', characterized\nby the enormous length of the intestine, which is six or seven times as long as the body, and is wound in many spiral coils around the air-bladder. {{smaller|The species swarm in the spring in brooks of the southern and western United States, and are known as ''stone-rollers''. The genus is the type of the ''Campostominæ''.}}\n\n[[File:century v01 p0808 c1f2.png|center|315px]]\n{{c|{{smaller|Stone-roller (''Campostoma anomalum'').}}}}\n\n'''Campostominæ''' (kam-pos-tọ̄-mī′nē), ''n. pl.''   [NL., < ''Campostoma'' + ''-inæ''.]   A subfamily of ''Cyprinidæ'', typified by the genus ''Campostoma''.\n\n'''campostomine''' (kam-pos′tọ̄-min), ''a.'' and ''n.'' '''I.''' ''a.'' Pertaining to or having the characters of the ''Campostominæ''.\n\n'''II.''' ''n.'' A cyprinoid fish of the subfamily ''Campostominæ''.\n\n'''camp-sheathing''' (kamp′shē″ᴛ̵ʜing), ''n.''   [Also in modified forms ''camp-sheeting'', ''campsheet'', ''campshed'', ''campshot''; < ''camp'' (perhaps a corruption of ''cam'', Dan. ''kam'', a ridge: see ''cam''<sup>1</sup>) + ''sheathing'' (or ''sheeting'', or ''shed'', taken in the same sense).]   A structure consisting of a guidepile, a wale, or a horizontal piece of timber, and a series of planks about three inches thick and placed vertically, erected at the foot of an embankment or a soft cutting to resist the outward thrust of the earthwork.\n\n'''campsheet, campshed, campshot, campsheeting''' (kamp′shēt, -shed, -shot, -shē″ting), ''n.'' Same as ''camp-sheathing.''\n\n'''camp-stool''' (kamp′stöl), ''n.'' A seat or stool with cross-legs and a flexible seat, so made as to be folded up and packed away when not in use.\n\n'''campterium''' (kamp-tē′ri-um), ''n.''; pl. ''campteria'' (-ạ̈).   [NL., < Gr. καμπτήρ, a bending, turning (cf. καμπτός, bent), < κάμπτειν, bend.]   In ''ornith.'', the bend of the wing; the fore and outer border of the wing, as far as the bones extend.   ''Coues.''\n\n'''Camptolæmus''' (kamp-tō-lē′mus), ''n.''   [NL. (first ''Camptolaimus''—G. R. Gray, 1841), < Gr. καμπτός, flexible, + λαιμός, the throat.]   A notable genus of sea-ducks, of the subfamily ''Fuligulinæ'', having as type the pied or Labrador duck, ''C. labradorius.'' {{smaller|They have a leathery expansion of the edges of the upper mandible, a distinct nail, slight frontal angles, slight teeth in the upper mandible (those of the lower being prominent and vertical), bristly cheeks, short and vaulted wings, a short and 14-feathered tail, and the coloration of the male entirely black and white. The genus is supposed to be on the point of extinction. The steamer-duck of South America is sometimes placed in this genus.}}\n\n'''Camptosorus''' (kamp-tọ̄-sō′rus), ''n.''   [NL., < Gr. καμπτός, bent, + σωρός, a heap, mound (fruit-dot): see ''sorus''.]   A genus of ferns, of the tribe ''Asplenieæ'', comprising two species, one of which is found in eastern North America, the other in eastern Asia; the walking-fern. {{smaller|It has fruit-dots both parallel and oblique to the midrib, and the tip of the frond bends over and takes root, giving origin to a new plant.}}\n\n'''camptotropal''' (kamp-tot′rọ̄-pal), ''a.''   [< Gr. καμπτός, flexible, taken as equiv. to καμπύλος, bent, curved, + τρέπειν, turn. Cf. ''campylotropal''.]   In ''bot.'', same as ''campylotropal''.\n\n'''camptulicon''' (kamp-tū′li-kon), ''n.''   [An artificial trade-name, < Gr. καμπτός, flexible, + οὖλος, woolly, thick, crisp, curled.]   A kind of cloth resembling india-rubber, made of a compound of inferior india-rubber and powdered cork. {{smaller|It is used for various purposes, such as facings for knife-boards, floor-mats for steamers, shields on door-steps, and the like.}}\n\n'''campulitropal, campulitropous''' (kam-pụ̄-lit′-rọ̄-pal, -pus), ''a.'' Same as ''campylotropal''.\n\n'''cam-pump''' (kam′pump), ''n.'' A steam-pump in which the motion is regulated by the action of cams.\n\n'''campus''' (kam′pus), ''n.''   [L., a field: see ''camp''<sup>2</sup>.]   The green upon or about which the buildings of an American college or university generally stand; the college-yard.\n\n'''camp-vinegar''' (kamp′vin″ẹ̄-gär), ''n.'' A mixture of vinegar with Cayenne pepper, soy, walnut-catchup, anchovies, and garlic.\n\n'''campylite''' (kam′pi-līt), ''n.''   [< Gr. καμπύλος, bent, curved (connected with κάμπτειν, bend, curve), + ''-ite''<sup>2</sup>.]   A mineral, a variety of mimetite or arsenate of lead, in which phosphorus largely replaces arsenic. It is found in Cumberland, England. The crystals are curved; hence the name.\n\n'''campylometer''' (kam-pi-lom′e-tėr), ''n.''   [< Gr. καμπύλος, bent, curved, + μέτρον, a measure.]   An instrument for measuring the length of lines, straight or curved, on maps or plans. It is so divided that the actual length, corresponding to the given scale, may be read from it.\n\n'''Campyloneura''' (kam″pi-lọ̄-nū′rä), ''n.''   [NL. (Fieber, 1861), < Gr. καμπύλος, curved, + νεῦρον, vein.]   A genus of true bugs, or ''Heteroptera'', of the family ''Phytocoridæ''. {{smaller|The ''Phytocoridæ'', as the name indicates, feed on vegetables, but ''Campyloneura'' and some allied genera form an exception to this rule. ''C. vitripennis'' (Say), the glassy-winged soldier-bug, is known to be predaceous and to attack leaf-hoppers. It is pale greenish-yellow, and has delicately transparent wing-covers ornamented with a rose-colored or brownish cross. The larva and pupa are more opaque, and are of a uniform bluish-white color.}}\n\n[[File:century v01 p0808 c2f1.png|center|284px]]\n{{c|{{smaller|Glassy-winged Soldier-bug and Pupa (''Campyloneura vitripennis''). (Vertical lines show natural sizes.)}}}}\n\n'''Campylorhynchinæ''' (kam″pi-lọ̄-ring-kī′nē), ''n. pl.''   [NL., < ''Campylorhynchus'' + ''-inæ.'']   A group of oscine passerine birds, commonly referred to the family ''Troglodytidæ'' or wrens. {{smaller|The feet are not strictly laminiplantar, the lateral tarsal plates being divided or not perfectly fused in one, and the tail is broad and fan-shaped, with the individual feathers widening toward the end, whence the name ''fan-tailed wrens'', which is applied to the group. It is confined to the warmer parts of America, and is represented chiefly by the genera ''Campylorhynchus'', ''Salpinctes'', and ''Catherpes''. The species are numerous, especially those of the first-named genus, and are known as ''cactus-wrens'', ''cañon-wrens'', and ''rock-wrens''. See cuts under ''Campylorhynchus'' and ''cañon-wren''.}}\n\n'''campylorhynchine''' (kam″pi-lọ̄-ring′kin), ''a.'' In ''ornith.'', having the bill bent; specifically, of or pertaining to the ''Campylorhynchinæ''.\n\n'''Campylorhynchus''' (kam″pi-lọ̄-ring′kus), ''n.''   [NL. (Spix, 1824), < Gr. καμπύλος, bent, curved, + ῥύγχος, snout, beak.]   The typical and largest genus of the ''Campylorhynchinæ'' or fan-tailed wrens, including the numerous species of cactus-wrens which inhabit the warmer parts of America. {{smaller|They are of large size, having a length of 7 or 8 inches, with the tarsus scutellate behind, the lateral toes of equal length, the wings and tail of about equal length, and the tail broad with plane feathers. The upper parts are brown, with sharp white streaks; the under parts white, boldly spotted with black; and the tail-feathers barred with black and white. Two species occur}} in the southwestern United States, ''C. brunneicapillus'', the brown-headed cactus-wren, and ''C. affinis'', the St. Lucas cactus-wren.\n\n[[File:century v01 p0808 c3f1.png|center|259px]]\n{{c|{{smaller|Brown-headed Cactus-wren (''Campylorhynchus brunneicapillus'').}}}}\n\n'''campylospermate''' (kam″pi-lọ̄-spėr′māt), ''a.'' In ''bot.'', same as ''campylospermous.''\n\n'''campylospermous''' (kam″pi-lọ̄-spėr′mus), ''a.''   [< Gr. καμπύλος, curved, + σπέρμα, a seed: see {{img float|file=century v01 p0808 c3f2.png|width=84px|align=left|cap={{smaller|Transverse Section of Campylospermous Fruit of ''Conium maculatum''. ''a'', ''a'', seeds, channeled upon the inner face.}}}} ''sperm.'']   In ''bot.'', having the albumen of the seed curved at the margin so as to form longitudinal furrows, as the fruits of some umbelliferous plants, as in sweet cicely.\n\n'''campylotropal''' (kam-pi-lot′rọ̄-pa̤l), ''a.'' {{img float|file=century v01 p0808 c3f3.png|width=123px|align=right|cap={{smaller|Campylotropal Seed of ''Capparis''.}}}} [< Gr. καμπύλος, curved, + τρέπειν, turn.] In ''bot.'', curved in such a manner as to bring the true apex close to the base: applied to an ovule or seed. Also ''camptotropal'', ''campulitropal'', ''campulitropous'', ''campylotropous.''\n\n'''campylotropous''' (kam-pi-lot′rọ̄-pus), ''a.'' Same as ''campylotropal.''\n\n'''cam-shaft''' (kam′shȧft), ''n.'' A shaft with cams or wipers used to lift the pestles of stamping-mills.\n\n'''camsterie''' (kam-stē′ri), ''a.''   [Also ''camsteary'', ''camsteerie'', ''camstairie'', ''camstrairy''; cf. ''camstrudgeous'', of same sense; perhaps corruptions of Gael. ''comh-strī'', ''-strīgh'', ''-strīth'', strife, broil, quarrel (''comh-stritheach'', contentious), < ''comh-'' (= L. ''con-'', ''com-''), together, + ''strī'', strife, contention.]   Froward; perverse; unmanageable. [Scotch.]\n\n{{smaller block|He’s a ''camsteary'' chield, and fasheous about marches, . . . but deil o’ me if I wad wrang Jock o’ Dawston neither.\n{{right|''Scott'', Guy Mannering, II. xvii.}}}}\n\n'''camstrudgeous''' (kam-struj′us), ''a.'' Same as ''camsterie.''   [Scotch, colloq.]\n\n'''camus<sup>1</sup>†''', '''camused†''', ''a.'' See ''camous'', ''camoused.''\n\n'''camus<sup>2</sup>†''', ''n.'' See ''camis.''\n\n'''cam-wheel''' (kam′hwēl), ''n.'' A wheel formed so as to move eccentrically and produce a reciprocating rectilinear and interrupted motion in some other part of the machinery connected with it. See ''cam''<sup>1</sup>, 3.\n\n'''camwood''' (kam′wu̇d), ''n.''   [< native name ''kambe'' + E. ''wood.'']   A dyewood closely allied to barwood, from the same region, and apparently the product of another species of ''Baphia.''\n\n'''can<sup>1</sup>''' (kan), ''v.''; pret. ''could.''   [The forms are: (1) Ind. pres. 1st pers. ''can'', 2d ''canst'', 3d ''can'', pl. ''can'', < ME. ''can'', ''canst'', ''can'' (also ''con'', etc.), pl. ''cunnen'', ''cunne'' (also ''connen'', ''conne''), < AS. ''cann'' or ''can'', ''canst'', ''cann'' or ''can'' (also ''conn'', etc.), pl. ''cunnon.'' (2) Pret. ''could'' (the ''l'' being inserted in ignorant imitation of ''should'' and ''would'', where the ''l'' is radical), < ME. ''coude'', ''couthe'', earlier ''cuthe'', pl. ''coude'', ''couden'', ''couthe'', ''couthen'', earlier ''cuthen'', < AS. ''cūthe'', pl. ''cūthon'' (for *''cunthe'', *''cunthon'', the ''n'' being lost, as in ''mūth'', mouth, ''tōth'', tooth, etc.). (3) Inf. ''can'' (''to can''), assumed from the ind. form, occasionally used in mod. E. as a convenient substitute for ''to be able'', or, as in the example cited from Bacon, analogously with ''will'' as an independent verb; ME. inf. ''cunnen'', ''cunne'', also ''connen'', ''conne'' (usually ‘to know,’ rarely ‘to can’), < AS. ''cunnan'', scarcely used. (4) The ppr., ME. ''cunning'', ''kun-''<noinclude><references/></noinclude>"
+}

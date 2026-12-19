@@ -1,0 +1,130 @@
+{
+ "volume": 1,
+ "page_number": 912,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n911.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n911.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": -1.5,
+  "column_width": 2493,
+  "items": [
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     0,
+     1164,
+     1766
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1766,
+     1164,
+     3532
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1164,
+     0,
+     1290,
+     1766
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1164,
+     1766,
+     1290,
+     3532
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1290,
+     0,
+     2493,
+     1766
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1290,
+     1766,
+     2493,
+     3532
+    ]
+   }
+  ],
+  "readings": {
+   "c1s1": "",
+   "c1s2": "",
+   "c2s1": "",
+   "c2s2": "",
+   "c3s1": "",
+   "c3s2": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c1s1": "empty",
+   "c3s1": "empty",
+   "c2s1": "empty",
+   "c1s2": "empty",
+   "c3s2": "empty",
+   "c2s2": "empty"
+  },
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2673,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 23340,
+    "output_tokens": 303,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" /></noinclude><noinclude><references/></noinclude>"
+}

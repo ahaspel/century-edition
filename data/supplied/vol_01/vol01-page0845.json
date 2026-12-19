@@ -1,0 +1,238 @@
+{
+ "volume": 1,
+ "page_number": 845,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary01whit/page/n844.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary01whit/page/n844.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 748,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     39,
+     140,
+     2266,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     181,
+     787,
+     928
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     928,
+     787,
+     2005
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     2005,
+     787,
+     3084
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     3084,
+     787,
+     3279
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     787,
+     180,
+     1528,
+     1168
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     792,
+     180,
+     1523,
+     524
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     787,
+     1168,
+     1528,
+     2147
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     787,
+     2147,
+     1528,
+     3220
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     787,
+     3220,
+     1528,
+     3279
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1528,
+     177,
+     2266,
+     1206
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1528,
+     1206,
+     2266,
+     2125
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1528,
+     2125,
+     2266,
+     2945
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1528,
+     2945,
+     2266,
+     3279
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|card|819|cardiid}}",
+   "c1s1": "¶\n'''card'''<sup>2</sup> (kärd), ''v. t.'' [< ME. ''carden'' (= D. ''kaarden'' = LG. ''kaarten'' = G. ''karden'' = Dan. ''karte'', ''karde'' = Sw. ''karda'' (cf. Icel. ''karra'') = F. ''carder'' = Pr. Sp. Pg. ''cardar'' = It. ''cardare''); < ''card''<sup>2</sup>, ''n.''] '''1.''' To comb or open, as wool, flax, hemp, etc., with a card, for the purpose of disentangling the fibers, cleansing from extraneous matter, separating the coarser parts, and making fine and soft for spinning.\n{{smaller block|<poem>Go ''card'' and spin,\nAnd leave the business of the war to men.</poem>\n{{right|''Dryden'', tr. of Ovid’s Metamorph., xii.}}}}\n{{smaller block|<poem>Perhaps to ''card''\nWool for the Housewife’s spindle.</poem>\n{{right|''Wordsworth'', Michael.}}}}\n{{smaller block|<poem>We don’t ''card'' silk with comb that dresses wool.</poem>\n{{right|''Browning'', Ring and Book, II. 74.}}}}\n'''2†.''' To mingle; mix; weaken or debase by mixing.\n{{smaller block|You ''card'' your beer, if you see your guests begin to be drunk, half small, half strong.\n{{right|''Greene'', Quip for an Upst. Courtier.}}}}\n{{smaller block|<poem>The skipping king . . . ''carded'' his state.</poem>\n{{right|''Shak.'', 1 Hen. IV., iii. 2.}}}}",
+   "c1s2": "¶\n'''Cardamine''' (kär-dam′i-nē), ''n.'' [NL. (cf. F. ''cardamine'' = Sp. ''cardamino'' = Pg. ''cardamina'' = It. ''cardamine''), < L. ''cardamina'', < Gr. καρδαμίνη, also καρδαμίς, a cress-like herb, prop. adj. ‘cress-like,’ < κάρδαμον, a kind of cress, nasturtium, = Skt. ''kardama'', a certain plant. Cf. ''cardamom''.] A genus of annual or perennial pungent herbs, natural order ''Cruciferæ'', natives of the cooler regions of the northern hemisphere, with leaves usually pinnate and racemes of white or purple flowers. {{smaller|It includes the cuckoo-flower or lady’s-smock (''C. pratensis''), bitter-cress (''C. amara''), and other species, the leaves of which are pleasantly pungent, are eaten as a salad, and have had a reputation as an antiscorbutic and purifier of the blood. The genus is sometimes made to include the toothwort, ''Dentaria''.}}\n\n'''cardamom''' (kär′da-mom), ''n.'' [Also ''cardamum'', and formerly ''cardamome'', ''cardamon''; = D. ''kardamom'' = MHG. ''kardamuome'', ''kardemuome'', ''cardemome'', G. ''kardamomen'' (dim. ''kardamumel'') = Dan. ''kardemome'' = Sw. ''kardemumma'', < F. ''cardamome'' (OF. ''cardemoine'') = Sp. Pg. It. ''cardamomo'' (Pg. also ''cardamo'', It. also ''cardamone''), < L. ''cardamomum'', < Gr. καρδάμωμον, cardamom, for *καρδαμάμωμον, < κάρδαμον, a kind of cress, + ἄμωμον, a kind of Eastern spice-plant: see ''Cardamine'' and ''Amomum''.] One of the capsules of different species of plants of the genera ''Amomum'' and ''Elettaria'', natural order ''Zingiberaceæ'': generally used in the plural. {{smaller|These capsules are thin and filled with brown aromatic seeds, which are used in medicine as a carminative and stomachic, as well as in making sauces, curries, and cordials, seasoning cakes, etc. The cardamoms of commerce are the product of ''Elettaria Cardamomum'', a native of the forests of southern India, where it is also cultivated, and of a larger-}}",
+   "c1s3": "{{smaller block|fruited variety of the same species found in Ceylon. The plant is reed-like, with large lanceolate leaves, and grows to the height of from 6 to 10 feet. Various other kinds are used in the East Indies and in China, chiefly the round or cluster cardamoms of Siam and Java, the fruit of ''Amomum Cardamomum''; the wild or bastard cardamoms of Siam, obtained from ''A. xanthioides''; the Bengal cardamoms, from ''A. aromaticum''; the Javan, from ''A. maximum'', etc.}}\n\n¶\n'''Cardan’s rule.''' See ''rule''.\n\n'''cardass''' (kär-das′), ''n.'' [= G. ''kardetsche'', formerly ''kartätsche'', < F. ''cardasse'', < It. ''cardasso'', also aug. ''cardassone'' (obs.) (cf. Sp. ''carduza'' = Pg. ''carduça''), a card (to card wool with), < ''cardo'', a card: see ''card''<sup>2</sup>.] A card to card wool with.\n\n'''card-basket''' (kärd′bȧs″ket), ''n.'' An ornamental basket for holding visiting-cards which have been received.\n\n'''cardboard''' (kärd′bōrd), ''n.'' A stiff kind of paper made by pasting together two or more thicknesses of paper, drying and pressing; a thin pasteboard.\n\n'''card-case''' (kärd′kās), ''n.'' A small pocket-case, generally of an ornamental kind, for holding the visiting-cards of the bearer.\n\n'''card-catalogue''' (kärd′kat″a̤-log), ''n.'' A catalogue, as of books in a library, in which the entries are made on separate cards, which are then arranged in order in boxes or drawers.\n\n'''card-clothing''' (kärd′klō″ᴛ̵ʜing), ''n.'' Wire card used to cover the cylinders and slats of a carding-machine and for other purposes. See ''card''<sup>2</sup>.\n\n'''card-cutter''' (kärd′kut″ėr), ''n.'' A machine or an instrument for trimming, squaring, and cutting cardboard.",
+   "c1s4": "¶\n'''cardecu†''', '''cardicue†''' (kär′de-kū), ''n.'' [< F. ''quart d’écu'': ''quart'', fourth part (see ''quart''); ''de'', of; ''écu'', shield, crown-piece, < OF. ''escu'' = Sp. Pg. ''escudo'' = It. ''scudo'', shield, kind of coin, < L. ''scutum'', shield: see ''scudo'' and ''escutcheon''.] A quarter-crown (''quart d’écu''), an old French sil-",
+   "c2s1": "[[FIGURE]]\n{{c|{{smaller|Obverse.          Reverse.}}}}\n{{c|{{smaller|Cardecu (quart d’écu) of Henry IV. of France, in the British Museum. (Size of the original.)}}}}\nver coin. The weight of the specimen represented in the above cut is 146 grains.\n{{smaller block|You see this ''cardecu'', the last and the only quintessence of fifty crowns.\n{{right|''Beau. and Fl.'', Thierry and Theodoret, v. 1.}}\nI could never yet finger one ''cardicue'' of her bounty.\n{{right|''Chapman'', Monsieur D’Olive, ii. 1.}}\nA set of hilding fellows. . . . The bunch of them were not worth a ''cardecu.''\n{{right|''Scott.''}}}}\n\n'''cardel''' (kär′del), ''n.'' A hogshead containing 64 gallons, in use among whalers.\n\n'''Cardellina''' (kär-de-lī′nä̤), ''n.'' [NL. (cf. Sp. ''cardelina'' = It. ''cardellino'', ''carderino'', ''cardello'' (Florio), also ''cardelletto'', goldfinch, thistlefinch), < L. ''carduelis'', goldfinch (see ''Carduelis''), + ''-ina''<sup>1</sup>.] A genus of beautiful American oscine passerine birds, of the family ''Mniotiltidæ'' and subfamily ''Setophaginæ''; the rose fly-catch-",
+   "c2s2": "ing warblers. {{smaller|The bill is parine in shape and scarcely notched, the wings are long and pointed, the tail is short and even, and the plumage is richly colored. ''C. amicta'' or ''C. rubrifrons'' is the red-fronted warbler; ''C. rubra'' is the rose warbler, entirely red with silvery auriculars; both are found in Texas and southward. ''C. versicolor'' inhabits Guatemala.}}\n\n'''carder'''<sup>1</sup>'''†''' (kär′dėr), ''n.'' [< ''card''<sup>1</sup>, ''v.'', + ''-er''<sup>1</sup>.] One who plays at cards; a gamester: as, “coggers, ''carders'', dicers,” ''Bp. Woolton'', Christian Manual, I. vi.\n\n'''carder'''<sup>2</sup> (kär′dėr), ''n.'' [< ''card''<sup>2</sup>, ''v.'', + ''-er''<sup>1</sup>; = D. ''kaardster'' (suffix ''-ster'') = G. ''karder'' = F. ''cardeur'' = Pr. ''cardaire'' = Sp. ''cardador'' = It. ''cardatore''.] '''1.''' One who or that which cards wool; specifically, the machine employed in carding wool.\n{{smaller block|The spinsters, ''carders'', fullers, weavers.\n{{right|''Shak.'', Hen. VIII., i. 2.}}}}\n'''2.''' [''cap.''] One of an association of Irish rebels who tortured their victims by driving a wool- or flax-card into their backs and then dragging it down along the spine.\n{{smaller block|<poem>This shall a ''Carder'', that a White-boy be;\nFerocious leaders of atrocious bands. ''Hood.''</poem>}}\n\n'''carder'''<sup>3</sup> (kär′dėr), ''n.'' [E. dial., prob. a corruption of ''caddow'', q. v.] A jackdaw. [Prov. Eng.]\n\n'''carder-bee, carding-bee''' (kär′dėr-, kär′ding-bē), ''n.'' A name given to several species of large bees of the genus ''Bombus'', especially the European ''Bombus muscorum'', from their habit of carding and plaiting the moss with which their nests are constructed. {{smaller|When building, the bees form}}",
+   "c2s3": "{{smaller block|a line from the nest to the moss which is to be used, all of them facing toward the moss. The first bee bites off some sprigs of moss, cards and rolls it with the jaws and feet, and passes it to the second, who further manipulates it before passing it to the third, and so on until the material reaches the nest, where other bees are employed in felting and plaiting the bits with wax into a dome-like form made to harmonize with the irregularities of the ground, so that it is hardly distinguishable. In the beginning of the year the bees work singly, each female starting a new colony.}}\n\n'''card-grinder''' (kärd′grīn″dėr), ''n.'' A machine for sharpening the teeth of the cards used in carding wool, flax, and cotton. See ''card''<sup>2</sup>.\n\n'''cardia''' (kär′di-ä), ''n.'' [NL. (> F. Sp. Pg. It. ''cardia'', the cardiac orifice), < Gr. καρδία = L. ''cor'' (''cord-'') = E. ''heart'', q. v.] '''1.''' The heart. ''Wilder.'' —'''2.''' The upper part of the stomach, where the esophagus or gullet enters it. See ''cardiac.''\n\n'''cardiac''' (kär′di-ak), ''a.'' and ''n.'' [In ME. ''cardiacle'', ''n.'', q. v.; = F. ''cardiaque'' = Sp. ''cardíaco'' = Pg. It. ''cardiaco'', < L. ''cardiacus'', < Gr. καρδιακός, < καρδία = E. ''heart''.] '''I.''' ''a.'' '''1.''' Of or pertaining to the heart.—'''2.''' Exciting action in the heart; having the quality of stimulating action in the circulatory system. Hence—'''3.''' Cordial; producing strength and cheerfulness.—'''4.''' Pertaining to the esophageal portion of the stomach: opposed to ''pyloric.''—{{smaller|'''Cardiac aorta.''' See ''aorta.''—'''Cardiac arteries and veins,''' the coronary arteries and veins of the heart.—'''Cardiac asthma,''' dyspnœa due to imperfect action of the heart.—'''Cardiac cæcum,''' the cardiac end of the stomach, when it is elongated and convoluted like a cæcum, as in the blood-sucking bats, ''Desmodidæ.''—'''Cardiac crisis,''' an attack of angina pectoris and irregular pulse, especially such as occurs in the course of locomotor ataxia.—'''Cardiac dullness,''' the dullness of the sound produced by percussion over that part of the chest where the heart lies. The area of superficial dull-}}",
+   "c2s4": "ness may be marked out by light percussion, and represents the space where the heart is uncovered by the lung. The",
+   "c3s1": "{{smaller|area of deep dullness, which marks the outlines of the heart itself, can be distinguished only by strong percussion.—'''Cardiac ganglion.''' See ''ganglion.''—'''Cardiac glands,''' tubular glands of the mucous membrane of the stomach, most numerous in the cardiac region. The portion next the orifice, lined with epithelium like that of the surface of the gastric mucous membrane, is short, and two or more tubules open into it. These are lined with short, columnar, coarsely granular cells called principal or central cells, and between these and the basement membrane the so-called parietal cells are found.—'''Cardiac line,''' in ''chiromancy,'' the line of the heart, which runs across the palm from the outer side toward the base of the first finger.—'''Cardiac orifice,''' the esophageal opening of the stomach.—'''Cardiac passion†,''' an old name for heartburn. See ''cardialgia.''—'''Cardiac plate, cardiac ossicle,''' a transverse arched calcification extending across the stomach in some crustaceans, as a crawfish, and articulating at each end with a pterocardiac ossicle. See cut under ''Astacidæ.''—'''Cardiac plexus,''' the plexus formed by the anastomosis of pneumogastric and sympathetic and other nerves going to the heart.—'''Cardiac sacs,''' in echinoderms, radial dilatations or diverticula of the stomach, as of a starfish. Each may be more or less sacculated, and extend some way into the ray or arm to which it corresponds.—'''Cardiac tube,''' a primitive, rudimentary, or embryonic heart, in a simply tubular stage.—'''Cardiac vessels,''' the arteries and veins of the heart.—'''Cardiac wheel,''' in ''mech.,'' a heart-wheel; a cam-wheel in the form of a heart. See ''heart-cam.''—'''Middle cardiac nerve,''' the largest of the three cardiac nerves, arising from the middle cervical sympathetic ganglion, and proceeding to the deep cardiac plexus. Also called ''nervus cardiacus magnus.''}}\n\n'''II.''' ''n.'' A medicine which excites action in the stomach and animates the spirits; a cordial.\n\n'''cardiacal''' (kär-dī′a-kal), ''a.'' Same as ''cardiac.''\n\n'''cardiace†,''' ''n.'' [Appar. < Gr. καρδιακή, fem. of καρδιακός, relating to the heart: see ''cardiac.''] A",
+   "c3s2": "heart-shaped precious stone. ''Crabb.''\n\n¶\n'''Cardiacea''' (kär-di-ā′sē-ä̤), ''n. pl.'' [NL., < ''Cardium'' + ''-acea.''] '''1.''' In Cuvier’s system of classification, the fourth family of his testaceous acephals, approximately corresponding to the modern family ''Cardiidæ.''—'''2.''' A superfamily of bivalve mollusks, formed for the families ''Cardiidæ'', ''Adacnidæ'', ''Veniliidæ'', and ''Glossidæ.''\n\n'''Cardiaceæ''' (kär-di-ā′sē-ē), ''n. pl.'' [NL., < ''Cardium'' + ''-aceæ.''] Same as ''Cardiidæ.''\n\n'''cardiacle†''', ''n.'' [ME., with unorig. term. ''-le'', < OF. ''cardiaque'', n., < L. ''cardiacus'', having pain about the heart: see ''cardiac.''] A pain about the heart. ''Chaucer.''\n\n'''cardiac-pulmonic''' (kär″di-ak-pul-mon′ik), ''a.'' Same as ''cardiopulmonary.''\n\n'''Cardiadæ''' (kär-dī′ạ-dē), ''n. pl.'' [NL., < ''Cardium'' + ''-adæ.''] Same as ''Cardiidæ.''\n\n'''cardiagra''' (kär-di-ag′rä̤), ''n.'' [NL., < Gr. καρδία, = E. ''heart'', + ἄγρα, a catching. Cf. ''chiragra'', ''podagra.''] In ''pathol.'', pain or gout of the heart.\n\n'''cardiagraphy''' (kär-di-ag′rạ-fi), ''n.'' A less correct form of ''cardiography'', 1.\n\n'''cardialgia''' (kär-di-al′ji-ä̤), ''n.'' [NL., < Gr. καρδιαλγία, heartburn, < καρδιαλγής, having the heartburn, < καρδία, = E. ''heart'', + ἄλγος, pain.] In ''pathol.'', the heartburn; a burning sensation in the upper, left, or cardiac orifice of the stomach, rising into the esophagus, due to in-",
+   "c3s3": "digestion; gastralgia.\n\n¶\n'''cardialgy''' (kär-di-al′ji), ''n.'' [= F. ''cardialgie'' = Sp. Pg. It. ''cardialgia'', < NL. ''cardialgia'', q. v.] Same as ''cardialgia''.\n\n'''cardianastrophe''' (kär″di-a-nas′trọ̄-fē), ''n.'' [NL., < Gr. καρδία, = E. ''heart'', + ἀναστροφή, a turning back: see ''anastrophe''.] A malformation in which the heart is placed upon the right instead of the left side.\n\n'''cardiasthma''' (kär-di-ast′mä̤), ''n.'' [NL., < Gr. καρδία, = E. ''heart'', + ἆσθμα, asthma: see ''asthma''.] In ''pathol.'', dyspnœa caused by disease of the heart; cardiac dyspnœa.\n\n'''cardiatrophia''' (kär″di-a-trō′fi-ä̤), ''n.'' [NL., < Gr. καρδία, = E. ''heart'', + ἀτροφία, want of nourishment: see ''atrophy''.] In ''pathol.'', atrophy of the heart.\n\n'''cardicentesis''' (kär″di-sen-tē′sis), ''n.'' Same as ''cardiocentesis''.\n\n'''cardicue†''', ''n.'' See ''cardecu''.\n\n'''Cardidæ''' (kär′di-dē), ''n. pl.'' Same as ''Cardiidæ''.\n\n'''cardiectasis''' (kär-di-ek′tạ-sis), ''n.'' [NL. (> F. ''cardiectasie''), < Gr. καρδία, = E. ''heart'', + ἔκτασις, stretching out, dilatation: see ''ectasis''.] Dilatation of the heart.\n\n'''cardiform''' (kär′di-fôrm), ''a.'' [< ML. ''cardus'', a",
+   "c3s4": "card (see ''card''<sup>2</sup>), + L. ''forma'', shape.] In ''ichth.'', having the appearance of a card (see ''card''<sup>2</sup>); having slender teeth closely set like those of a card.\n\n'''cardigan''' (kär′di-ga̤n), ''n.'' [Named from the Earl of ''Cardigan'' (1797–1868).] A close-fitting knitted woolen jacket or waistcoat. Also called ''cardigan jacket.''\n\n'''cardiid''' (kär′di-id), ''n.'' A bivalve mollusk of the family ''Cardiidæ.''"
+  },
+  "figure_files": {
+   "c2f1": "century v01 p0845 c2f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     804,
+     192,
+     1511,
+     512
+    ],
+    "caption": [
+     802,
+     530,
+     1513,
+     601
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     803,
+     194,
+     1456,
+     516
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 3861,
+    "output_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 9589,
+    "output_tokens": 9633,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|card|819|cardiid}}</noinclude>{{nop}}'''card'''<sup>2</sup> (kärd), ''v. t.''   [< ME. ''carden'' (= D. ''kaarden'' = LG. ''kaarten'' = G. ''karden'' = Dan. ''karte'', ''karde'' = Sw. ''karda'' (cf. Icel. ''karra'') = F. ''carder'' = Pr. Sp. Pg. ''cardar'' = It. ''cardare''); < ''card''<sup>2</sup>, ''n.'']   '''1.''' To comb or open, as wool, flax, hemp, etc., with a card, for the purpose of disentangling the fibers, cleansing from extraneous matter, separating the coarser parts, and making fine and soft for spinning.\n{{smaller block|<poem>Go ''card'' and spin,\nAnd leave the business of the war to men.</poem>\n{{right|''Dryden'', tr. of Ovid’s Metamorph., xii.}}}}\n{{smaller block|<poem>Perhaps to ''card''\nWool for the Housewife’s spindle.</poem>\n{{right|''Wordsworth'', Michael.}}}}\n{{smaller block|<poem>We don’t ''card'' silk with comb that dresses wool.</poem>\n{{right|''Browning'', Ring and Book, II. 74.}}}}\n'''2†.''' To mingle; mix; weaken or debase by mixing.\n{{smaller block|You ''card'' your beer, if you see your guests begin to be drunk, half small, half strong.\n{{right|''Greene'', Quip for an Upst. Courtier.}}}}\n{{smaller block|<poem>The skipping king . . . ''carded'' his state.</poem>\n{{right|''Shak.'', 1 Hen. IV., iii. 2.}}}}\n\n'''Cardamine''' (kär-dam′i-nē), ''n.''   [NL. (cf. F. ''cardamine'' = Sp. ''cardamino'' = Pg. ''cardamina'' = It. ''cardamine''), < L. ''cardamina'', < Gr. καρδαμίνη, also καρδαμίς, a cress-like herb, prop. adj. ‘cress-like,’ < κάρδαμον, a kind of cress, nasturtium, = Skt. ''kardama'', a certain plant. Cf. ''cardamom''.]   A genus of annual or perennial pungent herbs, natural order ''Cruciferæ'', natives of the cooler regions of the northern hemisphere, with leaves usually pinnate and racemes of white or purple flowers. {{smaller|It includes the cuckoo-flower or lady’s-smock (''C. pratensis''), bitter-cress (''C. amara''), and other species, the leaves of which are pleasantly pungent, are eaten as a salad, and have had a reputation as an antiscorbutic and purifier of the blood. The genus is sometimes made to include the toothwort, ''Dentaria''.}}\n\n'''cardamom''' (kär′da-mom), ''n.''   [Also ''cardamum'', and formerly ''cardamome'', ''cardamon''; = D. ''kardamom'' = MHG. ''kardamuome'', ''kardemuome'', ''cardemome'', G. ''kardamomen'' (dim. ''kardamumel'') = Dan. ''kardemome'' = Sw. ''kardemumma'', < F. ''cardamome'' (OF. ''cardemoine'') = Sp. Pg. It. ''cardamomo'' (Pg. also ''cardamo'', It. also ''cardamone''), < L. ''cardamomum'', < Gr. καρδάμωμον, cardamom, for *καρδαμάμωμον, < κάρδαμον, a kind of cress, + ἄμωμον, a kind of Eastern spice-plant: see ''Cardamine'' and ''Amomum''.]   One of the capsules of different species of plants of the genera ''Amomum'' and ''Elettaria'', natural order ''Zingiberaceæ'': generally used in the plural. {{smaller|These capsules are thin and filled with brown aromatic seeds, which are used in medicine as a carminative and stomachic, as well as in making sauces, curries, and cordials, seasoning cakes, etc. The cardamoms of commerce are the product of ''Elettaria Cardamomum'', a native of the forests of southern India, where it is also cultivated, and of a largerfruited variety of the same species found in Ceylon. The plant is reed-like, with large lanceolate leaves, and grows to the height of from 6 to 10 feet. Various other kinds are used in the East Indies and in China, chiefly the round or cluster cardamoms of Siam and Java, the fruit of ''Amomum Cardamomum''; the wild or bastard cardamoms of Siam, obtained from ''A. xanthioides''; the Bengal cardamoms, from ''A. aromaticum''; the Javan, from ''A. maximum'', etc.}}\n\n'''Cardan’s rule.''' See ''rule''.\n\n'''cardass''' (kär-das′), ''n.''   [= G. ''kardetsche'', formerly ''kartätsche'', < F. ''cardasse'', < It. ''cardasso'', also aug. ''cardassone'' (obs.) (cf. Sp. ''carduza'' = Pg. ''carduça''), a card (to card wool with), < ''cardo'', a card: see ''card''<sup>2</sup>.]   A card to card wool with.\n\n'''card-basket''' (kärd′bȧs″ket), ''n.'' An ornamental basket for holding visiting-cards which have been received.\n\n'''cardboard''' (kärd′bōrd), ''n.'' A stiff kind of paper made by pasting together two or more thicknesses of paper, drying and pressing; a thin pasteboard.\n\n'''card-case''' (kärd′kās), ''n.'' A small pocket-case, generally of an ornamental kind, for holding the visiting-cards of the bearer.\n\n'''card-catalogue''' (kärd′kat″a̤-log), ''n.'' A catalogue, as of books in a library, in which the entries are made on separate cards, which are then arranged in order in boxes or drawers.\n\n'''card-clothing''' (kärd′klō″ᴛ̵ʜing), ''n.'' Wire card used to cover the cylinders and slats of a carding-machine and for other purposes. See ''card''<sup>2</sup>.\n\n'''card-cutter''' (kärd′kut″ėr), ''n.'' A machine or an instrument for trimming, squaring, and cutting cardboard.\n\n'''cardecu†''', '''cardicue†''' (kär′de-kū), ''n.''   [< F. ''quart d’écu'': ''quart'', fourth part (see ''quart''); ''de'', of; ''écu'', shield, crown-piece, < OF. ''escu'' = Sp. Pg. ''escudo'' = It. ''scudo'', shield, kind of coin, < L. ''scutum'', shield: see ''scudo'' and ''escutcheon''.]   A quarter-crown (''quart d’écu''), an old French silver coin. The weight of the specimen represented in the above cut is 146 grains.\n{{smaller block|You see this ''cardecu'', the last and the only quintessence of fifty crowns.\n{{right|''Beau. and Fl.'', Thierry and Theodoret, v. 1.}}}}\n{{smaller block|I could never yet finger one ''cardicue'' of her bounty.\n{{right|''Chapman'', Monsieur D’Olive, ii. 1.}}}}\n{{smaller block|A set of hilding fellows. . . . The bunch of them were not worth a ''cardecu.''\n{{right|''Scott.''}}}}\n\n[[File:century v01 p0845 c2f1.png|center|352px]]\n{{c|{{smaller|Obverse.          Reverse.}}}}\n{{c|{{smaller|Cardecu (quart d’écu) of Henry IV. of France, in the British Museum. (Size of the original.)}}}}\n\n'''cardel''' (kär′del), ''n.'' A hogshead containing 64 gallons, in use among whalers.\n\n'''Cardellina''' (kär-de-lī′nä̤), ''n.''   [NL. (cf. Sp. ''cardelina'' = It. ''cardellino'', ''carderino'', ''cardello'' (Florio), also ''cardelletto'', goldfinch, thistlefinch), < L. ''carduelis'', goldfinch (see ''Carduelis''), + ''-ina''<sup>1</sup>.]   A genus of beautiful American oscine passerine birds, of the family ''Mniotiltidæ'' and subfamily ''Setophaginæ''; the rose fly-catching warblers. {{smaller|The bill is parine in shape and scarcely notched, the wings are long and pointed, the tail is short and even, and the plumage is richly colored. ''C. amicta'' or ''C. rubrifrons'' is the red-fronted warbler; ''C. rubra'' is the rose warbler, entirely red with silvery auriculars; both are found in Texas and southward. ''C. versicolor'' inhabits Guatemala.}}\n\n'''carder'''<sup>1</sup>'''†''' (kär′dėr), ''n.''   [< ''card''<sup>1</sup>, ''v.'', + ''-er''<sup>1</sup>.]   One who plays at cards; a gamester: as, “coggers, ''carders'', dicers,” ''Bp. Woolton'', Christian Manual, I. vi.\n\n'''carder'''<sup>2</sup> (kär′dėr), ''n.''   [< ''card''<sup>2</sup>, ''v.'', + ''-er''<sup>1</sup>; = D. ''kaardster'' (suffix ''-ster'') = G. ''karder'' = F. ''cardeur'' = Pr. ''cardaire'' = Sp. ''cardador'' = It. ''cardatore''.]   '''1.''' One who or that which cards wool; specifically, the machine employed in carding wool.\n{{smaller block|The spinsters, ''carders'', fullers, weavers.\n{{right|''Shak.'', Hen. VIII., i. 2.}}}}\n'''2.''' [''cap.''] One of an association of Irish rebels who tortured their victims by driving a wool- or flax-card into their backs and then dragging it down along the spine.\n{{smaller block|<poem>This shall a ''Carder'', that a White-boy be;\nFerocious leaders of atrocious bands. ''Hood.''</poem>}}\n\n'''carder'''<sup>3</sup> (kär′dėr), ''n.''   [E. dial., prob. a corruption of ''caddow'', q. v.]   A jackdaw. [Prov. Eng.]\n\n'''carder-bee, carding-bee''' (kär′dėr-, kär′ding-bē), ''n.'' A name given to several species of large bees of the genus ''Bombus'', especially the European ''Bombus muscorum'', from their habit of carding and plaiting the moss with which their nests are constructed. {{smaller|When building, the bees form a line from the nest to the moss which is to be used, all of them facing toward the moss. The first bee bites off some sprigs of moss, cards and rolls it with the jaws and feet, and passes it to the second, who further manipulates it before passing it to the third, and so on until the material reaches the nest, where other bees are employed in felting and plaiting the bits with wax into a dome-like form made to harmonize with the irregularities of the ground, so that it is hardly distinguishable. In the beginning of the year the bees work singly, each female starting a new colony.}}\n\n'''card-grinder''' (kärd′grīn″dėr), ''n.'' A machine for sharpening the teeth of the cards used in carding wool, flax, and cotton. See ''card''<sup>2</sup>.\n\n'''cardia''' (kär′di-ä), ''n.''   [NL. (> F. Sp. Pg. It. ''cardia'', the cardiac orifice), < Gr. καρδία = L. ''cor'' (''cord-'') = E. ''heart'', q. v.]   '''1.''' The heart.   ''Wilder.'' —'''2.''' The upper part of the stomach, where the esophagus or gullet enters it. See ''cardiac.''\n\n'''cardiac''' (kär′di-ak), ''a.'' and ''n.''   [In ME. ''cardiacle'', ''n.'', q. v.; = F. ''cardiaque'' = Sp. ''cardíaco'' = Pg. It. ''cardiaco'', < L. ''cardiacus'', < Gr. καρδιακός, < καρδία = E. ''heart''.]   '''I.''' ''a.'' '''1.''' Of or pertaining to the heart.—'''2.''' Exciting action in the heart; having the quality of stimulating action in the circulatory system. Hence—'''3.''' Cordial; producing strength and cheerfulness.—'''4.''' Pertaining to the esophageal portion of the stomach: opposed to ''pyloric.''—{{smaller|'''Cardiac aorta.''' See ''aorta.''—'''Cardiac arteries and veins,''' the coronary arteries and veins of the heart.—'''Cardiac asthma,''' dyspnœa due to imperfect action of the heart.—'''Cardiac cæcum,''' the cardiac end of the stomach, when it is elongated and convoluted like a cæcum, as in the blood-sucking bats, ''Desmodidæ.''—'''Cardiac crisis,''' an attack of angina pectoris and irregular pulse, especially such as occurs in the course of locomotor ataxia.—'''Cardiac dullness,''' the dullness of the sound produced by percussion over that part of the chest where the heart lies. The area of superficial dullness}} may be marked out by light percussion, and represents the space where the heart is uncovered by the lung. The {{smaller|area of deep dullness, which marks the outlines of the heart itself, can be distinguished only by strong percussion.—'''Cardiac ganglion.''' See ''ganglion.''—'''Cardiac glands,''' tubular glands of the mucous membrane of the stomach, most numerous in the cardiac region. The portion next the orifice, lined with epithelium like that of the surface of the gastric mucous membrane, is short, and two or more tubules open into it. These are lined with short, columnar, coarsely granular cells called principal or central cells, and between these and the basement membrane the so-called parietal cells are found.—'''Cardiac line,''' in ''chiromancy,'' the line of the heart, which runs across the palm from the outer side toward the base of the first finger.—'''Cardiac orifice,''' the esophageal opening of the stomach.—'''Cardiac passion†,''' an old name for heartburn. See ''cardialgia.''—'''Cardiac plate, cardiac ossicle,''' a transverse arched calcification extending across the stomach in some crustaceans, as a crawfish, and articulating at each end with a pterocardiac ossicle. See cut under ''Astacidæ.''—'''Cardiac plexus,''' the plexus formed by the anastomosis of pneumogastric and sympathetic and other nerves going to the heart.—'''Cardiac sacs,''' in echinoderms, radial dilatations or diverticula of the stomach, as of a starfish. Each may be more or less sacculated, and extend some way into the ray or arm to which it corresponds.—'''Cardiac tube,''' a primitive, rudimentary, or embryonic heart, in a simply tubular stage.—'''Cardiac vessels,''' the arteries and veins of the heart.—'''Cardiac wheel,''' in ''mech.,'' a heart-wheel; a cam-wheel in the form of a heart. See ''heart-cam.''—'''Middle cardiac nerve,''' the largest of the three cardiac nerves, arising from the middle cervical sympathetic ganglion, and proceeding to the deep cardiac plexus. Also called ''nervus cardiacus magnus.''}}\n\n'''II.''' ''n.'' A medicine which excites action in the stomach and animates the spirits; a cordial.\n\n'''cardiacal''' (kär-dī′a-kal), ''a.'' Same as ''cardiac.''\n\n'''cardiace†,''' ''n.''   [Appar. < Gr. καρδιακή, fem. of καρδιακός, relating to the heart: see ''cardiac.'']   A heart-shaped precious stone.   ''Crabb.''\n\n'''Cardiacea''' (kär-di-ā′sē-ä̤), ''n. pl.''   [NL., < ''Cardium'' + ''-acea.'']   '''1.''' In Cuvier’s system of classification, the fourth family of his testaceous acephals, approximately corresponding to the modern family ''Cardiidæ.''—'''2.''' A superfamily of bivalve mollusks, formed for the families ''Cardiidæ'', ''Adacnidæ'', ''Veniliidæ'', and ''Glossidæ.''\n\n'''Cardiaceæ''' (kär-di-ā′sē-ē), ''n. pl.''   [NL., < ''Cardium'' + ''-aceæ.'']   Same as ''Cardiidæ.''\n\n'''cardiacle†''', ''n.''   [ME., with unorig. term. ''-le'', < OF. ''cardiaque'', n., < L. ''cardiacus'', having pain about the heart: see ''cardiac.'']   A pain about the heart.   ''Chaucer.''\n\n'''cardiac-pulmonic''' (kär″di-ak-pul-mon′ik), ''a.'' Same as ''cardiopulmonary.''\n\n'''Cardiadæ''' (kär-dī′ạ-dē), ''n. pl.''   [NL., < ''Cardium'' + ''-adæ.'']   Same as ''Cardiidæ.''\n\n'''cardiagra''' (kär-di-ag′rä̤), ''n.''   [NL., < Gr. καρδία, = E. ''heart'', + ἄγρα, a catching. Cf. ''chiragra'', ''podagra.'']   In ''pathol.'', pain or gout of the heart.\n\n'''cardiagraphy''' (kär-di-ag′rạ-fi), ''n.'' A less correct form of ''cardiography'', 1.\n\n'''cardialgia''' (kär-di-al′ji-ä̤), ''n.''   [NL., < Gr. καρδιαλγία, heartburn, < καρδιαλγής, having the heartburn, < καρδία, = E. ''heart'', + ἄλγος, pain.]   In ''pathol.'', the heartburn; a burning sensation in the upper, left, or cardiac orifice of the stomach, rising into the esophagus, due to indigestion; gastralgia.\n\n'''cardialgy''' (kär-di-al′ji), ''n.''   [= F. ''cardialgie'' = Sp. Pg. It. ''cardialgia'', < NL. ''cardialgia'', q. v.]   Same as ''cardialgia''.\n\n'''cardianastrophe''' (kär″di-a-nas′trọ̄-fē), ''n.''   [NL., < Gr. καρδία, = E. ''heart'', + ἀναστροφή, a turning back: see ''anastrophe''.]   A malformation in which the heart is placed upon the right instead of the left side.\n\n'''cardiasthma''' (kär-di-ast′mä̤), ''n.''   [NL., < Gr. καρδία, = E. ''heart'', + ἆσθμα, asthma: see ''asthma''.]   In ''pathol.'', dyspnœa caused by disease of the heart; cardiac dyspnœa.\n\n'''cardiatrophia''' (kär″di-a-trō′fi-ä̤), ''n.''   [NL., < Gr. καρδία, = E. ''heart'', + ἀτροφία, want of nourishment: see ''atrophy''.]   In ''pathol.'', atrophy of the heart.\n\n'''cardicentesis''' (kär″di-sen-tē′sis), ''n.'' Same as ''cardiocentesis''.\n\n'''cardicue†''', ''n.'' See ''cardecu''.\n\n'''Cardidæ''' (kär′di-dē), ''n. pl.'' Same as ''Cardiidæ''.\n\n'''cardiectasis''' (kär-di-ek′tạ-sis), ''n.''   [NL. (> F. ''cardiectasie''), < Gr. καρδία, = E. ''heart'', + ἔκτασις, stretching out, dilatation: see ''ectasis''.]   Dilatation of the heart.\n\n'''cardiform''' (kär′di-fôrm), ''a.''   [< ML. ''cardus'', a card (see ''card''<sup>2</sup>), + L. ''forma'', shape.]   In ''ichth.'', having the appearance of a card (see ''card''<sup>2</sup>); having slender teeth closely set like those of a card.\n\n'''cardigan''' (kär′di-ga̤n), ''n.''   [Named from the Earl of ''Cardigan'' (1797–1868).]   A close-fitting knitted woolen jacket or waistcoat. Also called ''cardigan jacket.''\n\n'''cardiid''' (kär′di-id), ''n.'' A bivalve mollusk of the family ''Cardiidæ.''<noinclude><references/></noinclude>"
+}
