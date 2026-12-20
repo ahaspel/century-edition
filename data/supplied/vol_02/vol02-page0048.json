@@ -1,0 +1,255 @@
+{
+ "volume": 2,
+ "page_number": 48,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n47.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n47.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 938,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     158,
+     2547,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     200,
+     936,
+     1184
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1184,
+     936,
+     2241
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2241,
+     936,
+     3323
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     936,
+     197,
+     1692,
+     1284
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     936,
+     1284,
+     1692,
+     2253
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     936,
+     2253,
+     1692,
+     3323
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1214,
+     2588,
+     1684,
+     3286
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     196,
+     2547,
+     1108
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     1108,
+     2547,
+     2198
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1766,
+     1116,
+     2347,
+     1650
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     2198,
+     2547,
+     2843
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     2843,
+     2547,
+     3323
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chamberer|916|chamfer}}",
+   "c1s1": "¶\n'''2.''' A mistress; a concubine.\n{{smaller block|<poem>I ne held me never digne in no manere\nTo be your wif, ne yet your ''chamberere.''</poem>\n{{right|''Chaucer'', Clerk’s Tale, l. 766.}}}}\n{{smaller block|Abraham hadde another sone Ysmael, that he gat upon Agar his ''Chambrere.'' {{right|''Mandeville'', Travels, p. 102.}}}}\n'''3.''' One who attends in a chamber; a groom of a chamber; a chamberlain.\n{{smaller block|<poem>There parfit treuthe and pouere herte is and pacience of tonge,\nThere is Charitee, the chief ''chaumbrere'' for god hymselue!</poem>\n{{right|''Piers Plowman'' (B), xiv. 100.}}}}\n'''4.''' A chambermaid; a lady’s-maid.\n{{smaller block|Ladies faire, with their gentelwomen ''chamberers'' also.\n{{right|''Arnold’s Chronicle'', fol. 193.}}}}\n\n'''chamber-fellow''' (chām′bėr-fel″ō), ''n.'' One who occupies the same apartment with another.\n\n'''chamber-gage''' (chām′bėr-gāj), ''n.'' An instrument used to verify the form and dimensions of the chambers of small arms and of cannon.\n\n'''chamber-hangings''' (chām′bėr-hang″ingz), ''n. pl.'' Tapestry or hangings for a chamber.\n\n'''chambering''' (chām′bėr-ing), ''n.'' '''1.''' Same as ''cameration'', 2.\n{{smaller block|The ''chambering'' of the test does not express a corresponding cell-segmentation of the protoplasm.\n{{right|''Encyc. Brit.'', XIX. 846.}}}}\n'''2†.''' Lewd, dissolute behavior.\n{{smaller block|Let us walk honestly, . . . not in rioting and drunkenness, not in ''chambering'' and wantonness. Rom. xiii. 13.}}\n\n'''chamber-kiln''' (chām′bėr-kil), ''n.'' A brick- or",
+   "c1s2": "tile-kiln having chambers or compartments, sometimes so arranged that they can be heated successively.\n\n'''chamberlain''' (chām′ bėr-lān), ''n.'' [Formerly ''chamberlin'', < ME. ''chamberlayn'', ''-laine'', ''-leyn'', ''-lein'', etc., once ''chaumberling'', < OF. ''chambrelein'', ''chambrelenc'', later ''chamberlain'', F. ''chambellan'' (after ML. ''cambellanus'') = Pr. ''camarlenc'' = Sp. ''camarlengo'' = Pg. ''camerlengo'' = It. ''camarlingo'', ''camerlengo'', ''camerlingo'' (> F. ''camerlingue''), < ML. ''camarlingus'', ''camerlingus'', ''camerlengus'' (also ''camerlanus'', ''camberlanus'', ''cambellanus'', after OF.), < OHG. ''chamarlinc'', ''-ling'', MHG. ''kemerlinc'', G. ''kämmerling'' (= D. ''kamerling''), < OHG. ''chamara'', G. ''kammer'' (= F. ''chambre'', E. ''chamber'', q. v., < L. ''camera''), chamber, + ''-ling'' = E. ''-ling''<sup>1</sup>: see ''chamber'' and ''-ling''<sup>1</sup>.] '''1.''' A person charged with the direction and management of a chamber or chambers. {{smaller|Specifically—(''a''†) An attendant, sometimes a male, sometimes a female, at an inn; a head waiter or upper chambermaid, or a person discharging duties analogous to those of such attendants.}}\n{{smaller block|<poem>Think’st thou\nThat the bleak air, thy boisterous ''chamberlain'',\nWill put thy shirt on warm? ''Shak.'', T. of A., iv. 3.</poem>}}\n{{smaller block|I had . . . as lieve the ''chamberlaine'' of the White Horse had called me up to bed. {{right|''Peele'', Old Wives' Tale, i. 1.}}}}\n{{smaller|(''b'') An officer charged with the direction and management of the private apartments of a monarch or nobleman. The ''lord great chamberlain'' of Great Britain is the sixth officer of the crown. His functions, always important, have varied in different reigns. The duties which now devolve upon him are the robing and attending on the king at his coronation; the care of the ancient palace of Westminster; the provision of furniture for the houses of Parliament, and for Westminster Hall when used on great}}",
+   "c1s3": "{{smaller|occasions; and attending upon peers at their creation, and upon bishops when they perform their homage. The office is now jointly held by the families of Cholmondeley and Willoughby de Eresby, and the honors are enjoyed in each alternate reign by each family successively. The office of ''lord chamberlain of the household'', generally called simply the ''lord chamberlain'', is quite distinct from that of the lord great chamberlain, and is changed with the administration. This officer has the control of all parts of the household (except the ladies of the queen’s bedchamber) which are not under the direction of the lord steward, the groom of the stole, or the master of the horse. The king’s (queen’s) chaplains, physicians, surgeons, etc., as well as the royal tradesmen, are in his appointment; the companies of actors at the royal theaters are under his regulation; and he is also the licenser of plays. He has under him a vice-chamberlain.}}\n{{smaller block|As likewise, divers others made their Claims: Robert de Vere, Earl of Oxford, to have the Office of ''Chamberlain'', and to pour out Water for the King to wash.\n{{right|''Baker'', Chronicles, p. 136.}}}}\n\n'''2.''' Originally, the keeper of the treasure-chamber; hence, a receiver of rents and revenues; a treasurer: as, the ''chamberlain'' of a corporation. {{smaller|The name is given in some of the larger cities and towns both of Great Britain and of the United States to the treasurer or officer who has charge of the moneys of the municipal corporations.}}\n{{smaller block|Erastus the ''chamberlain'' of the city saluteth you.\n{{right|Rom. xvi. 23.}}}}\n{{smaller block|The ''Chamberlain'' receives all the rents and dues belonging to the corporation, except those received for charities, and makes all payments. He attends on the admission of freemen, and examines the evidence. The property of the corporation is under his care and superintendence.\n{{right|''Municip. Corp. Reports'' (1835), p. 2464.}}}}\n\n¶\n'''chamberlainship''' (chām′bėr-lān-ship), ''n.'' [< ''chamberlain'' + ''-ship''.] The office or dignity of a chamberlain.",
+   "c2s1": "¶\n{{smaller block|The profits of his ''chamberlainship'' being moderate, . . . he had eked it out a little with some practice in his original profession.{{right|''Scott'', Abbot, II. 78.}}}}\n\n'''chamberlet''' (chām′bėr-let), ''n.'' [< ''chamber'' + dim. ''-let''.] A small chamber, as one of the divisions of the test of a foraminiferous animalcule.\n\n{{smaller block|The principal chambers are subdivided into ''chamberlets'', as in Orbiculina.{{right|''Encyc. Brit.'', IX. 376.}}}}\n\n{{smaller block|Thus, . . . if we compare Orbitolites with Cycloclypeus, we recognize the same plan of growth in each, the ''chamberlets'' being arranged in concentric rings around the primordial chamber.{{right|''W. B. Carpenter'', Micros., § 461.}}}}\n\n'''chamberleted, chamberletted''' (chām′bėr-let-ed), ''a.'' [< ''chamberlet'' + ''-ed''<sup>2</sup>.] Divided into or supplied with chamberlets or small chambers.\n\n{{smaller block|The division of the chamber-segments of the body into ''chamberletted'' sub-segments.{{right|''Amer. Jour. Sci.'', CLX. 328.}}}}\n\n'''chamber-lye''' (chām′bėr-lī), ''n.'' [Also ''chamber-lie''; < ''chamber'' + ''lye''.] Urine. ''Shak.''\n\n'''chambermaid''' (chām′bėr-mād), ''n.'' '''1†.''' A maid or female servant who dresses a lady and waits on her in her own room; a lady’s-maid.\n\n{{smaller block|Whereas they [the chaplains] petition to be freed from any obligation to marry the ''chamber-maid'', we can by no means assent to it; the Abigail, by immemorial custom, being a deodand, and belonging to holy Church.{{right|''Reply to Ladies and Bachelors Petition'', 1694}}{{right|[(Harl. Misc., IV. 440).}}}}\n\n'''2.''' A woman who has the care of chambers, making the beds and cleaning the rooms.\n\n{{smaller block|Readers are respectfully requested to notice that Mrs. Pratchett was not a waitress, but a ''chambermaid''.{{right|''Dickens'', Somebody’s Luggage.}}}}\n\n'''3.''' A theatrical name for an actress who plays the more broadly comic parts; a soubrette.",
+   "c2s2": "¶\n{{smaller block|In sprightly parts, in genteel comedy, in all ''chamber-maids'', in melodramatic characters, especially where pantomimic action was needed, she [Mrs. Charles Kemble] was excellent. {{right|''Doran'', Annals of the Stage, II. 282.}}}}\n\n'''chamber-master''' (chām′bėr-mȧs″tėr), ''n.'' A shoemaker who makes up his own material at home, and disposes of it to the shops. ''Mayhew.''\n\n'''chamber-music''' (chām′bėr-mū″zik), ''n.'' Music, either instrumental or vocal, which is specially suited for performance in a small room: opposed to ''concert-music'', and also to ''church music'' and ''operatic music.'' {{smaller|The term is commonly applied to concerted music for solo instruments, such as string quartets, etc. It was first used early in the seventeenth century to designate all music not adapted to the uses of the church or the theater. Originally, therefore, it included concert-music.}}\n\n'''chamber-organ''' (chām′bėr-ôr″gạn), ''n.'' A small portable organ; a cabinet organ, or one designed for use in a small room, public or private.\n\n'''chamber-piece''' (chām′bėr-pēs), ''n.'' In ''her.'', a short cannon or mortar, represented either mounted or dismounted. See ''chamber'', 6.\n\n'''chamber-pot''' (chām′bėr-pot), ''n.'' A vessel for urine, used in bedrooms.\n\n'''chamber-practice''' (chām′bėr-prak″tis), ''n.'' The practice of a chamber-counselor.\n{{smaller block|S. had the reputation . . . of excellent discernment in the ''chamber practice'' of the law. {{right|''Lamb'', Old Benchers.}}}}\n\n'''chamber-story''' (chām′bėr-stō″ri), ''n.'' The story or one of the stories of a house appropriated for bedrooms. ''Gwilt.''",
+   "c2s3": "¶\n'''Chambertin''' (F. pron. shoṅ-ber-taṅ′), ''n.'' [''cap.'' or ''l. c.''] [F.: see def.] A red wine made in Burgundy, in the department of Côte-d’Or, and named from the vineyard of Chambertin, of about 60 acres, near Dijon, on the celebrated hillside which gives the name to the department. {{smaller|The wine ranks among the first six or seven of Burgundy, and therefore among the chief red wines of the world.}}\n{{smaller block|The ''chambertin'' with yellow seal.\n{{right|''Thackeray'', Bouillabaisse.}}}}\n[[FIGURE]]\n{{c|{{smaller|Chambranle.<br>North door of the Erechtheum, Athens.}}}}\n{{smaller block|We will try a bottle of the ''Chambertin'' to-day, Vincent.\n{{right|''Bulwer'', Pelham, [xxviii.}}}}\n\n'''chamblet†''', ''n.'' and ''v.'' An obsolete form of ''camlet''. ''Beau. and Fl.''\n\n'''chambranle''' (sham-branl′), ''n.'' [F.; etym. uncertain.] In ''arch.'', a structural feature, often ornamental, inclosing the sides and top of a doorway, window, fireplace, or similar opening. The top piece or beam is",
+   "c3s1": "called the ''traverse'', and the two side pieces or posts are called the ''ascendants''.\n\n¶\n'''chambray''' (sham′brā), ''n.'' [Cf. ''cambric.''] A kind of gingham in plain colors with linen finish, used for women’s gowns. ''E. H. Knight.''\n\n'''chambrel''' (kam′brel), ''n.'' A variant of ''gambrel.''\n\n'''chameck''' (cha-mek′), ''n.'' [Braz.] A Brazilian monkey of the genus ''Ateles'' and family ''Cebidæ.''\n{{smaller block|The head is round and small; the limbs are long and slender; and the thumb of the fore hands is wanting. It is a very gentle creature, and susceptible of a high degree of training. The length of the body is about 20 inches, and of the tail over 2 feet.}}\n\n'''chameleo''', ''n.'' See ''chamæleo.''\n\n'''chameleon''' (ka-mē′lē-ọn), ''n.'' [The mod. spelling ''chameleon'', sometimes ''chamæleon'', imitates the L. (like ''chamomile'' for ''camomile''); early mod. E. ''cameleon, camelion'', < ME. ''camelion'', < L. ''chamæleon'' (= Ar. Pers. ''qalamūn''), < Gr. χαμαιλέων, lit. ‘ground-lion,’ that is, low or dwarf lion, < χαμαί, on the ground, + λέων, lion.] '''1.''' A lizard-like reptile of the family ''Chamæleontidæ'', having a naked body, a prehensile tail, feet suited for grasping branches, and the eye covered by a single circular eyelid with an aperture in the center. {{smaller|There are about 59 species, of which the best-known is ''Chamæleon vulgaris'', a native of Africa, extending into Asia and the south of Europe. Its body is 6 or 7 inches long, and the tail 5 inches. The skin is cold to the}}",
+   "c3s2": "[[FIGURE]]\n{{c|{{smaller|Chameleon (''Chamæleon vulgaris'').}}}}\ntouch, and contains small grains or eminences which are of a bluish-gray color in the shade, but in the light of the sun all parts of the body become of a grayish-brown or tawny color. The extraordinary faculty which the chameleon possesses of changing its color, in accordance with that of the objects by which it is surrounded or with its temper when disturbed, is due to the presence of clear or pigment-bearing contractile cells placed at various depths in the skin, their contractions and dilatations being under the control of the nervous system. Its power of fasting and habit of inflating itself gave rise to the fable that it lives on air. It is in reality insectivorous, its tongue, which is long and covered with a viscid saliva, being darted at its prey and securing it when touched.\n{{smaller block|<poem>Snakes that cast your coats for new,\n''Chameleons'' that alter hue.</poem>\n{{right|''Fletcher'', Faithful Shepherdess, iii. 1.}}}}\n{{smaller block|<poem>The thin ''chameleon'', fed with air, receives</poem>}}",
+   "c3s3": "The colour of the thing to which he cleaves.\n{{right|''Dryden.''}}\n\n{{smaller block|<poem>As a lover or ''chamelëon''\nGrows like what it looks upon.</poem>\n{{right|''Shelley'', Prometheus Unbound, iv. 1.}}}}\n\n'''2.''' In the southern United States and West Indies, a true lizard of the family ''Anolididæ'' or ''Iguanidæ''. Also ''chamæleo''.—'''3.''' [''cap.''] A constellation invented by Bayer, situated beneath the feet of the Centaur.—{{smaller|'''Chameleon mineral,''' a name formerly given to a mass produced by fusing oxid of manganese with niter or potash, and consisting essentially of the manganate of potassa. It is readily converted into the reddish-purple permanganate, and also into salts having manganese as the base and possessing no strong color. When dissolved in water it assumes a variety of colors, passing rapidly from green to blue, purple, and red.}}\n\n'''Chameleonida, Chameleonidæ,''' etc. See ''Chamæleonida'', etc.\n\n'''chameleonize''' (ka-mē′lẹ̄-ọn-īz), ''v. t.''; pret. and pp. ''chameleonized'', ppr. ''chameleonizing''. [< ''chameleon'' + ''-ize''.] To change into various colors.",
+   "c3s4": "''Bailey.'' [Rare.]\n\n'''chamelot†''', ''n.'' Same as ''camlet.'' ''Spenser.''\n\n'''chamfer''' (cham′fėr), ''n.'' [Also ''chamfret'', early mod. E. ''chamfre'', ''chanfer'', < OF. ''chamfrein'', ''chamfrain'', F. ''chanfrein'' (= Sp. ''chaflan''), a chamfer; origin uncertain; perhaps a particular use of ''chanfrein'', a chamfron: see ''chamfron.''] '''1.''' In ''carp.'', a groove or furrow.—'''2.''' A bevel or slope; the corner of anything originally right-angled cut away so as to make an angle with the sides which form it. Also ''chamfering''.\n\n'''chamfer''' (cham′fėr), ''v. t.'' [< ''chamfer'', ''n.''] '''1.''' In ''carp.'', to cut a furrow in; flute; channel.—'''2.''' To cut or grind in a sloping manner, as the edge of anything square, so as to form a bevel."
+  },
+  "figure_files": {
+   "c2f1": "century v02 p0048 c2f1.png",
+   "c3f1": "century v02 p0048 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1778,
+     1128,
+     2335,
+     1638
+    ],
+    "caption": [
+     1870,
+     1661,
+     2247,
+     1686
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1852,
+     1116,
+     2357,
+     1639
+    ]
+   },
+   {
+    "box": [
+     1226,
+     2600,
+     1672,
+     3274
+    ],
+    "caption": [
+     1248,
+     3278,
+     1657,
+     3326
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1241,
+     2588,
+     1662,
+     3260
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 6032,
+    "output_tokens": 181,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 10889,
+    "output_tokens": 9086,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c2f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|chamberer|916|chamfer}}</noinclude>{{nop}}'''2.''' A mistress; a concubine.\n{{smaller block|<poem>I ne held me never digne in no manere\nTo be your wif, ne yet your ''chamberere.''</poem>\n{{right|''Chaucer'', Clerk’s Tale, l. 766.}}}}\n{{smaller block|Abraham hadde another sone Ysmael, that he gat upon Agar his ''Chambrere.'' {{right|''Mandeville'', Travels, p. 102.}}}}\n'''3.''' One who attends in a chamber; a groom of a chamber; a chamberlain.\n{{smaller block|<poem>There parfit treuthe and pouere herte is and pacience of tonge,\nThere is Charitee, the chief ''chaumbrere'' for god hymselue!</poem>\n{{right|''Piers Plowman'' (B), xiv. 100.}}}}\n'''4.''' A chambermaid; a lady’s-maid.\n{{smaller block|Ladies faire, with their gentelwomen ''chamberers'' also.\n{{right|''Arnold’s Chronicle'', fol. 193.}}}}\n\n'''chamber-fellow''' (chām′bėr-fel″ō), ''n.'' One who occupies the same apartment with another.\n\n'''chamber-gage''' (chām′bėr-gāj), ''n.'' An instrument used to verify the form and dimensions of the chambers of small arms and of cannon.\n\n'''chamber-hangings''' (chām′bėr-hang″ingz), ''n. pl.'' Tapestry or hangings for a chamber.\n\n'''chambering''' (chām′bėr-ing), ''n.'' '''1.''' Same as ''cameration'', 2.\n{{smaller block|The ''chambering'' of the test does not express a corresponding cell-segmentation of the protoplasm.\n{{right|''Encyc. Brit.'', XIX. 846.}}}}\n'''2†.''' Lewd, dissolute behavior.\n{{smaller block|Let us walk honestly, . . . not in rioting and drunkenness, not in ''chambering'' and wantonness. Rom. xiii. 13.}}\n\n'''chamber-kiln''' (chām′bėr-kil), ''n.'' A brick- or tile-kiln having chambers or compartments, sometimes so arranged that they can be heated successively.\n\n'''chamberlain''' (chām′ bėr-lān), ''n.''   [Formerly ''chamberlin'', < ME. ''chamberlayn'', ''-laine'', ''-leyn'', ''-lein'', etc., once ''chaumberling'', < OF. ''chambrelein'', ''chambrelenc'', later ''chamberlain'', F. ''chambellan'' (after ML. ''cambellanus'') = Pr. ''camarlenc'' = Sp. ''camarlengo'' = Pg. ''camerlengo'' = It. ''camarlingo'', ''camerlengo'', ''camerlingo'' (> F. ''camerlingue''), < ML. ''camarlingus'', ''camerlingus'', ''camerlengus'' (also ''camerlanus'', ''camberlanus'', ''cambellanus'', after OF.), < OHG. ''chamarlinc'', ''-ling'', MHG. ''kemerlinc'', G. ''kämmerling'' (= D. ''kamerling''), < OHG. ''chamara'', G. ''kammer'' (= F. ''chambre'', E. ''chamber'', q. v., < L. ''camera''), chamber, + ''-ling'' = E. ''-ling''<sup>1</sup>: see ''chamber'' and ''-ling''<sup>1</sup>.]   '''1.''' A person charged with the direction and management of a chamber or chambers. {{smaller|Specifically—(''a''†) An attendant, sometimes a male, sometimes a female, at an inn; a head waiter or upper chambermaid, or a person discharging duties analogous to those of such attendants.}}\n{{smaller block|<poem>Think’st thou\nThat the bleak air, thy boisterous ''chamberlain'',\nWill put thy shirt on warm? ''Shak.'', T. of A., iv. 3.</poem>}}\n{{smaller block|I had . . . as lieve the ''chamberlaine'' of the White Horse had called me up to bed. {{right|''Peele'', Old Wives' Tale, i. 1.}}}}\n{{smaller|(''b'') An officer charged with the direction and management of the private apartments of a monarch or nobleman. The ''lord great chamberlain'' of Great Britain is the sixth officer of the crown. His functions, always important, have varied in different reigns. The duties which now devolve upon him are the robing and attending on the king at his coronation; the care of the ancient palace of Westminster; the provision of furniture for the houses of Parliament, and for Westminster Hall when used on great occasions; and attending upon peers at their creation, and upon bishops when they perform their homage. The office is now jointly held by the families of Cholmondeley and Willoughby de Eresby, and the honors are enjoyed in each alternate reign by each family successively. The office of ''lord chamberlain of the household'', generally called simply the ''lord chamberlain'', is quite distinct from that of the lord great chamberlain, and is changed with the administration. This officer has the control of all parts of the household (except the ladies of the queen’s bedchamber) which are not under the direction of the lord steward, the groom of the stole, or the master of the horse. The king’s (queen’s) chaplains, physicians, surgeons, etc., as well as the royal tradesmen, are in his appointment; the companies of actors at the royal theaters are under his regulation; and he is also the licenser of plays. He has under him a vice-chamberlain.}}\n{{smaller block|As likewise, divers others made their Claims: Robert de Vere, Earl of Oxford, to have the Office of ''Chamberlain'', and to pour out Water for the King to wash.\n{{right|''Baker'', Chronicles, p. 136.}}}}\n\n'''2.''' Originally, the keeper of the treasure-chamber; hence, a receiver of rents and revenues; a treasurer: as, the ''chamberlain'' of a corporation. {{smaller|The name is given in some of the larger cities and towns both of Great Britain and of the United States to the treasurer or officer who has charge of the moneys of the municipal corporations.}}\n{{smaller block|Erastus the ''chamberlain'' of the city saluteth you.\n{{right|Rom. xvi. 23.}}}}\n{{smaller block|The ''Chamberlain'' receives all the rents and dues belonging to the corporation, except those received for charities, and makes all payments. He attends on the admission of freemen, and examines the evidence. The property of the corporation is under his care and superintendence.\n{{right|''Municip. Corp. Reports'' (1835), p. 2464.}}}}\n\n'''chamberlainship''' (chām′bėr-lān-ship), ''n.''   [< ''chamberlain'' + ''-ship''.]   The office or dignity of a chamberlain.\n\n{{smaller block|The profits of his ''chamberlainship'' being moderate, . . . he had eked it out a little with some practice in his original profession.{{right|''Scott'', Abbot, II. 78.}}}}\n\n'''chamberlet''' (chām′bėr-let), ''n.''   [< ''chamber'' + dim. ''-let''.]   A small chamber, as one of the divisions of the test of a foraminiferous animalcule.\n\n{{smaller block|The principal chambers are subdivided into ''chamberlets'', as in Orbiculina.{{right|''Encyc. Brit.'', IX. 376.}}}}\n\n{{smaller block|Thus, . . . if we compare Orbitolites with Cycloclypeus, we recognize the same plan of growth in each, the ''chamberlets'' being arranged in concentric rings around the primordial chamber.{{right|''W. B. Carpenter'', Micros., § 461.}}}}\n\n'''chamberleted, chamberletted''' (chām′bėr-let-ed), ''a.''   [< ''chamberlet'' + ''-ed''<sup>2</sup>.]   Divided into or supplied with chamberlets or small chambers.\n\n{{smaller block|The division of the chamber-segments of the body into ''chamberletted'' sub-segments.{{right|''Amer. Jour. Sci.'', CLX. 328.}}}}\n\n'''chamber-lye''' (chām′bėr-lī), ''n.''   [Also ''chamber-lie''; < ''chamber'' + ''lye''.]   Urine.   ''Shak.''\n\n'''chambermaid''' (chām′bėr-mād), ''n.'' '''1†.''' A maid or female servant who dresses a lady and waits on her in her own room; a lady’s-maid.\n\n{{smaller block|Whereas they [the chaplains] petition to be freed from any obligation to marry the ''chamber-maid'', we can by no means assent to it; the Abigail, by immemorial custom, being a deodand, and belonging to holy Church.{{right|''Reply to Ladies and Bachelors Petition'', 1694}}{{right|[(Harl. Misc., IV. 440).}}}}\n\n'''2.''' A woman who has the care of chambers, making the beds and cleaning the rooms.\n\n{{smaller block|Readers are respectfully requested to notice that Mrs. Pratchett was not a waitress, but a ''chambermaid''.{{right|''Dickens'', Somebody’s Luggage.}}}}\n\n'''3.''' A theatrical name for an actress who plays the more broadly comic parts; a soubrette.\n\n{{smaller block|In sprightly parts, in genteel comedy, in all ''chamber-maids'', in melodramatic characters, especially where pantomimic action was needed, she [Mrs. Charles Kemble] was excellent. {{right|''Doran'', Annals of the Stage, II. 282.}}}}\n\n'''chamber-master''' (chām′bėr-mȧs″tėr), ''n.'' A shoemaker who makes up his own material at home, and disposes of it to the shops. ''Mayhew.''\n\n'''chamber-music''' (chām′bėr-mū″zik), ''n.'' Music, either instrumental or vocal, which is specially suited for performance in a small room: opposed to ''concert-music'', and also to ''church music'' and ''operatic music.'' {{smaller|The term is commonly applied to concerted music for solo instruments, such as string quartets, etc. It was first used early in the seventeenth century to designate all music not adapted to the uses of the church or the theater. Originally, therefore, it included concert-music.}}\n\n'''chamber-organ''' (chām′bėr-ôr″gạn), ''n.'' A small portable organ; a cabinet organ, or one designed for use in a small room, public or private.\n\n'''chamber-piece''' (chām′bėr-pēs), ''n.'' In ''her.'', a short cannon or mortar, represented either mounted or dismounted. See ''chamber'', 6.\n\n'''chamber-pot''' (chām′bėr-pot), ''n.'' A vessel for urine, used in bedrooms.\n\n'''chamber-practice''' (chām′bėr-prak″tis), ''n.'' The practice of a chamber-counselor.\n{{smaller block|S. had the reputation . . . of excellent discernment in the ''chamber practice'' of the law. {{right|''Lamb'', Old Benchers.}}}}\n\n'''chamber-story''' (chām′bėr-stō″ri), ''n.'' The story or one of the stories of a house appropriated for bedrooms. ''Gwilt.''\n\n'''Chambertin''' (F. pron. shoṅ-ber-taṅ′), ''n.''   [''cap.'' or ''l. c.'']   [F.: see def.] A red wine made in Burgundy, in the department of Côte-d’Or, and named from the vineyard of Chambertin, of about 60 acres, near Dijon, on the celebrated hillside which gives the name to the department. {{smaller|The wine ranks among the first six or seven of Burgundy, and therefore among the chief red wines of the world.}}\n{{smaller block|The ''chambertin'' with yellow seal.\n{{right|''Thackeray'', Bouillabaisse.}}}} {{img float|file=century v02 p0048 c2f1.png|width=180px|align=right|cap={{smaller|Chambranle. North door of the Erechtheum, Athens.}}}} {{smaller block|We will try a bottle of the ''Chambertin'' to-day, Vincent.\n{{right|''Bulwer'', Pelham, [xxviii.}}}}\n\n'''chamblet†''', ''n.'' and ''v.'' An obsolete form of ''camlet''. ''Beau. and Fl.''\n\n'''chambranle''' (sham-branl′), ''n.''   [F.; etym. uncertain.]   In ''arch.'', a structural feature, often ornamental, inclosing the sides and top of a doorway, window, fireplace, or similar opening. The top piece or beam is called the ''traverse'', and the two side pieces or posts are called the ''ascendants''.\n\n'''chambray''' (sham′brā), ''n.''   [Cf. ''cambric.'']   A kind of gingham in plain colors with linen finish, used for women’s gowns. ''E. H. Knight.''\n\n'''chambrel''' (kam′brel), ''n.'' A variant of ''gambrel.''\n\n'''chameck''' (cha-mek′), ''n.''   [Braz.]   A Brazilian monkey of the genus ''Ateles'' and family ''Cebidæ.''\n{{smaller block|The head is round and small; the limbs are long and slender; and the thumb of the fore hands is wanting. It is a very gentle creature, and susceptible of a high degree of training. The length of the body is about 20 inches, and of the tail over 2 feet.}}\n\n'''chameleo''', ''n.'' See ''chamæleo.''\n\n'''chameleon''' (ka-mē′lē-ọn), ''n.''   [The mod. spelling ''chameleon'', sometimes ''chamæleon'', imitates the L. (like ''chamomile'' for ''camomile''); early mod. E. ''cameleon, camelion'', < ME. ''camelion'', < L. ''chamæleon'' (= Ar. Pers. ''qalamūn''), < Gr. χαμαιλέων, lit. ‘ground-lion,’ that is, low or dwarf lion, < χαμαί, on the ground, + λέων, lion.]   '''1.''' A lizard-like reptile of the family ''Chamæleontidæ'', having a naked body, a prehensile tail, feet suited for grasping branches, and the eye covered by a single circular eyelid with an aperture in the center. {{smaller|There are about 59 species, of which the best-known is ''Chamæleon vulgaris'', a native of Africa, extending into Asia and the south of Europe. Its body is 6 or 7 inches long, and the tail 5 inches. The skin is cold to the}} touch, and contains small grains or eminences which are of a bluish-gray color in the shade, but in the light of the sun all parts of the body become of a grayish-brown or tawny color. The extraordinary faculty which the chameleon possesses of changing its color, in accordance with that of the objects by which it is surrounded or with its temper when disturbed, is due to the presence of clear or pigment-bearing contractile cells placed at various depths in the skin, their contractions and dilatations being under the control of the nervous system. Its power of fasting and habit of inflating itself gave rise to the fable that it lives on air. It is in reality insectivorous, its tongue, which is long and covered with a viscid saliva, being darted at its prey and securing it when touched.\n{{smaller block|<poem>Snakes that cast your coats for new,\n''Chameleons'' that alter hue.</poem>\n{{right|''Fletcher'', Faithful Shepherdess, iii. 1.}}}}\n{{smaller block|<poem>The thin ''chameleon'', fed with air, receives</poem>}} The colour of the thing to which he cleaves.\n{{right|''Dryden.''}}\n\n[[File:century v02 p0048 c3f1.png|center|223px]]\n{{c|{{smaller|Chameleon (''Chamæleon vulgaris'').}}}}\n\n<poem>As a lover or ''chamelëon''\nGrows like what it looks upon.</poem>\n{{smaller block|{{right|''Shelley'', Prometheus Unbound, iv. 1.}}}}\n\n'''2.''' In the southern United States and West Indies, a true lizard of the family ''Anolididæ'' or ''Iguanidæ''. Also ''chamæleo''.—'''3.''' [''cap.''] A constellation invented by Bayer, situated beneath the feet of the Centaur.—{{smaller|'''Chameleon mineral,''' a name formerly given to a mass produced by fusing oxid of manganese with niter or potash, and consisting essentially of the manganate of potassa. It is readily converted into the reddish-purple permanganate, and also into salts having manganese as the base and possessing no strong color. When dissolved in water it assumes a variety of colors, passing rapidly from green to blue, purple, and red.}}\n\n'''Chameleonida, Chameleonidæ,''' etc. See ''Chamæleonida'', etc.\n\n'''chameleonize''' (ka-mē′lẹ̄-ọn-īz), ''v. t.''; pret. and pp. ''chameleonized'', ppr. ''chameleonizing''.   [< ''chameleon'' + ''-ize''.]   To change into various colors. ''Bailey.'' [Rare.]\n\n'''chamelot†''', ''n.'' Same as ''camlet.'' ''Spenser.''\n\n'''chamfer''' (cham′fėr), ''n.''   [Also ''chamfret'', early mod. E. ''chamfre'', ''chanfer'', < OF. ''chamfrein'', ''chamfrain'', F. ''chanfrein'' (= Sp. ''chaflan''), a chamfer; origin uncertain; perhaps a particular use of ''chanfrein'', a chamfron: see ''chamfron.'']   '''1.''' In ''carp.'', a groove or furrow.—'''2.''' A bevel or slope; the corner of anything originally right-angled cut away so as to make an angle with the sides which form it. Also ''chamfering''.\n\n'''chamfer''' (cham′fėr), ''v. t.''   [< ''chamfer'', ''n.'']   '''1.''' In ''carp.'', to cut a furrow in; flute; channel.—'''2.''' To cut or grind in a sloping manner, as the edge of anything square, so as to form a bevel.<noinclude><references/></noinclude>"
+}

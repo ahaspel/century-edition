@@ -1,0 +1,284 @@
+{
+ "volume": 2,
+ "page_number": 118,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n117.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n117.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 967,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2459,
+     174
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     156,
+     966,
+     1040
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1040,
+     966,
+     2044
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2044,
+     966,
+     3110
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3110,
+     966,
+     3288
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     161,
+     1729,
+     1061
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     1061,
+     1729,
+     2007
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1029,
+     1234,
+     1647,
+     1712
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     2007,
+     1729,
+     2574
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     2574,
+     1729,
+     3288
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1729,
+     174,
+     2459,
+     925
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1729,
+     925,
+     2459,
+     1898
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1729,
+     919,
+     2459,
+     1366
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1729,
+     1898,
+     2459,
+     2633
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1729,
+     2633,
+     2459,
+     3288
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Christmas|986|chromatography}}",
+   "c1s1": "{{smaller|public and social festivities, by the interchange of gifts between relatives and friends, and by the distributing of food and clothing among the poor. In most Christian communities Christmas is a legal holiday.}}\n{{smaller block|Thei faste not on the Satreday, no tyme of the ȝeer, but it be ''Cristemasse'' even or Estre even.\n{{right|''Mandeville'', Travels, p. 19.}}}}\n{{smaller block|Canons were made by several councils to oblige men to receive the Holy Communion three times a year at least, viz.: at ''Christmas'', Easter, and Whitsuntide.\n{{right|''Wheatley'', Ill. of Book of Common Prayer.}}}}\n'''2.''' Christmas day, the 25th day of December.\n{{smaller block|''Christmas'' has come once more — the day devoted by the large majority of Christians to the commemoration of the Nativity of the Saviour. ''Channing'', Perfect Life, p. 215.}}\n'''3.''' [''l. c.''] The holly, ''Ilex Aquifolium'', from its use for decoration on Christmas day.—'''Christmas block,''' a Christmas log (which see, below).\n{{smaller block|To lay a Log of Wood upon the Fire, which they termed a Yule-Clog, or ''Christmas-Block.''\n{{right|''Bourne’s Pop. Antiq.'' (1777), p. 155.}}}}\n\n'''Christmas box.''' (''a'') Originally, a money-box with a slit through which coin could be dropped, carried by prentices, porters, and others at Christmas-time for the reception of presents of money; hence, a Christmas gift, especially of money. [Eng.]\n{{smaller block|By the Lord Harry, I shall be undone here with ''Christmas-boxes.'' The rogues at the coffee-house have raised their tax, every one giving a crown, and I gave mine for shame, besides a great many half-crowns to great men’s porters. ''Swift'', Journal to Stella, Dec. 26, 1710.}}",
+   "c1s2": "'''(''b'')''' A box of presents at Christmas.—'''Christmas card,''' a card variously ornamented with designs, plain or colored, sent as a token of remembrance at Christmas, and usually bearing a Christmas legend or words of Christmas greeting.—'''Christmas carol,''' a carol suitable for Christmas; a song or hymn sung in celebration of the nativity of Christ.—'''Christmas fern,''' ''Aspidium acrostichoides,'' a fern having simply pinnate fronds of firm texture, which remain green through the winter and may be gathered at any time.—'''Christmas fish,''' a name of an American plaice or flat-fish, ''Pleuronectes glaber:'' so called in New England from the time of its appearance in the harbors.—'''Christmas flower.''' Same as ''Christmas rose.''—'''Christmas log,''' a large log of wood, which in old times formed the back-log of the fire at Christmas; the yule log.—'''Christmas lord''' or '''prince,''' the lord of misrule (which see, under ''lord'').\n{{smaller block|<poem>As he hath wrought him, ’tis the finest fellow\nThat e’er was ''Christmas-lord;'' he carries it\nSo truly to the life, as though he were\nOne of the plot to gull himself.</poem>\n{{right|''Fletcher (and another''), Noble Gentleman, ii. 1.}}}}\n'''Christmas rose,''' a plant, ''Helleborus niger,'' so called from its open rose-like flower, which blossoms during the winter months. Also called ''Christmas flower.'' See ''Helleborus.''—'''Christmas tree,''' a small evergreen tree or large branch, upon which at Christmas presents, ornaments, and lights are hung, as the occasion of a festal gathering.\n\n'''Christmas-tide''' (kris′mas-tīd), ''n.'' The season of Christmas.\n\n'''Christocentric''' (kris-tō-sen′trik), ''a.'' [< L. ''Christus,'' Christ, + ''centrum,'' center, + ''-ic.''] Having Christ as a center; regarding Christ as the center of history or of the universe.\n{{smaller block|The ever-increasing number of Lives of Christ strengthens the ''Christocentric'' character of modern theology.\n{{right|''Schaff,'' Christ and Christianity, p. 46.}}}}",
+   "c1s3": "¶\n{{smaller block|The essentially ''Christocentric'' character of his view of the universe gave him [Servetus] an almost unique place in the history of religious thought.\n{{right|''Encyc. Brit.'', XXI. 685.}}}}\n\n'''christofia''' (kris-tō′fi-ä̤), ''n.'' A tonic made of white wine and sugar, seasoned with cinnamon, cloves, and bitter almonds. ''De Colange.''\n\n'''Christolatry''' (kris-tol′a̤-tri), ''n.'' [< Gr. Χριστός, Christ, + λατρεία, worship.] The worship of Christ regarded as a kind of idolatry.\n\n'''Christological''' (kris-tọ̄-loj′i-kal), ''a.'' [< ''Christology'' + ''-ical.''] Pertaining to Christology.\n{{smaller block|The ''Christological'' conceptions and formulas which occur in the book [Apocalypse] are not always consistent.\n{{right|''Encyc. Brit.'', XX. 499.}}}}\n\n'''Christology''' (kris-tol′ọ̄-ji), ''n.'' [= F. ''christologie'', < Gr. Χριστός, Christ, + -λογία, < λέγειν, speak: see ''-ology''.] '''1.''' That branch of theology which treats of the person and character of Jesus Christ.\n{{smaller block|That part of divinity which I make bold to call ''Christology'' in displaying the great mystery of godliness, God the Son manifested in human flesh.\n{{right|''B. Oley'', Preface to Works of Thomas Jackson.}}\nThe Trinity and ''Christology'', the two hardest problems and most comprehensive dogmas of theology, are intimately connected. ''Schaff'', Hist. Christ. Church, III. § 135.}}\n'''2.''' Sometimes, less accurately, doctrine concerning Christ’s office and work.\n\n'''Christolyte''' (kris′tọ̄-līt), ''n.'' [< Gr. Χριστός, Christ, + λυτός, verbal adj. of λύειν, loose.] One of a sect of Christians of the sixth century who held that when Christ descended into hades he left both his body and soul there, and rose with his divine nature alone.",
+   "c1s4": "¶\n'''christom†''', ''n.'' See ''chrism.''\n\n'''Christophany''' (kris-tof′a̤-ni), ''n.''; pl. ''Christophanies'' (-niz). [= F. ''christophanie'', < Gr. Χριστός, Christ, + -φανία, < φαίνειν, show, appear.] An appearance or manifestation of Christ to men",
+   "c2s1": "after his death, as recorded in John xx. and elsewhere in the New Testament.\n\n{{smaller block|The ''Christophanies'' resemble in some respects the theophanies of the Old Testament, which were granted only to few believers, yet for the general benefit.\n{{right|''Schaff'', Hist. Christ. Church, I. § 19.}}}}\n\n'''christopher''' (kris′tọ̄-fėr), ''n.'' [< ME. ''Cristofre'', in def. 2.] '''1.''' See ''herb-christopher''.—'''2†.''' A brooch, badge, pilgrim’s sign, or the like, bearing a figure of St. Christopher carrying the infant Christ.\n\n{{smaller block|A ''Cristofre'' on his brest of silver schene.\n{{right|''Chaucer'', Gen. Prol. to C. T., l. 115.}}}}\n\n'''christophite''' (kris′tọ̄-fīt), ''n.'' [< ''Christoph'' (see def.) + ''-ite''<sup>2</sup>.] A brilliant black variety of spalerite or zinc blende from the St. Christoph mine, at Breitenbrunn in Saxony. It is peculiar in containing a considerable quantity of iron.\n\n'''Christ’s-thorn''' (krīsts′thôrn), ''n.'' The ''Paliurus aculeatus'', a deciduous shrub, a native of Palestine and the south of Europe: so named from a belief that the crown of thorns placed upon the head of Christ was made of it. See ''Paliurus''.\n\n'''Christ-tide†''' (krīst′tīd), ''n.'' [< ''Christ'' + ''tide''. Cf. ''Christmas-tide''.] Christmas. ''B. Jonson.''\n\n'''Chroïcocephalus''' (krō″i-kọ̄-sef′a̤-lus), ''n.'' [NL. (T. C. Eyton, 1836), < Gr. χρωικός, colored (< χροιά, χρόα, color), + κεφαλή, head. Later “emended”",
+   "c2s2": "''Chrœcocephalus'', and also ''Chroöcephalus''.] A genus of gulls (the hooded gulls), of the family ''Laridæ'' and subfamily ''Larinæ'', including many medium-sized and small species which have, when adult and in the breeding season, the\n[[FIGURE]]\n{{c|{{smaller|Hooded Gull (''Chroïcocephalus atricilla'').}}}}\nhead enveloped in a dark or blackish hood or capistrum. {{smaller|''C. ridibundus'' is the common laughing-gull of Europe; ''C. atricilla'', ''C. franklini'', and ''C. philadelphia'' are abundant North American species.}}\n\n'''chroma''' (krō′mạ̈), ''n.'' [L., < Gr. χρῶμα: see ''chromatic''.] '''1.''' In ''music'': (''a'') In Greek music, a modification of the usual diatonic scale. (''b'') The sign by which a note is raised or lowered a semi-",
+   "c2s3": "tone; a sharp, ♯, or a flat, ♭. (''c''†) An eighth-note or quaver, ♪. See ''croma.'' (''d'') A semitone or half-step, whether large or small. See ''semitone.''—'''2.''' In ''rhet.'', a figure of speech which consists in speaking so as not to offend the hearer. ''Crabb.''—'''3.''' The degree of departure of a color-sensation from that of white or gray; the intensity of distinctive hue; color-intensity.—'''4.''' [''cap.''] [NL.] In ''entom.'', a genus of lepidopterous insects. ''J. E. Gray'', 1832.—{{smaller|'''Chroma duplex.''' (''a'') A sixteenth-note, or semiquaver, 𝅘𝅥𝅯. (''b'') A double sharp, ×, or double flat, ♭♭.}}\n\n'''chromameter''' (krọ̄-mam′e-tėr), ''n.'' [< F. ''chromamètre'', < Gr. χρῶμα, chroma, + μέτρον, measure: see ''meter.''] An adjustable monochord invented at Paris in 1827 as a help to the tuning of pianofortes. Its scale was chromatic, whence its name.",
+   "c2s4": "¶\n'''chromascope''' (krō′ma-skōp), ''n.'' [Irreg. < Gr. χρῶμα, color, + σκοπεῖν, view.] An instrument for showing certain optical effects of color.\n\n'''chromate''' (krō′māt), ''n.'' [< ''chrom''(''ic'') + ''-ate''<sup>1</sup>.] A salt of chromic acid. {{smaller|The chromates are strong oxidizing agents, and have brilliant colors. The chromate and especially the bichromate of potassium are much used in dyeing and in the manufacture of chromate of lead, which is the pigment chrome-yellow.}}\n\n'''chromatic''' (krọ̄-mat′ik), ''a.'' and ''n.'' [= F. ''chromatique'' = Sp. ''cromático'' = Pg. ''chromatico'' = It. ''cromatico'', < L. ''chromaticus'', < Gr. χρωματικός, relating to color, < χρῶμα(τ-), color, complexion, prop. the skin, surface, < χρώζειν, χροΐζειν, touch the surface, tinge, color, < χροιά, χρόα, skin, surface, complexion, color; cf. χρώς in same senses.] '''I.''' ''a.'' '''1.''' Relating to or of the nature of color.\n{{smaller block|Good colour depends greatly on what may be called the ''chromatic'' composition of the picture.\n{{right|''Rood'', Modern Chromatics, p. 316.}}}}\n'''2.''' In ''music'': (''a'') Involving tones foreign to the normal tonality of a scale, a harmony, or a",
+   "c3s1": "piece; not diatonic. (''b'') Involving the use of the black notes on the keyboard, or of sharps and flats on the staff.{{smaller|—'''Chromatic aberration.''' See ''aberration'', 4.—'''Chromatic alteration of a tone''', the elevation or depression of its pitch by a semitone. Such an alteration is indicated by the chromatic signs, or accidentals, ♯, ♭, and ♮.—'''Chromatic attachment''', an apparatus which can be attached to some forms of printing-presses for putting different colors of printing-ink, always in stripes or bands, on one inking-roller, for the purpose of printing from types or plates in several colors at one impression.—'''Chromatic chord''' or '''melody''', a chord or melody containing tones foreign to the diatonic tonality of the piece.—'''Chromatic harmony''', harmony consisting of chromatic chords.—'''Chromatic instrument''', a musical instrument constructed so as to produce a chromatic scale, as a chromatic harp or a chromatic horn.—'''Chromatic intensity''', the intensity of the chroma of a color-sensation. See ''chroma'', 3.—'''Chromatic interval''', an augmented or diminished interval.—'''Chromatic printing''', a rainbow-like blending or shading of different colors, effected by an operation of printing alone or by a combination of printing and stenciling.—'''Chromatic printing-press''', a printing-press which prints at one impression two or more colors, always in stripes or bands. See ''chromatic attachment'', above.—'''Chromatic scale''', in ''music'', a scale of twelve semitones, which in modern music are made equal to one another. It may be written:}}",
+   "c3s2": "",
+   "c3s3": "¶\n'''chromatin''' (krō′mạ-tin), ''n.'' [< Gr. χρῶμα(τ-), color, + ''-in''<sup>2</sup>.] '''1.''' In ''bot.'', a name proposed for that portion of the substance of the nucleus which is readily colored by staining agents.—'''2.''' In ''zoöl.'', that portion of the substance of an ovum which has a special affinity for coloring matter and readily becomes colored; chromophilous protoplasm, which in the process of maturation of the ovum forms various colored figures, as disks and threads: the opposite of ''achromatin.''\n\n{{smaller block|The germinal spot . . . consists of two juxtaposed quadrilateral disks, each containing four ''chromatin'' globules, united by a substance having less affinity for colouring matter.\n{{right|''Encyc. Brit.'', XX. 417.}}}}\n\n'''chromatism''' (krō′mạ-tizm), ''n.'' [< Gr. χρωματισμός, coloring, < χρωματίζειν, color, < χρῶμα(τ-), color: see ''chromatic.''] '''1.''' Chromatic aberration. See ''aberration'', 4.—'''2.''' In ''bot.'', the assumption by leaves, or other normally green parts of a plant, of colors similar to those of the petals; unnatural coloration of plants or their leaves. Also called ''chromism.''",
+   "c3s4": "¶\n'''chromatize''' (krō′mạ-tīz), ''v. t.''; pret. and pp. ''chromatized'', ppr. ''chromatizing''. [< ''chromate'' + ''-ize''. Cf. Gr. χρωματίζειν, color, dye, < χρῶμα(τ-), color: see ''chromatic''.] To impregnate with a chromate.—{{smaller|'''Chromatized gelatin''', a cement for glass consisting of 1 part gelatin and 5 parts of a 5 per cent. to 10 per cent. solution of bichromate of potassium.}}\n\n'''chromato-, chromo-.''' [< Gr. χρωματο-, combining form of χρῶμα (χρωματ-), color: see ''chromatic''.] An element in some compound words of Greek origin, meaning ‘color.’\n\n'''chromatogenous''' (krō-mạ-toj′e-nus), ''a.'' [< Gr. χρῶμα(τ-), color, + -γενής, producing: see ''-gen'', ''-genous''.] Generating or forming color.\n\n'''chromatograph''' (krō′mạ-tọ-grȧf), ''n.'' [< Gr. χρῶμα(τ-), color, + γράφειν, write.] An instrument used to produce different shades of color by the simultaneous rotation of colored segments.\n\n'''chromatography''' (krō-ma-tog′ra-fi), ''n.'' [< Gr. χρῶμα(τ-), color, + -γραφία, < γράφειν, write.] A treatise on colors."
+  },
+  "figure_files": {
+   "c2f1": "century v02 p0118 c2f1.png",
+   "c3f1": "century v02 p0118 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1041,
+     1246,
+     1635,
+     1700
+    ],
+    "caption": [
+     1110,
+     1716,
+     1561,
+     1741
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     1083,
+     1250,
+     1648,
+     1709
+    ]
+   },
+   {
+    "box": [
+     1738,
+     931,
+     2451,
+     1354
+    ],
+    "caption": null,
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1741,
+     926,
+     2389,
+     1378
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c3s2": "3 figure mark(s) for 1 figure(s)"
+  },
+  "rejected": {
+   "c3s2": "[[FIGURE]]\nor,\n[[FIGURE]]\nor,\n[[FIGURE]]\n\n{{smaller|'''Chromatic type,''' printing-type divided into two or more parts or sections, each part or section made for printing in a separate color, but forming in combination a perfect letter in two or more colors.}}\n\n'''II.''' ''n.'' In ''music'', a note affected by an accidental.\n\n¶\n'''chromatical†''' (krọ̄-mat′i-ka̤l), ''a.'' Same as ''chromatic.''\n\n{{smaller block|Among sundry kinds of music, that which is called ''chromatical'' delyghteth, enlargeth and joyeth the heart.\n{{right|''Holland'', tr. of Plutarch, p. 486.}}}}\n\n'''chromatically''' (krọ̄-mat′i-ka̤l-i), ''adv.'' In a chromatic manner.\n\n'''chromatics''' (krọ̄-mat′iks), ''n.'' [Pl. of ''chromatic'': see ''-ics''.] The science of colors; that part of optics which treats of the properties of colors and colored bodies."
+  },
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    1,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5678,
+    "output_tokens": 290,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 14,
+    "input_tokens": 12149,
+    "output_tokens": 11385,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 55524
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|Christmas|986|chromatography}}</noinclude>{{smaller|public and social festivities, by the interchange of gifts between relatives and friends, and by the distributing of food and clothing among the poor. In most Christian communities Christmas is a legal holiday.}}\n{{smaller block|Thei faste not on the Satreday, no tyme of the ȝeer, but it be ''Cristemasse'' even or Estre even.\n{{right|''Mandeville'', Travels, p. 19.}}}}\n{{smaller block|Canons were made by several councils to oblige men to receive the Holy Communion three times a year at least, viz.: at ''Christmas'', Easter, and Whitsuntide.\n{{right|''Wheatley'', Ill. of Book of Common Prayer.}}}}\n'''2.''' Christmas day, the 25th day of December.\n{{smaller block|''Christmas'' has come once more — the day devoted by the large majority of Christians to the commemoration of the Nativity of the Saviour.\n{{right|''Channing'', Perfect Life, p. 215.}}}}\n'''3.''' [''l. c.''] The holly, ''Ilex Aquifolium'', from its use for decoration on Christmas day.—'''Christmas block,''' a Christmas log (which see, below).\n{{smaller block|To lay a Log of Wood upon the Fire, which they termed a Yule-Clog, or ''Christmas-Block.''\n{{right|''Bourne’s Pop. Antiq.'' (1777), p. 155.}}}}\n\n'''Christmas box.''' (''a'') Originally, a money-box with a slit through which coin could be dropped, carried by prentices, porters, and others at Christmas-time for the reception of presents of money; hence, a Christmas gift, especially of money. [Eng.]\n{{smaller block|By the Lord Harry, I shall be undone here with ''Christmas-boxes.'' The rogues at the coffee-house have raised their tax, every one giving a crown, and I gave mine for shame, besides a great many half-crowns to great men’s porters.\n{{right|''Swift'', Journal to Stella, Dec. 26, 1710.}}}} '''(''b'')''' A box of presents at Christmas.—'''Christmas card,''' a card variously ornamented with designs, plain or colored, sent as a token of remembrance at Christmas, and usually bearing a Christmas legend or words of Christmas greeting.—'''Christmas carol,''' a carol suitable for Christmas; a song or hymn sung in celebration of the nativity of Christ.—'''Christmas fern,''' ''Aspidium acrostichoides,'' a fern having simply pinnate fronds of firm texture, which remain green through the winter and may be gathered at any time.—'''Christmas fish,''' a name of an American plaice or flat-fish, ''Pleuronectes glaber:'' so called in New England from the time of its appearance in the harbors.—'''Christmas flower.''' Same as ''Christmas rose.''—'''Christmas log,''' a large log of wood, which in old times formed the back-log of the fire at Christmas; the yule log.—'''Christmas lord''' or '''prince,''' the lord of misrule (which see, under ''lord'').\n{{smaller block|<poem>As he hath wrought him, ’tis the finest fellow\nThat e’er was ''Christmas-lord;'' he carries it\nSo truly to the life, as though he were\nOne of the plot to gull himself.</poem>\n{{right|''Fletcher (and another''), Noble Gentleman, ii. 1.}}}}\n'''Christmas rose,''' a plant, ''Helleborus niger,'' so called from its open rose-like flower, which blossoms during the winter months. Also called ''Christmas flower.'' See ''Helleborus.''—'''Christmas tree,''' a small evergreen tree or large branch, upon which at Christmas presents, ornaments, and lights are hung, as the occasion of a festal gathering.\n\n'''Christmas-tide''' (kris′mas-tīd), ''n.'' The season of Christmas.\n\n'''Christocentric''' (kris-tō-sen′trik), ''a.''   [< L. ''Christus,'' Christ, + ''centrum,'' center, + ''-ic.'']   Having Christ as a center; regarding Christ as the center of history or of the universe.\n{{smaller block|The ever-increasing number of Lives of Christ strengthens the ''Christocentric'' character of modern theology.\n{{right|''Schaff,'' Christ and Christianity, p. 46.}}}}\n\n{{smaller block|The essentially ''Christocentric'' character of his view of the universe gave him [Servetus] an almost unique place in the history of religious thought.\n{{right|''Encyc. Brit.'', XXI. 685.}}}}\n\n'''christofia''' (kris-tō′fi-ä̤), ''n.'' A tonic made of white wine and sugar, seasoned with cinnamon, cloves, and bitter almonds.   ''De Colange.''\n\n'''Christolatry''' (kris-tol′a̤-tri), ''n.''   [< Gr. Χριστός, Christ, + λατρεία, worship.]   The worship of Christ regarded as a kind of idolatry.\n\n'''Christological''' (kris-tọ̄-loj′i-kal), ''a.''   [< ''Christology'' + ''-ical.'']   Pertaining to Christology.\n{{smaller block|The ''Christological'' conceptions and formulas which occur in the book [Apocalypse] are not always consistent.\n{{right|''Encyc. Brit.'', XX. 499.}}}}\n\n'''Christology''' (kris-tol′ọ̄-ji), ''n.''   [= F. ''christologie'', < Gr. Χριστός, Christ, + -λογία, < λέγειν, speak: see ''-ology''.]   '''1.''' That branch of theology which treats of the person and character of Jesus Christ.\n{{smaller block|That part of divinity which I make bold to call ''Christology'' in displaying the great mystery of godliness, God the Son manifested in human flesh.\n{{right|''B. Oley'', Preface to Works of Thomas Jackson.}}}}\n{{smaller block|The Trinity and ''Christology'', the two hardest problems and most comprehensive dogmas of theology, are intimately connected.\n{{right|''Schaff'', Hist. Christ. Church, III. § 135.}}}}\n'''2.''' Sometimes, less accurately, doctrine concerning Christ’s office and work.\n\n'''Christolyte''' (kris′tọ̄-līt), ''n.''   [< Gr. Χριστός, Christ, + λυτός, verbal adj. of λύειν, loose.]   One of a sect of Christians of the sixth century who held that when Christ descended into hades he left both his body and soul there, and rose with his divine nature alone.\n\n'''christom†''', ''n.'' See ''chrism.''\n\n'''Christophany''' (kris-tof′a̤-ni), ''n.''; pl. ''Christophanies'' (-niz).   [= F. ''christophanie'', < Gr. Χριστός, Christ, + -φανία, < φαίνειν, show, appear.]   An appearance or manifestation of Christ to men after his death, as recorded in John xx. and elsewhere in the New Testament.\n\n{{smaller block|The ''Christophanies'' resemble in some respects the theophanies of the Old Testament, which were granted only to few believers, yet for the general benefit.\n{{right|''Schaff'', Hist. Christ. Church, I. § 19.}}}}\n\n'''christopher''' (kris′tọ̄-fėr), ''n.''   [< ME. ''Cristofre'', in def. 2.]   '''1.''' See ''herb-christopher''.—'''2†.''' A brooch, badge, pilgrim’s sign, or the like, bearing a figure of St. Christopher carrying the infant Christ.\n\n{{smaller block|A ''Cristofre'' on his brest of silver schene.\n{{right|''Chaucer'', Gen. Prol. to C. T., l. 115.}}}}\n\n'''christophite''' (kris′tọ̄-fīt), ''n.''   [< ''Christoph'' (see def.) + ''-ite''<sup>2</sup>.]   A brilliant black variety of spalerite or zinc blende from the St. Christoph mine, at Breitenbrunn in Saxony. It is peculiar in containing a considerable quantity of iron.\n\n'''Christ’s-thorn''' (krīsts′thôrn), ''n.'' The ''Paliurus aculeatus'', a deciduous shrub, a native of Palestine and the south of Europe: so named from a belief that the crown of thorns placed upon the head of Christ was made of it. See ''Paliurus''.\n\n'''Christ-tide†''' (krīst′tīd), ''n.''   [< ''Christ'' + ''tide''. Cf. ''Christmas-tide''.]   Christmas.   ''B. Jonson.''\n\n'''Chroïcocephalus''' (krō″i-kọ̄-sef′a̤-lus), ''n.''   [NL. (T. C. Eyton, 1836), < Gr. χρωικός, colored (< χροιά, χρόα, color), + κεφαλή, head. Later “emended” ''Chrœcocephalus'', and also ''Chroöcephalus''.]   A genus of gulls (the hooded gulls), of the family ''Laridæ'' and subfamily ''Larinæ'', including many medium-sized and small species which have, when adult and in the breeding season, the\nhead enveloped in a dark or blackish hood or capistrum. {{smaller|''C. ridibundus'' is the common laughing-gull of Europe; ''C. atricilla'', ''C. franklini'', and ''C. philadelphia'' are abundant North American species.}}\n\n[[File:century v02 p0118 c2f1.png|center|230px]]\n{{c|{{smaller|Hooded Gull (''Chroïcocephalus atricilla'').}}}}\n\n'''chroma''' (krō′mạ̈), ''n.''   [L., < Gr. χρῶμα: see ''chromatic''.]   '''1.''' In ''music'': (''a'') In Greek music, a modification of the usual diatonic scale. (''b'') The sign by which a note is raised or lowered a semitone; a sharp, ♯, or a flat, ♭. (''c''†) An eighth-note or quaver, ♪. See ''croma.'' (''d'') A semitone or half-step, whether large or small. See ''semitone.''—'''2.''' In ''rhet.'', a figure of speech which consists in speaking so as not to offend the hearer.   ''Crabb.''—'''3.''' The degree of departure of a color-sensation from that of white or gray; the intensity of distinctive hue; color-intensity.—'''4.''' [''cap.''] [NL.] In ''entom.'', a genus of lepidopterous insects.   ''J. E. Gray'', 1832.—{{smaller|'''Chroma duplex.''' (''a'') A sixteenth-note, or semiquaver, 𝅘𝅥𝅯. (''b'') A double sharp, ×, or double flat, ♭♭.}}\n\n'''chromameter''' (krọ̄-mam′e-tėr), ''n.''   [< F. ''chromamètre'', < Gr. χρῶμα, chroma, + μέτρον, measure: see ''meter.'']   An adjustable monochord invented at Paris in 1827 as a help to the tuning of pianofortes. Its scale was chromatic, whence its name.\n\n'''chromascope''' (krō′ma-skōp), ''n.''   [Irreg. < Gr. χρῶμα, color, + σκοπεῖν, view.]   An instrument for showing certain optical effects of color.\n\n'''chromate''' (krō′māt), ''n.''   [< ''chrom''(''ic'') + ''-ate''<sup>1</sup>.]   A salt of chromic acid. {{smaller|The chromates are strong oxidizing agents, and have brilliant colors. The chromate and especially the bichromate of potassium are much used in dyeing and in the manufacture of chromate of lead, which is the pigment chrome-yellow.}}\n\n'''chromatic''' (krọ̄-mat′ik), ''a.'' and ''n.''   [= F. ''chromatique'' = Sp. ''cromático'' = Pg. ''chromatico'' = It. ''cromatico'', < L. ''chromaticus'', < Gr. χρωματικός, relating to color, < χρῶμα(τ-), color, complexion, prop. the skin, surface, < χρώζειν, χροΐζειν, touch the surface, tinge, color, < χροιά, χρόα, skin, surface, complexion, color; cf. χρώς in same senses.]   '''I.''' ''a.'' '''1.''' Relating to or of the nature of color.\n{{smaller block|Good colour depends greatly on what may be called the ''chromatic'' composition of the picture.\n{{right|''Rood'', Modern Chromatics, p. 316.}}}}\n'''2.''' In ''music'': (''a'') Involving tones foreign to the normal tonality of a scale, a harmony, or a piece; not diatonic. (''b'') Involving the use of the black notes on the keyboard, or of sharps and flats on the staff.{{smaller|—'''Chromatic aberration.''' See ''aberration'', 4.—'''Chromatic alteration of a tone''', the elevation or depression of its pitch by a semitone. Such an alteration is indicated by the chromatic signs, or accidentals, ♯, ♭, and ♮.—'''Chromatic attachment''', an apparatus which can be attached to some forms of printing-presses for putting different colors of printing-ink, always in stripes or bands, on one inking-roller, for the purpose of printing from types or plates in several colors at one impression.—'''Chromatic chord''' or '''melody''', a chord or melody containing tones foreign to the diatonic tonality of the piece.—'''Chromatic harmony''', harmony consisting of chromatic chords.—'''Chromatic instrument''', a musical instrument constructed so as to produce a chromatic scale, as a chromatic harp or a chromatic horn.—'''Chromatic intensity''', the intensity of the chroma of a color-sensation. See ''chroma'', 3.—'''Chromatic interval''', an augmented or diminished interval.—'''Chromatic printing''', a rainbow-like blending or shading of different colors, effected by an operation of printing alone or by a combination of printing and stenciling.—'''Chromatic printing-press''', a printing-press which prints at one impression two or more colors, always in stripes or bands. See ''chromatic attachment'', above.—'''Chromatic scale''', in ''music'', a scale of twelve semitones, which in modern music are made equal to one another. It may be written:}}\n\n[[File:century v02 p0118 c3f1.png|center|272px]]\n\n'''chromatin''' (krō′mạ-tin), ''n.''   [< Gr. χρῶμα(τ-), color, + ''-in''<sup>2</sup>.]   '''1.''' In ''bot.'', a name proposed for that portion of the substance of the nucleus which is readily colored by staining agents.—'''2.''' In ''zoöl.'', that portion of the substance of an ovum which has a special affinity for coloring matter and readily becomes colored; chromophilous protoplasm, which in the process of maturation of the ovum forms various colored figures, as disks and threads: the opposite of ''achromatin.''\n\n{{smaller block|The germinal spot . . . consists of two juxtaposed quadrilateral disks, each containing four ''chromatin'' globules, united by a substance having less affinity for colouring matter.\n{{right|''Encyc. Brit.'', XX. 417.}}}}\n\n'''chromatism''' (krō′mạ-tizm), ''n.''   [< Gr. χρωματισμός, coloring, < χρωματίζειν, color, < χρῶμα(τ-), color: see ''chromatic.'']   '''1.''' Chromatic aberration. See ''aberration'', 4.—'''2.''' In ''bot.'', the assumption by leaves, or other normally green parts of a plant, of colors similar to those of the petals; unnatural coloration of plants or their leaves. Also called ''chromism.''\n\n'''chromatize''' (krō′mạ-tīz), ''v. t.''; pret. and pp. ''chromatized'', ppr. ''chromatizing''.   [< ''chromate'' + ''-ize''. Cf. Gr. χρωματίζειν, color, dye, < χρῶμα(τ-), color: see ''chromatic''.]   To impregnate with a chromate.—{{smaller|'''Chromatized gelatin''', a cement for glass consisting of 1 part gelatin and 5 parts of a 5 per cent. to 10 per cent. solution of bichromate of potassium.}}\n\n'''chromato-, chromo-.'''   [< Gr. χρωματο-, combining form of χρῶμα (χρωματ-), color: see ''chromatic''.]   An element in some compound words of Greek origin, meaning ‘color.’\n\n'''chromatogenous''' (krō-mạ-toj′e-nus), ''a.''   [< Gr. χρῶμα(τ-), color, + -γενής, producing: see ''-gen'', ''-genous''.]   Generating or forming color.\n\n'''chromatograph''' (krō′mạ-tọ-grȧf), ''n.''   [< Gr. χρῶμα(τ-), color, + γράφειν, write.]   An instrument used to produce different shades of color by the simultaneous rotation of colored segments.\n\n'''chromatography''' (krō-ma-tog′ra-fi), ''n.''   [< Gr. χρῶμα(τ-), color, + -γραφία, < γράφειν, write.]   A treatise on colors.<noinclude><references/></noinclude>"
+}

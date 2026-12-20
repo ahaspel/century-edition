@@ -1,0 +1,280 @@
+{
+ "volume": 2,
+ "page_number": 43,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n42.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n42.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 964,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     170
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     170,
+     838,
+     1179
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1179,
+     838,
+     2256
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2256,
+     838,
+     2987
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2987,
+     838,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     838,
+     168,
+     1590,
+     648
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     838,
+     648,
+     1590,
+     1831
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1193,
+     740,
+     1571,
+     1126
+    ]
+   },
+   {
+    "name": "c2f2",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1203,
+     1155,
+     1552,
+     1544
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     838,
+     1831,
+     1590,
+     2909
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     838,
+     2909,
+     1590,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1590,
+     163,
+     2549,
+     1232
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1590,
+     1232,
+     2549,
+     2302
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1590,
+     2302,
+     2549,
+     3256
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1590,
+     3256,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chair|911|chalcidian}}",
+   "c1s1": "{{smaller|office itself; especially, the office of a professor; a professorship: as, to hold the ''chair'' of logic or divinity; to found a ''chair'' in a university. [In the medieval universities the lecturer alone sat in a chair, and the hearers on the rushes.]}}\n\n{{smaller block|<poem>The ''chairs'' of justice\nSupplied with worthy men.</poem>\n{{right|''Shak.'', Cor., iii. 3.}}}}\n\n{{smaller block|Nor does it follow, even when a ''chair'' is founded in connection with a well-known institution, that it has either a salary or an occupant. {{right|''O. W. Holmes'', Med. Essays, p. 87.}}}}\n\n{{smaller|(''b'') The incumbent of a seat of authority; a professor or the like; now, specifically, the chairman or presiding officer of an assemblage: as, to address or support the ''chair''.}}\n\n{{smaller block|Let our universities, my Lord, no longer remaine thus silent. . . . Let it not be said, your ''Chaires'' take no notice of a more pernicious plot than any that yet has alarm’d us. {{right|''Evelyn'', To the Bishop of Oxford.}}}}\n\n'''3.''' One of four conventions connected with the eisteddfod of Wales, in which bardic matters are discussed and disciples trained in preparation for the great gorsedd or assembly.\n\n{{smaller block|The great day of the Eisteddfod is the ''chair'' day — usually the third or last day — the grand event of the Eisteddfod being the adjudication on the ''chair'' subject and the chairing and investiture of the fortunate winner.\n{{right|''Encyc. Brit.'', VII. 792.}}}}\n\n'''4†.''' A sedan-chair.\n\n{{smaller block|<poem>Think what an equipage thou hast in air,\nAnd view with scorn two pages and a ''chair''.</poem>\n{{right|''Pope'', R. of the L., i. 46.}}}}\n\n'''5†.''' A two-wheeled carriage drawn by one horse; a chaise; a gig.\n\n{{smaller block|<poem>E’en kings might quit their state to share\nContentment and a one-horse ''chair''.</poem>\n{{right|''T. Warton'', Phaeton.}}}}",
+   "c1s2": "¶\n'''6.''' One of the iron blocks forming a kind of clutch by which, according to a common English system, the rails in a railroad are supported and secured to the sleepers or ties. A ''joint-chair'' is a chair that secures the connection of two rails at their ends.{{smaller|—'''Bath chair,''' an invalid’s chair on wheels, intended to be pushed along by an attendant: so called from Bath in England, where invalids are conveyed to the springs in such chairs.—'''Cane chair.''' See ''cane''<sup>1</sup>.—'''Chair of St. Peter,''' the see of Rome, or the office of the papacy: so called from the tradition that St. Peter was the first bishop of Rome, and hence the founder of the papacy.—'''Chair of state,''' a throne; the seat or dignity of any chief executive: as, Washington was unanimously called to the ''chair of state''.—'''Curule chair.''' See ''curule''.—'''Easy chair.''' See ''easy-chair''.—'''Folding chair,''' a chair having the seat, legs, and back hinged and jointed in various ways, so that it can be folded up into a small space when not in use; a camp-chair; also, a sea-chair.—'''Oculist’s chair.''' See ''oculist''.—'''St. Peter’s Chair,''' the name of two Roman Catholic festivals, held on February 22d and January 18th, in celebration of St. Peter’s traditional founding of the episcopacies of Antioch and of Rome on those dates respectively.—'''Windsor chair.''' (''a'') A kind of strong, plain, polished chair, made entirely of wood.}}\n{{smaller block|He got up from his large wooden-seated ''windsor-chair.''\n{{right|''Dickens.''}}}}\n{{smaller|(''b'') A sort of low wheeled carriage.}}\n\n'''chair''' (chãr), ''v. t.'' [< ''chair'', ''n.''] '''1.''' To place or carry in a chair; especially, carry publicly in a chair in triumph.\n{{smaller block|The day the member was ''chaired'' several men in Coningsby’s rooms were talking over their triumph.\n{{right|''Disraeli'', Coningsby, v. 2.}}}}\n'''2.''' To place in a chair of office; install; enthrone.\n{{smaller block|He took a big, grizzled, docile-looking fellow patronizingly by the arm . . . and ''chaired'' him on a large cylinder-head.\n{{right|''T. Winthrop'', Love and Skates.}}}}",
+   "c1s3": "¶\n'''chair-bearer''' (chãr′bãr″ėr), ''n.'' Same as ''chairman'', 2.\n\n'''chair-bed''' (chãr′bed), ''n.'' Same as ''bed-chair.''\n\n'''chair-bolt''' (chãr′bōlt), ''n.'' A screw-bolt used for fastening a railroad-chair to the sleeper or tie. [Seldom used in the United States.]\n\n'''chair-days''' (chãr′dāz), ''n. pl.'' The evening of life; the time of repose for old age. [Poetical and rare.]\n{{smaller block|<poem>In thy reverence, and thy ''chair-days'', thus\nTo die in ruffian battle.</poem>\n{{right|''Shak.'', 2 Hen. VI., v. 2.}}}}\n\n'''chairman''' (chãr′mạn), ''n.''; pl. ''chairmen'' (-men). '''1.''' The presiding officer of an assembly, association, company, committee, or public meeting.—'''2.''' One who assists in carrying a sedan-chair. ''Prior.'' Also called ''chair-bearer.''\n\n'''chairmanship''' (chãr′mạn-ship), ''n.'' The office of a chairman or presiding officer, as of a committee or board; the performance of the duties of a chairman.\n{{smaller block|A great meeting was held in the Town Hall, under Mr. Carter’s ''chairmanship.''\n{{right|''R. J. Hinton'', Eng. Radical Leaders, p. 94.}}}}",
+   "c1s4": "¶\n'''chair-organ''' (chãr′ôr″ga̤n), ''n.'' A choir-organ.\n{{smaller block|The word is supposed to be suggested by ''choir-organ'', with reference to the frequent location of the choir-organ directly behind the organist’s seat.}}\n\n'''chair-rail''' (chãr′rāl), ''n.'' In ''carp.'', a board or plate of wood fastened to a wall at the proper height to prevent the plastering from being injured by the backs of chairs.\n\n'''chair-web''' (chãr′web), ''n.'' A scroll-saw. ''E. H. Knight.''",
+   "c2s1": "¶\n'''chaise''' (shāz), ''n.'' [F.; a variant of ''chaire'', a chair: see ''chair''. In the 16th century the Parisians in many words substituted the sound of ''z'' for that of ''r'', and in this case, as a distinct meaning was attached to each form, the modification was adopted as a new word.] '''1.''' Properly, a two-wheeled carriage for two persons, drawn by one horse, and generally furnished with a hood or top that may be let down. In dialectal speech often ''shay''.—'''2.''' A four-wheeled pleasure-carriage drawn by two or more horses.\n{{smaller block|<poem>Within the low-wheel’d ''chaise'',\nHer mother trundled to the gate\nBehind the dappled grays.</poem>\n{{right|''Tennyson'', Talking Oak.}}}}",
+   "c2s2": "¶\n'''3.''' [< F. ''chaise'', a chair, from the representation on the coin of the king seated on his throne.] A French gold coin first issued by Louis IX. in the thirteenth century. {{smaller|It was equal to about three United States gold dollars. The specimen illustrated weighs about 73 grains. Chaises were also coined in England in the reign of Edward III.}}\n[[FIGURE]]\n{{c|{{smaller|Obverse.}}}}\n\n'''chaisel†''', ''n.'' [ME., also ''chaysel'', ''cheisel'', ''cheysel'', < OF. ''chaisel'', ''chainsil'', ''cheinsil'', also ''chamsil'' (> ME. ''chaunsel''), assibilated forms of ''cainsil'',\n[[FIGURE]]\n{{c|{{smaller|Reverse.<br>Chaise of Philip VI., British Museum. (Size of the original.)}}}}\n''camsil'' = Pr. ''cansil'', ''camsil'', < ML. ''camisile'', < ''camisa'', a shirt, camis: see ''camis'' and ''chemise''.] A fine linen used in the middle ages.\n\n'''chaitya''' (chīt′yä̤), ''n.'' [Skt. ''chaitya'', any large tree in a village held in peculiar sanctity, an altar, a monument, a Buddhist temple.] Among Buddhists, a place or an object deserving of worship or reverence. {{smaller|Specifically — (''a'') A place rendered sacred by association with a Buddha, such as the spot where he was born, or attained Buddhaship, or entered into Nirvana, etc. (''b'') A relic belonging to a Buddha, such as a tooth, his girdle, alms-bowl, etc. (''c'') A temple,}}",
+   "c2s3": "{{smaller|pagoda, dagoba, shrine, etc., erected in honor of a Buddha or an Arhat, or to contain relics.}}\n\n¶\n'''chaja''' (chā′jä̤), ''n.'' A name of the crested screamer, ''Chauna chavaria.'' Also ''chaha.''\n\n'''chaka''' (cha′kä̤), ''n.'' Same as ''chaca'', 2.\n\n'''chaki''' (chä′ki), ''n.'' Cotton and silk piece-goods made in Egypt.\n\n'''chalandre†''', ''n.'' An obsolete form of ''calandra.''\n\n'''chalastic''' (ka-las′tik), ''a.'' and ''n.'' [= F. ''chalastique'', < Gr. χαλαστικός, making supple, laxative, < *χαλαστός, verbal adj. of χαλᾶν, let down, loosen, relax, slacken.] '''I.''' ''a.'' Having the property of removing stiffness in the fibers of the body; relaxing; emollient.\n\n'''II.†''' ''n.'' A relaxing or emollient medicine; also, a laxative.\n\n'''chalaza''' (ka-lā′zä̤), ''n.''; pl. ''chalazæ'' (-zē). [< NL. ''chalaza'', < Gr. χάλαζα, hail, a hailstone, a pimple, a tubercle.] '''1.''' In ''bot.'', that part of the ovule or seed where the integuments cohere with each other and with the nucleus. It is the true base of the seed, but corresponds to the hilum or scar only in some cases.—'''2.''' In ''zoöl.'', one of the two albuminous twisted cords which bind the yolk-bag of an egg to the lining membrane at the two ends of the shell, and keep it near the middle as it floats in the albumen, so that the cicatricula or germinating point is always uppermost, and consequently nearest the source of heat during the process of incubation. Also called ''pullet-sperm'' and ''treadle.''—'''3.''' Same as ''chalazion.''\n\n'''chalazal''' (ka-lā′za̤l), ''a.'' [< ''chalaza'' + ''-al.''] Of or pertaining to a chalaza; containing the cha-",
+   "c2s4": "laza.\n\n¶\n'''chalaze''' (ka-lāz′), ''n.'' [= F. ''chalaze'', < NL. ''chalaza'': see ''chalaza''.] A chalaza.\n\n'''chalazia''', ''n.'' Plural of ''chalazion''.\n\n'''chalaziferous''' (kal-ạ-zif′e-rus), ''a.'' [= F. ''chalazifère'', < NL. ''chalăza'', q. v., + L. ''ferre'' = E. ''bear''<sup>1</sup>.] Bearing chalazæ: applied to the layers of condensed albumen surrounding the yolk of an egg, which when twisted into strings form the chalazæ.\n{{smaller block|The first deposit upon the yelk-ball consists of a layer of dense and somewhat tenacious albumen, called the ''chala-''}}",
+   "c3s1": "{{smaller block|''ziferous'' membrane. . . . As the egg is urged along by the peristaltic action of the tube [oviduct], it acquires a rotation about the axis of the tube; the successive layers of soft albumen it receives are deposited somewhat spirally; and the ''chalaziferous'' membrane is drawn out into threads at opposite poles of the egg.\n{{right|''Coues'', Key to N. A. Birds, p. 222.}}}}\n\n¶\n'''chalazion, chalazium''' (ka-lā′zi-on, -um), ''n.''; pl. ''chalazia'' (-ä̤). [NL., < Gr. χαλάζιον, dim. of χάλαζα, a sty: see ''chalaza''.] In ''pathol.'', a transparent swelling on the eyelid, due to inflammation of a Meibomian gland with obstruction of its duct. Also ''chalaza''.\n\n'''chalcanthite''' (kal-kan′thīt), ''n.'' [< L. ''chalcanthum'' (< Gr. χάλκανθον, a solution of blue vitriol, sulphate of copper, < χαλκός, copper, + ἄνθος, a flower; cf. the origin of ''copperas'') + ''-ite''<sup>2</sup>.] Native copper sulphate or blue vitriol. Also called ''cyanosite''.\n\n'''Chalcedonian'''<sup>1</sup> (kal-sē-dō′ni-an), ''a.'' [< L. ''Chalcedonius'' + ''-an''.] Of or pertaining to Chalcedon, a city of Bithynia, opposite Constantinople, or to the council held there and its teachings.—{{smaller|'''Chalcedonian Council,''' the fourth ecumenical council, held at Chalcedon {{sc|a. d.}} 451, which condemned Eutychianism, and gave distinct expression to the doctrine of the inseparable union, without mutation or confusion, of two perfect and complete natures, divine and human, in the one person of Christ. This council also conferred high privileges on the see of Constantinople, confirming and extending those given by the second ecumenical council, and putting it nearly on an equality with the see of Rome.}}\n\n'''chalcedonian'''<sup>2</sup> (kal-sẹ̄-dō′ni-a̤n), ''a.'' Same as ''chalcedonic''.\n\n'''chalcedonic''' (kal-sẹ̄-don′ik), ''a.'' [< ''chalcedony'' + ''-ic''.] Pertaining to or having the nature or",
+   "c3s2": "appearance of chalcedony. Also spelled ''calcedonic.''\n{{smaller block|Many pines [fossils] have wood well preserved; others are completely silicified and ''chalcedonic.'' {{right|''Science'', IV. 73.}}}}\n\n¶\n'''chalcedonous''' (kal-sed′ọ̄-nus), ''a.'' [< ''chalcedony'' + ''-ous.''] Having the character or appearance of chalcedony.\n\n'''chalcedony''' (kal-sed′ọ̄-ni or kal′sẹ̄-dọ̄-ni), ''n.'' [Altered, with immediate ref. to the L., from ME. ''calcidoine'', ''cassidoine'', ''cassedony'' (> E. ''cassidony''<sup>1</sup>), < OF. ''calcedoine'', F. ''calcédoine'' = Sp. It. ''calcedonia'' = Pg. ''chalcedonia'', < L. ''chalcedonius'' (prop. adj. ‘of Chalcedon’), chalcedony, < Gr. χαλκηδών, a precious stone found at Chalcedon, Χαλκηδών, an ancient Greek town in Asia Minor nearly opposite to Byzantium or Constantinople.] A cryptocrystalline variety of quartz, resembling in color milk diluted with water, and more or less clouded or opaque with veins, circles, or spots. {{smaller|It is used in jewelry. There are several varieties, as common chalcedony, chrysoprase, sard, and sardonyx. Also called ''white agate.'' Also spelled ''calcedony.'' See cut under ''botryoid.''}}\n{{smaller block|<poem>Above was had a knightly armed kyng,\nOff ''cassedony'' will formed and made.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 4510.}}}}\n\n'''Chalcedony cement.''' {{smaller|See ''cement.''}}\n\n'''chalcedonyx''' (kal-sed′ọ̄-niks), ''n.'' [< ''chalced''(''ony'') + ''onyx.''] A variety of agate in which white and gray layers alternate. Also ''calcedonyx.''\n\n'''chalchihuitl''' (chal-chi-wētl′), ''n.'' [Mex.] A bluish-green turquoise found in New Mexico, highly prized as a gem by the aborigines.",
+   "c3s3": "¶\n\n'''chalcid''' (kal′sid), ''a.'' and ''n.'' Same as ''chalcidian''<sup>2</sup> and ''chalcidian''<sup>3</sup>.\n\n'''Chalcidæ''' (kal′si-dē), ''n. pl.'' Same as ''Chalcididæ''<sup>1</sup>.\n\n'''Chalcidea''' (kal-sid′ẹ̄-ä), ''n. pl.'' [NL., < ''Chalcis''<sup>2</sup> (''Chalcid-'') + ''-ea''.] A small group of existing ''Lacertilia''.\n\n'''Chalcides''' (kal′si-dēz), ''n.'' [NL., taken as sing., prop. pl. of L. ''chalcis'', < Gr. χαλκίς, a kind of lizard: see ''Chalcis''<sup>2</sup>.] The typical genus of lizards of the family ''Chalcididæ''.\n\n'''Chalcidian'''<sup>1</sup> (kal-sid′i-ạn), ''a.'' and ''n.'' [< L. ''Chalcis'' (''Chalcid-''), Gr. Χαλκίς (Χαλκιδ-) + ''-ian''.] '''I.''' ''a.'' Pertaining or relating to Chalcis, the chief city of the Greek island sometimes called Egripo and Negropont, but now bearing its ancient name Eubœa.\n{{smaller block|The alphabet used by the Romans is identical with that of the ''Chalcidian'' colonies in southern Italy and Sicily.\n{{right|''Encyc. Brit.'', XIII. 125.}}}}\n\n'''II.''' ''n.'' A native or an inhabitant of Chalcis.\n\n'''chalcidian'''<sup>2</sup> (kal-sid′i-ạn), ''a.'' and ''n.'' [< ''Chalcis''<sup>1</sup> (''Chalcid-'') + ''-ian''.] '''I.''' ''a.'' Belonging to or having the characters of the insects called ''Chalcididæ''. See ''Chalcididæ''<sup>1</sup>.\n{{smaller block|The male insect is unknown, two insects mistaken for it being, according to Planchon, parasitic hymenoptera of the ''chalcidian'' group, living in the kermes grains.\n{{right|''Encyc. Brit.'', XIV. 49.}}}}\n\n'''II.''' ''n.'' An insect of the family ''Chalcididæ''.",
+   "c3s4": "Also ''chalcid.''"
+  },
+  "figure_files": {
+   "c2f1": "century v02 p0043 c2f1.png",
+   "c2f2": "century v02 p0043 c2f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1191,
+     737,
+     1571,
+     1480
+    ],
+    "caption": [
+     1336,
+     1108,
+     1425,
+     1130
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1185,
+     699,
+     1384,
+     1097
+    ]
+   },
+   {
+    "box": [
+     1191,
+     794,
+     1571,
+     1532
+    ],
+    "caption": [
+     1189,
+     1540,
+     1579,
+     1608
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1185,
+     1144,
+     1389,
+     1537
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5662,
+    "output_tokens": 160,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12106,
+    "output_tokens": 10873,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c2f1": "right",
+   "c2f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|chair|911|chalcidian}}</noinclude>{{smaller|office itself; especially, the office of a professor; a professorship: as, to hold the ''chair'' of logic or divinity; to found a ''chair'' in a university. [In the medieval universities the lecturer alone sat in a chair, and the hearers on the rushes.]}}\n\n<poem>The ''chairs'' of justice\nSupplied with worthy men.</poem>\n{{smaller block|{{right|''Shak.'', Cor., iii. 3.}}}}\n\n{{smaller block|Nor does it follow, even when a ''chair'' is founded in connection with a well-known institution, that it has either a salary or an occupant. {{right|''O. W. Holmes'', Med. Essays, p. 87.}}}}\n\n{{smaller|(''b'') The incumbent of a seat of authority; a professor or the like; now, specifically, the chairman or presiding officer of an assemblage: as, to address or support the ''chair''.}}\n\n{{smaller block|Let our universities, my Lord, no longer remaine thus silent. . . . Let it not be said, your ''Chaires'' take no notice of a more pernicious plot than any that yet has alarm’d us. {{right|''Evelyn'', To the Bishop of Oxford.}}}}\n\n'''3.''' One of four conventions connected with the eisteddfod of Wales, in which bardic matters are discussed and disciples trained in preparation for the great gorsedd or assembly.\n\n{{smaller block|The great day of the Eisteddfod is the ''chair'' day — usually the third or last day — the grand event of the Eisteddfod being the adjudication on the ''chair'' subject and the chairing and investiture of the fortunate winner.\n{{right|''Encyc. Brit.'', VII. 792.}}}}\n\n'''4†.''' A sedan-chair.\n\n<poem>Think what an equipage thou hast in air,\nAnd view with scorn two pages and a ''chair''.</poem>\n{{smaller block|{{right|''Pope'', R. of the L., i. 46.}}}}\n\n'''5†.''' A two-wheeled carriage drawn by one horse; a chaise; a gig.\n\n<poem>E’en kings might quit their state to share\nContentment and a one-horse ''chair''.</poem>\n{{smaller block|{{right|''T. Warton'', Phaeton.}}}}\n\n'''6.''' One of the iron blocks forming a kind of clutch by which, according to a common English system, the rails in a railroad are supported and secured to the sleepers or ties. A ''joint-chair'' is a chair that secures the connection of two rails at their ends.{{smaller|—'''Bath chair,''' an invalid’s chair on wheels, intended to be pushed along by an attendant: so called from Bath in England, where invalids are conveyed to the springs in such chairs.—'''Cane chair.''' See ''cane''<sup>1</sup>.—'''Chair of St. Peter,''' the see of Rome, or the office of the papacy: so called from the tradition that St. Peter was the first bishop of Rome, and hence the founder of the papacy.—'''Chair of state,''' a throne; the seat or dignity of any chief executive: as, Washington was unanimously called to the ''chair of state''.—'''Curule chair.''' See ''curule''.—'''Easy chair.''' See ''easy-chair''.—'''Folding chair,''' a chair having the seat, legs, and back hinged and jointed in various ways, so that it can be folded up into a small space when not in use; a camp-chair; also, a sea-chair.—'''Oculist’s chair.''' See ''oculist''.—'''St. Peter’s Chair,''' the name of two Roman Catholic festivals, held on February 22d and January 18th, in celebration of St. Peter’s traditional founding of the episcopacies of Antioch and of Rome on those dates respectively.—'''Windsor chair.''' (''a'') A kind of strong, plain, polished chair, made entirely of wood.}}\n{{smaller block|He got up from his large wooden-seated ''windsor-chair.''\n{{right|''Dickens.''}}}}\n{{smaller|(''b'') A sort of low wheeled carriage.}}\n\n'''chair''' (chãr), ''v. t.''   [< ''chair'', ''n.'']   '''1.''' To place or carry in a chair; especially, carry publicly in a chair in triumph.\n{{smaller block|The day the member was ''chaired'' several men in Coningsby’s rooms were talking over their triumph.\n{{right|''Disraeli'', Coningsby, v. 2.}}}}\n'''2.''' To place in a chair of office; install; enthrone.\n{{smaller block|He took a big, grizzled, docile-looking fellow patronizingly by the arm . . . and ''chaired'' him on a large cylinder-head.\n{{right|''T. Winthrop'', Love and Skates.}}}}\n\n'''chair-bearer''' (chãr′bãr″ėr), ''n.'' Same as ''chairman'', 2.\n\n'''chair-bed''' (chãr′bed), ''n.'' Same as ''bed-chair.''\n\n'''chair-bolt''' (chãr′bōlt), ''n.'' A screw-bolt used for fastening a railroad-chair to the sleeper or tie. [Seldom used in the United States.]\n\n'''chair-days''' (chãr′dāz), ''n. pl.'' The evening of life; the time of repose for old age. [Poetical and rare.]\n{{smaller block|<poem>In thy reverence, and thy ''chair-days'', thus\nTo die in ruffian battle.</poem>\n{{right|''Shak.'', 2 Hen. VI., v. 2.}}}}\n\n'''chairman''' (chãr′mạn), ''n.''; pl. ''chairmen'' (-men). '''1.''' The presiding officer of an assembly, association, company, committee, or public meeting.—'''2.''' One who assists in carrying a sedan-chair.   ''Prior.'' Also called ''chair-bearer.''\n\n'''chairmanship''' (chãr′mạn-ship), ''n.'' The office of a chairman or presiding officer, as of a committee or board; the performance of the duties of a chairman.\n{{smaller block|A great meeting was held in the Town Hall, under Mr. Carter’s ''chairmanship.''\n{{right|''R. J. Hinton'', Eng. Radical Leaders, p. 94.}}}}\n\n'''chair-organ''' (chãr′ôr″ga̤n), ''n.'' A choir-organ.\n{{smaller block|The word is supposed to be suggested by ''choir-organ'', with reference to the frequent location of the choir-organ directly behind the organist’s seat.}}\n\n'''chair-rail''' (chãr′rāl), ''n.'' In ''carp.'', a board or plate of wood fastened to a wall at the proper height to prevent the plastering from being injured by the backs of chairs.\n\n'''chair-web''' (chãr′web), ''n.'' A scroll-saw.   ''E. H. Knight.''\n\n'''chaise''' (shāz), ''n.''   [F.; a variant of ''chaire'', a chair: see ''chair''. In the 16th century the Parisians in many words substituted the sound of ''z'' for that of ''r'', and in this case, as a distinct meaning was attached to each form, the modification was adopted as a new word.]   '''1.''' Properly, a two-wheeled carriage for two persons, drawn by one horse, and generally furnished with a hood or top that may be let down. In dialectal speech often ''shay''.—'''2.''' A four-wheeled pleasure-carriage drawn by two or more horses.\n{{smaller block|<poem>Within the low-wheel’d ''chaise'',\nHer mother trundled to the gate\nBehind the dappled grays.</poem>\n{{right|''Tennyson'', Talking Oak.}}}}\n\n'''3.''' [< F. ''chaise'', a chair, from the representation on the coin of the king seated on his throne.] A French gold coin first issued by Louis IX. in the thirteenth century. {{smaller|It was equal to about three United States gold dollars. The specimen illustrated weighs about 73 grains. Chaises were also coined in England in the reign of Edward III.}} {{img float|file=century v02 p0043 c2f1.png|width=141px|align=right|cap={{smaller|Obverse.}}}}\n\n'''chaisel†''', ''n.''   [ME., also ''chaysel'', ''cheisel'', ''cheysel'', < OF. ''chaisel'', ''chainsil'', ''cheinsil'', also ''chamsil'' (> ME. ''chaunsel''), assibilated forms of ''cainsil'', {{img float|file=century v02 p0043 c2f2.png|width=130px|align=right|cap={{smaller|Reverse. Chaise of Philip VI., British Museum. (Size of the original.)}}}} ''camsil'' = Pr. ''cansil'', ''camsil'', < ML. ''camisile'', < ''camisa'', a shirt, camis: see ''camis'' and ''chemise''.]   A fine linen used in the middle ages.\n\n'''chaitya''' (chīt′yä̤), ''n.''   [Skt. ''chaitya'', any large tree in a village held in peculiar sanctity, an altar, a monument, a Buddhist temple.]   Among Buddhists, a place or an object deserving of worship or reverence. {{smaller|Specifically — (''a'') A place rendered sacred by association with a Buddha, such as the spot where he was born, or attained Buddhaship, or entered into Nirvana, etc. (''b'') A relic belonging to a Buddha, such as a tooth, his girdle, alms-bowl, etc. (''c'') A temple, pagoda, dagoba, shrine, etc., erected in honor of a Buddha or an Arhat, or to contain relics.}}\n\n'''chaja''' (chā′jä̤), ''n.'' A name of the crested screamer, ''Chauna chavaria.'' Also ''chaha.''\n\n'''chaka''' (cha′kä̤), ''n.'' Same as ''chaca'', 2.\n\n'''chaki''' (chä′ki), ''n.'' Cotton and silk piece-goods made in Egypt.\n\n'''chalandre†''', ''n.'' An obsolete form of ''calandra.''\n\n'''chalastic''' (ka-las′tik), ''a.'' and ''n.''   [= F. ''chalastique'', < Gr. χαλαστικός, making supple, laxative, < *χαλαστός, verbal adj. of χαλᾶν, let down, loosen, relax, slacken.]   '''I.''' ''a.'' Having the property of removing stiffness in the fibers of the body; relaxing; emollient.\n\n'''II.†''' ''n.'' A relaxing or emollient medicine; also, a laxative.\n\n'''chalaza''' (ka-lā′zä̤), ''n.''; pl. ''chalazæ'' (-zē).   [< NL. ''chalaza'', < Gr. χάλαζα, hail, a hailstone, a pimple, a tubercle.]   '''1.''' In ''bot.'', that part of the ovule or seed where the integuments cohere with each other and with the nucleus. It is the true base of the seed, but corresponds to the hilum or scar only in some cases.—'''2.''' In ''zoöl.'', one of the two albuminous twisted cords which bind the yolk-bag of an egg to the lining membrane at the two ends of the shell, and keep it near the middle as it floats in the albumen, so that the cicatricula or germinating point is always uppermost, and consequently nearest the source of heat during the process of incubation. Also called ''pullet-sperm'' and ''treadle.''—'''3.''' Same as ''chalazion.''\n\n'''chalazal''' (ka-lā′za̤l), ''a.''   [< ''chalaza'' + ''-al.'']   Of or pertaining to a chalaza; containing the chalaza.\n\n'''chalaze''' (ka-lāz′), ''n.''   [= F. ''chalaze'', < NL. ''chalaza'': see ''chalaza''.]   A chalaza.\n\n'''chalazia''', ''n.'' Plural of ''chalazion''.\n\n'''chalaziferous''' (kal-ạ-zif′e-rus), ''a.''   [= F. ''chalazifère'', < NL. ''chalăza'', q. v., + L. ''ferre'' = E. ''bear''<sup>1</sup>.]   Bearing chalazæ: applied to the layers of condensed albumen surrounding the yolk of an egg, which when twisted into strings form the chalazæ.\n{{smaller block|The first deposit upon the yelk-ball consists of a layer of dense and somewhat tenacious albumen, called the ''chalaziferous'' membrane. . . . As the egg is urged along by the peristaltic action of the tube [oviduct], it acquires a rotation about the axis of the tube; the successive layers of soft albumen it receives are deposited somewhat spirally; and the ''chalaziferous'' membrane is drawn out into threads at opposite poles of the egg.\n{{right|''Coues'', Key to N. A. Birds, p. 222.}}}}\n\n'''chalazion, chalazium''' (ka-lā′zi-on, -um), ''n.''; pl. ''chalazia'' (-ä̤).   [NL., < Gr. χαλάζιον, dim. of χάλαζα, a sty: see ''chalaza''.]   In ''pathol.'', a transparent swelling on the eyelid, due to inflammation of a Meibomian gland with obstruction of its duct. Also ''chalaza''.\n\n'''chalcanthite''' (kal-kan′thīt), ''n.''   [< L. ''chalcanthum'' (< Gr. χάλκανθον, a solution of blue vitriol, sulphate of copper, < χαλκός, copper, + ἄνθος, a flower; cf. the origin of ''copperas'') + ''-ite''<sup>2</sup>.]   Native copper sulphate or blue vitriol. Also called ''cyanosite''.\n\n'''Chalcedonian'''<sup>1</sup> (kal-sē-dō′ni-an), ''a.''   [< L. ''Chalcedonius'' + ''-an''.]   Of or pertaining to Chalcedon, a city of Bithynia, opposite Constantinople, or to the council held there and its teachings.—{{smaller|'''Chalcedonian Council,''' the fourth ecumenical council, held at Chalcedon {{sc|a. d.}} 451, which condemned Eutychianism, and gave distinct expression to the doctrine of the inseparable union, without mutation or confusion, of two perfect and complete natures, divine and human, in the one person of Christ. This council also conferred high privileges on the see of Constantinople, confirming and extending those given by the second ecumenical council, and putting it nearly on an equality with the see of Rome.}}\n\n'''chalcedonian'''<sup>2</sup> (kal-sẹ̄-dō′ni-a̤n), ''a.'' Same as ''chalcedonic''.\n\n'''chalcedonic''' (kal-sẹ̄-don′ik), ''a.''   [< ''chalcedony'' + ''-ic''.]   Pertaining to or having the nature or appearance of chalcedony. Also spelled ''calcedonic.''\n{{smaller block|Many pines [fossils] have wood well preserved; others are completely silicified and ''chalcedonic.'' {{right|''Science'', IV. 73.}}}}\n\n'''chalcedonous''' (kal-sed′ọ̄-nus), ''a.''   [< ''chalcedony'' + ''-ous.'']   Having the character or appearance of chalcedony.\n\n'''chalcedony''' (kal-sed′ọ̄-ni or kal′sẹ̄-dọ̄-ni), ''n.''   [Altered, with immediate ref. to the L., from ME. ''calcidoine'', ''cassidoine'', ''cassedony'' (> E. ''cassidony''<sup>1</sup>), < OF. ''calcedoine'', F. ''calcédoine'' = Sp. It. ''calcedonia'' = Pg. ''chalcedonia'', < L. ''chalcedonius'' (prop. adj. ‘of Chalcedon’), chalcedony, < Gr. χαλκηδών, a precious stone found at Chalcedon, Χαλκηδών, an ancient Greek town in Asia Minor nearly opposite to Byzantium or Constantinople.]   A cryptocrystalline variety of quartz, resembling in color milk diluted with water, and more or less clouded or opaque with veins, circles, or spots. {{smaller|It is used in jewelry. There are several varieties, as common chalcedony, chrysoprase, sard, and sardonyx. Also called ''white agate.'' Also spelled ''calcedony.'' See cut under ''botryoid.''}}\n{{smaller block|<poem>Above was had a knightly armed kyng,\nOff ''cassedony'' will formed and made.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 4510.}}}}\n\n'''Chalcedony cement.''' {{smaller|See ''cement.''}}\n\n'''chalcedonyx''' (kal-sed′ọ̄-niks), ''n.''   [< ''chalced''(''ony'') + ''onyx.'']   A variety of agate in which white and gray layers alternate. Also ''calcedonyx.''\n\n'''chalchihuitl''' (chal-chi-wētl′), ''n.''   [Mex.]   A bluish-green turquoise found in New Mexico, highly prized as a gem by the aborigines.\n\n'''chalcid''' (kal′sid), ''a.'' and ''n.'' Same as ''chalcidian''<sup>2</sup> and ''chalcidian''<sup>3</sup>.\n\n'''Chalcidæ''' (kal′si-dē), ''n. pl.'' Same as ''Chalcididæ''<sup>1</sup>.\n\n'''Chalcidea''' (kal-sid′ẹ̄-ä), ''n. pl.''   [NL., < ''Chalcis''<sup>2</sup> (''Chalcid-'') + ''-ea''.]   A small group of existing ''Lacertilia''.\n\n'''Chalcides''' (kal′si-dēz), ''n.''   [NL., taken as sing., prop. pl. of L. ''chalcis'', < Gr. χαλκίς, a kind of lizard: see ''Chalcis''<sup>2</sup>.]   The typical genus of lizards of the family ''Chalcididæ''.\n\n'''Chalcidian'''<sup>1</sup> (kal-sid′i-ạn), ''a.'' and ''n.''   [< L. ''Chalcis'' (''Chalcid-''), Gr. Χαλκίς (Χαλκιδ-) + ''-ian''.]   '''I.''' ''a.'' Pertaining or relating to Chalcis, the chief city of the Greek island sometimes called Egripo and Negropont, but now bearing its ancient name Eubœa.\n{{smaller block|The alphabet used by the Romans is identical with that of the ''Chalcidian'' colonies in southern Italy and Sicily.\n{{right|''Encyc. Brit.'', XIII. 125.}}}}\n\n'''II.''' ''n.'' A native or an inhabitant of Chalcis.\n\n'''chalcidian'''<sup>2</sup> (kal-sid′i-ạn), ''a.'' and ''n.''   [< ''Chalcis''<sup>1</sup> (''Chalcid-'') + ''-ian''.]   '''I.''' ''a.'' Belonging to or having the characters of the insects called ''Chalcididæ''. See ''Chalcididæ''<sup>1</sup>.\n{{smaller block|The male insect is unknown, two insects mistaken for it being, according to Planchon, parasitic hymenoptera of the ''chalcidian'' group, living in the kermes grains.\n{{right|''Encyc. Brit.'', XIV. 49.}}}}\n\n'''II.''' ''n.'' An insect of the family ''Chalcididæ''. Also ''chalcid.''<noinclude><references/></noinclude>"
+}

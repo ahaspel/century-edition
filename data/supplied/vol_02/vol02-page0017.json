@@ -1,0 +1,309 @@
+{
+ "volume": 2,
+ "page_number": 17,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n16.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n16.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 868,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     144,
+     2353,
+     190
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     190,
+     869,
+     779
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     779,
+     869,
+     1817
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1817,
+     869,
+     2905
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2905,
+     869,
+     3312
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     186,
+     1611,
+     908
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     908,
+     1611,
+     1908
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     1908,
+     1611,
+     2360
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     869,
+     2360,
+     1611,
+     3312
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     882,
+     2360,
+     1611,
+     3028
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     180,
+     2353,
+     1210
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     2003,
+     516,
+     2353,
+     664
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     1210,
+     2353,
+     2289
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1643,
+     1204,
+     2325,
+     1518
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     2289,
+     2353,
+     3312
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|center|885|center-rail}}",
+   "c1s1": "line of battle, or between the weather and lee divisions in the order of sailing.—'''9.''' In ''marksmanship'': (''a'') The part of a target next the bull’s-eye. Hence—(''b'') A shot striking the target within the circle or square next the bull’s-eye. —'''10.''' The title given to the leaders of the organization of Fenians. {{smaller|The ''head center'' is at the head of the whole, and he has under him various subordinates named ''district centers'', etc.}}\n'''11.''' In the French and some other legislative assemblies, the name given to the group of deputies who hold moderate views, intermediate between the ''Right'', or conservatives, and the ''Left'', of which the extreme is the radical party. {{smaller|In the German Reichstag and the Prussian Landtag the Center consists of the Ultramontane party. [Usually with a capital letter.]}}\n'''12.''' (''a'') The mean position of a figure or system: as, the ''center'' of mass or of inertia. (See",
+   "c1s2": "below.) (''b'') A point such that, if the whole mass considered were concentrated there, some important result would remain unchanged: as, the ''center'' of gravity.{{smaller|—'''Center of a bastion.''' See ''bastion.'' —'''Center of a curve,''' formerly, the point where two diameters concur; now, a point such that every radius vector from it to the curve is accompanied by an equal and opposite one.—'''Center of a dial,''' the point from which the hour-lines radiate.—'''Center of a door,''' the pivots on which the door turns.—'''Center of a flat pencil,''' of rays, the point from which the lines of the pencil radiate.—'''Center of an involution,''' a point, O, such that, if A and B be any pair of corresponding points of the involution, OA × OB is constant.—'''Center of a sheaf,''' the point through which all the lines or planes of the sheaf pass.—'''Center of attraction,''' an attracting point, whether fixed or movable.—'''Center of buoyancy.''' Same as ''center of displacement.''—'''Center of cavity,''' a metacenter (which see).—'''Center of collineation.''' Same as ''center of perspective.''—'''Center of conversion.''' See ''conversion.''—'''Center of curvature''' of a plane curve at any point, or '''center of absolute curvature''' of a twisted curve, the center of the osculating circle. —'''Center of displacement''' or '''of buoyancy,''' the center of mass of the water displaced by a ship or other floating body.—'''Center of effort,''' a point on the sails of a vessel the impingement upon which of the whole force of the wind produces the same effect as that caused by the wind when uniformly distributed on the system of sails. Also called ''center-velic'' and ''velic point.''—'''Center of equilibrium,''' of bodies immersed in a fluid, a point such that, if the system were suspended from it, the whole would remain in equilibrium.—'''Center of figure,''' a point whose distance from every plane equals the average distance of the whole figure from the same plane.—'''Center of force,''' an attracting or repelling point.—'''Center of friction,''' of a body resting on a base and turning round a vertical axis, a point on the base at such a distance from the axis of rotation that, if the mass of the body were concentrated there while it continued to revolve about the same axis, the retardation would be the same as in the actual case.—'''Center of'''}}",
+   "c1s3": "{{smaller|'''gravity,''' a point such that, if the whole mass of the body were concentrated there, the attraction of gravity would remain unchanged. Originally and still often used for ''center of mass'' and for ''center of figure.''—'''Center of gyration.''' See ''gyration.''—'''Center of homology.''' Same as ''center of perspective.''—'''Center of inertia,''' that point in a body which is so situated that the force requisite for producing motion in the body, or bringing it to rest, is equivalent to a single force applied at this point. It is coincident with the ''center of mass.''—'''Center of magnitude,''' that point in a body which is equally distant from all the similar external parts of it. In the regular solids this part coincides with the center of gravity.—'''Center of mass,''' of a material system, a point whose distance from every plane is equal to the average distance of the whole mass from the same plane. This is commonly, but inconveniently, called the ''center of gravity'' (which see, above).—'''Center of mean distances,''' of points on a right line, such a point on the line that the algebraic sum of its distances from the former points vanishes.—'''Center of motion,''' a point which remains at rest while all the other parts of a body move round it.—'''Center of oscillation,''' a point in a pendulum such that, if the whole mass of the pendulum were concentrated there, the time of oscillation would remain unchanged. It coincides with the ''center of percussion.''—'''Center of ossification.''' See ''ossification.''—'''Center of percussion,''' of a body rotating about an axis, a point such that, if part of the mass were concentrated there and the remainder on the axis, the statical moment of the weight and the moment of inertia would be the same as in the actual case.—'''Center of perspective,''' the point which is collinear with every pair of corresponding points of two figures in perspective. Also called ''center of collineation'' and ''center of homology.''—'''Center of principal curvature,''' of a surface, the centers of the maximum or minimum osculating circles at any point.—'''Center of projection,''' a point from which are projected right lines to every point of a figure, and planes to every line of the figure.—'''Center of resistance,''' of a joint, the point where the resultant stress traverses the joint.—'''Center of similarity''' or '''similitude,''' of two loci, a point from which the radii vectores to the two loci in the same direction are in a constant ratio; the vertex of a cone of which two similar and simi-}}",
+   "c1s4": "{{smaller|larly placed figures are sections.—'''Center of spherical curvature,''' the center of the osculating sphere of a twisted curve.—'''Center of stress''' or '''of pressure,''' in any surface, the point where the resultant stress traverses the surface.—'''Center of symmetry,''' a point which bisects the distance between any two corresponding points of a figure having the requisite kind of symmetry.—'''Center of the harmonic mean.''' See ''harmonic.''—'''Equation of the center.''' See ''equation.''—'''General center,''' the old name for that which is now called the ''center of a curve.''—'''Harmonic center of the ''n''th order.''' See ''harmonic.''—'''Instantaneous center of rolling,''' the point of contact.—'''Nervous centers.''' See ''nervous.''—'''Phonocamptic center,''' a virtual focus of sound.—'''Surface of centers,''' the locus of the centers of principal curvature of a given surface.}}='''Syn.''' ''Midst,'' etc. See ''middle, n.''",
+   "c2s1": "¶\n'''center<sup>1</sup>, centre<sup>1</sup>''' (sen′tėr), ''v.''; pret. and pp. ''centered'' or ''centred'', ppr. ''centering'' or ''centring''. [< ''center''<sup>1</sup>, ''centre''<sup>1</sup>, ''n.''] '''I.''' ''trans.'' '''1.''' To place on a center; fix on a central point.\n{{smaller block|<poem>One foot he ''centred'', and the other turn’d\nRound through the vast profundity obscure.</poem>\n{{right|''Milton'', P. L., vii. 228.}}}}\n\n'''2.''' To collect to a point.\n{{smaller block|Thy joys are ''centred'' all in me alone. {{right|''Prior.''}}}}\n\n'''II.''' ''intrans.'' '''1.''' To be placed in a center or in the middle.\n{{smaller block|<poem>As God in heaven\nIs centre, yet extends to all; so thou [earth],\n''Centring'', receiv’st from all those orbs.</poem>\n{{right|''Milton'', P. L., ix. 109.}}}}\n\n'''2.''' To meet or be collected in one point; be concentrated or united in or about a focus, literally or figuratively.\n{{smaller block|Our hopes must ''centre'' on ourselves alone. {{right|''Dryden.''}}\nLife’s choicest blessings ''centre'' all in home. {{right|''Cowper.''}}\nReligion is not an exclusive impulse. It does not grow from an emotion that is ''centred'' wholly upon God and seeks no other object. {{right|''Channing'', Perfect Life, p. 5.}}}}",
+   "c2s2": "¶\n'''center<sup>2</sup>, centre<sup>2</sup>''' (sen′tėr), ''n.'' [Also formerly ''centry''; a modification, in simulation of ''center''<sup>1</sup> (with which the word is now confused), of the earlier ''cinter'', ''cintre'', < ME. ''cynter'', < OF. ''cintre'', F. ''cintre'', “a centry or mould for an arch, the frame of wood whereon it is built, and whereby it is upheld in building” (Cotgrave), mod. F. ''cintre'', center, centering, an arch, semicircle (ML. ''cintrum'', ''cintorium''), = Cat. ''cindria'' = Sp. ''cimbra'', formerly also ''cimbria'', = It. ''centina'', a center, centering, frame for arch-work; from the verb, F. ''cintrer'' = Sp. ''cimbrar'' = It. ''centinare'', arch, < ML. *''cincturare'', girdle, inclose as with a girdle, < ''cinctura'', OF. ''ceinture'', ''cinture'', a girdle: see ''ceinture'', ''cincture''. By the confusion with ''center''<sup>1</sup> (L. ''centrum''), and for other reasons, the word has suffered unusual changes of form. Cf. ''centering''<sup>2</sup>.] An arched frame on which the arch of a bridge or any vaulted work is supported during its construction: same as ''centering''<sup>2</sup>.\n{{smaller block|''Cynter'' or [read ''of''] masunry [var. ''cyynt'' of masonrye], cintorium.\n{{right|''Prompt. Parv.'', p. 78.}}}}\n\n'''center-bar''' (sen′tėr-bär), ''n.'' In a drilling- or boring-machine, an arbor to which the cutting-tools are made fast; a boring-bar.\n\n'''center-bit''' (sen′tėr-bit), ''n.'' A carpenters’ boring-tool, having a central point or pivot and two wings, called a scriber, or vertical cutting edge for severing the fibers in a circular path, and a router, which cuts horizontally and removes the wood within the circle of the scriber.",
+   "c2s3": "See ''bit''<sup>1</sup>, 5.—{{smaller|'''Plug center-bit,''' a modified form of the ordinary center-bit, in which the center-point or -pin is enlarged into a stout cylindrical plug, which may exactly fill a hole previously bored, and guide the tool in the process of cutting out a cylindrical countersink around this, as, for example, to receive the head of a screw-bolt.}}\n\n'''center-block''' (sen′tėr-blok), ''n.'' A wooden block put under the center-plate of a car-truck to raise it to the required height.\n\n'''center-board''' (sen′tėr-bōrd), ''n.'' A shifting keel passing through a slot in a boat’s bottom and swinging on a pin at the forward lower corner. {{smaller|It is capable of being hoisted or lowered in a vertical casing or well. When lowered below the boat’s bottom, it acts as a projecting keel; and when triced up}}",
+   "c2s4": "[[FIGURE]]\n{{c|{{smaller|''A'', center-board up; ''a'', center-board down; ''B'', center-board trunk.}}}}\n{{smaller block|by a tackle at the after end, it is completely housed within the boat, reducing her draft to that of the keel proper. In England often called ''drop-keel.'' The center-board is a characteristic feature of the racing-craft of the United States, constituting a peculiar type in yachts and cat-boats.}}\n\n'''center-chisel''' (sen′tėr-chiz″el), ''n.'' A cold-chisel with a sharp point, used for marking the center of work in boring metals.",
+   "c3s1": "¶\n'''center-chuck''' (sen′tėr-chuk), ''n.'' A chuck which can be screwed on the mandrel of a lathe, and has a hardened steel cone or center fixed in it; also, a projecting arm or driver.\n\n'''center-drill''' (sen′tėr-dril), ''n.'' A small drill used for making a short hole in the ends of a shaft about to be turned, for the entrance of the lathe-centers.\n\n'''center-fire''' (sen′tėr-fīr), ''a.'' Having the primer or fulminate in the center of the base: opposed\n[[FIGURE]]\n{{c|{{smaller|Center-gage.}}}}\n{{c|{{smaller|At ''A'' is shown the manner of gaging the angle to which a lathe-center should be turned; at ''B'', the angle to which a screw-thread cutting-tool should be ground; and at ''C'', the correctness of the angle of a screw-thread already cut.}}}}\nto ''rim-fire:'' used of cartridges. Also ''central-fire.''\n\n'''center-gage''' (sen′tėr-gāj), ''n.'' A guide or gage used in centering work in a lathe.\n\n'''center-guide''' (sen′tėr-gīd), ''n.'' A channel or course for guiding the chain of a differential pulley.\n\n'''centering<sup>1</sup>''', '''centring<sup>1</sup>''' (sen′tėr-ing, -tring), ''n.'' [< ''center''<sup>1</sup>, ''centre''<sup>1</sup>, + ''-ing''<sup>1</sup>.] The act of focusing; specifically, the operation of bringing the centers of a set of lenses into line.\n\n'''centering<sup>2</sup>''', '''centring<sup>2</sup>''' (sen′tėr-ing, -tring), ''n.'' [< ''center''<sup>2</sup>, ''centre''<sup>2</sup>, + ''-ing''<sup>1</sup>.] The framing of timber by which an arch, as of a bridge or any vaulted work, is supported during its erection.\n{{smaller block|The centering of a bridge, like that of any other arch or vault, serves to keep the stones or voussoirs in position}}",
+   "c3s2": "[[FIGURE]]\n{{c|{{smaller|Centering, Waterloo Bridge, London.}}}}\n{{smaller|till they are keyed in, that is, fixed by the placing of the requisite number of stones in the center. The construction of the centering is a matter demanding the utmost care of the architect or builder. The removal of the wooden framework is called ''striking the centering'', and on this being done what is called the settlement of the arch takes place, the central voussoirs sinking a little, and those in the flanks rising. Also ''center'', ''centre'', and formerly ''cinter'', ''cintre''.}}\n{{smaller block|If a framework for the ''centring'' of the dome were to be built up from the ground, they stood aghast at the quantity of timber required for it.\n{{right|''C. E. Norton'', Church-building in Middle Ages, p. 244.}}}}\n{{smaller|'''Common centering,''' centering without a truss, but with merely a tie-beam.}}\n\n'''centering-tool''' (sen′tėr-ing-töl), ''n.'' A tool with a trumpet-shaped mouth into which the end of a shaft may be inserted, and the axis of which is occupied by a drill or punch, which may be driven forward to drill or punch a hole in the exact axial center of the shaft.\n\n'''center-lathe''' (sen′tėr-lāᴛ̵ʜ), ''n.'' '''1.''' A lathe in which the work is supported on centers, one, called the ''front'' or ''live center'', on the end of the mandrel in the head-stock, and the other, called the ''back'' or ''dead center'', on the axis in the",
+   "c3s3": "tail-stock, the latter being adjustable.—'''2.''' A lathe having two posts from which centers project and hold the work. {{smaller|It is driven by a band making one or more turns about it, and secured at its ends to a spring-bar above the lathe and a treadle below it. Also called ''pole-lathe.''}}\n\n'''center-mold''' (sen′tėr-mōld), ''n.'' A templet used in making circular stucco ornaments. {{smaller|It is pivoted at the center of the proposed figure and swept round over the plastic material, thus forming a figure according to the pattern used.}}\n\n'''centerpiece''' (sen′tėr-pēs), ''n.'' An ornament intended to be placed in the middle or center of something, as of a table, ceiling, or mantelshelf, or between other ornaments.\n{{smaller block|He might have missed a ''centre-piece'' or a choice wine-cooler.\n{{right|''Dickens.''}}}}\n\n'''center-pin''' (sen′tėr-pin), ''n.'' The pivot on which the needle of a compass oscillates.\n\n'''center-plate''' (sen′tėr-plāt), ''n.'' One of a pair of plates, usually made of cast-iron, which support a car-body on the center of a truck. ''Car-Builder’s Dict.''—'''Body center-plate.''' {{smaller|See ''body.''}}—'''Center-plate block.''' {{smaller|See ''block''<sup>1</sup>.}}\n\n'''center-punch''' (sen′tėr-punch), ''n.'' A tool consisting of a small piece of steel with a hardened point at one end, used for making an indentation, such as to mark the center of a hole to be drilled or a circle to be struck, or as a center of revolution in a lathe. Also called ''dot-punch'' and ''prick-punch.''\n\n'''center-rail''' (sen′tėr-rāl), ''n.'' In railways and tramways, a rail placed between the ordinary"
+  },
+  "figure_files": {
+   "c2f1": "century v02 p0017 c2f1.png",
+   "c3f1": "century v02 p0017 c3f1.png",
+   "c3f2": "century v02 p0017 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     2015,
+     528,
+     2341,
+     652
+    ],
+    "caption": [
+     2009,
+     670,
+     2342,
+     861
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2010,
+     440,
+     2343,
+     665
+    ]
+   },
+   {
+    "box": [
+     1655,
+     1216,
+     2313,
+     1506
+    ],
+    "caption": [
+     1789,
+     1525,
+     2179,
+     1551
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1632,
+     1204,
+     2343,
+     1517
+    ]
+   },
+   {
+    "box": [
+     894,
+     2372,
+     1608,
+     3016
+    ],
+    "caption": [
+     908,
+     3034,
+     1598,
+     3058
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     880,
+     2362,
+     1616,
+     3022
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    1,
+    0
+   ],
+   "3": [
+    2,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 6881,
+    "output_tokens": 262,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 10225,
+    "output_tokens": 8256,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|center|885|center-rail}}</noinclude>line of battle, or between the weather and lee divisions in the order of sailing.—'''9.''' In ''marksmanship'': (''a'') The part of a target next the bull’s-eye. Hence—(''b'') A shot striking the target within the circle or square next the bull’s-eye. —'''10.''' The title given to the leaders of the organization of Fenians. {{smaller|The ''head center'' is at the head of the whole, and he has under him various subordinates named ''district centers'', etc.}}\n'''11.''' In the French and some other legislative assemblies, the name given to the group of deputies who hold moderate views, intermediate between the ''Right'', or conservatives, and the ''Left'', of which the extreme is the radical party. {{smaller|In the German Reichstag and the Prussian Landtag the Center consists of the Ultramontane party. [Usually with a capital letter.]}}\n'''12.''' (''a'') The mean position of a figure or system: as, the ''center'' of mass or of inertia. (See below.) (''b'') A point such that, if the whole mass considered were concentrated there, some important result would remain unchanged: as, the ''center'' of gravity.{{smaller|—'''Center of a bastion.''' See ''bastion.'' —'''Center of a curve,''' formerly, the point where two diameters concur; now, a point such that every radius vector from it to the curve is accompanied by an equal and opposite one.—'''Center of a dial,''' the point from which the hour-lines radiate.—'''Center of a door,''' the pivots on which the door turns.—'''Center of a flat pencil,''' of rays, the point from which the lines of the pencil radiate.—'''Center of an involution,''' a point, O, such that, if A and B be any pair of corresponding points of the involution, OA × OB is constant.—'''Center of a sheaf,''' the point through which all the lines or planes of the sheaf pass.—'''Center of attraction,''' an attracting point, whether fixed or movable.—'''Center of buoyancy.''' Same as ''center of displacement.''—'''Center of cavity,''' a metacenter (which see).—'''Center of collineation.''' Same as ''center of perspective.''—'''Center of conversion.''' See ''conversion.''—'''Center of curvature''' of a plane curve at any point, or '''center of absolute curvature''' of a twisted curve, the center of the osculating circle. —'''Center of displacement''' or '''of buoyancy,''' the center of mass of the water displaced by a ship or other floating body.—'''Center of effort,''' a point on the sails of a vessel the impingement upon which of the whole force of the wind produces the same effect as that caused by the wind when uniformly distributed on the system of sails. Also called ''center-velic'' and ''velic point.''—'''Center of equilibrium,''' of bodies immersed in a fluid, a point such that, if the system were suspended from it, the whole would remain in equilibrium.—'''Center of figure,''' a point whose distance from every plane equals the average distance of the whole figure from the same plane.—'''Center of force,''' an attracting or repelling point.—'''Center of friction,''' of a body resting on a base and turning round a vertical axis, a point on the base at such a distance from the axis of rotation that, if the mass of the body were concentrated there while it continued to revolve about the same axis, the retardation would be the same as in the actual case.—'''Center of gravity,''' a point such that, if the whole mass of the body were concentrated there, the attraction of gravity would remain unchanged. Originally and still often used for ''center of mass'' and for ''center of figure.''—'''Center of gyration.''' See ''gyration.''—'''Center of homology.''' Same as ''center of perspective.''—'''Center of inertia,''' that point in a body which is so situated that the force requisite for producing motion in the body, or bringing it to rest, is equivalent to a single force applied at this point. It is coincident with the ''center of mass.''—'''Center of magnitude,''' that point in a body which is equally distant from all the similar external parts of it. In the regular solids this part coincides with the center of gravity.—'''Center of mass,''' of a material system, a point whose distance from every plane is equal to the average distance of the whole mass from the same plane. This is commonly, but inconveniently, called the ''center of gravity'' (which see, above).—'''Center of mean distances,''' of points on a right line, such a point on the line that the algebraic sum of its distances from the former points vanishes.—'''Center of motion,''' a point which remains at rest while all the other parts of a body move round it.—'''Center of oscillation,''' a point in a pendulum such that, if the whole mass of the pendulum were concentrated there, the time of oscillation would remain unchanged. It coincides with the ''center of percussion.''—'''Center of ossification.''' See ''ossification.''—'''Center of percussion,''' of a body rotating about an axis, a point such that, if part of the mass were concentrated there and the remainder on the axis, the statical moment of the weight and the moment of inertia would be the same as in the actual case.—'''Center of perspective,''' the point which is collinear with every pair of corresponding points of two figures in perspective. Also called ''center of collineation'' and ''center of homology.''—'''Center of principal curvature,''' of a surface, the centers of the maximum or minimum osculating circles at any point.—'''Center of projection,''' a point from which are projected right lines to every point of a figure, and planes to every line of the figure.—'''Center of resistance,''' of a joint, the point where the resultant stress traverses the joint.—'''Center of similarity''' or '''similitude,''' of two loci, a point from which the radii vectores to the two loci in the same direction are in a constant ratio; the vertex of a cone of which two similar and similarly placed figures are sections.—'''Center of spherical curvature,''' the center of the osculating sphere of a twisted curve.—'''Center of stress''' or '''of pressure,''' in any surface, the point where the resultant stress traverses the surface.—'''Center of symmetry,''' a point which bisects the distance between any two corresponding points of a figure having the requisite kind of symmetry.—'''Center of the harmonic mean.''' See ''harmonic.''—'''Equation of the center.''' See ''equation.''—'''General center,''' the old name for that which is now called the ''center of a curve.''—'''Harmonic center of the ''n''th order.''' See ''harmonic.''—'''Instantaneous center of rolling,''' the point of contact.—'''Nervous centers.''' See ''nervous.''—'''Phonocamptic center,''' a virtual focus of sound.—'''Surface of centers,''' the locus of the centers of principal curvature of a given surface.}}='''Syn.''' ''Midst,'' etc. See ''middle, n.''\n\n'''center<sup>1</sup>, centre<sup>1</sup>''' (sen′tėr), ''v.''; pret. and pp. ''centered'' or ''centred'', ppr. ''centering'' or ''centring''.   [< ''center''<sup>1</sup>, ''centre''<sup>1</sup>, ''n.'']   '''I.''' ''trans.'' '''1.''' To place on a center; fix on a central point.\n{{smaller block|<poem>One foot he ''centred'', and the other turn’d\nRound through the vast profundity obscure.</poem>\n{{right|''Milton'', P. L., vii. 228.}}}}\n\n'''2.''' To collect to a point.\n{{smaller block|Thy joys are ''centred'' all in me alone. {{right|''Prior.''}}}}\n\n'''II.''' ''intrans.'' '''1.''' To be placed in a center or in the middle.\n{{smaller block|<poem>As God in heaven\nIs centre, yet extends to all; so thou [earth],\n''Centring'', receiv’st from all those orbs.</poem>\n{{right|''Milton'', P. L., ix. 109.}}}}\n\n'''2.''' To meet or be collected in one point; be concentrated or united in or about a focus, literally or figuratively.\n{{smaller block|Our hopes must ''centre'' on ourselves alone. {{right|''Dryden.''}}}}\n{{smaller block|Life’s choicest blessings ''centre'' all in home. {{right|''Cowper.''}}}}\n{{smaller block|Religion is not an exclusive impulse. It does not grow from an emotion that is ''centred'' wholly upon God and seeks no other object. {{right|''Channing'', Perfect Life, p. 5.}}}}\n\n'''center<sup>2</sup>, centre<sup>2</sup>''' (sen′tėr), ''n.''   [Also formerly ''centry''; a modification, in simulation of ''center''<sup>1</sup> (with which the word is now confused), of the earlier ''cinter'', ''cintre'', < ME. ''cynter'', < OF. ''cintre'', F. ''cintre'', “a centry or mould for an arch, the frame of wood whereon it is built, and whereby it is upheld in building” (Cotgrave), mod. F. ''cintre'', center, centering, an arch, semicircle (ML. ''cintrum'', ''cintorium''), = Cat. ''cindria'' = Sp. ''cimbra'', formerly also ''cimbria'', = It. ''centina'', a center, centering, frame for arch-work; from the verb, F. ''cintrer'' = Sp. ''cimbrar'' = It. ''centinare'', arch, < ML. *''cincturare'', girdle, inclose as with a girdle, < ''cinctura'', OF. ''ceinture'', ''cinture'', a girdle: see ''ceinture'', ''cincture''. By the confusion with ''center''<sup>1</sup> (L. ''centrum''), and for other reasons, the word has suffered unusual changes of form. Cf. ''centering''<sup>2</sup>.]   An arched frame on which the arch of a bridge or any vaulted work is supported during its construction: same as ''centering''<sup>2</sup>.\n{{smaller block|''Cynter'' or [read ''of''] masunry [var. ''cyynt'' of masonrye], cintorium.\n{{right|''Prompt. Parv.'', p. 78.}}}}\n\n'''center-bar''' (sen′tėr-bär), ''n.'' In a drilling- or boring-machine, an arbor to which the cutting-tools are made fast; a boring-bar.\n\n'''center-bit''' (sen′tėr-bit), ''n.'' A carpenters’ boring-tool, having a central point or pivot and two wings, called a scriber, or vertical cutting edge for severing the fibers in a circular path, and a router, which cuts horizontally and removes the wood within the circle of the scriber. See ''bit''<sup>1</sup>, 5.—{{smaller|'''Plug center-bit,''' a modified form of the ordinary center-bit, in which the center-point or -pin is enlarged into a stout cylindrical plug, which may exactly fill a hole previously bored, and guide the tool in the process of cutting out a cylindrical countersink around this, as, for example, to receive the head of a screw-bolt.}}\n\n'''center-block''' (sen′tėr-blok), ''n.'' A wooden block put under the center-plate of a car-truck to raise it to the required height.\n\n'''center-board''' (sen′tėr-bōrd), ''n.'' A shifting keel passing through a slot in a boat’s bottom and swinging on a pin at the forward lower corner. {{smaller|It is capable of being hoisted or lowered in a vertical casing or well. When lowered below the boat’s bottom, it acts as a projecting keel; and when triced up by a tackle at the after end, it is completely housed within the boat, reducing her draft to that of the keel proper. In England often called ''drop-keel.'' The center-board is a characteristic feature of the racing-craft of the United States, constituting a peculiar type in yachts and cat-boats.}}\n\n[[File:century v02 p0017 c2f1.png|center|302px]]\n{{c|{{smaller|''A'', center-board up; ''a'', center-board down; ''B'', center-board trunk.}}}}\n\n'''center-chisel''' (sen′tėr-chiz″el), ''n.'' A cold-chisel with a sharp point, used for marking the center of work in boring metals.\n\n'''center-chuck''' (sen′tėr-chuk), ''n.'' A chuck which can be screwed on the mandrel of a lathe, and has a hardened steel cone or center fixed in it; also, a projecting arm or driver.\n\n'''center-drill''' (sen′tėr-dril), ''n.'' A small drill used for making a short hole in the ends of a shaft about to be turned, for the entrance of the lathe-centers.\n\n'''center-fire''' (sen′tėr-fīr), ''a.'' Having the primer or fulminate in the center of the base: opposed {{img float|file=century v02 p0017 c3f1.png|width=145px|align=right|cap={{smaller|Center-gage.}} {{smaller|At ''A'' is shown the manner of gaging the angle to which a lathe-center should be turned; at ''B'', the angle to which a screw-thread cutting-tool should be ground; and at ''C'', the correctness of the angle of a screw-thread already cut.}}}} to ''rim-fire:'' used of cartridges. Also ''central-fire.''\n\n'''center-gage''' (sen′tėr-gāj), ''n.'' A guide or gage used in centering work in a lathe.\n\n'''center-guide''' (sen′tėr-gīd), ''n.'' A channel or course for guiding the chain of a differential pulley.\n\n'''centering<sup>1</sup>''', '''centring<sup>1</sup>''' (sen′tėr-ing, -tring), ''n.''   [< ''center''<sup>1</sup>, ''centre''<sup>1</sup>, + ''-ing''<sup>1</sup>.]   The act of focusing; specifically, the operation of bringing the centers of a set of lenses into line.\n\n'''centering<sup>2</sup>''', '''centring<sup>2</sup>''' (sen′tėr-ing, -tring), ''n.''   [< ''center''<sup>2</sup>, ''centre''<sup>2</sup>, + ''-ing''<sup>1</sup>.]   The framing of timber by which an arch, as of a bridge or any vaulted work, is supported during its erection.\n{{smaller block|The centering of a bridge, like that of any other arch or vault, serves to keep the stones or voussoirs in position till they are keyed in, that is, fixed by the placing of the requisite number of stones in the center. The construction of the centering is a matter demanding the utmost care of the architect or builder. The removal of the wooden framework is called ''striking the centering'', and on this being done what is called the settlement of the arch takes place, the central voussoirs sinking a little, and those in the flanks rising. Also ''center'', ''centre'', and formerly ''cinter'', ''cintre''.}}\n{{smaller block|If a framework for the ''centring'' of the dome were to be built up from the ground, they stood aghast at the quantity of timber required for it.\n{{right|''C. E. Norton'', Church-building in Middle Ages, p. 244.}}}}\n{{smaller|'''Common centering,''' centering without a truss, but with merely a tie-beam.}}\n\n[[File:century v02 p0017 c3f2.png|center|283px]]\n{{c|{{smaller|Centering, Waterloo Bridge, London.}}}}\n\n'''centering-tool''' (sen′tėr-ing-töl), ''n.'' A tool with a trumpet-shaped mouth into which the end of a shaft may be inserted, and the axis of which is occupied by a drill or punch, which may be driven forward to drill or punch a hole in the exact axial center of the shaft.\n\n'''center-lathe''' (sen′tėr-lāᴛ̵ʜ), ''n.'' '''1.''' A lathe in which the work is supported on centers, one, called the ''front'' or ''live center'', on the end of the mandrel in the head-stock, and the other, called the ''back'' or ''dead center'', on the axis in the tail-stock, the latter being adjustable.—'''2.''' A lathe having two posts from which centers project and hold the work. {{smaller|It is driven by a band making one or more turns about it, and secured at its ends to a spring-bar above the lathe and a treadle below it. Also called ''pole-lathe.''}}\n\n'''center-mold''' (sen′tėr-mōld), ''n.'' A templet used in making circular stucco ornaments. {{smaller|It is pivoted at the center of the proposed figure and swept round over the plastic material, thus forming a figure according to the pattern used.}}\n\n'''centerpiece''' (sen′tėr-pēs), ''n.'' An ornament intended to be placed in the middle or center of something, as of a table, ceiling, or mantelshelf, or between other ornaments.\n{{smaller block|He might have missed a ''centre-piece'' or a choice wine-cooler.\n{{right|''Dickens.''}}}}\n\n'''center-pin''' (sen′tėr-pin), ''n.'' The pivot on which the needle of a compass oscillates.\n\n'''center-plate''' (sen′tėr-plāt), ''n.'' One of a pair of plates, usually made of cast-iron, which support a car-body on the center of a truck.   ''Car-Builder’s Dict.''—'''Body center-plate.''' {{smaller|See ''body.''}}—'''Center-plate block.''' {{smaller|See ''block''<sup>1</sup>.}}\n\n'''center-punch''' (sen′tėr-punch), ''n.'' A tool consisting of a small piece of steel with a hardened point at one end, used for making an indentation, such as to mark the center of a hole to be drilled or a circle to be struck, or as a center of revolution in a lathe. Also called ''dot-punch'' and ''prick-punch.''\n\n'''center-rail''' (sen′tėr-rāl), ''n.'' In railways and tramways, a rail placed between the ordinary<noinclude><references/></noinclude>"
+}

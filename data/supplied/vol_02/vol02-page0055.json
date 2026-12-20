@@ -1,0 +1,243 @@
+{
+ "volume": 2,
+ "page_number": 55,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n54.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n54.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 993,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2549,
+     175
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     169,
+     807,
+     1197
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1197,
+     807,
+     2268
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2268,
+     807,
+     3225
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3225,
+     807,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     807,
+     168,
+     1555,
+     1214
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     807,
+     1214,
+     1555,
+     2308
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     807,
+     2308,
+     1555,
+     3384
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     807,
+     3384,
+     1555,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1555,
+     175,
+     2549,
+     1242
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1555,
+     1242,
+     2549,
+     2313
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1577,
+     1699,
+     2299,
+     2191
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1555,
+     2313,
+     2549,
+     3334
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1555,
+     3334,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chanticleer|923|chape}}",
+   "c1s1": "''chanter'', sing, + ''cler'', clear: so called from the clearness or loudness of his voice in crowing: see ''chant'', ''v.'', and ''clear'', ''a.''] '''1.''' A cock: a quasi-proper name used like ''reynard'', ''bruin'', and other similar appellatives.\n{{smaller block|This ''chaunteclere'' his wynges gan to bete.\n{{right|''Chaucer'', Nun’s Priest’s Tale, l. 501.}}\n<poem>The feathered songster, ''chanticleer'',\n  Hath wound his bugle-horn;\nAnd tells the early villager\n  The coming of the morn.</poem>\n{{right|''Chatterton'', Bristowe Tragedie.}}}}\n'''2.''' A local English name of the gemmous dragonet, ''Callionymus draco''.\n\n¶'''chantie''', ''n.'' See ''chanty''.\n\n'''Chantilly lace, porcelain.''' See the nouns.\n\n'''chant-it-clear†''', ''n.'' [See ''chanticleer''.] An adapted form of ''chanticleer''. [Rare.]\n{{smaller block|Brave ''chant-it-clear'', his noble heart was done,\nHis comb was cut. ''B. Jonson'', Tale of a Tub, iii. 5.}}\n\n'''chantlate''' (chant′lāt), ''n.'' [< OF. ''chanlette'', F. ''chanlate'', ''chanlatte'', a little gutter, in pl. gutter-tiles on a roof (cf. ML. ''canaleta'', a funnel), dim. of ''chanel'', gutter, channel: see ''channel''<sup>1</sup>.] In ''arch.'', a piece of wood fastened at the end of rafters and projecting beyond the wall, to support several rows of slates or tiles, so placed as to prevent rain-water from trickling down the face of the wall. ''Gwilt.''\n\n'''chantment†''', ''n.'' [ME. ''chantement'', ''chauntement''; by apheresis from ''enchantment'', q. v.] Enchantment.",
+   "c1s2": "{{smaller block|<poem>Tho halp hym naght hys armys,\nHys ''chauntement'' ne hys charmys.</poem>\n{{right|''Lybeaus Disconus'', l. 1900.}}}}\n\n'''chanton†''', ''n.'' [< OF. *''chanton'', appar. assibilated form of ''canton'', a corner: see ''canton''.] A piece of armor in use at the end of the thirteenth century, perhaps the ailette.\n\n'''chantrel†''', ''n.'' [< F. ''chanterelle'', a decoy-bird: see ''chanterelle''.] A decoy-partridge. ''Howell.'' (''Halliwell.'')\n\n'''chantress''' (chȧn′tres), ''n.'' [Early mod. E. also ''chauntress'', < ''chanter'' + ''-ess'', after OF. ''chanteresse'', fem. of ''chanteor'', a singer.] A female singer.\n{{smaller block|<poem>Thee, ''chauntress'', oft, the woods among,\nI woo, to hear thy even-song.</poem>\n{{right|''Milton'', Il Penseroso, l. 63.}}}}\n\n'''chantry''' (chȧn′tri), ''n.''; pl. ''chantries'' (-triz). [< ME. ''chanterie'', ''chaunterie'', < OF. ''chanterie'', ''chaunterie'', later ''chantrerie'', a chantry (as in defs.), also singing (> Sp. ''chantría'', precentorship), < ML. ''cantaria'', a benefice or chapel for saying mass, < L. ''cantare'' (> F. ''chanter'', etc.), sing, ML. say mass: see ''chant'', ''v.''] '''1.''' A church or chapel which in former times was endowed with lands or other revenue for the maintenance of one or more priests to sing or say mass daily for the soul of the donor or for the souls of persons named by him. {{smaller|Chantries were often attached to or formed a part of parish churches, generally containing the tomb of the founder, and many such still exist in England; but they were more frequently connected with abbeys and monasteries.}}\n{{smaller block|<poem>And ran to Londone, unto Seynte Poules,\nTo seeken him a ''chaunterie'' for soules.</poem>}}",
+   "c1s3": "{{smaller block|{{right|''Chaucer'', Gen. Prol. to C. T., l. 511.}}}}\n{{smaller block|<poem>I have built\nTwo ''chantries'', where the sad and solemn priests\nSing still for Richard’s soul. {{right|''Shak.'', Hen. V., iv. 1.}}</poem>}}\n\n'''2.''' A chapel attached to a church, in which minor services for prayer, singing, etc., Sunday-school meetings, and the like are held.\n\n'''chanty, chantie''' (chän′ti), ''n.'' A chamber-pot. [Scotch.]\n\n'''chaology''' (kā-ol′ọ̄-ji), ''n.'' [NL., < Gr. χάος, chaos, + -λογία, < λέγειν, speak: see ''-ology''.] A treatise on chaos. ''Crabb.'' [Rare.]\n\n'''chaomancy†''' (kā′ọ̄-man-si), ''n.'' [< Gr. χάος, chaos (applied by Paracelsus to the atmosphere), + μαντεία, divination.] Divination by means of the atmosphere or by aërial visions; clairvoyance; second sight.\n\n'''chaos''' (kā′os), ''n.'' [= F. Pg. ''chaos'' = Sp. It. ''caos'' = D. G. Dan. Sw. ''chaos'' = Russ. ''khaosŭ'', < L. ''chaos'', < Gr. χάος, empty space, abyss, chaos (cf. χάσμα, a yawning hollow, abyss, chasm, E. ''chasm''), < √ *χα in χαίνειν, gape, yawn, akin to L. ''hiscere'', gape, ''hiare'', gape, and to E. ''yawn'': see ''chasm'', ''hiatus'', and ''yawn''.] '''1.''' A vacant space or chasm; empty, immeasurable space.\n{{smaller block|Between us and you there is fixed a great ''chaos''.\n{{right|''Rheims N. T.'', Luke xvi. 26.}}}}\n{{smaller block|Death keeps suicides shivering in ''Chaos'' . . . until the allotted dying hour they vainly tried to anticipate comes around. {{right|''Winthrop'', Cecil Dreeme, xiii.}}}}",
+   "c1s4": "'''2.''' The confused or formless elementary state, not fully existing, in which the universe is sup-",
+   "c2s1": "'''posed''' to have been latent before the order, uniformities, or laws of nature had been developed or created: the opposite of ''cosmos''.\n\n{{smaller block|All being a rude and vnformed ''Chaos'', Tayn (say they) framed and setled the Heauen and Earth.\n{{right|''Purchas'', Pilgrimage, p. 445.}}}}\n\n{{smaller block|<poem>Where eldest Night\nAnd ''Chaos'', ancestors of Nature, hold\nEternal anarchy. ''Milton'', P. L., ii. 895.</poem>}}\n\n'''3.''' A confused mixture of parts or elements; confusion; disorder.\n\n{{smaller block|''Chaos'' of thought and passion, all confused.\n{{right|''Pope'', Essay on Man, ii. 13.}}}}\n\n{{smaller block|Trieste has ever since remained Austrian in allegiance, save during the ''chaos'' of the days of the elder Buonaparte.\n{{right|''E. A. Freeman'', Venice, p. 77.}}}}\n\n'''4.''' In the language of the alchemists, the atmosphere: first so used by Paracelsus. ='''Syn. 3.''' {{smaller|''Anarchy, Chaos.'' See ''anarchy''.}}\n\n'''chaotic''' (kạ̄-ot′ik), ''a.'' [Irreg., < ''cha-os'' + ''-ot-ic'', as in ''erotic'', ''demotic'', etc.; = D. G. ''chaotisch'' = Dan. Sw. ''kaotisk'' = F. ''chaotique'' = Sp. ''caótico''.] Resembling or of the nature of chaos; confused; without order.\n\n{{smaller block|The ''chaotic'' tumult of his mind. {{right|''Disraeli.''}}}}\n\n{{smaller block|Opinions were still in a state of ''chaotic'' anarchy, intermingling, separating, advancing, receding.\n{{right|''Macaulay'', Lord Bacon.}}}}\n\n{{smaller block|The “Drama of Exile” . . . is a ''chaotic'' mass, from which dazzling lustres break out.\n{{right|''Stedman'', Vict. Poets, p. 128.}}}}\n\n'''chaotically''' (kā-ot′i-kal-i), ''adv.'' In a chaotic state or manner; in utter confusion.",
+   "c2s2": "¶\n'''chao-ting''' (chou′ting′), ''n.'' [Chin., < ''chao'', morning, + ''ting'', hall. Cf. ''chotei.''] In China, the hall of audience; the court; hence, by metonymy, the emperor.\n\n'''chaoucha''' (chou′chä̤), ''n.'' Same as ''chavicha.''\n\n'''chap'''<sup>1</sup> (chap), ''v.''; pret. ''chapped'', pp. ''chapped'' and ''chapt'', ppr. ''chapping''. [< ME. ''chappen'', cleave, crack, a variant of ''choppen'', cut, chop. ''Chap''<sup>1</sup> and ''chop''<sup>1</sup> are now partly differentiated in use. See ''chop''<sup>1</sup> and ''chip''<sup>1</sup>.] '''I.''' ''trans.'' '''1.''' To cause to cleave, split, crack, or break in clefts: used of the effect of extreme cold followed by heat on exposed parts of the body, as the hands and lips, and sometimes of similar effects produced in any way on the surface of the earth, wood, etc. Also ''chop.''\n{{smaller block|My legys they fold, my fyngers ar ''chappyd.''\n{{right|''Towneley Mysteries'', p. 98.}}\nLike a table, . . . not rough, wrinkled, gaping, or ''chapt.''\n{{right|''B. Jonson.''}}\nThe voluminous sleeves were pinned up, showing a pair of wasted arms, ''chapped'' with cold and mottled with bruises.{{right|''L. M. Alcott'', Hospital Sketches, p. 150.}}}}\n'''2.''' To strike, especially with a hammer or the like; beat. [Scotch.]\n\n'''II.''' ''intrans.'' '''1.''' To crack; open in slits, clefts, or fissures: as, the earth ''chaps;'' the hands ''chap.'' Also ''chop.''—'''2.''' To knock, as at a door; strike, as a clock. [Scotch.]\n{{smaller block|<poem>O whae is this at my bower door,\nThat ''chaps'' sae late, or kens the gin?</poem>\n{{right|''Erlinton'' (Child’s Ballads, III. 221).}}}}\n\n'''chap'''<sup>1</sup> (chap), ''n.'' [< ''chap''<sup>1</sup>, ''v.''] '''1.''' A fissure, cleft, crack, or chink, as in the surface of the earth",
+   "c2s3": "or in the hands or feet: also used figuratively. Also ''chop.''\n{{smaller block|There were many clefts and ''chaps'' in our counsel.\n{{right|''Fuller.''}}\nWhat ''chaps'' are made in it [the earth] are filled up again.\n{{right|''T. Burnet'', Theory of the Earth.}}}}\n'''2.''' A stroke of any kind; a blow; a knock; especially, a tap or rap, as on a door, to draw attention. Also ''chaup.'' [Scotch.]\n\n¶\n'''chap<sup>2</sup>, chop<sup>3</sup>''' (chop), ''n.'' [Always written ''chop'' in the third sense given below; usually, in lit. sense, in the pl., ''chaps, chops;'' a Southern E. corruption (appar. in simulation of ''chap''<sup>1</sup>, ''chop''<sup>1</sup>) of Northern E. ''chafts'', the jaws: see ''chaft.''] '''1.''' The upper or lower part of the mouth; the jaw: commonly in the plural.\n{{smaller block|He, mistaking the weapon, lays me over the ''chaps'' with his club-fist. ''Beau. and Fl.'', Thierry and Theodoret, iii. 2.\nHis ''chaps'' were all besmeared with crimson blood.\n{{right|''Cowley'', Pyramus and Thisbe.}}\nThe Crocodiles the countrey people do often take in pitfals, and grappling their ''chaps'' together with an iron, bring them alive unto Cairo. ''Sandys'', Travailes, p. 79.}}\n'''2.''' A jaw of a vise or clamp.—'''3.''' ''pl.'' The mouth or entrance of a channel: as, the ''chops'' of the English channel. {{smaller|Sometimes applied to the capes at the mouth of a bay or harbor: as, the ''East Chop'' and ''West Chop'' of Vineyard Haven, Martha’s Vineyard.}}\n\n'''chap<sup>3</sup>''' (chap), ''n.'' [An abbrev. of ''chapman'', q. v. For the second sense, cf. the similar use of ''customer'', and formerly of ''merchant;'' cf. also G.",
+   "c2s4": "",
+   "c3s1": "kunde... first line continues from previous, not a new paragraph. Starts with italic “kunde”.\n\n''kunde'', a customer, purchaser, chapman, fellow, chap.] '''1†.''' A buyer; a chapman.\n{{smaller block|If you want to sell, here is your ''chap''.{{right|''Steele.''}}}}\n'''2.''' A fellow; a man or a boy: used familiarly, like ''fellow'', and usually with a qualifying adjective, ''old'', ''young'', ''little'', ''poor'', etc., and loosely, much as the word ''fellow'' is.\n{{smaller block|Poor old ''chap'', . . . poor old Joey, he was a first-rater.{{right|''G. A. Sala'', The late Mr. D.}}}}\n\n'''chap'''<sup>4</sup> (chap), ''v. t.'' and ''i.''; pret. and pp. ''chapped'', ppr. ''chapping''. [< ME. ''chappen'', ''chapien'', var. of ''chepen'', ''chepien'', E. ''cheap'': see ''chop''<sup>2</sup> and ''cheap'', ''v.'', and cf. ''chap-book'', ''chapman'', ''chapfare'', etc.] To buy or sell; trade: a variant of ''chop''<sup>2</sup> and ''cheap'' (which see).\n\n'''chap'''<sup>5</sup> (chap), ''v. t.''; pret. and pp. ''chapped'', ppr. ''chapping''. [Sc., also ''chaupen'', appar. a particular use of ''chap''<sup>4</sup> = ''chop''<sup>2</sup>, bargain, or of ''chap''<sup>1</sup>, strike (a bargain).] '''1.''' To choose; choose definitely; select and claim: as, I ''chap'' this.—'''2.''' To fix definitely; accept and agree to as binding; hold to (a proposal, or the terms of a bargain): as, I ''chaps'' that; I ''chap'' (or ''chaps'') you. [Scotch in both senses, and in common use among children during play.]\n\n'''chap.''' An abbreviation of ''chapter''.\n\n'''chapapote''' (Sp. pron. chä-pä-pō′tā), ''n.'' [Cuban Sp., < (?) Sp. ''chapar'', cover, coat, plate, + ''pote'', jar, pot.] A kind of asphalt or bitumen brought from Cuba. Also called ''Mexican asphalt.''\n{{smaller block|Bitumen is likewise found in Cuba, and is brought into commerce under the name of ''chapapote'', or Mexican asphalt.{{right|''Pop. Sci. Mo.'', XXII. 189.}}}}",
+   "c3s2": "¶\n'''chaparral''' (chap-a̤-ral′), ''n.'' [Sp., < ''chaparra'', ''chaparro'', an evergreen oak, said to be < Basque ''achaparra'', < *''acha'', *''atza'' for ''aitza'', rock, stone, + ''abarra'', an evergreen oak.] '''1.''' A close growth, more or less extensive, of low evergreen oaks.—'''2.''' Any very dense thicket of low thorny shrubs which exclusively occupy the ground; sometimes, a thick growth of cacti. [Western and southwestern U. S.]\n{{smaller block|Even the low, thorny ''chaparral'' was thick with pea-like blossom. {{right|''R. L. Stevenson'', Silverado Squatters, p. 268.}}}}\n\n'''chaparral-cock''' (chap-a̤-ral′kok), ''n.'' The ground-cuckoo, road-runner, or paisano; a large terrestrial bird of the family ''Cuculidæ'',\n[[FIGURE]]\n{{c|{{smaller|Chaparral-cock (''Geococcyx californianus'').}}}}\nthe ''Geococcyx californianus'', a common species of the southwestern United States. See ''Geo-''",
+   "c3s3": "''coccyx.''\n\n'''chapati''', ''n.'' See ''chupatty.''\n\n'''chap-book''' (chap′bu̇k), ''n.'' [< ''chap'' for ''chapman'' + ''book.''] One of a class of tracts upon homely and miscellaneous subjects which at one time formed the chief popular literature of Great Britain and the American colonies. {{smaller|They consisted of lives of heroes, martyrs, and wonderful personages, stories of roguery and broad humor, of giants, ghosts, witches, and dreams, histories in verse, songs and ballads, theological tracts, etc. They emanated principally from the provincial press, and were hawked about the country by chapmen or peddlers.}}\n{{smaller block|Such a dream-dictionary as servant-maids still buy in penny ''chap-books'' at the fair.\n{{right|''E. B. Tylor'', Prim. Culture, I. 111.}}\nNo ''chap-book'' was so poor and rude as not to have one or two prints, however inartistic.\n{{right|''N. A. Rev.'', CXXXIX. 481.}}}}\n\n'''chap-de-mail†''', ''n.'' Same as ''camail. Meyrick.''\n\n'''chape''' (chāp), ''n.'' [< ME. ''chape'', sheath of a sword, etc., < OF. ''chape'', a catch, hook, chape, cope, assibilated form of ''cape'', > E. ''cape''<sup>1</sup> and ''cope''<sup>1</sup>, q. v.] '''1.''' A metal tip or case serving to strengthen the end of a scabbard.\n{{smaller block|A whittle with a silver ''chape.''\n{{right|''Greene'', Description of the Shepherd and his Wife.}}\nThe whole theorick of war in the knot of his scarf, and the practice in the ''chape'' of his dagger.\n{{right|''Shak.'', All’s Well, iv. 3.}}}}\n'''2.''' A similar protection for the end of a strap or belt.—'''3.''' In ''bronze-casting'', the outer shell or case of the mold, sometimes consisting of a",
+   "c3s4": ""
+  },
+  "figure_files": {
+   "c3f1": "century v02 p0055 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1589,
+     1711,
+     2287,
+     2179
+    ],
+    "caption": [
+     1702,
+     2200,
+     2161,
+     2224
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1630,
+     1709,
+     2299,
+     2188
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 4647,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12034,
+    "output_tokens": 9012,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|chanticleer|923|chape}}</noinclude>''chanter'', sing, + ''cler'', clear: so called from the clearness or loudness of his voice in crowing: see ''chant'', ''v.'', and ''clear'', ''a.''] '''1.''' A cock: a quasi-proper name used like ''reynard'', ''bruin'', and other similar appellatives.\n{{smaller block|This ''chaunteclere'' his wynges gan to bete.\n{{right|''Chaucer'', Nun’s Priest’s Tale, l. 501.}}}}\n{{smaller block|<poem>The feathered songster, ''chanticleer'',\n  Hath wound his bugle-horn;\nAnd tells the early villager\n  The coming of the morn.</poem>\n{{right|''Chatterton'', Bristowe Tragedie.}}}}\n'''2.''' A local English name of the gemmous dragonet, ''Callionymus draco''.\n\n¶'''chantie''', ''n.'' See ''chanty''.\n\n'''Chantilly lace, porcelain.''' See the nouns.\n\n'''chant-it-clear†''', ''n.''   [See ''chanticleer''.]   An adapted form of ''chanticleer''. [Rare.]\n{{smaller block|Brave ''chant-it-clear'', his noble heart was done,\nHis comb was cut.\n{{right|''B. Jonson'', Tale of a Tub, iii. 5.}}}}\n\n'''chantlate''' (chant′lāt), ''n.''   [< OF. ''chanlette'', F. ''chanlate'', ''chanlatte'', a little gutter, in pl. gutter-tiles on a roof (cf. ML. ''canaleta'', a funnel), dim. of ''chanel'', gutter, channel: see ''channel''<sup>1</sup>.]   In ''arch.'', a piece of wood fastened at the end of rafters and projecting beyond the wall, to support several rows of slates or tiles, so placed as to prevent rain-water from trickling down the face of the wall.   ''Gwilt.''\n\n'''chantment†''', ''n.''   [ME. ''chantement'', ''chauntement''; by apheresis from ''enchantment'', q. v.]   Enchantment.\n<poem>Tho halp hym naght hys armys,\nHys ''chauntement'' ne hys charmys.</poem>\n{{smaller block|{{right|''Lybeaus Disconus'', l. 1900.}}}}\n\n'''chanton†''', ''n.''   [< OF. *''chanton'', appar. assibilated form of ''canton'', a corner: see ''canton''.]   A piece of armor in use at the end of the thirteenth century, perhaps the ailette.\n\n'''chantrel†''', ''n.''   [< F. ''chanterelle'', a decoy-bird: see ''chanterelle''.]   A decoy-partridge.   ''Howell.'' (''Halliwell.'')\n\n'''chantress''' (chȧn′tres), ''n.''   [Early mod. E. also ''chauntress'', < ''chanter'' + ''-ess'', after OF. ''chanteresse'', fem. of ''chanteor'', a singer.]   A female singer.\n{{smaller block|<poem>Thee, ''chauntress'', oft, the woods among,\nI woo, to hear thy even-song.</poem>\n{{right|''Milton'', Il Penseroso, l. 63.}}}}\n\n'''chantry''' (chȧn′tri), ''n.''; pl. ''chantries'' (-triz).   [< ME. ''chanterie'', ''chaunterie'', < OF. ''chanterie'', ''chaunterie'', later ''chantrerie'', a chantry (as in defs.), also singing (> Sp. ''chantría'', precentorship), < ML. ''cantaria'', a benefice or chapel for saying mass, < L. ''cantare'' (> F. ''chanter'', etc.), sing, ML. say mass: see ''chant'', ''v.'']   '''1.''' A church or chapel which in former times was endowed with lands or other revenue for the maintenance of one or more priests to sing or say mass daily for the soul of the donor or for the souls of persons named by him. {{smaller|Chantries were often attached to or formed a part of parish churches, generally containing the tomb of the founder, and many such still exist in England; but they were more frequently connected with abbeys and monasteries.}}\n{{smaller block|<poem>And ran to Londone, unto Seynte Poules,\nTo seeken him a ''chaunterie'' for soules.</poem> {{right|''Chaucer'', Gen. Prol. to C. T., l. 511.}}}}\n{{smaller block|<poem>I have built\nTwo ''chantries'', where the sad and solemn priests\nSing still for Richard’s soul. {{right|''Shak.'', Hen. V., iv. 1.}}</poem>}}\n\n'''2.''' A chapel attached to a church, in which minor services for prayer, singing, etc., Sunday-school meetings, and the like are held.\n\n'''chanty, chantie''' (chän′ti), ''n.'' A chamber-pot. [Scotch.]\n\n'''chaology''' (kā-ol′ọ̄-ji), ''n.''   [NL., < Gr. χάος, chaos, + -λογία, < λέγειν, speak: see ''-ology''.]   A treatise on chaos.   ''Crabb.'' [Rare.]\n\n'''chaomancy†''' (kā′ọ̄-man-si), ''n.''   [< Gr. χάος, chaos (applied by Paracelsus to the atmosphere), + μαντεία, divination.]   Divination by means of the atmosphere or by aërial visions; clairvoyance; second sight.\n\n'''chaos''' (kā′os), ''n.''   [= F. Pg. ''chaos'' = Sp. It. ''caos'' = D. G. Dan. Sw. ''chaos'' = Russ. ''khaosŭ'', < L. ''chaos'', < Gr. χάος, empty space, abyss, chaos (cf. χάσμα, a yawning hollow, abyss, chasm, E. ''chasm''), < √ *χα in χαίνειν, gape, yawn, akin to L. ''hiscere'', gape, ''hiare'', gape, and to E. ''yawn'': see ''chasm'', ''hiatus'', and ''yawn''.]   '''1.''' A vacant space or chasm; empty, immeasurable space.\n{{smaller block|Between us and you there is fixed a great ''chaos''.\n{{right|''Rheims N. T.'', Luke xvi. 26.}}}}\n{{smaller block|Death keeps suicides shivering in ''Chaos'' . . . until the allotted dying hour they vainly tried to anticipate comes around. {{right|''Winthrop'', Cecil Dreeme, xiii.}}}} '''2.''' The confused or formless elementary state, not fully existing, in which the universe is sup'''posed''' to have been latent before the order, uniformities, or laws of nature had been developed or created: the opposite of ''cosmos''.\n\n{{smaller block|All being a rude and vnformed ''Chaos'', Tayn (say they) framed and setled the Heauen and Earth.\n{{right|''Purchas'', Pilgrimage, p. 445.}}}}\n\n<poem>Where eldest Night\nAnd ''Chaos'', ancestors of Nature, hold\nEternal anarchy.   ''Milton'', P. L., ii. 895.</poem>\n\n'''3.''' A confused mixture of parts or elements; confusion; disorder.\n\n{{smaller block|''Chaos'' of thought and passion, all confused.\n{{right|''Pope'', Essay on Man, ii. 13.}}}}\n\n{{smaller block|Trieste has ever since remained Austrian in allegiance, save during the ''chaos'' of the days of the elder Buonaparte.\n{{right|''E. A. Freeman'', Venice, p. 77.}}}}\n\n'''4.''' In the language of the alchemists, the atmosphere: first so used by Paracelsus. ='''Syn. 3.''' {{smaller|''Anarchy, Chaos.'' See ''anarchy''.}}\n\n'''chaotic''' (kạ̄-ot′ik), ''a.''   [Irreg., < ''cha-os'' + ''-ot-ic'', as in ''erotic'', ''demotic'', etc.; = D. G. ''chaotisch'' = Dan. Sw. ''kaotisk'' = F. ''chaotique'' = Sp. ''caótico''.]   Resembling or of the nature of chaos; confused; without order.\n\n{{smaller block|The ''chaotic'' tumult of his mind. {{right|''Disraeli.''}}}}\n\n{{smaller block|Opinions were still in a state of ''chaotic'' anarchy, intermingling, separating, advancing, receding.\n{{right|''Macaulay'', Lord Bacon.}}}}\n\n{{smaller block|The “Drama of Exile” . . . is a ''chaotic'' mass, from which dazzling lustres break out.\n{{right|''Stedman'', Vict. Poets, p. 128.}}}}\n\n'''chaotically''' (kā-ot′i-kal-i), ''adv.'' In a chaotic state or manner; in utter confusion.\n\n'''chao-ting''' (chou′ting′), ''n.''   [Chin., < ''chao'', morning, + ''ting'', hall. Cf. ''chotei.'']   In China, the hall of audience; the court; hence, by metonymy, the emperor.\n\n'''chaoucha''' (chou′chä̤), ''n.'' Same as ''chavicha.''\n\n'''chap'''<sup>1</sup> (chap), ''v.''; pret. ''chapped'', pp. ''chapped'' and ''chapt'', ppr. ''chapping''.   [< ME. ''chappen'', cleave, crack, a variant of ''choppen'', cut, chop. ''Chap''<sup>1</sup> and ''chop''<sup>1</sup> are now partly differentiated in use. See ''chop''<sup>1</sup> and ''chip''<sup>1</sup>.]   '''I.''' ''trans.'' '''1.''' To cause to cleave, split, crack, or break in clefts: used of the effect of extreme cold followed by heat on exposed parts of the body, as the hands and lips, and sometimes of similar effects produced in any way on the surface of the earth, wood, etc. Also ''chop.''\n{{smaller block|My legys they fold, my fyngers ar ''chappyd.''\n{{right|''Towneley Mysteries'', p. 98.}}}}\n{{smaller block|Like a table, . . . not rough, wrinkled, gaping, or ''chapt.''\n{{right|''B. Jonson.''}}}}\n{{smaller block|The voluminous sleeves were pinned up, showing a pair of wasted arms, ''chapped'' with cold and mottled with bruises.{{right|''L. M. Alcott'', Hospital Sketches, p. 150.}}}}\n'''2.''' To strike, especially with a hammer or the like; beat. [Scotch.]\n\n'''II.''' ''intrans.'' '''1.''' To crack; open in slits, clefts, or fissures: as, the earth ''chaps;'' the hands ''chap.'' Also ''chop.''—'''2.''' To knock, as at a door; strike, as a clock. [Scotch.]\n{{smaller block|<poem>O whae is this at my bower door,\nThat ''chaps'' sae late, or kens the gin?</poem>\n{{right|''Erlinton'' (Child’s Ballads, III. 221).}}}}\n\n'''chap'''<sup>1</sup> (chap), ''n.''   [< ''chap''<sup>1</sup>, ''v.'']   '''1.''' A fissure, cleft, crack, or chink, as in the surface of the earth or in the hands or feet: also used figuratively. Also ''chop.''\n{{smaller block|There were many clefts and ''chaps'' in our counsel.\n{{right|''Fuller.''}}}}\n{{smaller block|What ''chaps'' are made in it [the earth] are filled up again.\n{{right|''T. Burnet'', Theory of the Earth.}}}}\n'''2.''' A stroke of any kind; a blow; a knock; especially, a tap or rap, as on a door, to draw attention. Also ''chaup.'' [Scotch.]\n\n'''chap<sup>2</sup>, chop<sup>3</sup>''' (chop), ''n.''   [Always written ''chop'' in the third sense given below; usually, in lit. sense, in the pl., ''chaps, chops;'' a Southern E. corruption (appar. in simulation of ''chap''<sup>1</sup>, ''chop''<sup>1</sup>) of Northern E. ''chafts'', the jaws: see ''chaft.'']   '''1.''' The upper or lower part of the mouth; the jaw: commonly in the plural.\n{{smaller block|He, mistaking the weapon, lays me over the ''chaps'' with his club-fist. ''Beau. and Fl.'', Thierry and Theodoret, iii. 2.\nHis ''chaps'' were all besmeared with crimson blood.\n{{right|''Cowley'', Pyramus and Thisbe.}}}}\n{{smaller block|The Crocodiles the countrey people do often take in pitfals, and grappling their ''chaps'' together with an iron, bring them alive unto Cairo.\n{{right|''Sandys'', Travailes, p. 79.}}}}\n'''2.''' A jaw of a vise or clamp.—'''3.''' ''pl.'' The mouth or entrance of a channel: as, the ''chops'' of the English channel. {{smaller|Sometimes applied to the capes at the mouth of a bay or harbor: as, the ''East Chop'' and ''West Chop'' of Vineyard Haven, Martha’s Vineyard.}}\n\n'''chap<sup>3</sup>''' (chap), ''n.''   [An abbrev. of ''chapman'', q. v. For the second sense, cf. the similar use of ''customer'', and formerly of ''merchant;'' cf. also G. kunde... first line continues from previous, not a new paragraph. Starts with italic “kunde”.\n\n''kunde'', a customer, purchaser, chapman, fellow, chap.]   '''1†.''' A buyer; a chapman.\n{{smaller block|If you want to sell, here is your ''chap''.{{right|''Steele.''}}}}\n'''2.''' A fellow; a man or a boy: used familiarly, like ''fellow'', and usually with a qualifying adjective, ''old'', ''young'', ''little'', ''poor'', etc., and loosely, much as the word ''fellow'' is.\n{{smaller block|Poor old ''chap'', . . . poor old Joey, he was a first-rater.{{right|''G. A. Sala'', The late Mr. D.}}}}\n\n'''chap'''<sup>4</sup> (chap), ''v. t.'' and ''i.''; pret. and pp. ''chapped'', ppr. ''chapping''.   [< ME. ''chappen'', ''chapien'', var. of ''chepen'', ''chepien'', E. ''cheap'': see ''chop''<sup>2</sup> and ''cheap'', ''v.'', and cf. ''chap-book'', ''chapman'', ''chapfare'', etc.]   To buy or sell; trade: a variant of ''chop''<sup>2</sup> and ''cheap'' (which see).\n\n'''chap'''<sup>5</sup> (chap), ''v. t.''; pret. and pp. ''chapped'', ppr. ''chapping''.   [Sc., also ''chaupen'', appar. a particular use of ''chap''<sup>4</sup> = ''chop''<sup>2</sup>, bargain, or of ''chap''<sup>1</sup>, strike (a bargain).]   '''1.''' To choose; choose definitely; select and claim: as, I ''chap'' this.—'''2.''' To fix definitely; accept and agree to as binding; hold to (a proposal, or the terms of a bargain): as, I ''chaps'' that; I ''chap'' (or ''chaps'') you. [Scotch in both senses, and in common use among children during play.]\n\n'''chap.''' An abbreviation of ''chapter''.\n\n'''chapapote''' (Sp. pron. chä-pä-pō′tā), ''n.''   [Cuban Sp., < (?) Sp. ''chapar'', cover, coat, plate, + ''pote'', jar, pot.]   A kind of asphalt or bitumen brought from Cuba. Also called ''Mexican asphalt.''\n{{smaller block|Bitumen is likewise found in Cuba, and is brought into commerce under the name of ''chapapote'', or Mexican asphalt.{{right|''Pop. Sci. Mo.'', XXII. 189.}}}}\n\n'''chaparral''' (chap-a̤-ral′), ''n.''   [Sp., < ''chaparra'', ''chaparro'', an evergreen oak, said to be < Basque ''achaparra'', < *''acha'', *''atza'' for ''aitza'', rock, stone, + ''abarra'', an evergreen oak.]   '''1.''' A close growth, more or less extensive, of low evergreen oaks.—'''2.''' Any very dense thicket of low thorny shrubs which exclusively occupy the ground; sometimes, a thick growth of cacti. [Western and southwestern U. S.]\n{{smaller block|Even the low, thorny ''chaparral'' was thick with pea-like blossom. {{right|''R. L. Stevenson'', Silverado Squatters, p. 268.}}}}\n\n'''chaparral-cock''' (chap-a̤-ral′kok), ''n.'' The ground-cuckoo, road-runner, or paisano; a large terrestrial bird of the family ''Cuculidæ'',\nthe ''Geococcyx californianus'', a common species of the southwestern United States. See ''Geococcyx.''\n\n[[File:century v02 p0055 c3f1.png|center|262px]]\n{{c|{{smaller|Chaparral-cock (''Geococcyx californianus'').}}}}\n\n'''chapati''', ''n.'' See ''chupatty.''\n\n'''chap-book''' (chap′bu̇k), ''n.''   [< ''chap'' for ''chapman'' + ''book.'']   One of a class of tracts upon homely and miscellaneous subjects which at one time formed the chief popular literature of Great Britain and the American colonies. {{smaller|They consisted of lives of heroes, martyrs, and wonderful personages, stories of roguery and broad humor, of giants, ghosts, witches, and dreams, histories in verse, songs and ballads, theological tracts, etc. They emanated principally from the provincial press, and were hawked about the country by chapmen or peddlers.}}\n{{smaller block|Such a dream-dictionary as servant-maids still buy in penny ''chap-books'' at the fair.\n{{right|''E. B. Tylor'', Prim. Culture, I. 111.}}}}\n{{smaller block|No ''chap-book'' was so poor and rude as not to have one or two prints, however inartistic.\n{{right|''N. A. Rev.'', CXXXIX. 481.}}}}\n\n'''chap-de-mail†''', ''n.'' Same as ''camail. Meyrick.''\n\n'''chape''' (chāp), ''n.''   [< ME. ''chape'', sheath of a sword, etc., < OF. ''chape'', a catch, hook, chape, cope, assibilated form of ''cape'', > E. ''cape''<sup>1</sup> and ''cope''<sup>1</sup>, q. v.]   '''1.''' A metal tip or case serving to strengthen the end of a scabbard.\n{{smaller block|A whittle with a silver ''chape.''\n{{right|''Greene'', Description of the Shepherd and his Wife.}}}}\n{{smaller block|The whole theorick of war in the knot of his scarf, and the practice in the ''chape'' of his dagger.\n{{right|''Shak.'', All’s Well, iv. 3.}}}}\n'''2.''' A similar protection for the end of a strap or belt.—'''3.''' In ''bronze-casting'', the outer shell or case of the mold, sometimes consisting of a<noinclude><references/></noinclude>"
+}

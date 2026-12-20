@@ -1,0 +1,237 @@
+{
+ "volume": 2,
+ "page_number": 88,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n87.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n87.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 919,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     4,
+     0,
+     2549,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     167,
+     921,
+     1241
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     1241,
+     921,
+     2086
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2086,
+     921,
+     2440
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     720,
+     2108,
+     884,
+     2304
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2440,
+     921,
+     3286
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     921,
+     169,
+     1666,
+     1123
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     921,
+     1123,
+     1666,
+     2142
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     921,
+     2142,
+     1666,
+     3133
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     921,
+     3133,
+     1666,
+     3286
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1666,
+     173,
+     2549,
+     1253
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1666,
+     1253,
+     2549,
+     2300
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1666,
+     2300,
+     2549,
+     3286
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chidester|956|chieve}}",
+   "c1s1": "¶\n'''chidester†''', ''n.'' [ME., < ''chide'' + ''-ster;'' a var. of ''chider'', where see first extract.] A female scold. ''Chaucer.''\n\n'''chiding''' (chī′ding), ''n.'' [< ME. ''chiding'', < AS. ''cīdung'', verbal n. of ''cīdan'', chide: see ''chide'', ''v.''] '''1.''' The act of reproving, rebuking, berating, or scolding; utterance of reproof or reproach.\n{{smaller block|And churlish ''chiding'' of the winter’s wind.\n{{right|''Shak.'', As you Like it, ii. 1.}}}}\n{{smaller block|<poem>You see us friends now,\nHeartily friends, and no more ''chiding'', gentlemen.</poem>\n{{right|''Fletcher'', Spanish Curate, iv. 7.}}}}\n'''2.''' A murmuring or brawling noise.\n{{smaller block|The ''chidings'' of the headlong brook.\n{{right|''Mallet'', A Fragment.}}}}\n'''3.''' In ''hunting'', the sound made by hounds in full cry; baying.\n{{smaller block|<poem>They bay’d the bear\nWith hounds of Sparta: never did I hear\nSuch gallant ''chiding''.</poem>\n{{right|''Shak.'', M. N. D., iv. 1.}}}}\n\n'''chidingly''' (chī′ding-li), ''adv.'' In a scolding or wrangling manner.\n\n'''chief''' (chēf), ''n.'' and ''a.'' [< ME. ''cheef'', ''chefe'', ''chef'', rarely ''chief'', head, head man, = Sp. ''jefe'' = Pg. ''chefe'', < OF. ''chef'', ''chief'', F. ''chef'' = Sp. Pg. ''cabo'' = It. ''capo'', < L. ''caput'', head: see ''caput'', ''capital'', and cf. ''cape''<sup>2</sup>, a doublet of ''chief''.] '''I.''' ''n.'' '''1†.''' A head; the head or upper part of anything.\n{{smaller block|<poem>In the ''cheffe'' of the choise halle, chosen for the kyng,\nWas a grounde vp graid with gresis [steps] of Marbill.</poem>\n{{right|''Destruction of Troy'' (E. E. T. S.), l. 1663.}}}}\n{{smaller block|<poem>Where bene the nosegayes that she dight for thee?\nThe coloured chaplets wrought with a ''chiefe?''</poem>\n{{right|''Spenser'', Shep. Cal., November.}}}}",
+   "c1s2": "¶\n\n'''2.''' The person highest in authority; the head or head man. {{smaller|Specifically—(''a'') A military commander; the person who leads an army.}}\n{{smaller block|And David said, Whosoever smiteth the Jebusites first shall be ''chief'' and captain. {{right|1 Chron. xi. 6.}}\n\nSuch ''chiefs'', as each an army seemed alone. {{right|''Dryden.''}}}}\n{{smaller|(''b'') A principal, leader, or director in general; especially, the hereditary or the chosen head of a clan or tribe: used as a title particularly for the heads of Scottish Highland clans, and for the controlling or governing heads of uncivilized or semi-civilized tribes.}}\n{{smaller block|<poem>Hail to the ''chief'' who in triumph advances!</poem>\n{{right|''Scott'', L. of the L., ii. 19.}}\n\nIn Tonga it is supposed that only the ''chiefs'' have souls. {{right|''H. Spencer'', Prin. of Sociol., § 99.}}}}\n{{smaller|(''c'') The principal officer of a bureau or division of the civil service, or of an editorial staff, newspaper office, mercantile establishment, or other organized body.}}\n\n'''3.''' The principal or most important part or portion; the bulk or larger part of one thing or of many.\n{{smaller block|The people took of the spoil, sheep and oxen, the ''chief'' of the things which should have been utterly destroyed. {{right|1 Sam. xv. 21.}}\nThe ''chief'' of my conversation. {{right|''Hervey'', Meditations, I. 129.}}}}\n\n'''4.''' In ''her.'', the head or upper part of the escutcheon, from side to side, cut off horizon-",
+   "c1s3": "tally by a straight line, and containing properly a third part of\n[[FIGURE]]\n{{c|{{smaller|Argent a Chief Gules.}}}}\nthe dimensions of the escutcheon. {{smaller|It is one of the honorable ordinaries, and is commonly considered as divided into dexter, sinister, and middle, the charges upon it being thus blazoned.}} '''5†.''' The prime; the most important part.\n{{smaller block|In the ''chief'' of his youth, he was taken from school into the court, and there passed all his time in much trouble and business.\n{{right|''Sir T. More'', Utopia, tr. by Robinson, i.}}}}",
+   "c1s4": "'''In chief''' [ME. ''in chief, in chef'', < OF. ''en chef'', < L. (ML.) ''in capite'']. (''a'') At the head; in the principal or highest position or office: as, the commander-''in-chief''. (''b'') In ''her.'', charged upon the upper part of the shield: a term generally used when the chief itself is not indicated. (''c'') Directly: said of land tenure: as, to hold land ''in chief'' (to hold it directly from the sovereign by honorable personal services). (''d'') In direct or original procedure: as, an examination ''in chief''. See ''examination''.—'''Little chief hare.''' See ''Lagomys'' and ''pika''.—'''Per chief,''' in ''her.'', divided by the horizontal line which separates the chief from the rest of the field. Thus, an escutcheon may be blazoned as ''per chief argent'' and ''gules;'' but this form is rare, it being usual to say ''gules a chief argent''.='''Syn. 2.''' ''Chief, Chieftain, Commander, Leader, Head. Chief'', literally the head, is applied to one who occupies the highest rank in military or civil matters: as, an Indian ''chief;'' a military ''chief;'' the ''chief'' of a department in the civil service; a party ''chief''. ''Chieftain'' is now mostly poetic, and is sometimes used in prose where the leadership is peculiarly suggestive of the past: as, a Highland ''chieftain''. A ''commander'' is one who issues commands to a body or organization of a military or naval character, or has authority over it: as, the ''commander'' of the army in the East; the ''commander'' of the Asiatic squadron. A ''leader'' is the head of a party or faction, or one who conducts some special undertaking, perhaps actually going at the head: as, the ''leader'' of the House of Commons; the ''leader'' of the Conservative or Republican party; the ''leader'' of the storming party or forlorn hope; a ''leader'' of fashion. ''Head'' is applied to the chief of a tribe or family or profession: as, the ''head'' of the house of Cavendish; the ''head'' of the church; the ''head'' of the bar.",
+   "c2s1": "¶\n{{smaller block|The Governor, together with the Arab ''chiefs'' and about twenty of their men, came up to my room.\n{{right|''O’Donovan'', Merv, x.}}}}\n{{smaller block|<poem>The pibroch sounds, the bands advance,\nThe broad-swords gleam, the banners dance,\nObedient to the ''Chieftain’s'' glance.</poem>\n{{right|''Scott'', L. of the L., iv. 8.}}}}\n{{smaller block|<poem>Bid our ''commanders'' lead their charges off\nA little from this ground.</poem>\n{{right|''Shak.'', J. C., iv. 2.}}}}\n{{smaller block|<poem>Let a people’s voice . . .\nAttest their great ''commander’s'' claim.</poem>\n{{right|''Tennyson'', Duke of Wellington, vi.}}}}\n{{smaller block|Each [member of Clan Chattan] as he was led to the gallows . . . was offered a pardon if he would reveal the hiding-place of his ''Chief'', but . . . no sort of punishment could induce them to be guilty of treachery to their ''leader''.\n{{right|''Lecky'', Eng. in 18th Cent., v.}}}}\n{{smaller block|There arises first a temporary and then a permanent military ''head'', who passes insensibly into a political ''head''.\n{{right|''H. Spencer'', Prin. of Sociol., § 250.}}}}\n\n'''II.''' ''a.'' '''1.''' Highest in office, authority, rank, or estimation; placed above the rest; principal: as, a ''chief'' priest; the ''chief'' butler. {{smaller|[''Chief'' is not now regarded as admitting of degrees of comparison, but formerly the superlative ''chiefest'' was often used.]}}\n{{smaller block|<poem>Our kyng which we hild moste ''chefe'' vs among\nLitell hath fro hym deffended our wrong.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 4421.}}}}\n{{smaller block|Doeg, an Edomite, the ''chiefest'' of the herdmen.\n{{right|1 Sam. xxi. 7.}}}}\n{{smaller block|Among the ''chief'' rulers also many believed on him.\n{{right|John xii. 42.}}}}\n{{smaller block|<poem>Our ''chiefest'' courtier, cousin, and our son.</poem>\n{{right|''Shak.'', Hamlet, i. 2.}}}}",
+   "c2s2": "Hence —'''2.''' Principal or most eminent, in any quality or action; such that others (things, persons, particulars of any kind) are by comparison inferior or subordinate; most important; leading; main; most conspicuous.\n{{smaller block|<poem>He was he (you say verray certainly),\nThat euer ther was moste ''chef'' of goodnesse.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 5302.}}}}\n{{smaller block|The hand of the princes and rulers hath been ''chief'' in this trespass.\n{{right|Ezra ix. 2.}}}}\n{{smaller block|<poem>From this ''chief'' cause these idle praises spring,\nThat themes so easy few forbear to sing.</poem>\n{{right|''Crabbe'', The Village.}}}}\n\n'''3.''' Intimate; near; close. [In this sense obsolete except in Scotland, where it is still used: as, they are very ''chief'' wi’ ane anither.]\n{{smaller block|He [Rab] came limping up, and laid his great jaws in her lap: from that moment they were ''chief'', as she said, James finding him mansuete and civil when he returned.\n{{right|''Dr. J. Brown'', Rab and his Friends.}}}}\n{{smaller|'''Chief baron.''' See ''baron'', 2.—'''Chief burgess.''' See ''burgess'', 4.—'''Chief cone.''' See ''cone''.—'''Chief constructor, engineer, justice, magistrate,''' etc. See the nouns.—'''Chief tangent.''' See ''tangent''.—'''Chief tenant,''' or ''tenant in capite''. See ''in capite''. ='''Syn. 2.''' First, paramount, supreme, cardinal, capital, prime, vital, especial, essential, great, grand.}}\n\n¶\n'''chief''' (chēf), ''adv.'' [< ''chief'', ''a.''] Chiefly. ''Thomson.'' [Rare.]\n\n'''chiefage†''' (chē′fāj), ''n.'' [Also written ''chevage'', < OF. ''chevage'', < ''chef'', head: see ''chief'' and ''-age''.] A tribute by the head; a poll-tax.\n\n'''chiefdom''' (chēf′dum), ''n.'' [< ''chief'' + ''-dom''.] Sovereignty. [Rare.]",
+   "c2s3": "{{smaller block|Zephyrus, . . . being in love with her [Chloris], . . . gave her for a dowrie the ''chiefedom'' and soveraigntye of all flowres and greene herbs.\n{{right|''Spenser'', Shep. Cal., April, Gloss.}}}}\n\n'''chiefery†''' (chē′fe-ri), ''n.'' [< ''chief'' + ''-ery''.] A body of chiefs; chiefs taken collectively. ''Holland.''\n\n'''chiefess''' (chē′fes), ''n.'' [< ''chief'' + ''-ess''.] A female chief. ''Carver.'' [Rare.]\n{{smaller block|Upon the mat sat, or reclined, several ''chiefesses.''\n{{right|''C. W. Stoddard'', South-Sea Idyls, p. 289.}}}}\n\n'''chief-justiceship''' (chēf′jus′tis-ship), ''n.'' The office or incumbency of a chief justice.\n\n'''chiefless''' (chēf′les), ''a.'' [< ''chief'' + ''-less''.] Without a chief or leader.\n{{smaller block|''Chiefless'' armies. {{right|''Pope'', Dunciad, iv. 617.}}}}\n\n'''chieflet''' (chēf′let), ''n.'' [< ''chief'' + dim. ''-let''.] A petty chief. [Rare.]\n\n'''chiefly''' (chēf′li), ''a.'' [< ''chief'', ''n.'', + ''-ly''<sup>1</sup>.] Of or pertaining to a chief; proper to a chief.\n{{smaller block|The habitual existence of chieftainship, and the establishment of ''chiefly'' authority by war.\n{{right|''H. Spencer'', Man vs. State, p. 76.}}\nInside the house are priceless treasures, rare Maori weapons of jade, long heirlooms in ''chiefly'' families.\n{{right|''Edinburgh Rev.'', CLXIII. 419.}}}}\n\n'''chiefly''' (chēf′li), ''adv.'' [< ''chief'', ''a.'', + ''-ly''<sup>2</sup>.] '''1.''' Principally; above all; in the first place; eminently.\n{{smaller block|<poem>And ''chiefly'' thou, O Spirit, that dost prefer\nBefore all temples the upright heart and pure.</poem>\n{{right|''Milton'', P. L., i. 17.}}}}",
+   "c2s4": "¶\n'''2.''' For the most part; mostly: as, his estates were ''chiefly'' situated in Scotland.\n{{smaller block|The vices of the administration must be ''chiefly'' ascribed to the weakness of the king and to the levity and violence of the favorite.\n{{right|''Macaulay'', Lord Bacon.}}}}",
+   "c3s1": "¶\n{{smaller block|The causes of this change lie ''chiefly'' (the Venetians would be apt to tell you wholly) in the implacable anger, the inconsolable discontent, with which the people regard their present political condition. ''Howells'', Venetian Life, i.}}\n='''Syn.''' Mainly, especially, eminently, primarily.\n\n'''chief-rent''' (chēf′rent), ''n.'' Same as ''quit-rent.''\n\n'''chiefrie†''', ''n.'' An obsolete form of ''chiefry.''\n\n'''chiefry''' (chēf′ri), ''n.'' [< ''chief'' + ''-ry'', formerly ''-rie.''] '''1.''' A rent or duty paid to the lord paramount.\n{{smaller block|My purpose is to rate the rents of all those landes of her Majestie in such sorte, unto those Englishmen which shall take them, as they may be well able to live thereupon, to yeeld her Majestie reasonable ''cheverye.''\n{{right|''Spenser'', State of Ireland.}}}}\n'''2.''' The landed property of a chief or lord; a demain.\n{{smaller block|When . . . the eldest son had once taken the place of his uncle as the heir to the humbler chieftaincies, he doubtless also obtained that portion of land attached to the Signory or ''Chiefry'' which went without partition to the Tanaist. ''Maine'', Early Hist. of Institutions, p. 204.}}\n\n'''chiefship''' (chēf′ship), ''n.'' [< ''chief'' + ''-ship.''] The office or rank of chief.\n{{smaller block|In many tribes the ''chiefship'' was prudently made hereditary through the female line. ''The Century'', XXVI. 106.}}\n\n'''chieftain''' (chēf′tān), ''n.'' [< ME. ''chefetain'', ''cheftain'', ''chevetein'', ''cheventein'', etc., < OF. ''chevetaine'', < ML. ''capitanus'', whence also ult. E. ''captain'', which is thus a doublet of ''chieftain:'' see ''captain.''] A captain, leader, or commander; a chief; the head of a troop, army, or clan.\n{{smaller block|<poem>A ''chieftain'', to the Highlands bound,\nCries, “Boatman, do not tarry.”</poem>\n{{right|''Campbell'', Lord Ullin’s Daughter.}}}}",
+   "c3s2": "¶\n{{smaller block|It [the tribe] is of sufficient size and importance to constitute a political unit, and possibly at its apex is one of the numerous ''chieftains'' whom the Irish records call Kings.\n{{right|''Maine'', Early Hist. of Institutions, p. 92.}}}}\n{{smaller|='''Syn.''' ''Commander'', ''Leader'', etc. See ''chief''.}}\n\n'''chieftaincy''' (chēf′tạ̄n-si), ''n.'' [< ''chieftain'' + ''-cy''.] The rank, dignity, or office of a chieftain.\n{{smaller block|The laird of Raarsa has sometimes disputed the ''chieftaincy'' of the clan with Macleod of Skie.\n{{right|''Johnson'', Letter to Mrs. Thrale.}}}}\n\n'''chieftainess''' (chēf′tạ̄n-es), ''n.'' [< ''chieftain'' + ''-ess''.] A female chieftain. [Rare.]\n\n'''chieftainry†''' (chēf′tạ̄n-ri), ''n.'' [< ''chieftain'' + ''-ry''.] Chieftainship.\n\n'''chieftainship''' (chēf′tạ̄n-ship), ''n.'' [< ''chieftain'' + ''-ship''.] The office or rank of a chieftain; chiefship.\n{{smaller block|The tribal ''chieftainship'' and the religious organization of the Druids were both of them inherited from antiquity.\n{{right|''Froude'', Cæsar, p. 218.}}}}\n\n'''chiefty†''' (chēf′ti), ''n.'' [< ''chief'' + ''-ty'', equiv. to ''-ship''.] Headship; authority.\n{{smaller block|A Bishop is a minister of God, unto whom with permanent continuance there is given . . . a power of ''chiefty'' in government over Presbyters as well as Laymen, a power to be by way of jurisdiction a Pastor even to Pastors themselves.\n{{right|''Hooker'', Eccles. Polity, vii. 2.}}}}\n\n'''chiel''' (chēl), ''n.'' [Sc., also ''chield'', = E. ''child'', which was also formerly applied to a young man: see ''child'', 8, ''childe''.] A young man; a fellow: used in either a good or a bad sense. [Scotch.]\n{{smaller block|Buirdly ''chiels'' an’ clever hizzies.\n{{right|''Burns'', The Twa Dogs.}}}}",
+   "c3s3": "¶\n'''chievance†''', ''n.'' [< ME. ''chevaunce'', gain, < OF. ''chevance'', F. ''chevance'' (> It. ''civanza'', ''civanzo''; ML. ''chevancia''), gain, < ''chevir'', attain: see ''chieve''<sup>1</sup>. Cf. ''chevisance''.] An unlawful bargain; traffic in which money is extorted as discount.\n{{smaller block|Against unlawful ''chievances'' and exchanges, which is bastard usury.\n{{right|''Bacon.''}}}}\n\n'''chieve<sup>1</sup>†''', ''v.'' [< ME. ''cheven'', < OF. ''chevir'', come to an end, make an end, bring to an end, compound, < ''chef'', head, extremity, end: see ''chief'', and cf. ''achieve'', ''chevise'', ''chevish'', ''chevisance'', etc.] '''I.''' ''intrans.'' '''1.''' To come to an end.\n{{smaller block|<poem>Yvel mote he ''cheve''!</poem>\n{{right|''Chaucer'', Canon’s Yeoman’s Tale, l. 214.}}}}\n'''2.''' To come to a head; grow; prosper; succeed; speed; thrive.\n{{smaller block|<poem>“Allas,” said syr Arthure, “so lange have I lyffede,\nHade I wytene of this, wele had me ''chefede''.”</poem>\n{{right|''Morte Arthure'' (E. E. T. S.), l. 869.}}\n<poem>Sette hem southwarde sonner wol thai preve,\nSeptentrion wol make hem latter ''cheve''.</poem>\n{{right|''Palladius'', Husbondrie (E. E. T. S.), p. 83.}}}}\n'''3.''' To hasten.\n{{smaller block|<poem>Hee graythed [prepared] hym a greate oste grym to beholde,\nAnd ''cheued'' forthe, with the childe what chaunse so betide.</poem>\n{{right|''Alisaunder of Macedoine'' (E. E. T. S.), l. 78.}}}}\n{{smaller|'''Foul chieve him†''', foul fall him; ill betide him; may he have foul fortune, or ill speed.}}\n\n'''II.''' ''trans.'' To bring to an end; accomplish; achieve; do."
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0088 c1f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     732,
+     2120,
+     872,
+     2292
+    ],
+    "caption": [
+     742,
+     2300,
+     872,
+     2341
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     722,
+     2067,
+     887,
+     2285
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 4137,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 11398,
+    "output_tokens": 10955,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|chidester|956|chieve}}</noinclude>{{nop}}'''chidester†''', ''n.''   [ME., < ''chide'' + ''-ster;'' a var. of ''chider'', where see first extract.]   A female scold.   ''Chaucer.''\n\n'''chiding''' (chī′ding), ''n.''   [< ME. ''chiding'', < AS. ''cīdung'', verbal n. of ''cīdan'', chide: see ''chide'', ''v.'']   '''1.''' The act of reproving, rebuking, berating, or scolding; utterance of reproof or reproach.\n{{smaller block|And churlish ''chiding'' of the winter’s wind.\n{{right|''Shak.'', As you Like it, ii. 1.}}}}\n{{smaller block|<poem>You see us friends now,\nHeartily friends, and no more ''chiding'', gentlemen.</poem>\n{{right|''Fletcher'', Spanish Curate, iv. 7.}}}}\n'''2.''' A murmuring or brawling noise.\n{{smaller block|The ''chidings'' of the headlong brook.\n{{right|''Mallet'', A Fragment.}}}}\n'''3.''' In ''hunting'', the sound made by hounds in full cry; baying.\n{{smaller block|<poem>They bay’d the bear\nWith hounds of Sparta: never did I hear\nSuch gallant ''chiding''.</poem>\n{{right|''Shak.'', M. N. D., iv. 1.}}}}\n\n'''chidingly''' (chī′ding-li), ''adv.'' In a scolding or wrangling manner.\n\n'''chief''' (chēf), ''n.'' and ''a.''   [< ME. ''cheef'', ''chefe'', ''chef'', rarely ''chief'', head, head man, = Sp. ''jefe'' = Pg. ''chefe'', < OF. ''chef'', ''chief'', F. ''chef'' = Sp. Pg. ''cabo'' = It. ''capo'', < L. ''caput'', head: see ''caput'', ''capital'', and cf. ''cape''<sup>2</sup>, a doublet of ''chief''.]   '''I.''' ''n.'' '''1†.''' A head; the head or upper part of anything.\n{{smaller block|<poem>In the ''cheffe'' of the choise halle, chosen for the kyng,\nWas a grounde vp graid with gresis [steps] of Marbill.</poem>\n{{right|''Destruction of Troy'' (E. E. T. S.), l. 1663.}}}}\n{{smaller block|<poem>Where bene the nosegayes that she dight for thee?\nThe coloured chaplets wrought with a ''chiefe?''</poem>\n{{right|''Spenser'', Shep. Cal., November.}}}}\n\n'''2.''' The person highest in authority; the head or head man. {{smaller|Specifically—(''a'') A military commander; the person who leads an army.}}\n{{smaller block|And David said, Whosoever smiteth the Jebusites first shall be ''chief'' and captain. {{right|1 Chron. xi. 6.}}}}\n{{smaller block|Such ''chiefs'', as each an army seemed alone. {{right|''Dryden.''}}}}\n{{smaller|(''b'') A principal, leader, or director in general; especially, the hereditary or the chosen head of a clan or tribe: used as a title particularly for the heads of Scottish Highland clans, and for the controlling or governing heads of uncivilized or semi-civilized tribes.}}\n{{smaller block|<poem>Hail to the ''chief'' who in triumph advances!</poem>\n{{right|''Scott'', L. of the L., ii. 19.}}}}\n{{smaller block|In Tonga it is supposed that only the ''chiefs'' have souls. {{right|''H. Spencer'', Prin. of Sociol., § 99.}}}}\n{{smaller|(''c'') The principal officer of a bureau or division of the civil service, or of an editorial staff, newspaper office, mercantile establishment, or other organized body.}}\n\n'''3.''' The principal or most important part or portion; the bulk or larger part of one thing or of many.\n{{smaller block|The people took of the spoil, sheep and oxen, the ''chief'' of the things which should have been utterly destroyed. {{right|1 Sam. xv. 21.}}}}\n{{smaller block|The ''chief'' of my conversation. {{right|''Hervey'', Meditations, I. 129.}}}}\n\n'''4.''' In ''her.'', the head or upper part of the escutcheon, from side to side, cut off horizontally by a straight line, and containing properly a third part of {{img float|file=century v02 p0088 c1f1.png|width=64px|align=right|cap={{smaller|Argent a Chief Gules.}}}} the dimensions of the escutcheon. {{smaller|It is one of the honorable ordinaries, and is commonly considered as divided into dexter, sinister, and middle, the charges upon it being thus blazoned.}} '''5†.''' The prime; the most important part.\n{{smaller block|In the ''chief'' of his youth, he was taken from school into the court, and there passed all his time in much trouble and business.\n{{right|''Sir T. More'', Utopia, tr. by Robinson, i.}}}} '''In chief'''   [ME. ''in chief, in chef'', < OF. ''en chef'', < L. (ML.) ''in capite'']. (''a'') At the head; in the principal or highest position or office: as, the commander-''in-chief''. (''b'') In ''her.'', charged upon the upper part of the shield: a term generally used when the chief itself is not indicated. (''c'') Directly: said of land tenure: as, to hold land ''in chief'' (to hold it directly from the sovereign by honorable personal services). (''d'') In direct or original procedure: as, an examination ''in chief''. See ''examination''.—'''Little chief hare.''' See ''Lagomys'' and ''pika''.—'''Per chief,''' in ''her.'', divided by the horizontal line which separates the chief from the rest of the field. Thus, an escutcheon may be blazoned as ''per chief argent'' and ''gules;'' but this form is rare, it being usual to say ''gules a chief argent''.='''Syn. 2.''' ''Chief, Chieftain, Commander, Leader, Head. Chief'', literally the head, is applied to one who occupies the highest rank in military or civil matters: as, an Indian ''chief;'' a military ''chief;'' the ''chief'' of a department in the civil service; a party ''chief''. ''Chieftain'' is now mostly poetic, and is sometimes used in prose where the leadership is peculiarly suggestive of the past: as, a Highland ''chieftain''. A ''commander'' is one who issues commands to a body or organization of a military or naval character, or has authority over it: as, the ''commander'' of the army in the East; the ''commander'' of the Asiatic squadron. A ''leader'' is the head of a party or faction, or one who conducts some special undertaking, perhaps actually going at the head: as, the ''leader'' of the House of Commons; the ''leader'' of the Conservative or Republican party; the ''leader'' of the storming party or forlorn hope; a ''leader'' of fashion. ''Head'' is applied to the chief of a tribe or family or profession: as, the ''head'' of the house of Cavendish; the ''head'' of the church; the ''head'' of the bar.\n\n{{smaller block|The Governor, together with the Arab ''chiefs'' and about twenty of their men, came up to my room.\n{{right|''O’Donovan'', Merv, x.}}}}\n{{smaller block|<poem>The pibroch sounds, the bands advance,\nThe broad-swords gleam, the banners dance,\nObedient to the ''Chieftain’s'' glance.</poem>\n{{right|''Scott'', L. of the L., iv. 8.}}}}\n{{smaller block|<poem>Bid our ''commanders'' lead their charges off\nA little from this ground.</poem>\n{{right|''Shak.'', J. C., iv. 2.}}}}\n{{smaller block|<poem>Let a people’s voice . . .\nAttest their great ''commander’s'' claim.</poem>\n{{right|''Tennyson'', Duke of Wellington, vi.}}}}\n{{smaller block|Each [member of Clan Chattan] as he was led to the gallows . . . was offered a pardon if he would reveal the hiding-place of his ''Chief'', but . . . no sort of punishment could induce them to be guilty of treachery to their ''leader''.\n{{right|''Lecky'', Eng. in 18th Cent., v.}}}}\n{{smaller block|There arises first a temporary and then a permanent military ''head'', who passes insensibly into a political ''head''.\n{{right|''H. Spencer'', Prin. of Sociol., § 250.}}}}\n\n'''II.''' ''a.'' '''1.''' Highest in office, authority, rank, or estimation; placed above the rest; principal: as, a ''chief'' priest; the ''chief'' butler. {{smaller|[''Chief'' is not now regarded as admitting of degrees of comparison, but formerly the superlative ''chiefest'' was often used.]}}\n{{smaller block|<poem>Our kyng which we hild moste ''chefe'' vs among\nLitell hath fro hym deffended our wrong.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 4421.}}}}\n{{smaller block|Doeg, an Edomite, the ''chiefest'' of the herdmen.\n{{right|1 Sam. xxi. 7.}}}}\n{{smaller block|Among the ''chief'' rulers also many believed on him.\n{{right|John xii. 42.}}}}\n{{smaller block|<poem>Our ''chiefest'' courtier, cousin, and our son.</poem>\n{{right|''Shak.'', Hamlet, i. 2.}}}} Hence —'''2.''' Principal or most eminent, in any quality or action; such that others (things, persons, particulars of any kind) are by comparison inferior or subordinate; most important; leading; main; most conspicuous.\n{{smaller block|<poem>He was he (you say verray certainly),\nThat euer ther was moste ''chef'' of goodnesse.</poem>\n{{right|''Rom. of Partenay'' (E. E. T. S.), l. 5302.}}}}\n{{smaller block|The hand of the princes and rulers hath been ''chief'' in this trespass.\n{{right|Ezra ix. 2.}}}}\n{{smaller block|<poem>From this ''chief'' cause these idle praises spring,\nThat themes so easy few forbear to sing.</poem>\n{{right|''Crabbe'', The Village.}}}}\n\n'''3.''' Intimate; near; close. [In this sense obsolete except in Scotland, where it is still used: as, they are very ''chief'' wi’ ane anither.]\n{{smaller block|He [Rab] came limping up, and laid his great jaws in her lap: from that moment they were ''chief'', as she said, James finding him mansuete and civil when he returned.\n{{right|''Dr. J. Brown'', Rab and his Friends.}}}}\n{{smaller|'''Chief baron.''' See ''baron'', 2.—'''Chief burgess.''' See ''burgess'', 4.—'''Chief cone.''' See ''cone''.—'''Chief constructor, engineer, justice, magistrate,''' etc. See the nouns.—'''Chief tangent.''' See ''tangent''.—'''Chief tenant,''' or ''tenant in capite''. See ''in capite''. ='''Syn. 2.''' First, paramount, supreme, cardinal, capital, prime, vital, especial, essential, great, grand.}}\n\n'''chief''' (chēf), ''adv.''   [< ''chief'', ''a.'']   Chiefly.   ''Thomson.'' [Rare.]\n\n'''chiefage†''' (chē′fāj), ''n.''   [Also written ''chevage'', < OF. ''chevage'', < ''chef'', head: see ''chief'' and ''-age''.]   A tribute by the head; a poll-tax.\n\n'''chiefdom''' (chēf′dum), ''n.''   [< ''chief'' + ''-dom''.]   Sovereignty. [Rare.] {{smaller block|Zephyrus, . . . being in love with her [Chloris], . . . gave her for a dowrie the ''chiefedom'' and soveraigntye of all flowres and greene herbs.\n{{right|''Spenser'', Shep. Cal., April, Gloss.}}}}\n\n'''chiefery†''' (chē′fe-ri), ''n.''   [< ''chief'' + ''-ery''.]   A body of chiefs; chiefs taken collectively.   ''Holland.''\n\n'''chiefess''' (chē′fes), ''n.''   [< ''chief'' + ''-ess''.]   A female chief.   ''Carver.'' [Rare.]\n{{smaller block|Upon the mat sat, or reclined, several ''chiefesses.''\n{{right|''C. W. Stoddard'', South-Sea Idyls, p. 289.}}}}\n\n'''chief-justiceship''' (chēf′jus′tis-ship), ''n.'' The office or incumbency of a chief justice.\n\n'''chiefless''' (chēf′les), ''a.''   [< ''chief'' + ''-less''.]   Without a chief or leader.\n{{smaller block|''Chiefless'' armies. {{right|''Pope'', Dunciad, iv. 617.}}}}\n\n'''chieflet''' (chēf′let), ''n.''   [< ''chief'' + dim. ''-let''.]   A petty chief. [Rare.]\n\n'''chiefly''' (chēf′li), ''a.''   [< ''chief'', ''n.'', + ''-ly''<sup>1</sup>.]   Of or pertaining to a chief; proper to a chief.\n{{smaller block|The habitual existence of chieftainship, and the establishment of ''chiefly'' authority by war.\n{{right|''H. Spencer'', Man vs. State, p. 76.}}}}\n{{smaller block|Inside the house are priceless treasures, rare Maori weapons of jade, long heirlooms in ''chiefly'' families.\n{{right|''Edinburgh Rev.'', CLXIII. 419.}}}}\n\n'''chiefly''' (chēf′li), ''adv.''   [< ''chief'', ''a.'', + ''-ly''<sup>2</sup>.]   '''1.''' Principally; above all; in the first place; eminently.\n{{smaller block|<poem>And ''chiefly'' thou, O Spirit, that dost prefer\nBefore all temples the upright heart and pure.</poem>\n{{right|''Milton'', P. L., i. 17.}}}}\n\n'''2.''' For the most part; mostly: as, his estates were ''chiefly'' situated in Scotland.\n{{smaller block|The vices of the administration must be ''chiefly'' ascribed to the weakness of the king and to the levity and violence of the favorite.\n{{right|''Macaulay'', Lord Bacon.}}}}\n\n{{smaller block|The causes of this change lie ''chiefly'' (the Venetians would be apt to tell you wholly) in the implacable anger, the inconsolable discontent, with which the people regard their present political condition.\n{{right|''Howells'', Venetian Life, i.}}}}\n='''Syn.''' Mainly, especially, eminently, primarily.\n\n'''chief-rent''' (chēf′rent), ''n.'' Same as ''quit-rent.''\n\n'''chiefrie†''', ''n.'' An obsolete form of ''chiefry.''\n\n'''chiefry''' (chēf′ri), ''n.''   [< ''chief'' + ''-ry'', formerly ''-rie.'']   '''1.''' A rent or duty paid to the lord paramount.\n{{smaller block|My purpose is to rate the rents of all those landes of her Majestie in such sorte, unto those Englishmen which shall take them, as they may be well able to live thereupon, to yeeld her Majestie reasonable ''cheverye.''\n{{right|''Spenser'', State of Ireland.}}}}\n'''2.''' The landed property of a chief or lord; a demain.\n{{smaller block|When . . . the eldest son had once taken the place of his uncle as the heir to the humbler chieftaincies, he doubtless also obtained that portion of land attached to the Signory or ''Chiefry'' which went without partition to the Tanaist.\n{{right|''Maine'', Early Hist. of Institutions, p. 204.}}}}\n\n'''chiefship''' (chēf′ship), ''n.''   [< ''chief'' + ''-ship.'']   The office or rank of chief.\n{{smaller block|In many tribes the ''chiefship'' was prudently made hereditary through the female line.\n{{right|''The Century'', XXVI. 106.}}}}\n\n'''chieftain''' (chēf′tān), ''n.''   [< ME. ''chefetain'', ''cheftain'', ''chevetein'', ''cheventein'', etc., < OF. ''chevetaine'', < ML. ''capitanus'', whence also ult. E. ''captain'', which is thus a doublet of ''chieftain:'' see ''captain.'']   A captain, leader, or commander; a chief; the head of a troop, army, or clan.\n{{smaller block|<poem>A ''chieftain'', to the Highlands bound,\nCries, “Boatman, do not tarry.”</poem>\n{{right|''Campbell'', Lord Ullin’s Daughter.}}}}\n\n{{smaller block|It [the tribe] is of sufficient size and importance to constitute a political unit, and possibly at its apex is one of the numerous ''chieftains'' whom the Irish records call Kings.\n{{right|''Maine'', Early Hist. of Institutions, p. 92.}}}}\n{{smaller|='''Syn.''' ''Commander'', ''Leader'', etc. See ''chief''.}}\n\n'''chieftaincy''' (chēf′tạ̄n-si), ''n.''   [< ''chieftain'' + ''-cy''.]   The rank, dignity, or office of a chieftain.\n{{smaller block|The laird of Raarsa has sometimes disputed the ''chieftaincy'' of the clan with Macleod of Skie.\n{{right|''Johnson'', Letter to Mrs. Thrale.}}}}\n\n'''chieftainess''' (chēf′tạ̄n-es), ''n.''   [< ''chieftain'' + ''-ess''.]   A female chieftain. [Rare.]\n\n'''chieftainry†''' (chēf′tạ̄n-ri), ''n.''   [< ''chieftain'' + ''-ry''.]   Chieftainship.\n\n'''chieftainship''' (chēf′tạ̄n-ship), ''n.''   [< ''chieftain'' + ''-ship''.]   The office or rank of a chieftain; chiefship.\n{{smaller block|The tribal ''chieftainship'' and the religious organization of the Druids were both of them inherited from antiquity.\n{{right|''Froude'', Cæsar, p. 218.}}}}\n\n'''chiefty†''' (chēf′ti), ''n.''   [< ''chief'' + ''-ty'', equiv. to ''-ship''.]   Headship; authority.\n{{smaller block|A Bishop is a minister of God, unto whom with permanent continuance there is given . . . a power of ''chiefty'' in government over Presbyters as well as Laymen, a power to be by way of jurisdiction a Pastor even to Pastors themselves.\n{{right|''Hooker'', Eccles. Polity, vii. 2.}}}}\n\n'''chiel''' (chēl), ''n.''   [Sc., also ''chield'', = E. ''child'', which was also formerly applied to a young man: see ''child'', 8, ''childe''.]   A young man; a fellow: used in either a good or a bad sense. [Scotch.]\n{{smaller block|Buirdly ''chiels'' an’ clever hizzies.\n{{right|''Burns'', The Twa Dogs.}}}}\n\n'''chievance†''', ''n.''   [< ME. ''chevaunce'', gain, < OF. ''chevance'', F. ''chevance'' (> It. ''civanza'', ''civanzo''; ML. ''chevancia''), gain, < ''chevir'', attain: see ''chieve''<sup>1</sup>. Cf. ''chevisance''.]   An unlawful bargain; traffic in which money is extorted as discount.\n{{smaller block|Against unlawful ''chievances'' and exchanges, which is bastard usury.\n{{right|''Bacon.''}}}}\n\n'''chieve<sup>1</sup>†''', ''v.''   [< ME. ''cheven'', < OF. ''chevir'', come to an end, make an end, bring to an end, compound, < ''chef'', head, extremity, end: see ''chief'', and cf. ''achieve'', ''chevise'', ''chevish'', ''chevisance'', etc.]   '''I.''' ''intrans.'' '''1.''' To come to an end.\n{{smaller block|<poem>Yvel mote he ''cheve''!</poem>\n{{right|''Chaucer'', Canon’s Yeoman’s Tale, l. 214.}}}}\n'''2.''' To come to a head; grow; prosper; succeed; speed; thrive.\n{{smaller block|<poem>“Allas,” said syr Arthure, “so lange have I lyffede,\nHade I wytene of this, wele had me ''chefede''.”</poem>\n{{right|''Morte Arthure'' (E. E. T. S.), l. 869.}}}}\n{{smaller block|<poem>Sette hem southwarde sonner wol thai preve,\nSeptentrion wol make hem latter ''cheve''.</poem>\n{{right|''Palladius'', Husbondrie (E. E. T. S.), p. 83.}}}}\n'''3.''' To hasten.\n{{smaller block|<poem>Hee graythed [prepared] hym a greate oste grym to beholde,\nAnd ''cheued'' forthe, with the childe what chaunse so betide.</poem>\n{{right|''Alisaunder of Macedoine'' (E. E. T. S.), l. 78.}}}}\n{{smaller|'''Foul chieve him†''', foul fall him; ill betide him; may he have foul fortune, or ill speed.}}\n\n'''II.''' ''trans.'' To bring to an end; accomplish; achieve; do.<noinclude><references/></noinclude>"
+}

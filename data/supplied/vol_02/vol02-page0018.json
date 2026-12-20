@@ -1,0 +1,301 @@
+{
+ "volume": 2,
+ "page_number": 18,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n17.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n17.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 870,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     154,
+     153,
+     2503,
+     194
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     194,
+     880,
+     1245
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     1245,
+     880,
+     2313
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     2313,
+     880,
+     3386
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     3386,
+     880,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     880,
+     190,
+     1637,
+     1284
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     880,
+     1284,
+     1637,
+     2196
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     880,
+     2196,
+     1637,
+     3079
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     906,
+     2268,
+     1377,
+     2487
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     880,
+     3079,
+     1637,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1637,
+     191,
+     2503,
+     1156
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     2177,
+     276,
+     2335,
+     862
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1637,
+     1156,
+     2503,
+     2225
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1637,
+     2225,
+     2503,
+     2824
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1637,
+     2824,
+     2503,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|center-rail|886|central}}",
+   "c1s1": "rails in a track. {{smaller|It is used on inclined planes for the ascent or descent of steep grades, in connection with special wheels on the locomotive.}}\n\n'''center-saw''' (sen′tėr-sâ), ''n.'' A machine for splitting logs into bolts for ax-handles, spokes, etc.\n\n'''center-second''' (sen′tėr-sek″ond), ''a.'' Having the second hand mounted on the central arbor: applied to a watch, clock, or other timepiece so constructed.\n\n'''center-table''' (sen′tėr-tā″bl), ''n.'' A table placed or intended to be placed in the center of a room; specifically, a parlor or drawing-room table.\n{{smaller block|A book . . . for the student, and . . . more likely to find its place on the library-shelf than the ''centre-table.''\n{{right|''Lowell'', Among my Books, 2d ser., p. 276.}}}}\n\n'''center-tools''' (sen′tėr-tölz), ''n. pl.'' The tools used by bookbinders for the decoration of the centers of ornamented squares.\n\n'''center-valve''' (sen′tėr-valv), ''n.'' A four-way gas-cock or distributer, used to distribute the gas to the purifiers.\n\n'''center-velic''' (sen′tėr-vē″lik), ''n.'' Same as ''center of effort'' (which see, under ''center''<sup>1</sup>).\n\n'''centesimal''' (sen-tes′i-mal), ''a.'' and ''n.'' [< L. ''centesimus'', hundredth (ordinal of ''centum'', a hundred: see ''cent'', and cf. ''centime''), + ''-al.''] '''I.''' ''a.'' '''1.''' Hundredth: as, a ''centesimal'' part.—'''2.''' By the hundred: as “''centesimal'' increase,” ''Sir T. Browne'', Tracts, p. 40.—{{smaller|'''Centesimal division''' of the circle, a system of measuring angles used in France. Each centesimal degree is the hundredth part of the quadrant, and is divided into one hundred ''centesimal minutes'', and each of these into one hundred ''centesimal seconds.''}}",
+   "c1s2": "¶\n'''II.''' ''n.'' In ''arith.'', a hundredth; the next step of progression after decimal in dividing by ten.\n{{smaller block|The neglect of a few ''centesimals'' in the side of the cube would bring it to an equality with the cube of a foot.\n{{right|''Arbuthnot'', Ancient Coins.}}}}\n\n'''centesimally''' (sen-tes′i-mal-i), ''adv.'' By hundredths; in or into a hundred parts.\n{{smaller block|The great French tables of logarithms of numbers, sines and tangents, and natural sines, called Tables du Cadastre, in which the quadrant was divided ''centesimally''.\n{{right|''Encyc. Brit.'', XIV. 413.}}}}\n\n'''centesimate''' (sen-tes′i-māt), ''v. t.''; pret. and pp. ''centesimated'', ppr. ''centesimating''. [< L. ''centesimatus'', pp. of ''centesimare'', take out the hundredth for punishment, < ''centesimus'', hundredth: see ''centesimal''. Cf. ''decimate''.] To pick out one in a hundred of; inflict the punishment of centesimation upon. ''De Quincey''.\n\n'''centesimation''' (sen-tes-i-mā′shọn), ''n.'' [< L. as if *''centesimatio(n-)'', < ''centesimare'', take out the hundredth for punishment: see ''centesimate''. Cf. ''decimation''.] The punishment of one man in a hundred, as in cases of mutiny or wide-spread desertion from an army.\n{{smaller block|Sometimes the criminals were decimated by lot, as appears in Polybius, Tacitus, Plutarch, Julius Capitolinus, who also mentions a ''centesimation''.\n{{right|''Jer. Taylor'', Ductor Dubitantium, ii. 122.}}}}\n\n'''centesimo''' (It. pron. chen-tes′ē̤-mō; Sp. then-tes′ē̤-mō), ''n.'' [It. and Sp., < L. ''centesimus'', hundredth: see ''centesimal''.] '''1.''' In the monetary system of Italy, the hundredth part of a lira; in that of Spain, the hundredth of a peseta: in both equal to the French centime, the hun-",
+   "c1s3": "dredth part of a franc, or about one fifth of a United States cent.—'''2.''' A money of account in some South American countries, about equal to a United States cent. In the Argentine Republic and Uruguay it is the hundredth part of a peso; in Peru, of a sol.\n\n¶\n'''centesm†''', ''n.'' [< L. ''centesimus'', hundredth: see ''centesimal''. Cf. ''centime''.] The hundredth part of a thing, as of an integer. ''E. Phillips'', 1706.\n\n'''Centetes''' (sen-tē′tēz), ''n.'' [NL. (Illiger, 1811), < Gr. κεντητής, one who pierces, < κεντεῖν, pierce, prick: see ''center''<sup>1</sup>.] The typical genus of the family ''Centetidæ'', having long, highly specialized canines in both jaws, no external tail, and the pelage spiny. {{smaller|It contains the tenrec, or Madagascan groundhog or hedgehog, ''C. ecaudatus'', which is from 12 to 16 inches long, and is one of the largest animals of the order. The genus has often been referred to the family ''Erinaceidæ''.}}\n\n'''centetid''' (sen-tet′id), ''n.'' An insectivorous mammal of the family ''Centetidæ''.\n\n'''Centetidæ''' (sen-tet′i-dē), ''n. pl.'' [NL., < ''Centetes'' + ''-idæ''.] A family of Madagascan mammals, of the order ''Insectivora''; the tenrecs or Madagascan groundhogs or hedgehogs. {{smaller|They have a squat form, rudimentary tail, and spines in the pelage; the skull is cylindroconic and without interorbital constriction, zygomatic arches, or postorbital processes. There are several genera, all confined to Madagascar and related to the West Indian ''Solenodontidæ''.}}\n\n'''Centetinæ''' (sen-te-tī′nē), ''n. pl.'' [NL., < ''Centetes'' + ''-inæ''.] The centetids as a subfamily of ''Erinaceidæ''. Also ''Centetina''.",
+   "c1s4": "",
+   "c2s1": "¶\n'''centiare''' (sen′ti-ãr; F. pron. soṅ-tyãr′), ''n.'' [F., < L. ''centum'', a hundred, + ''area'': see ''are''<sup>2</sup>, ''n.''] A square meter; the hundredth part of the French are, equal to 1.19 square yards.\n\n'''centicipitous''' (sen-ti-sip′i-tus), ''a.'' [< L. ''centiceps'' (''centicipit-''), hundred-headed, < ''centum'', a hundred, + ''caput'', a head.] Having a hundred heads. ''Smart.'' [Rare.]\n\n'''centifidous''' (sen-tif′i-dus), ''a.'' [< L. ''centifidus'', < ''centum'', a hundred, + ''findere'' (√ *''fid''), cleave, = E. ''bite''.] Divided into a hundred parts. [Rare.]\n\n'''centifolious''' (sen-ti-fō′li-us), ''a.'' [< L. *''centifolius'' (in fem. ''centifolia'' (sc. ''rosa''), a hundred-leafed rose), < ''centum'', a hundred, + ''folium'', a leaf.] Having a hundred leaves. ''Johnson.'' [Rare.]\n\n'''centigrade''' (sen′ti-grād), ''a.'' [< F. ''centigrade'' = Sp. ''centigrado'' = Pg. It. ''centigrado'', < L. ''centum'', a hundred, + ''gradus'', a degree: see ''grade''.] '''1.''' Consisting of a hundred degrees; graduated into a hundred divisions or equal parts: often placed after the noun which it qualifies, like ''troy'', ''avoirdupois'', etc.—'''2.''' Pertaining to the scale which is divided into a hundred degrees: as, a ''centigrade'' degree.\n\nIts abbreviation is ''C.'': as, 35° ''C.''\n\n{{smaller block|'''Centigrade thermometer''', a thermometer introduced by Celsius, and universally used by physicists, which divides the interval between the freezing- and boiling-points of water into 100°, the zero of the centigrade thermometer being placed at the freezing-point. Five degrees centigrade are equivalent to 9° Fahrenheit, and the point marked 10° on the centigrade scale corresponds to the point marked 50° on the Fahrenheit scale. The simplest rules for reducing a temperature noted on one scale to the corresponding number of degrees in the other are as follows: To reduce}}",
+   "c2s2": "{{smaller block|a temperature on the centigrade scale to Fahrenheit—Subtract 10° from the given temperature, subtract from the remainder one tenth of itself, double the last remainder, and add 50° to the product. To reduce a temperature on the Fahrenheit scale to centigrade—Subtract 50° from the given temperature, divide the remainder by 2, multiply the quotient by 10, divide the product by 9, and add 10° to the last quotient. See ''thermometer''.}}\n\n¶\n'''centigram''' (sen′ti-gram), ''n.'' [= Sp. ''centigramo'' = Pg. It. ''centigrammo'', < F. ''centigramme'', < L. ''centum'', a hundred, + F. ''gramme'': see ''gram''<sup>2</sup>.] A measure of weight in the metric system, the hundredth part of a gram, or 0.15432 grain troy. See ''gram''<sup>2</sup>. Also spelled ''centigramme''.\n\n'''centiliter''' (sen′ti-lē-tėr), ''n.'' [= Sp. ''centilitro'' = Pg. It. ''centilitro'', < F. ''centilitre'', < L. ''centum'', a hundred, + F. ''litre'': see ''liter''.] A liquid measure in the metric system, the hundredth part of a liter, a little more than three fifths of a cubic inch. Also spelled ''centilitre''.\n\n'''centillion''' (sen-til′yon), ''n.'' In the French enumeration, used in the United States, the hundredth power of 1000: in England the hundredth power of 1,000,000.\n\n'''centiloquy†''' (sen-til′ọ̄-kwi), ''n.'' [= Sp. ''centiloquio'' = Pg. ''centiloquy'', < L. ''centum'', a hundred, + ''loqui'', speak. Cf. ''soliloquy''.] A hundred sayings: as, the ''Centiloquy'' of Ptolemy, a work containing a hundred astrological aphorisms. ''Burton''.",
+   "c2s3": "¶\n'''centime''' (F. pron. soṅ-tēm′), ''n.'' [F., < L. ''centesimus'', hundredth: see ''centesimal.''] In the\n[[FIGURE]]\n{{c|{{smaller|Obverse. Reverse. Centime of Napoleon III., British Museum. (Size of the original.)}}}}\nFrench system of coinage, the hundredth part of a franc, or about one fifth of a United States cent. Its abbreviation is ''c.'' {{smaller|Coins of a single centime have been struck in copper and bronze, though little used. There are also coins of 2, 3, 5, and 10 centimes.}}\n\n'''centimeter''' (sen′ti-mē-tėr), ''n.'' [= Sp. ''centímetro'' = Pg. It. ''centimetro'', < F. ''centimètre'', < L. ''centum'', a hundred, + F. ''mètre'', a meter: see ''meter''<sup>2</sup>.] In the ''metric system'', a measure of length, the hundredth part of a meter, equal to 0.3937+ of an English inch: that is, one inch equals 2.54 centimeters, as nearly as possible. Also spelled ''centimetre'', and abbreviated ''cm.''—{{smaller|'''Centimeter-gram-second system''', a system of physical units introduced in 1874, in which the ''centimeter'' is taken as the fundamental unit of length, the ''gram'' of mass, and the mean solar ''second'' of time. In this system the ''dyne'' is the unit of force, the ''erg'' of work, etc. See ''unit''. It is abbreviated to ''c. g. s. system''.}}\n\n'''centinel†''', ''n.'' A former spelling of ''sentinel''.",
+   "c2s4": "¶\n'''centiped, centipede''' (sen′ti-ped, -pēd), ''n.'' [< L. ''centipeda'' or ''centupeda'', a worm (also called ''millepeda'' or ''multipeda''), < ''centum'', a hundred, + ''pes'' (''ped-'') = E. ''foot''.] The popular name of an articulated arthropod animal of the class ''Myriapoda'' and order ''Chilopoda'': so called from having many legs (indefinitely called a hun-",
+   "c3s1": "dred), there being a pair to each segment or somite of the body. {{smaller|Species of the temperate countries are mostly small and quite harmless,}}\n[[FIGURE]]\n{{c|{{smaller|Centiped (''Scolopendra bourbonica'').}}}}\n{{smaller|but in tropical regions some of the centipeds attain great size and are very poisonous, as those of the genus ''Scolopendra'', which are sometimes nearly a foot long. See also cuts under ''basilar'' and ''cephalic.''}}\n\n'''centipedal''' (sen′ti-ped-al), ''a.'' [< ''centiped'' + ''-al.''] Of or pertaining to the centipeds.\n\n'''centnar''' (sent′när), ''n.'' [Pol., = G. ''centner'', etc., < L. ''centenarius'': see ''centner.''] The Polish centner, equal to 89.4 pounds avoirdupois.\n\n'''centner''' (sent′nėr), ''n.'' [= G. Dan. Sw. ''centner'' = D. ''centenaar'' = Pol. ''centnar'', < L. ''centenarius'': see ''centenary.''] '''1.''' In ''metal.'' and ''assaying'', a weight divisible first into a hundred parts and then into smaller parts. {{smaller|Metallurgists use a weight divided into a hundred equal parts, each being equal to one pound, calling the whole a ''centner''; the pound is divided into thirty-two parts or half-ounces, the half-ounce into two quarters, and each of these into two drams. But the assayers use different weights; with them a centner is one dram, to which the other parts are proportioned.}} '''2.''' A common name in many European countries for a hundredweight. {{smaller|It is now fixed at 50 kilos or 110.23 pounds avoirdupois throughout Germany, Austria, Sweden (after Jan. 1, 1889), Denmark, and Swit-}}",
+   "c3s2": "{{smaller block|zerland. The centner was generally 100 local pounds; but this was not always the case. Thus, the Cassel light centner was 108 light pounds, or 111.1 pounds avoirdupois; the old Prussian centner was usually 110 pounds, or 113.3 pounds avoirdupois; the Hamburg centner was 112 pounds, or 119.6 pounds avoirdupois; and the Bremen centner was 116 pounds, or 127.2 pounds avoirdupois. See ''centenaar'', ''cantar'', and ''quintal''. The British cental has also been called ''centner''. See ''cental''.}}\n\n{{smaller block|The Liverpool corn measure of 100 lb., called a ''centner'', he proposes as the unit of measure.\n{{right|''Standard'' (London), March 30, 1881.}}}}\n\n'''cento''' (sen′tō), ''n.'' [= F. ''centon'' = Sp. ''centon'' = Pg. ''centões'' = It. ''centone'', < L. ''cento(n-)'', patchwork, a cento, prob. for *''centro(n-)'', < Gr. κέντρων, patchwork, a cento, < κέντρον, a pin, point, etc.: see ''center''<sup>1</sup>.] '''1†.''' A patchwork.\n{{smaller block|His apparel is a ''cento'', or the ruins of ten fashions.\n{{right|''Shirley'', Witty Fair One, ii. 2.}}\nIt is a mere ''cento'' of blunders.\n{{right|''Jefferson'', Correspondence, I. 190.}}}}\nHence—'''2.''' In ''music'' and ''literature'', a composition made up of selections from the works of various authors or composers; a pasticcio; a medley.\n{{smaller block|I have laboriously collected this ''Cento'' out of divers writers. ''Burton'', Anat. of Mel., To the Reader, p. 20.\nIt is quilted, as it were, out of shreds of divers poets, such as scholars call a ''cento''. ''Camden'', Remains.\nA ''cento'' primarily signifies a cloak made of patches. In poetry it denotes a work wholly composed of verses or passages promiscuously taken from other authors, only disposed in a new form or order, so as to compose a new work and a new meaning. Ausonius has laid down the rules to be observed in composing ''centos''. The pieces may be taken either from the same poet, or from several, and the verses may be either taken entire, or divided into two, one half to be connected with another half taken else-}}",
+   "c3s3": "{{smaller block|where, but two verses are never to be taken together.\n{{right|''I. D’Israeli'', Curios. of Lit., I. 392.}}}}\n\n¶\n'''centoculated''' (sen-tok′ū-lā-ted), ''a.'' [< LL. ''centoculus'', having a hundred eyes (< L. ''centum'', a hundred, + ''oculus'', eye), + ''-ate''<sup>2</sup> + ''-ed''<sup>2</sup>.] Having a hundred eyes.\n\n'''centoist''' (sen′tō-ist), ''n.'' [< ''cento'' + ''-ist.''] One who compiles centos; a compiler. ''Edinburgh Rev.'' [Rare.]\n\n'''centon†''', ''n.'' [F.: see ''cento.''] A patched coat. ''Coles'', 1717.\n\n'''centone''' (It. pron. chen-tō′ne), ''n.'' [It., < L. ''cento(n-)'', a cento: see ''cento.''] A musical cento.\n\n'''centonism''' (sen′tō-nizm), ''n.'' [< L. ''cento(n-)'', cento, + ''-ism.''] The practice of constructing centos, or making compilations from various authors. ''Hallam.'' [Rare.]\n\n'''centonizing''' (sen′tō-nī-zing), ''n.'' [Verbal n. of *''centonize'', < ML. ''centonizare'', < L. ''cento(n-)'': see",
+   "c3s4": "cento.''] The practice of compiling; specifically, in ''music'', the practice of adapting songs to music already known. [Rare.]\n\n'''centra,''' ''n.'' Plural of ''centrum.''\n\n'''centrad''' (sen′trad), ''adv.'' [< L. ''centrum'', center, + ''-ad''<sup>3</sup>.] In ''zoöl.'' and ''anat.'', to or toward the center; from the periphery or surface to the center or an interior part.\n\n'''centradiaphanes''' (sen″trạ-dī-af′ạ-nēz), ''n.'' [NL., < Gr. κέντρον, center, + ἀ- priv., + διαφανής, transparent: see ''diaphanous.''] In ''pathol.'', cataract caused by opacity of the central portion of the crystalline lens of the eye.\n\n'''central''' (sen′tral), ''a.'' [= F. Pr. Sp. Pg. ''central'' = It. ''centrale'', < L. ''centralis'', < ''centrum'': see ''cen-''"
+  },
+  "figure_files": {
+   "c2f1": "century v02 p0018 c2f1.png",
+   "c3f1": "century v02 p0018 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     2189,
+     288,
+     2323,
+     850
+    ],
+    "caption": [
+     2190,
+     874,
+     2365,
+     937
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2100,
+     343,
+     2366,
+     938
+    ]
+   },
+   {
+    "box": [
+     918,
+     2280,
+     1364,
+     2475
+    ],
+    "caption": [
+     915,
+     2480,
+     1363,
+     2553
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     919,
+     2276,
+     1151,
+     2478
+    ]
+   },
+   {
+    "box": [
+     918,
+     2281,
+     1365,
+     2475
+    ],
+    "caption": [
+     915,
+     2481,
+     1363,
+     2553
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1158,
+     2276,
+     1380,
+     2478
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 6880,
+    "output_tokens": 239,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 10698,
+    "output_tokens": 10611,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|center-rail|886|central}}</noinclude>rails in a track. {{smaller|It is used on inclined planes for the ascent or descent of steep grades, in connection with special wheels on the locomotive.}}\n\n'''center-saw''' (sen′tėr-sâ), ''n.'' A machine for splitting logs into bolts for ax-handles, spokes, etc.\n\n'''center-second''' (sen′tėr-sek″ond), ''a.'' Having the second hand mounted on the central arbor: applied to a watch, clock, or other timepiece so constructed.\n\n'''center-table''' (sen′tėr-tā″bl), ''n.'' A table placed or intended to be placed in the center of a room; specifically, a parlor or drawing-room table.\n{{smaller block|A book . . . for the student, and . . . more likely to find its place on the library-shelf than the ''centre-table.''\n{{right|''Lowell'', Among my Books, 2d ser., p. 276.}}}}\n\n'''center-tools''' (sen′tėr-tölz), ''n. pl.'' The tools used by bookbinders for the decoration of the centers of ornamented squares.\n\n'''center-valve''' (sen′tėr-valv), ''n.'' A four-way gas-cock or distributer, used to distribute the gas to the purifiers.\n\n'''center-velic''' (sen′tėr-vē″lik), ''n.'' Same as ''center of effort'' (which see, under ''center''<sup>1</sup>).\n\n'''centesimal''' (sen-tes′i-mal), ''a.'' and ''n.''   [< L. ''centesimus'', hundredth (ordinal of ''centum'', a hundred: see ''cent'', and cf. ''centime''), + ''-al.'']   '''I.''' ''a.'' '''1.''' Hundredth: as, a ''centesimal'' part.—'''2.''' By the hundred: as “''centesimal'' increase,” ''Sir T. Browne'', Tracts, p. 40.—{{smaller|'''Centesimal division''' of the circle, a system of measuring angles used in France. Each centesimal degree is the hundredth part of the quadrant, and is divided into one hundred ''centesimal minutes'', and each of these into one hundred ''centesimal seconds.''}}\n\n'''II.''' ''n.'' In ''arith.'', a hundredth; the next step of progression after decimal in dividing by ten.\n{{smaller block|The neglect of a few ''centesimals'' in the side of the cube would bring it to an equality with the cube of a foot.\n{{right|''Arbuthnot'', Ancient Coins.}}}}\n\n'''centesimally''' (sen-tes′i-mal-i), ''adv.'' By hundredths; in or into a hundred parts.\n{{smaller block|The great French tables of logarithms of numbers, sines and tangents, and natural sines, called Tables du Cadastre, in which the quadrant was divided ''centesimally''.\n{{right|''Encyc. Brit.'', XIV. 413.}}}}\n\n'''centesimate''' (sen-tes′i-māt), ''v. t.''; pret. and pp. ''centesimated'', ppr. ''centesimating''.   [< L. ''centesimatus'', pp. of ''centesimare'', take out the hundredth for punishment, < ''centesimus'', hundredth: see ''centesimal''. Cf. ''decimate''.]   To pick out one in a hundred of; inflict the punishment of centesimation upon.   ''De Quincey''.\n\n'''centesimation''' (sen-tes-i-mā′shọn), ''n.''   [< L. as if *''centesimatio(n-)'', < ''centesimare'', take out the hundredth for punishment: see ''centesimate''. Cf. ''decimation''.]   The punishment of one man in a hundred, as in cases of mutiny or wide-spread desertion from an army.\n{{smaller block|Sometimes the criminals were decimated by lot, as appears in Polybius, Tacitus, Plutarch, Julius Capitolinus, who also mentions a ''centesimation''.\n{{right|''Jer. Taylor'', Ductor Dubitantium, ii. 122.}}}}\n\n'''centesimo''' (It. pron. chen-tes′ē̤-mō; Sp. then-tes′ē̤-mō), ''n.''   [It. and Sp., < L. ''centesimus'', hundredth: see ''centesimal''.]   '''1.''' In the monetary system of Italy, the hundredth part of a lira; in that of Spain, the hundredth of a peseta: in both equal to the French centime, the hundredth part of a franc, or about one fifth of a United States cent.—'''2.''' A money of account in some South American countries, about equal to a United States cent. In the Argentine Republic and Uruguay it is the hundredth part of a peso; in Peru, of a sol.\n\n'''centesm†''', ''n.''   [< L. ''centesimus'', hundredth: see ''centesimal''. Cf. ''centime''.]   The hundredth part of a thing, as of an integer.   ''E. Phillips'', 1706.\n\n'''Centetes''' (sen-tē′tēz), ''n.''   [NL. (Illiger, 1811), < Gr. κεντητής, one who pierces, < κεντεῖν, pierce, prick: see ''center''<sup>1</sup>.]   The typical genus of the family ''Centetidæ'', having long, highly specialized canines in both jaws, no external tail, and the pelage spiny. {{smaller|It contains the tenrec, or Madagascan groundhog or hedgehog, ''C. ecaudatus'', which is from 12 to 16 inches long, and is one of the largest animals of the order. The genus has often been referred to the family ''Erinaceidæ''.}}\n\n'''centetid''' (sen-tet′id), ''n.'' An insectivorous mammal of the family ''Centetidæ''.\n\n'''Centetidæ''' (sen-tet′i-dē), ''n. pl.''   [NL., < ''Centetes'' + ''-idæ''.]   A family of Madagascan mammals, of the order ''Insectivora''; the tenrecs or Madagascan groundhogs or hedgehogs. {{smaller|They have a squat form, rudimentary tail, and spines in the pelage; the skull is cylindroconic and without interorbital constriction, zygomatic arches, or postorbital processes. There are several genera, all confined to Madagascar and related to the West Indian ''Solenodontidæ''.}}\n\n'''Centetinæ''' (sen-te-tī′nē), ''n. pl.''   [NL., < ''Centetes'' + ''-inæ''.]   The centetids as a subfamily of ''Erinaceidæ''. Also ''Centetina''.\n\n'''centiare''' (sen′ti-ãr; F. pron. soṅ-tyãr′), ''n.''   [F., < L. ''centum'', a hundred, + ''area'': see ''are''<sup>2</sup>, ''n.'']   A square meter; the hundredth part of the French are, equal to 1.19 square yards.\n\n'''centicipitous''' (sen-ti-sip′i-tus), ''a.''   [< L. ''centiceps'' (''centicipit-''), hundred-headed, < ''centum'', a hundred, + ''caput'', a head.]   Having a hundred heads.   ''Smart.'' [Rare.]\n\n'''centifidous''' (sen-tif′i-dus), ''a.''   [< L. ''centifidus'', < ''centum'', a hundred, + ''findere'' (√ *''fid''), cleave, = E. ''bite''.]   Divided into a hundred parts. [Rare.]\n\n'''centifolious''' (sen-ti-fō′li-us), ''a.''   [< L. *''centifolius'' (in fem. ''centifolia'' (sc. ''rosa''), a hundred-leafed rose), < ''centum'', a hundred, + ''folium'', a leaf.]   Having a hundred leaves.   ''Johnson.'' [Rare.]\n\n'''centigrade''' (sen′ti-grād), ''a.''   [< F. ''centigrade'' = Sp. ''centigrado'' = Pg. It. ''centigrado'', < L. ''centum'', a hundred, + ''gradus'', a degree: see ''grade''.]   '''1.''' Consisting of a hundred degrees; graduated into a hundred divisions or equal parts: often placed after the noun which it qualifies, like ''troy'', ''avoirdupois'', etc.—'''2.''' Pertaining to the scale which is divided into a hundred degrees: as, a ''centigrade'' degree.\n\nIts abbreviation is ''C.'': as, 35° ''C.''\n\n{{smaller block|'''Centigrade thermometer''', a thermometer introduced by Celsius, and universally used by physicists, which divides the interval between the freezing- and boiling-points of water into 100°, the zero of the centigrade thermometer being placed at the freezing-point. Five degrees centigrade are equivalent to 9° Fahrenheit, and the point marked 10° on the centigrade scale corresponds to the point marked 50° on the Fahrenheit scale. The simplest rules for reducing a temperature noted on one scale to the corresponding number of degrees in the other are as follows: To reduce a temperature on the centigrade scale to Fahrenheit—Subtract 10° from the given temperature, subtract from the remainder one tenth of itself, double the last remainder, and add 50° to the product. To reduce a temperature on the Fahrenheit scale to centigrade—Subtract 50° from the given temperature, divide the remainder by 2, multiply the quotient by 10, divide the product by 9, and add 10° to the last quotient. See ''thermometer''.}}\n\n'''centigram''' (sen′ti-gram), ''n.''   [= Sp. ''centigramo'' = Pg. It. ''centigrammo'', < F. ''centigramme'', < L. ''centum'', a hundred, + F. ''gramme'': see ''gram''<sup>2</sup>.]   A measure of weight in the metric system, the hundredth part of a gram, or 0.15432 grain troy. See ''gram''<sup>2</sup>. Also spelled ''centigramme''.\n\n'''centiliter''' (sen′ti-lē-tėr), ''n.''   [= Sp. ''centilitro'' = Pg. It. ''centilitro'', < F. ''centilitre'', < L. ''centum'', a hundred, + F. ''litre'': see ''liter''.]   A liquid measure in the metric system, the hundredth part of a liter, a little more than three fifths of a cubic inch. Also spelled ''centilitre''.\n\n'''centillion''' (sen-til′yon), ''n.'' In the French enumeration, used in the United States, the hundredth power of 1000: in England the hundredth power of 1,000,000.\n\n'''centiloquy†''' (sen-til′ọ̄-kwi), ''n.''   [= Sp. ''centiloquio'' = Pg. ''centiloquy'', < L. ''centum'', a hundred, + ''loqui'', speak. Cf. ''soliloquy''.]   A hundred sayings: as, the ''Centiloquy'' of Ptolemy, a work containing a hundred astrological aphorisms.   ''Burton''.\n\n'''centime''' (F. pron. soṅ-tēm′), ''n.''   [F., < L. ''centesimus'', hundredth: see ''centesimal.'']   In the\nFrench system of coinage, the hundredth part of a franc, or about one fifth of a United States cent. Its abbreviation is ''c.'' {{smaller|Coins of a single centime have been struck in copper and bronze, though little used. There are also coins of 2, 3, 5, and 10 centimes.}}\n\n[[File:century v02 p0018 c2f1.png|center|195px]]\n{{c|{{smaller|Obverse. Reverse. Centime of Napoleon III., British Museum. (Size of the original.)}}}}\n\n'''centimeter''' (sen′ti-mē-tėr), ''n.''   [= Sp. ''centímetro'' = Pg. It. ''centimetro'', < F. ''centimètre'', < L. ''centum'', a hundred, + F. ''mètre'', a meter: see ''meter''<sup>2</sup>.]   In the ''metric system'', a measure of length, the hundredth part of a meter, equal to 0.3937+ of an English inch: that is, one inch equals 2.54 centimeters, as nearly as possible. Also spelled ''centimetre'', and abbreviated ''cm.''—{{smaller|'''Centimeter-gram-second system''', a system of physical units introduced in 1874, in which the ''centimeter'' is taken as the fundamental unit of length, the ''gram'' of mass, and the mean solar ''second'' of time. In this system the ''dyne'' is the unit of force, the ''erg'' of work, etc. See ''unit''. It is abbreviated to ''c. g. s. system''.}}\n\n'''centinel†''', ''n.'' A former spelling of ''sentinel''.\n\n'''centiped, centipede''' (sen′ti-ped, -pēd), ''n.''   [< L. ''centipeda'' or ''centupeda'', a worm (also called ''millepeda'' or ''multipeda''), < ''centum'', a hundred, + ''pes'' (''ped-'') = E. ''foot''.]   The popular name of an articulated arthropod animal of the class ''Myriapoda'' and order ''Chilopoda'': so called from having many legs (indefinitely called a hundred), there being a pair to each segment or somite of the body. {{smaller|Species of the temperate countries are mostly small and quite harmless,}} {{img float|file=century v02 p0018 c3f1.png|width=65px|align=right|cap={{smaller|Centiped (''Scolopendra bourbonica'').}}}}\n{{smaller|but in tropical regions some of the centipeds attain great size and are very poisonous, as those of the genus ''Scolopendra'', which are sometimes nearly a foot long. See also cuts under ''basilar'' and ''cephalic.''}}\n\n'''centipedal''' (sen′ti-ped-al), ''a.''   [< ''centiped'' + ''-al.'']   Of or pertaining to the centipeds.\n\n'''centnar''' (sent′när), ''n.''   [Pol., = G. ''centner'', etc., < L. ''centenarius'': see ''centner.'']   The Polish centner, equal to 89.4 pounds avoirdupois.\n\n'''centner''' (sent′nėr), ''n.''   [= G. Dan. Sw. ''centner'' = D. ''centenaar'' = Pol. ''centnar'', < L. ''centenarius'': see ''centenary.'']   '''1.''' In ''metal.'' and ''assaying'', a weight divisible first into a hundred parts and then into smaller parts. {{smaller|Metallurgists use a weight divided into a hundred equal parts, each being equal to one pound, calling the whole a ''centner''; the pound is divided into thirty-two parts or half-ounces, the half-ounce into two quarters, and each of these into two drams. But the assayers use different weights; with them a centner is one dram, to which the other parts are proportioned.}} '''2.''' A common name in many European countries for a hundredweight. {{smaller|It is now fixed at 50 kilos or 110.23 pounds avoirdupois throughout Germany, Austria, Sweden (after Jan. 1, 1889), Denmark, and Switzerland. The centner was generally 100 local pounds; but this was not always the case. Thus, the Cassel light centner was 108 light pounds, or 111.1 pounds avoirdupois; the old Prussian centner was usually 110 pounds, or 113.3 pounds avoirdupois; the Hamburg centner was 112 pounds, or 119.6 pounds avoirdupois; and the Bremen centner was 116 pounds, or 127.2 pounds avoirdupois. See ''centenaar'', ''cantar'', and ''quintal''. The British cental has also been called ''centner''. See ''cental''.}}\n\n{{smaller block|The Liverpool corn measure of 100 lb., called a ''centner'', he proposes as the unit of measure.\n{{right|''Standard'' (London), March 30, 1881.}}}}\n\n'''cento''' (sen′tō), ''n.''   [= F. ''centon'' = Sp. ''centon'' = Pg. ''centões'' = It. ''centone'', < L. ''cento(n-)'', patchwork, a cento, prob. for *''centro(n-)'', < Gr. κέντρων, patchwork, a cento, < κέντρον, a pin, point, etc.: see ''center''<sup>1</sup>.]   '''1†.''' A patchwork.\n{{smaller block|His apparel is a ''cento'', or the ruins of ten fashions.\n{{right|''Shirley'', Witty Fair One, ii. 2.}}}}\n{{smaller block|It is a mere ''cento'' of blunders.\n{{right|''Jefferson'', Correspondence, I. 190.}}}}\nHence—'''2.''' In ''music'' and ''literature'', a composition made up of selections from the works of various authors or composers; a pasticcio; a medley.\n{{smaller block|I have laboriously collected this ''Cento'' out of divers writers. ''Burton'', Anat. of Mel., To the Reader, p. 20.\nIt is quilted, as it were, out of shreds of divers poets, such as scholars call a ''cento''. ''Camden'', Remains.\nA ''cento'' primarily signifies a cloak made of patches. In poetry it denotes a work wholly composed of verses or passages promiscuously taken from other authors, only disposed in a new form or order, so as to compose a new work and a new meaning. Ausonius has laid down the rules to be observed in composing ''centos''. The pieces may be taken either from the same poet, or from several, and the verses may be either taken entire, or divided into two, one half to be connected with another half taken elsewhere, but two verses are never to be taken together.\n{{right|''I. D’Israeli'', Curios. of Lit., I. 392.}}}}\n\n'''centoculated''' (sen-tok′ū-lā-ted), ''a.''   [< LL. ''centoculus'', having a hundred eyes (< L. ''centum'', a hundred, + ''oculus'', eye), + ''-ate''<sup>2</sup> + ''-ed''<sup>2</sup>.]   Having a hundred eyes.\n\n'''centoist''' (sen′tō-ist), ''n.''   [< ''cento'' + ''-ist.'']   One who compiles centos; a compiler.   ''Edinburgh Rev.'' [Rare.]\n\n'''centon†''', ''n.''   [F.: see ''cento.'']   A patched coat.   ''Coles'', 1717.\n\n'''centone''' (It. pron. chen-tō′ne), ''n.''   [It., < L. ''cento(n-)'', a cento: see ''cento.'']   A musical cento.\n\n'''centonism''' (sen′tō-nizm), ''n.''   [< L. ''cento(n-)'', cento, + ''-ism.'']   The practice of constructing centos, or making compilations from various authors.   ''Hallam.'' [Rare.]\n\n'''centonizing''' (sen′tō-nī-zing), ''n.''   [Verbal n. of *''centonize'', < ML. ''centonizare'', < L. ''cento(n-)'': see cento.'']   The practice of compiling; specifically, in ''music'', the practice of adapting songs to music already known. [Rare.]\n\n'''centra,''' ''n.'' Plural of ''centrum.''\n\n'''centrad''' (sen′trad), ''adv.''   [< L. ''centrum'', center, + ''-ad''<sup>3</sup>.]   In ''zoöl.'' and ''anat.'', to or toward the center; from the periphery or surface to the center or an interior part.\n\n'''centradiaphanes''' (sen″trạ-dī-af′ạ-nēz), ''n.''   [NL., < Gr. κέντρον, center, + ἀ- priv., + διαφανής, transparent: see ''diaphanous.'']   In ''pathol.'', cataract caused by opacity of the central portion of the crystalline lens of the eye.\n\n'''central''' (sen′tral), ''a.''   [= F. Pr. Sp. Pg. ''central'' = It. ''centrale'', < L. ''centralis'', < ''centrum'': see ''cen-''<noinclude><references/></noinclude>"
+}

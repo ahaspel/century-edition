@@ -1,0 +1,321 @@
+{
+ "volume": 2,
+ "page_number": 76,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n75.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n75.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 952,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     172,
+     959,
+     1249
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1249,
+     959,
+     1820
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1820,
+     959,
+     2913
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     505,
+     1819,
+     956,
+     2441
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2913,
+     959,
+     3294
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     959,
+     167,
+     1704,
+     1246
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     959,
+     1246,
+     1704,
+     2102
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     959,
+     2102,
+     1704,
+     3196
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     959,
+     3196,
+     1704,
+     3294
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1704,
+     169,
+     2549,
+     1151
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1793,
+     169,
+     2335,
+     884
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1704,
+     1151,
+     2549,
+     2060
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1704,
+     2060,
+     2549,
+     2807
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1704,
+     2807,
+     2549,
+     3294
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     2042,
+     2855,
+     2447,
+     3181
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|cheese|944|chela}}",
+   "c1s1": "{{smaller|warm from the cow; it resembles white butter. ''Simmonds.''—'''Stilton cheese''', a solid, rich, white English cheese, originally made at Stilton in Huntingdonshire, but now made chiefly in Leicestershire.}}\n\n¶\n'''cheese<sup>2</sup>''' (chēz), ''n.'' [Appar., through Anglo-Ind. or, less prob., Gipsy use, < Hind. (< Pers.) ''chīz'', a thing, anything.] The thing; the correct or proper thing; the finished or perfect thing: always with the definite article. [Slang.]\n{{smaller block|Some years ago the mashers of the day indulged in a slang expression by speaking of what pleased them as “being quite ''the cheese''.” A friend who had just returned from India after forty years’ absence from England used this phrase to me, prefacing his remarks by the words “as we should say in India,” and was not a little astonished to learn that the Hindustani word ''chīz'', thing, had taken root for a season in England.\n{{right|''N. and Q.'', 6th ser., IX. 446.}}}}\n\n'''cheesebowl''' (chēz′bōl), ''n.'' [< ME. ''cheseboll''e, ''chesbolle'', poppy, appar. < ''chese'', cheese, + ''bolle'', bowl, as if named from the likeness of the capsule in shape to a round cheese; but the formation is uncertain.] The poppy, ''Papaver Rhœas'', etc. Also ''chasbow''.\n{{smaller block|<poem>The violet her fainting head declin’d\nBeneath a sleeping ''chasbow''.</poem>\n{{right|''Drummond'', 1791.}}}}\n\n'''cheese-cake''' (chēz′kāk), ''n.'' [< ME. ''chese-cake'' (cf. D. ''kaaskoek''), < ''chese'', cheese, + ''cake''<sup>1</sup>.] '''1.''' A cake filled with a jelly made of soft curds, sugar, butter, eggs, etc.—'''2.''' A small cake made in various ways and with a variety of ingredients: as, lemon ''cheese-cake'', orange ''cheese-cake'', apple ''cheese-cake'', etc.\n{{smaller block|As soon as the tarts and ''cheesecakes'' made their appearance, he quitted his seat and stood aloof.\n{{right|''Macaulay'', Hist. Eng., iii.}}}}",
+   "c1s2": "'''3.''' ''pl.'' A name with children for the immature fruit of the common mallow, ''Malva rotundifolia'' and ''M. sylvestris'', on account of its shape. Also ''cheeses.''\n\n'''cheese-cement''' (chēz′sẹ̄-ment″), ''n.'' A kind of glue, probably casein and an alkaline carbonate, used for mending broken glass and crockery, joining wood that is exposed to the wet, etc.\n\n'''cheese-cloth''' (chēz′klôth), ''n.'' A coarse cotton fabric of an open texture, used in cheese-making for wrapping the cheese. {{smaller|It is also used for other purposes, as for a ground for embroidery, etc., and, when made with a finer texture, for women’s gowns.}}\n\n'''cheese-fat''' (chēz′fat), ''n.'' Same as ''cheese-vat. Scott.''\n\n'''cheese-fly''' (chēz′flī), ''n.'' A small black dipterous insect bred in cheese, the ''Piophila casei'', of the",
+   "c1s3": "[[FIGURE]]\n{{c|{{smaller|Cheese-fly and Cheese-hopper (''Piophila casei'').}}}}\n{{c|{{smaller|''a'', maggot, extended; ''b'', ''c'', same, in leaping positions; ''d'', ''e'', hopper and fly, magnified; ''g'', ''f'', fly, natural size, with wings expanded and folded.}}}}\nfamily ''Muscidæ'', to which the house-fly, blow-fly, etc., belong. {{smaller|It has a very extensible ovipositor, which it can sink to a great depth in the cracks of cheese, where it lays its eggs. The maggot, well known as the ''cheese-hopper'', is furnished with two horny claw-shaped mandibles, which it uses both for digging into the cheese and for moving itself, having no feet. It has two pairs of spiracles, one pair near the head and the other near the tail, so that when one is obstructed the other can be used. In leaping it first brings itself into the form of a circle, and then by a jerk projects itself from twenty to thirty times its own length.}}\n\n'''cheese-hoop''' (chēz′höp), ''n.'' A wooden cylinder in which curds are pressed to drive out the whey.\n\n'''cheese-hopper''' (chēz′hop″ėr), ''n.'' The maggot of the cheese-fly. Also called ''cheese-maggot.''\n\n'''cheese-knife''' (chēz′nīf), ''n.'' '''1.''' A wooden spatula used to break down the curd in the process of cheese-making.—'''2.''' A curved knife or scoop",
+   "c1s4": "used to cut cheese at the table.\n\n'''cheeselip, cheeselep''' (chēz′lip, -lep), ''n.'' [Also ''cheeslip, cheslip''; < ME. ''cheslepe, cheslippe'', < AS. ''cȳslybb, cȳslyb'' (= OD. ''kaeslibbe'', D. ''kaasleb'' = OHG. ''chesiluppa'', MHG. ''kæseluppe'', G. ''käseluppe, käsluppe, käselipp''), rennet, < ''cȳse'', cheese, + ''lybb'', a drug, poison, = OHG. ''luppa'', deadly juice, = Icel. ''lyf'', medicine, = Goth. ''lubja'', poison. Cf. Dan. ''ostelöbe'', rennet, < ''ost'', cheese, + ''löbe'', rennet.] '''1†.''' Rennet.—'''2.''' A bag in which rennet for cheese is kept.—'''3†.''' The hog-louse. ''E. Phillips'', 1706.",
+   "c2s1": "¶\n'''cheese-maggot''' (chēz′mag″o̤t), ''n.'' Same as ''cheese-hopper''.\n\n'''cheese-maker''' (chēz′mā″kėr), ''n.'' The ''Withania coagulans'', a solanaceous shrub of Afghanistan and northern India, the fruit of which has the property of coagulating milk, and is employed instead of rennet, the latter being objectionable to the natives on religious grounds.\n\n'''cheese-mite''' (chēz′mīt), ''n.'' A mite of the family ''Acaridæ'' and subfamily ''Tyroglyphinæ'', ''Tyroglyphus'' (formerly ''Acarus'') ''siro''. {{smaller|It occurs not only in cheese, but in flour, when it is known as the ''flour-mite'', and in milk, when it is called the ''milk-mite''.}}\n\n'''cheese-mold''' (chēz′mōld), ''n.'' A mold or form in which cheese is pressed.\n\n'''cheesemonger''' (chēz′mung″gėr), ''n.'' One who deals in or sells cheese.\n\n'''cheese-pale''' (chēz′pāl), ''n.'' A sharp instrument of a semicircular concave form, like a small scoop, for piercing cheese to sample it. Also called ''cheese-scoop'' and ''cheese-taster''.\n\n'''cheese-paring''' (chēz′pãr″ing), ''n.'' and ''a.'' '''I.''' ''n.'' '''1.''' A paring of the rind of cheese.—'''2.''' Hence, figuratively, a mean or parsimonious disposition or practice.\n\n'''II.''' ''a.'' Meanly economical; parsimonious: as, ''cheese-paring'' economy.\n\n'''cheese-press''' (chēz′pres), ''n.'' A press for expelling the whey from curds in cheese-making. {{smaller|The curds are placed in a cheese-hoop and this is put in the press. In one form of press a vacuum is created below the cheese-hoop, and the pressure of the atmosphere drives the whey out. In more common forms, screws, toggle-joints, and other devices are used to obtain pressure.}}",
+   "c2s2": "¶\n'''cheese-rennet''' (chēz′ren″et), ''n.'' [< ''cheese'' + ''rennet.'' Cf. AS. ''cȳs-gerunn'', rennet.] A name given to the yellow lady’s-bedstraw, ''Galium verum'', used for coagulating milk. See ''cheese''<sup>1</sup>, 1. Also called ''cheese-running.''\n\n'''cheese-room''' (chēz′röm), ''n.'' [< ''cheese'' + ''-room'' in ''mushroom.''] The common name in some parts of England of the horse-mushroom, ''Agaricus arvensis.''\n\n'''cheese-running''' (chēz′run″ing), ''n.'' Same as ''cheese-rennet.''\n\n'''cheese-scoop''' (chēz′sköp), ''n.'' Same as ''cheese-pale.''\n\n'''cheese-taster''' (chēz′tās″tėr), ''n.'' Same as ''cheese-pale.''\n\n'''cheese-toaster''' (chēz′tōs″tėr), ''n.'' '''1.''' A fork, broach, or other contrivance for toasting cheese before a fire. Hence —'''2.''' A sword. [Slang.]\n{{smaller block|With a good oaken sapling he dusted his doublet, for all his golden ''chease-toaster.''\n{{right|''Smollett'', Humphrey Clinker, i. 126.}}\nI’ll drive my ''cheese-toaster'' through his body.\n{{right|''Thackeray'', Virginians, x.}}}}\n\n'''cheese-turner''' (chēz′tėr″nėr), ''n.'' A shelf upon which cheeses are placed while ripening, and so arranged that by turning it they can be inverted.",
+   "c2s3": "¶\n'''cheese-vat''' (chēz′vat), ''n.'' [Also written ''cheese-fat'', and formerly, by corruption, ''chesford''; < ME. ''chesefat'', < AS. ''cȳsefæt'' (= OS. ''kiesefat'' (''-vat'') = D. ''kaasvat'' = MLG. ''kesevat'', LG. ''kēsfat'', ''kēsefat'' = G. ''käsefasz''), < ''cȳse'', cheese, + ''fæt'', fat, vat: see ''fat''<sup>2</sup> and ''vat''.] The vat or case in which curds are confined for pressing.\n\n'''cheesiness''' (chē′zi-nes), ''n.'' [< ''cheesy'' + ''-ness''.] The quality of being cheesy, or resembling cheese in consistence, taste, or odor.\n\n'''cheesy''' (chē′zi), ''a.'' [< ''cheese''<sup>1</sup> + ''-y''<sup>1</sup>.] Having the consistence, taste, odor, etc., of cheese; resembling cheese in any respect; caseous.—{{smaller|'''Cheesy degeneration''' or '''transformation''', caseous degeneration (which see, under ''caseous'').}}\n\n'''cheet''' (chēt), ''v. i.'' [Imitative; cf. ''cheep''.] To chatter or chirrup.\n\n'''cheeta, cheetah,''' ''n.'' See ''chetah''.\n\n'''cheetal''' (chē′tal), ''n.'' [Hind. ''chītal''.] The common spotted deer of India, ''Cervus axis''.\n\n'''chef''' (shef), ''n.'' [ME. ''chef'', var. of ''chief'', < OF. ''chef'', mod. F. ''chef'', head: see ''chief''.] '''1†.''' An obsolete form of ''chief''.—'''2.''' [Mod.] A head or chief; specifically, a head cook, etc.—'''3.''' A reliquary in the shape of a human head with or without the shoulders, either standing alone or placed upon a substructure or base, formerly made to receive the whole or a portion of the head of a saint or martyr. {{smaller|Chefs were commonly made of metal, as copper, fashioned by the repoussé process, gilded, chased, and otherwise ornamented; but they were sometimes carved in wood and covered with thin plates of silver or gold. See cut in next column.—'''Chef d’attaque''', the leader of an orchestra (first violin) or of a chorus.—'''Chef d’orchestre.''' (''a'') The leader of an orchestra. (''b'') The director or conductor of an orchestra.}}",
+   "c2s4": "¶\n'''chef-d’œuvre''' (she-dė′vr), ''n.''; pl. ''chefs-d’œuvre'' (she-dė′vr). [F., a trial-piece, a masterpiece: ''chef'', head; ''de'', < L. ''de'', of; ''œuvre'', < OF. ''oevre'',",
+   "c3s1": "[[FIGURE]]\n{{c|{{smaller|Silver Chef in the cathedral of Florence, containing part of the skull of Saint Zenobius. By Andrea di Ardito, 1330.}}}}\n''ovre'', < L. ''opera'', work: see ''chief'', ''ure''<sup>1</sup>, and ''manœuver'', ''manure''.] A masterpiece; a superlatively fine work in art, literature, etc.\n{{smaller block|The contest of Ajax and Ulysses, for the arms of Achilles, in one of the latter Books of the Metamorphoses, is a ''chef-d’œuvre'' of rhetoric, considering its metrical form.\n{{right|''De Quincey'', Rhetoric.}}}}",
+   "c3s2": "¶\n'''chefe†''', ''n.'' and ''a.'' An obsolete form of ''chief.''\n\n'''chefford''' (chef′ọrd), ''n.'' A dry measure formerly used at Archangel, equal to about two United States bushels.\n\n'''cheft''' (cheft), ''n.'' Same as ''chaft.''\n\n'''chego''' (cheg′ō), ''n.'' A unit of weight for pearls in Goa. It seems to be from an eighth to a quarter of a carat.\n\n'''chegoe''' (cheg′ō), ''n.'' Same as ''chigoe.''\n\n'''cheh''', ''n.'' See ''chih.''\n\n'''Cheilanthes''' (kī-lan′thēz), ''n.'' [NL., < Gr. χεῖλος, a lip, + ἄνθος, a flower; in allusion to the form of the indusium.] A genus of ferns having roundish sori at or near the ends of the veins, each sorus being covered by an indusium formed from the reflexed margin of the frond. {{smaller|The genus includes more than fifty species, widely distributed in tropical and temperate zones, the greater number growing in the warmer parts of North and South America.}}\n\n'''cheilo-'''. See ''chilo-.''\n\n'''cheir''' (kīr), ''n.'' A shortened form of ''Cheiranthus.'' The wild cheir is the wallflower, ''C. Cheiri.''\n\n'''Cheiranthus''' (kī-ran′thus), ''n.'' [NL., < Gr. χείρ, a hand, + ἄνθος, a flower.] A genus of plants, natural order ''Cruciferæ,'' consisting of pubescent herbs or small shrubs with large yellow or purple sweet-scented flowers. The wallflower, ''C. Cheiri,'' is the best-known species.\n\n'''cheiro-'''. See ''chiro-.''",
+   "c3s3": "¶\n'''chek†''', ''n.'' An obsolete form of ''check''<sup>1</sup>.\n\n'''cheke<sup>1</sup>†''', ''n.'' An obsolete form of ''cheek.''\n\n'''cheke<sup>2</sup>†''', ''v.'' An obsolete form of ''choke''<sup>1</sup>.\n\n'''chekeful†''', ''a.'' An obsolete form of ''choke-full.''\n\n'''chekelatoun†''', ''n.'' See ''ciclaton.''\n\n'''chekelew†''', ''a.'' See ''chokelew.''\n\n'''cheke-mate†''', ''n.'' and ''v.'' A Middle English form of ''checkmate.''\n\n'''cheken''' (chek′en), ''n.'' The Chilian name of a myrtaceous shrub, ''Eugenia Cheken,'' the bark of which is astringent and is sometimes used as a remedy in catarrh.\n\n'''cheker†''', ''n.'' and ''v.'' A Middle English form of ''checker''<sup>1</sup>.\n\n'''cheki''' (che-kē′), ''n.'' [Turk.] A Turkish unit of weight, probably derived from the Roman pound. {{smaller|Careful determinations at different dates have given the following values in grains troy: 1767, 4,933; 1797, 4,942; 1801, 4,963; 1821, 4,950. It now weighs from 4,942 to 4,943 grains troy, or about 320½ grams.}}\n\n'''chekie†''', ''a.'' An obsolete form of ''checky.''\n\n'''chekmak''' (chek′mak), ''n.'' A Turkish fabric of mixed silk and cotton, with golden threads interwoven.",
+   "c3s4": "¶\n'''chela'''<sup>1</sup> (kē′lä̤), ''n.''; pl. ''chelæ'' (-lē). [NL., < Gr. χηλή, a claw, hoof.]\n[[FIGURE]]\n{{c|{{smaller|Chela or Claw of Lobster.}}}}\n'''1.''' The pair of pincers or nippers, or the so-called claw, which terminates some of the limbs of most ''Crustacea'', as crabs and lobsters, formed by an enlarged propodite bearing a movably apposed dactylopodite; the last and penultimate segments of a chelate limb or cheliped so modified as to constitute a prehensile organ like a pair of pincers. [Rare.]"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0076 c1f1.png",
+   "c3f1": "century v02 p0076 c3f1.png",
+   "c3f2": "century v02 p0076 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     517,
+     1831,
+     944,
+     2429
+    ],
+    "caption": [
+     500,
+     2451,
+     948,
+     2583
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     479,
+     1829,
+     931,
+     2438
+    ]
+   },
+   {
+    "box": [
+     1805,
+     180,
+     2323,
+     872
+    ],
+    "caption": [
+     1719,
+     882,
+     2434,
+     925
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1852,
+     176,
+     2343,
+     875
+    ]
+   },
+   {
+    "box": [
+     2054,
+     2867,
+     2435,
+     3169
+    ],
+    "caption": [
+     2066,
+     3056,
+     2339,
+     3078
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2060,
+     2859,
+     2366,
+     3093
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ],
+   "3": [
+    2,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 7721,
+    "output_tokens": 265,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 11576,
+    "output_tokens": 8149,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|cheese|944|chela}}</noinclude>{{smaller|warm from the cow; it resembles white butter.   ''Simmonds.''—'''Stilton cheese''', a solid, rich, white English cheese, originally made at Stilton in Huntingdonshire, but now made chiefly in Leicestershire.}}\n\n'''cheese<sup>2</sup>''' (chēz), ''n.''   [Appar., through Anglo-Ind. or, less prob., Gipsy use, < Hind. (< Pers.) ''chīz'', a thing, anything.]   The thing; the correct or proper thing; the finished or perfect thing: always with the definite article. [Slang.]\n{{smaller block|Some years ago the mashers of the day indulged in a slang expression by speaking of what pleased them as “being quite ''the cheese''.” A friend who had just returned from India after forty years’ absence from England used this phrase to me, prefacing his remarks by the words “as we should say in India,” and was not a little astonished to learn that the Hindustani word ''chīz'', thing, had taken root for a season in England.\n{{right|''N. and Q.'', 6th ser., IX. 446.}}}}\n\n'''cheesebowl''' (chēz′bōl), ''n.''   [< ME. ''cheseboll''e, ''chesbolle'', poppy, appar. < ''chese'', cheese, + ''bolle'', bowl, as if named from the likeness of the capsule in shape to a round cheese; but the formation is uncertain.]   The poppy, ''Papaver Rhœas'', etc. Also ''chasbow''.\n{{smaller block|<poem>The violet her fainting head declin’d\nBeneath a sleeping ''chasbow''.</poem>\n{{right|''Drummond'', 1791.}}}}\n\n'''cheese-cake''' (chēz′kāk), ''n.''   [< ME. ''chese-cake'' (cf. D. ''kaaskoek''), < ''chese'', cheese, + ''cake''<sup>1</sup>.]   '''1.''' A cake filled with a jelly made of soft curds, sugar, butter, eggs, etc.—'''2.''' A small cake made in various ways and with a variety of ingredients: as, lemon ''cheese-cake'', orange ''cheese-cake'', apple ''cheese-cake'', etc.\n{{smaller block|As soon as the tarts and ''cheesecakes'' made their appearance, he quitted his seat and stood aloof.\n{{right|''Macaulay'', Hist. Eng., iii.}}}} '''3.''' ''pl.'' A name with children for the immature fruit of the common mallow, ''Malva rotundifolia'' and ''M. sylvestris'', on account of its shape. Also ''cheeses.''\n\n'''cheese-cement''' (chēz′sẹ̄-ment″), ''n.'' A kind of glue, probably casein and an alkaline carbonate, used for mending broken glass and crockery, joining wood that is exposed to the wet, etc.\n\n'''cheese-cloth''' (chēz′klôth), ''n.'' A coarse cotton fabric of an open texture, used in cheese-making for wrapping the cheese. {{smaller|It is also used for other purposes, as for a ground for embroidery, etc., and, when made with a finer texture, for women’s gowns.}}\n\n'''cheese-fat''' (chēz′fat), ''n.'' Same as ''cheese-vat. Scott.''\n\n'''cheese-fly''' (chēz′flī), ''n.'' A small black dipterous insect bred in cheese, the ''Piophila casei'', of the family ''Muscidæ'', to which the house-fly, blow-fly, etc., belong. {{smaller|It has a very extensible ovipositor, which it can sink to a great depth in the cracks of cheese, where it lays its eggs. The maggot, well known as the ''cheese-hopper'', is furnished with two horny claw-shaped mandibles, which it uses both for digging into the cheese and for moving itself, having no feet. It has two pairs of spiracles, one pair near the head and the other near the tail, so that when one is obstructed the other can be used. In leaping it first brings itself into the form of a circle, and then by a jerk projects itself from twenty to thirty times its own length.}}\n\n[[File:century v02 p0076 c1f1.png|center|171px]]\n{{c|{{smaller|Cheese-fly and Cheese-hopper (''Piophila casei'').}}}}\n{{c|{{smaller|''a'', maggot, extended; ''b'', ''c'', same, in leaping positions; ''d'', ''e'', hopper and fly, magnified; ''g'', ''f'', fly, natural size, with wings expanded and folded.}}}}\n\n'''cheese-hoop''' (chēz′höp), ''n.'' A wooden cylinder in which curds are pressed to drive out the whey.\n\n'''cheese-hopper''' (chēz′hop″ėr), ''n.'' The maggot of the cheese-fly. Also called ''cheese-maggot.''\n\n'''cheese-knife''' (chēz′nīf), ''n.'' '''1.''' A wooden spatula used to break down the curd in the process of cheese-making.—'''2.''' A curved knife or scoop used to cut cheese at the table.\n\n'''cheeselip, cheeselep''' (chēz′lip, -lep), ''n.''   [Also ''cheeslip, cheslip''; < ME. ''cheslepe, cheslippe'', < AS. ''cȳslybb, cȳslyb'' (= OD. ''kaeslibbe'', D. ''kaasleb'' = OHG. ''chesiluppa'', MHG. ''kæseluppe'', G. ''käseluppe, käsluppe, käselipp''), rennet, < ''cȳse'', cheese, + ''lybb'', a drug, poison, = OHG. ''luppa'', deadly juice, = Icel. ''lyf'', medicine, = Goth. ''lubja'', poison. Cf. Dan. ''ostelöbe'', rennet, < ''ost'', cheese, + ''löbe'', rennet.]   '''1†.''' Rennet.—'''2.''' A bag in which rennet for cheese is kept.—'''3†.''' The hog-louse.   ''E. Phillips'', 1706.\n\n'''cheese-maggot''' (chēz′mag″o̤t), ''n.'' Same as ''cheese-hopper''.\n\n'''cheese-maker''' (chēz′mā″kėr), ''n.'' The ''Withania coagulans'', a solanaceous shrub of Afghanistan and northern India, the fruit of which has the property of coagulating milk, and is employed instead of rennet, the latter being objectionable to the natives on religious grounds.\n\n'''cheese-mite''' (chēz′mīt), ''n.'' A mite of the family ''Acaridæ'' and subfamily ''Tyroglyphinæ'', ''Tyroglyphus'' (formerly ''Acarus'') ''siro''. {{smaller|It occurs not only in cheese, but in flour, when it is known as the ''flour-mite'', and in milk, when it is called the ''milk-mite''.}}\n\n'''cheese-mold''' (chēz′mōld), ''n.'' A mold or form in which cheese is pressed.\n\n'''cheesemonger''' (chēz′mung″gėr), ''n.'' One who deals in or sells cheese.\n\n'''cheese-pale''' (chēz′pāl), ''n.'' A sharp instrument of a semicircular concave form, like a small scoop, for piercing cheese to sample it. Also called ''cheese-scoop'' and ''cheese-taster''.\n\n'''cheese-paring''' (chēz′pãr″ing), ''n.'' and ''a.'' '''I.''' ''n.'' '''1.''' A paring of the rind of cheese.—'''2.''' Hence, figuratively, a mean or parsimonious disposition or practice.\n\n'''II.''' ''a.'' Meanly economical; parsimonious: as, ''cheese-paring'' economy.\n\n'''cheese-press''' (chēz′pres), ''n.'' A press for expelling the whey from curds in cheese-making. {{smaller|The curds are placed in a cheese-hoop and this is put in the press. In one form of press a vacuum is created below the cheese-hoop, and the pressure of the atmosphere drives the whey out. In more common forms, screws, toggle-joints, and other devices are used to obtain pressure.}}\n\n'''cheese-rennet''' (chēz′ren″et), ''n.''   [< ''cheese'' + ''rennet.'' Cf. AS. ''cȳs-gerunn'', rennet.]   A name given to the yellow lady’s-bedstraw, ''Galium verum'', used for coagulating milk. See ''cheese''<sup>1</sup>, 1. Also called ''cheese-running.''\n\n'''cheese-room''' (chēz′röm), ''n.''   [< ''cheese'' + ''-room'' in ''mushroom.'']   The common name in some parts of England of the horse-mushroom, ''Agaricus arvensis.''\n\n'''cheese-running''' (chēz′run″ing), ''n.'' Same as ''cheese-rennet.''\n\n'''cheese-scoop''' (chēz′sköp), ''n.'' Same as ''cheese-pale.''\n\n'''cheese-taster''' (chēz′tās″tėr), ''n.'' Same as ''cheese-pale.''\n\n'''cheese-toaster''' (chēz′tōs″tėr), ''n.'' '''1.''' A fork, broach, or other contrivance for toasting cheese before a fire. Hence —'''2.''' A sword. [Slang.]\n{{smaller block|With a good oaken sapling he dusted his doublet, for all his golden ''chease-toaster.''\n{{right|''Smollett'', Humphrey Clinker, i. 126.}}}}\n{{smaller block|I’ll drive my ''cheese-toaster'' through his body.\n{{right|''Thackeray'', Virginians, x.}}}}\n\n'''cheese-turner''' (chēz′tėr″nėr), ''n.'' A shelf upon which cheeses are placed while ripening, and so arranged that by turning it they can be inverted.\n\n'''cheese-vat''' (chēz′vat), ''n.''   [Also written ''cheese-fat'', and formerly, by corruption, ''chesford''; < ME. ''chesefat'', < AS. ''cȳsefæt'' (= OS. ''kiesefat'' (''-vat'') = D. ''kaasvat'' = MLG. ''kesevat'', LG. ''kēsfat'', ''kēsefat'' = G. ''käsefasz''), < ''cȳse'', cheese, + ''fæt'', fat, vat: see ''fat''<sup>2</sup> and ''vat''.]   The vat or case in which curds are confined for pressing.\n\n'''cheesiness''' (chē′zi-nes), ''n.''   [< ''cheesy'' + ''-ness''.]   The quality of being cheesy, or resembling cheese in consistence, taste, or odor.\n\n'''cheesy''' (chē′zi), ''a.''   [< ''cheese''<sup>1</sup> + ''-y''<sup>1</sup>.]   Having the consistence, taste, odor, etc., of cheese; resembling cheese in any respect; caseous.—{{smaller|'''Cheesy degeneration''' or '''transformation''', caseous degeneration (which see, under ''caseous'').}}\n\n'''cheet''' (chēt), ''v. i.''   [Imitative; cf. ''cheep''.]   To chatter or chirrup.\n\n'''cheeta, cheetah,''' ''n.'' See ''chetah''.\n\n'''cheetal''' (chē′tal), ''n.''   [Hind. ''chītal''.]   The common spotted deer of India, ''Cervus axis''.\n\n'''chef''' (shef), ''n.''   [ME. ''chef'', var. of ''chief'', < OF. ''chef'', mod. F. ''chef'', head: see ''chief''.]   '''1†.''' An obsolete form of ''chief''.—'''2.''' [Mod.] A head or chief; specifically, a head cook, etc.—'''3.''' A reliquary in the shape of a human head with or without the shoulders, either standing alone or placed upon a substructure or base, formerly made to receive the whole or a portion of the head of a saint or martyr. {{smaller|Chefs were commonly made of metal, as copper, fashioned by the repoussé process, gilded, chased, and otherwise ornamented; but they were sometimes carved in wood and covered with thin plates of silver or gold. See cut in next column.—'''Chef d’attaque''', the leader of an orchestra (first violin) or of a chorus.—'''Chef d’orchestre.''' (''a'') The leader of an orchestra. (''b'') The director or conductor of an orchestra.}}\n\n'''chef-d’œuvre''' (she-dė′vr), ''n.''; pl. ''chefs-d’œuvre'' (she-dė′vr).   [F., a trial-piece, a masterpiece: ''chef'', head; ''de'', < L. ''de'', of; ''œuvre'', < OF. ''oevre'', ''ovre'', < L. ''opera'', work: see ''chief'', ''ure''<sup>1</sup>, and ''manœuver'', ''manure''.]   A masterpiece; a superlatively fine work in art, literature, etc.\n{{smaller block|The contest of Ajax and Ulysses, for the arms of Achilles, in one of the latter Books of the Metamorphoses, is a ''chef-d’œuvre'' of rhetoric, considering its metrical form.\n{{right|''De Quincey'', Rhetoric.}}}}\n\n[[File:century v02 p0076 c3f1.png|center|205px]]\n{{c|{{smaller|Silver Chef in the cathedral of Florence, containing part of the skull of Saint Zenobius. By Andrea di Ardito, 1330.}}}}\n\n'''chefe†''', ''n.'' and ''a.'' An obsolete form of ''chief.''\n\n'''chefford''' (chef′ọrd), ''n.'' A dry measure formerly used at Archangel, equal to about two United States bushels.\n\n'''cheft''' (cheft), ''n.'' Same as ''chaft.''\n\n'''chego''' (cheg′ō), ''n.'' A unit of weight for pearls in Goa. It seems to be from an eighth to a quarter of a carat.\n\n'''chegoe''' (cheg′ō), ''n.'' Same as ''chigoe.''\n\n'''cheh''', ''n.'' See ''chih.''\n\n'''Cheilanthes''' (kī-lan′thēz), ''n.''   [NL., < Gr. χεῖλος, a lip, + ἄνθος, a flower; in allusion to the form of the indusium.]   A genus of ferns having roundish sori at or near the ends of the veins, each sorus being covered by an indusium formed from the reflexed margin of the frond. {{smaller|The genus includes more than fifty species, widely distributed in tropical and temperate zones, the greater number growing in the warmer parts of North and South America.}}\n\n'''cheilo-'''. See ''chilo-.''\n\n'''cheir''' (kīr), ''n.'' A shortened form of ''Cheiranthus.'' The wild cheir is the wallflower, ''C. Cheiri.''\n\n'''Cheiranthus''' (kī-ran′thus), ''n.''   [NL., < Gr. χείρ, a hand, + ἄνθος, a flower.]   A genus of plants, natural order ''Cruciferæ,'' consisting of pubescent herbs or small shrubs with large yellow or purple sweet-scented flowers. The wallflower, ''C. Cheiri,'' is the best-known species.\n\n'''cheiro-'''. See ''chiro-.''\n\n'''chek†''', ''n.'' An obsolete form of ''check''<sup>1</sup>.\n\n'''cheke<sup>1</sup>†''', ''n.'' An obsolete form of ''cheek.''\n\n'''cheke<sup>2</sup>†''', ''v.'' An obsolete form of ''choke''<sup>1</sup>.\n\n'''chekeful†''', ''a.'' An obsolete form of ''choke-full.''\n\n'''chekelatoun†''', ''n.'' See ''ciclaton.''\n\n'''chekelew†''', ''a.'' See ''chokelew.''\n\n'''cheke-mate†''', ''n.'' and ''v.'' A Middle English form of ''checkmate.''\n\n'''cheken''' (chek′en), ''n.'' The Chilian name of a myrtaceous shrub, ''Eugenia Cheken,'' the bark of which is astringent and is sometimes used as a remedy in catarrh.\n\n'''cheker†''', ''n.'' and ''v.'' A Middle English form of ''checker''<sup>1</sup>.\n\n'''cheki''' (che-kē′), ''n.''   [Turk.]   A Turkish unit of weight, probably derived from the Roman pound. {{smaller|Careful determinations at different dates have given the following values in grains troy: 1767, 4,933; 1797, 4,942; 1801, 4,963; 1821, 4,950. It now weighs from 4,942 to 4,943 grains troy, or about 320½ grams.}}\n\n'''chekie†''', ''a.'' An obsolete form of ''checky.''\n\n'''chekmak''' (chek′mak), ''n.'' A Turkish fabric of mixed silk and cotton, with golden threads interwoven.\n\n'''chela'''<sup>1</sup> (kē′lä̤), ''n.''; pl. ''chelæ'' (-lē).   [NL., < Gr. χηλή, a claw, hoof.]   {{img float|file=century v02 p0076 c3f2.png|width=153px|align=right|cap={{smaller|Chela or Claw of Lobster.}}}} '''1.''' The pair of pincers or nippers, or the so-called claw, which terminates some of the limbs of most ''Crustacea'', as crabs and lobsters, formed by an enlarged propodite bearing a movably apposed dactylopodite; the last and penultimate segments of a chelate limb or cheliped so modified as to constitute a prehensile organ like a pair of pincers. [Rare.]<noinclude><references/></noinclude>"
+}

@@ -75,9 +75,10 @@ def _pages() -> list[tuple[int, int]]:
 
 def waiting(who: str) -> list[tuple[int, int]]:
     """`who`'s pages not yet proofread, in the book's order, from the first
-    page of the text on: the front matter waits until the text is done."""
+    page of the text on: the front matter waits until the text is done.  A
+    leaf without text (level 0) has nothing to proofread."""
     return [k for k in _pages() if k[1] >= TEXT_STARTS.get(k[0], 1)
-            and (p := supplied.read(*k)) and supplied.owner(p) == who and supplied.level(p) < 3]
+            and (p := supplied.read(*k)) and supplied.owner(p) == who and 0 < supplied.level(p) < 3]
 
 
 #: A person's own choices at the desk, on their branch (the desk writes it):

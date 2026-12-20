@@ -1,0 +1,202 @@
+{
+ "volume": 2,
+ "page_number": 51,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n50.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n50.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 963,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     175,
+     842,
+     1274
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1274,
+     842,
+     1871
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1871,
+     842,
+     2820
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2820,
+     842,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     171,
+     1584,
+     1259
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     1259,
+     1584,
+     2213
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     2213,
+     1584,
+     3127
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     842,
+     3127,
+     1584,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1584,
+     181,
+     2549,
+     1081
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1584,
+     1081,
+     2549,
+     2144
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1584,
+     2144,
+     2549,
+     3081
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1584,
+     3081,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chancel|919|chandelier}}",
+   "c1s1": "chancel, L. ''cancelli'', pl., a grating, latticework: see ''cancel''.] '''1.''' ''Eccles.'', the inclosed space in a church surrounding the altar, and railed off from the choir; the sanctuary. {{smaller|In small churches having no separate choir the altar-rails (and in some churches the screen or latticework) divide the chancel immediately from the body of the church. In a wider sense the words ''chancel'' and ''choir'' are sometimes used to include both the sanctuary and the choir proper. In Greek churches the ''bema'' answers to the chancel or sanctuary, and the ''iconostasis'' (as the choir does not intervene between sanctuary and nave) corresponds in some measure to both altar-rails and rood-screen, to the former as separating the altar from the rest of the church, and to the latter as constituting a marked boundary to the nave.}} '''2.''' An inclosed space railed off in courts of judicature.\n\n'''chanceler†''', ''n.'' An obsolete form of ''chancellor''.\n\n'''chanceless''' (chȧns′les), ''a.'' [< ''chance'' + ''-less''.] Without chance or opportunity; hopeless; unavailing: as, a ''chanceless'' struggle. [Rare.]\n\n'''chancellery''' (chȧn′sel-ẹ-ri), ''n.''; pl. ''chancelleries'' (-riz). '''1.''' Same as ''chancery'', 3.—'''2.''' A secretary’s office. See ''chancellor'', 2.\n{{smaller block|In the ''chancellary'' or secretary’s office there is a large library.\n{{right|''Pococke'', Description of the East, II. ii. 226.}}}}\n\n'''chancellor''' (chȧn′sel-o̤r), ''n.'' [< ME. ''chanceler'', ''chaunceler'', ''chaunseler'' (always with one ''l''), < OF. ''chanceler'', ''-lier'', F. ''chancelier'' = Pr. ''cancelier'', ''chancellier'' = Cat. ''caceller'' = OSp. ''canceller'', ''canciller'', Sp. ''cancelario'' = Pg. ''chanceller'', ''cancellario'' = It. ''cancelliere'' = D. ''kanselier'' = MLG. ''kenselere'' = OHG. ''chancilāri'', ''chenzilāri'', MHG. ''kanzelære'', G. ''kanzler'' = Dan. Sw. ''kansler'' = Icel. ''kanzellari'', ''kanselleri'' = Russ. ''kantslerŭ'', < ML. ''cancellarius'', a chancellor, orig. (LL.) an officer in charge of",
+   "c1s2": "records, who stood at the latticed railing inclosing the judgment-seat, and acted as an intermediary between the suitors and the judge; < L. ''cancelli'', a latticed railing: see ''chancel'' and ''cancel'', and cf. ''chancery''.] '''1.''' Originally, under the later Roman emperors, a doorkeeper or usher, who stood at the latticed railing inclosing the judgment-seat, to keep off the crowd and to introduce such persons as were entitled to pass inside. {{smaller|Later and naturally he became a sort of intermediary between petitioners and the judges, and arranged about their business. In the Eastern Empire, the Roman-German empire, and the kingdoms established on the ruins of the Roman empire, this intermediary doorkeeper became a notary or scribe on whom devolved the duty of preparing and sealing all important documents, such as charters, letters, and other official writings of the crown; hence he became keeper of the great seal, and in consequence of the influence of his position his office came to be one of the most important. From the Roman empire the ecclesiastical court at Rome introduced the office, and}}",
+   "c1s3": "{{smaller|the chancery at the Vatican was repeated throughout the several bishoprics, where each diocese, and frequently each of the great monastic houses, had its chancellor.}} Hence—'''2.''' A secretary; a notary.\n\n{{smaller block|One Gilbert Peck, his [the Duke of Buckingham’s] ''chancellor.''\n{{right|''Shak.'', Hen. VIII., i. 1.}}}}\n\n'''3.''' In Great Britain: (''a'') The highest judicial officer of the crown, law adviser of the ministry, and keeper of the great seal: more fully designated ''lord high chancellor.'' {{smaller|He is a cabinet minister and privy councilor by virtue of his office, and prolocutor of the House of Lords by prescription, and ranks next after the princes of the blood and the Archbishop of Canterbury. The writs for the convocation of Parliament are issued by him. To him belongs the appointment of all justices of the peace, and he is the patron of all livings of the crown under the value of twenty marks in the king’s books; he is keeper of the sovereign’s conscience, visitor of all hospitals and colleges founded by the king, guardian of all charitable uses, and judge of the High Court of Chancery, now called the Chancery Division of the Supreme Court. There is also a lord high chancellor in Ireland at the head of the equity system of that country, and Scotland had a chancellor until the treaty of union with England in 1707.}} (''b'') An officer, officially styled ''chancellor of the duchy of Lancaster'', who presides in person or by deputy over the courts of law and equity in the duchy of Lancaster. He is usually a cabinet minister, and seldom a lawyer. (''c'') The finance minister of the British government, more fully styled ''chancellor of the exchequer.'' {{smaller|He is invariably a member of the House of Commons (that division of the legislature having the sole}}",
+   "c1s4": "{{smaller|right of laying taxes and originating money bills) and also of the cabinet. The chancellor of the exchequer was formerly a judge ''ex officio'' in the equity department of the Court of Exchequer, taking precedence of all the barons; but when the equitable jurisdiction of this court was transferred by 5 Vict. v. to the Court of Chancery his judicial functions became obsolete.}} (''d'') In the jury system of Scotland, the preses or foreman of a jury, who announces the verdict when it is a verbal one, and who, when it is in writing, hands it in and indorses it, in the name of the jury, along with the clerk of the court.—'''4.''' In France: (''a'') The chief officer of the crown, charged with the custody of the great seal, the administration of justice, and the duty of presiding over the councils of the king. The",
+   "c2s1": "office was abolished in 1790, revived in name by Napoleon I., and finally abolished in 1848. (''b'') The chief officer of the palace of a queen or prince. (''c'') A secretary, especially of an embassy or a consulate.—'''5.''' In the new German empire, the president of the Federal Council, who is also charged with the supreme direction, under the emperor, of all imperial affairs.—'''6.''' The chief officer, next to the honorary head, of a military or honorable order, who guards its seal, administers its property, and preserves its records: as, the ''chancellor'' of the Order of the Garter.—'''7.''' ''Eccles.'': (''a'') An officer learned in canon law, who acts as vicar-general to a bishop, holds his courts, and directs and advises him in all matters of ecclesiastical law, and is the keeper of his seals. More fully styled ''chancellor of a bishop'' or ''of a diocese.'' (''b'') An officer belonging to a cathedral, who arranges the celebration of religious services, hears lessons, lectures in theology, writes letters of the chapter, applies the seal, keeps the books, etc.—'''8.''' The titular head of a university, from whom all degrees are supposed to emanate. {{smaller|The chancellor was originally the notary of the chapter of the cathedral. But nobody could preach without the authorization of the bishop; and the pope as the chief of the bishops undertook to regulate this authorization. He made the chancellors of certain cathedrals his deputies for this purpose, and thus they alone could grant the degree of master of theology, the highest of the university, which carried with it the right to preach. The chancellors seldom took an active part in the government of the university. In Great Britain the office is now a merely honorary one, and is usually held by a nobleman or some statesman of eminence. The duties of the chan-}}",
+   "c2s2": "{{smaller block|cellor of Oxford or Cambridge are usually discharged by a vice-chancellor. There is an officer with similar functions in several of the colleges of the United States.}}\n'''9.''' In Delaware, New Jersey, and some others of the United States, a judge of the Court of Chancery or Equity. In Alabama, Mississippi, and Tennessee there are district chancellors chosen by popular vote.—'''10.''' In ''Scrip.'', a master of the decrees, or president of the council. Ezra iv. 8.\n\n'''chancellorship''' (chȧn′sel-o̤r-ship), ''n.'' [< ''chancellor'' + ''-ship''.] The office or dignity of a chancellor; the period during which a chancellor holds office.\n\n'''chancel-rail''' (chȧn′sel-rāl), ''n.'' The rail which separates the chancel or sanctuary of a church from the choir, or, where there is no choir, from the nave.\n\n'''chancel-screen''' (chȧn′sel-skrēn), ''n.'' The screen or railing separating the chancel from the body of the church. It is often richly carved and adorned.\n\n'''chancel-table''' (chȧn′sel-tā″bl), ''n.'' A communion-table within the chancel.\n\n'''chancely†''' (chȧns′li), ''adv.'' [< ME. *''chauncely'', ''chaunselich''; < ''chance'' + ''-ly''<sup>2</sup>.] By chance; accidentally.\n{{smaller block|And [ʒif it] be so that eny debat ''chaunselich'' falle among eny of hem, that god defende, they beynge in debat shul shawe and come the cause of her debat to the wardeins of the forsaide brotherhede. {{right|''English Gilds'' (E. E. T. S), p. 4.}}}}",
+   "c2s3": "¶\n'''chance-medley''' (chȧns′med″li), ''n.'' and ''a.'' '''I.''' ''n.'' '''1.''' In ''law'': (''a'') Originally, a casual affray or riot, accompanied with violence, and without deliberate or preconceived malice. (''b'') The killing of another in self-defense, upon a sudden and unpremeditated encounter.\n{{smaller block|The prisoner pleaded inadvertency; and the jury were going to bring it in ''chancemedley'', had not several witnesses been produced against the said Elizabeth Makebate, that she was an old offender.\n{{right|''Addison'', Cases of False Delicacy.}}}}\nHence—'''2†.''' Misadventure.\n{{smaller block|May he cut a collier’s throat with his razor, by ''chance-medley'', and yet be hanged for’t.\n{{right|''B. Jonson'', Epicœne, iii. 2.}}}}\n'''3.''' A haphazard mixture; a fortuitous combination.\n{{smaller block|Wherefore they are no twain, but one flesh; this is true in the general right of marriage, but not in the ''chance-medley'' of every particular match.\n{{right|''Milton'', Tetrachordon (Ord MS.).}}\n<poem>Who there will court thy friendship, with what views,\nAnd, artless as thou art, whom thou wilt choose, . . .\nIs all ''chance-medley'', and unknown to me.</poem>\n{{right|''Cowper'', Tirocinium.}}}}\n'''II.''' ''a.'' Haphazard.\n{{smaller block|The Moors’ line was broken by the shock, squadron after squadron was thrown into confusion, Moors and Christians were intermingled, until the field became one scene of desperate ''chance-medley'' fighting.\n{{right|''Irving'', Moorish Chronicles, p. 73.}}}}",
+   "c2s4": "¶\n'''chancer†''' (chȧn′sėr), ''v. t.'' [Formed from ''chancery.''] To adjust according to principles of equity, as would be done by a court of chancery: as, to ''chancer'' a forfeiture. ''Mass. Prov. Laws.''",
+   "c3s1": "¶\n'''chancery''' (chȧn′se-ri), ''n.'' [Contr. from earlier *''chancelry'', ''chancelery'', < ME. ''chancelerie'', ''chauncellerie'', < OF. ''chancellerie'', F. ''chancellerie'' = Pr. ''cancellaria'' = Cat. ''cancelleria'' = Sp. ''cancellería'' (''cancelaria'', the papal chancery) = Pg. ''chancellaria'' = It. ''cancelleria'' = D. ''kanselarij'' = G. ''kanzlei'', ''kanzelei'' = Dan. ''kancelli'' = Sw. ''kansli'' = Russ. ''kantsellariya'', ''kantselyariya'', < ML. ''cancellaria'', a chancery court, orig. the record-office of a chancellor: see ''chancellor''.] '''1.''' Originally, the office of a chancellor, notary, or secretary, where the records were kept and official documents were prepared, sealed, and despatched.\n{{smaller block|As soon as the day and place of session were fixed, the writs of summons were prepared in the royal ''chancery'' and issued under the great seal. {{right|''Stubbs'', Const. Hist., § 739.}}\nThat class of clerks of the King’s chapel or ''chancery'' who had so large a share in the administration of the kingdom. {{right|''E. A. Freeman'', Hist. Norm. Conq., V. 89.}}}}\n'''2.''' In England, formerly, the highest court of justice next to Parliament, presided over by the lord chancellor, but since 1873 a division of the High Court of Justice. {{smaller|It once consisted of two distinct tribunals—one ordinary, or legal; the other extraordinary, or a court of equity.}}\n'''3.''' In Scotland, an office in the general register-house at Edinburgh, in which are recorded charters, patents of dignities, gifts of office, remissions, legitimations, and all other writs",
+   "c3s2": "appointed to pass the great or the quarter seal. Also ''chancellery''.—'''4.''' In the United States, a court of equity. See ''equity''.—'''5.''' In ''pugilism'', the position of a boxer’s head when it is under his adversary’s arm, so that it may be held and pommeled severely, the victim meanwhile being unable to retaliate effectively: in the phrase ''in chancery''. {{smaller|So called because of its supposed resemblance to the position of a suitor among the chancery lawyers. [Slang.]}}—'''In chancery.''' {{smaller|(''a'') In litigation, as an estate, in a court of equity. (''b'') In an awkward predicament. [Slang.] (''c'') See 5, above.}}—'''Inns of chancery.''' {{smaller|See ''inn''.}}—'''Master in chancery.''' {{smaller|See ''master''.}}—'''Ward in chancery.''' {{smaller|See ''ward''.}}\n\n¶\n'''chançon''' (F. pron. shoṅ-sôṅ′), ''n.'' See ''chanson''.\n\n'''chancre''' (shang′kėr), ''n.'' [F.: see ''canker''.] A sore or ulcer arising from the direct application of syphilitic poison. {{smaller|Chancres are of two kinds: (1) the true chancre, consisting of an ulcer with a hard indurated base, occurring at the point of infection; the initial lesion of syphilis; (2) the soft chancre. See ''chancroid''.}}\n\n'''chancrelle''' (shang′krel), ''n.'' Same as ''chancroid''.\n\n'''chancroid''' (shang′kroid), ''a.'' and ''n.'' [< ''chancre'' + ''-oid''.] '''I.''' ''a.'' Resembling a chancre.\n\n'''II.''' ''n.'' A virulent ulcer, almost always situated on the genitals, and communicated in sexual intercourse by contact of its pus, usually with a breach of surface. {{smaller|It does not infect the system, though it often gives rise to suppurating inguinal lymphadenitis. It is the ''chancre'' of German authors. Also called ''local'', ''soft'', ''non-indurating'', ''non-infecting'', or ''simple chancre'', ''venereal sore'', and ''chancrelle''.}}\n\n'''chancroidal''' (shang-kroi′da̤l), ''a.'' [< ''chancroid'' + ''-al''.] Pertaining to or of the nature of a chancroid.",
+   "c3s3": "¶\n'''chancrous''' (shang′krus), ''a.'' [< ''chancre'' + ''-ous.''] Having the qualities of a chancre; ulcerous.\n\n'''chancy''' (chȧn′si), ''a.'' [< ''chance'' + ''-y''<sup>1</sup>.] '''1.''' Uncertain; changeful. [Rare or colloq.]\n{{smaller block|By a roundabout course even a gentleman may make of himself a ''chancy'' personage, raising an uncertainty as to what he may do next.\n{{right|''George Eliot'', Daniel Deronda, xxviii.}}}}\n'''2.''' Fortunate; lucky; propitious; foreboding good: applied to either persons or things, and generally used with a negative in the sense of uncanny: thus, persons suspected of possessing magical arts are regarded as ''not'' (or ''no'') ''chancy.'' [Scotch.]—'''3.''' Favorable; safe: as, a ''chancy'' wind: generally used with a negative: as, ''not chancy'' (that is, dangerous). [Scotch.]\n\n'''chandala, chandaul''' (chan-dä′lä̤, -dâl′), ''n.'' [Hind., etc., ''chandal, chandāl.''] In India, a person of mixed caste, whose touch, breath, or presence is a pollution; theoretically, one sprung from a Sudra father and a Brahman mother; an outcast. ''Wilson.'' {{smaller|The chandalas are the scavengers and executioners of India, and, like lepers, live in separate villages.}}\n\n'''chandelier''' (shan-de-lēr′), ''n.'' [< F. ''chandelier'' = Pr. ''candelier, candelar'' = Sp. ''candelero'' = Pg. ''candeeiro, candieiro'' = It. ''candelliere'' = D. ''kandelaar,'' < ML. ''candelarius,'' m., ''candelaria,'' f., a candlestick, < L. ''candela,'' a candle: see ''candle.'' Cf. ''chandler,'' which is the older E. form.] '''1.'''",
+   "c3s4": "A branched cluster of lights suspended from a ceiling by means of a tubular rod (as is usual when gas is used), or by a chain or other device. {{smaller|Originally the word signified a candlestick, then a cluster of candlesticks; finally the distinction became established between a candelabrum, which is a standard, and a chandelier, which is a pendant. Compare ''luster''.}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2781,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12134,
+    "output_tokens": 9426,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|chancel|919|chandelier}}</noinclude>chancel, L. ''cancelli'', pl., a grating, latticework: see ''cancel''.] '''1.''' ''Eccles.'', the inclosed space in a church surrounding the altar, and railed off from the choir; the sanctuary. {{smaller|In small churches having no separate choir the altar-rails (and in some churches the screen or latticework) divide the chancel immediately from the body of the church. In a wider sense the words ''chancel'' and ''choir'' are sometimes used to include both the sanctuary and the choir proper. In Greek churches the ''bema'' answers to the chancel or sanctuary, and the ''iconostasis'' (as the choir does not intervene between sanctuary and nave) corresponds in some measure to both altar-rails and rood-screen, to the former as separating the altar from the rest of the church, and to the latter as constituting a marked boundary to the nave.}} '''2.''' An inclosed space railed off in courts of judicature.\n\n'''chanceler†''', ''n.'' An obsolete form of ''chancellor''.\n\n'''chanceless''' (chȧns′les), ''a.''   [< ''chance'' + ''-less''.]   Without chance or opportunity; hopeless; unavailing: as, a ''chanceless'' struggle. [Rare.]\n\n'''chancellery''' (chȧn′sel-ẹ-ri), ''n.''; pl. ''chancelleries'' (-riz). '''1.''' Same as ''chancery'', 3.—'''2.''' A secretary’s office. See ''chancellor'', 2.\n{{smaller block|In the ''chancellary'' or secretary’s office there is a large library.\n{{right|''Pococke'', Description of the East, II. ii. 226.}}}}\n\n'''chancellor''' (chȧn′sel-o̤r), ''n.''   [< ME. ''chanceler'', ''chaunceler'', ''chaunseler'' (always with one ''l''), < OF. ''chanceler'', ''-lier'', F. ''chancelier'' = Pr. ''cancelier'', ''chancellier'' = Cat. ''caceller'' = OSp. ''canceller'', ''canciller'', Sp. ''cancelario'' = Pg. ''chanceller'', ''cancellario'' = It. ''cancelliere'' = D. ''kanselier'' = MLG. ''kenselere'' = OHG. ''chancilāri'', ''chenzilāri'', MHG. ''kanzelære'', G. ''kanzler'' = Dan. Sw. ''kansler'' = Icel. ''kanzellari'', ''kanselleri'' = Russ. ''kantslerŭ'', < ML. ''cancellarius'', a chancellor, orig. (LL.) an officer in charge of records, who stood at the latticed railing inclosing the judgment-seat, and acted as an intermediary between the suitors and the judge; < L. ''cancelli'', a latticed railing: see ''chancel'' and ''cancel'', and cf. ''chancery''.]   '''1.''' Originally, under the later Roman emperors, a doorkeeper or usher, who stood at the latticed railing inclosing the judgment-seat, to keep off the crowd and to introduce such persons as were entitled to pass inside. {{smaller|Later and naturally he became a sort of intermediary between petitioners and the judges, and arranged about their business. In the Eastern Empire, the Roman-German empire, and the kingdoms established on the ruins of the Roman empire, this intermediary doorkeeper became a notary or scribe on whom devolved the duty of preparing and sealing all important documents, such as charters, letters, and other official writings of the crown; hence he became keeper of the great seal, and in consequence of the influence of his position his office came to be one of the most important. From the Roman empire the ecclesiastical court at Rome introduced the office, and the chancery at the Vatican was repeated throughout the several bishoprics, where each diocese, and frequently each of the great monastic houses, had its chancellor.}} Hence—'''2.''' A secretary; a notary.\n\n{{smaller block|One Gilbert Peck, his [the Duke of Buckingham’s] ''chancellor.''\n{{right|''Shak.'', Hen. VIII., i. 1.}}}}\n\n'''3.''' In Great Britain: (''a'') The highest judicial officer of the crown, law adviser of the ministry, and keeper of the great seal: more fully designated ''lord high chancellor.'' {{smaller|He is a cabinet minister and privy councilor by virtue of his office, and prolocutor of the House of Lords by prescription, and ranks next after the princes of the blood and the Archbishop of Canterbury. The writs for the convocation of Parliament are issued by him. To him belongs the appointment of all justices of the peace, and he is the patron of all livings of the crown under the value of twenty marks in the king’s books; he is keeper of the sovereign’s conscience, visitor of all hospitals and colleges founded by the king, guardian of all charitable uses, and judge of the High Court of Chancery, now called the Chancery Division of the Supreme Court. There is also a lord high chancellor in Ireland at the head of the equity system of that country, and Scotland had a chancellor until the treaty of union with England in 1707.}} (''b'') An officer, officially styled ''chancellor of the duchy of Lancaster'', who presides in person or by deputy over the courts of law and equity in the duchy of Lancaster. He is usually a cabinet minister, and seldom a lawyer. (''c'') The finance minister of the British government, more fully styled ''chancellor of the exchequer.'' {{smaller|He is invariably a member of the House of Commons (that division of the legislature having the sole right of laying taxes and originating money bills) and also of the cabinet. The chancellor of the exchequer was formerly a judge ''ex officio'' in the equity department of the Court of Exchequer, taking precedence of all the barons; but when the equitable jurisdiction of this court was transferred by 5 Vict. v. to the Court of Chancery his judicial functions became obsolete.}} (''d'') In the jury system of Scotland, the preses or foreman of a jury, who announces the verdict when it is a verbal one, and who, when it is in writing, hands it in and indorses it, in the name of the jury, along with the clerk of the court.—'''4.''' In France: (''a'') The chief officer of the crown, charged with the custody of the great seal, the administration of justice, and the duty of presiding over the councils of the king. The office was abolished in 1790, revived in name by Napoleon I., and finally abolished in 1848. (''b'') The chief officer of the palace of a queen or prince. (''c'') A secretary, especially of an embassy or a consulate.—'''5.''' In the new German empire, the president of the Federal Council, who is also charged with the supreme direction, under the emperor, of all imperial affairs.—'''6.''' The chief officer, next to the honorary head, of a military or honorable order, who guards its seal, administers its property, and preserves its records: as, the ''chancellor'' of the Order of the Garter.—'''7.''' ''Eccles.'': (''a'') An officer learned in canon law, who acts as vicar-general to a bishop, holds his courts, and directs and advises him in all matters of ecclesiastical law, and is the keeper of his seals. More fully styled ''chancellor of a bishop'' or ''of a diocese.'' (''b'') An officer belonging to a cathedral, who arranges the celebration of religious services, hears lessons, lectures in theology, writes letters of the chapter, applies the seal, keeps the books, etc.—'''8.''' The titular head of a university, from whom all degrees are supposed to emanate. {{smaller|The chancellor was originally the notary of the chapter of the cathedral. But nobody could preach without the authorization of the bishop; and the pope as the chief of the bishops undertook to regulate this authorization. He made the chancellors of certain cathedrals his deputies for this purpose, and thus they alone could grant the degree of master of theology, the highest of the university, which carried with it the right to preach. The chancellors seldom took an active part in the government of the university. In Great Britain the office is now a merely honorary one, and is usually held by a nobleman or some statesman of eminence. The duties of the chancellor of Oxford or Cambridge are usually discharged by a vice-chancellor. There is an officer with similar functions in several of the colleges of the United States.}}\n'''9.''' In Delaware, New Jersey, and some others of the United States, a judge of the Court of Chancery or Equity. In Alabama, Mississippi, and Tennessee there are district chancellors chosen by popular vote.—'''10.''' In ''Scrip.'', a master of the decrees, or president of the council. Ezra iv. 8.\n\n'''chancellorship''' (chȧn′sel-o̤r-ship), ''n.''   [< ''chancellor'' + ''-ship''.]   The office or dignity of a chancellor; the period during which a chancellor holds office.\n\n'''chancel-rail''' (chȧn′sel-rāl), ''n.'' The rail which separates the chancel or sanctuary of a church from the choir, or, where there is no choir, from the nave.\n\n'''chancel-screen''' (chȧn′sel-skrēn), ''n.'' The screen or railing separating the chancel from the body of the church. It is often richly carved and adorned.\n\n'''chancel-table''' (chȧn′sel-tā″bl), ''n.'' A communion-table within the chancel.\n\n'''chancely†''' (chȧns′li), ''adv.''   [< ME. *''chauncely'', ''chaunselich''; < ''chance'' + ''-ly''<sup>2</sup>.]   By chance; accidentally.\n{{smaller block|And [ʒif it] be so that eny debat ''chaunselich'' falle among eny of hem, that god defende, they beynge in debat shul shawe and come the cause of her debat to the wardeins of the forsaide brotherhede. {{right|''English Gilds'' (E. E. T. S), p. 4.}}}}\n\n'''chance-medley''' (chȧns′med″li), ''n.'' and ''a.'' '''I.''' ''n.'' '''1.''' In ''law'': (''a'') Originally, a casual affray or riot, accompanied with violence, and without deliberate or preconceived malice. (''b'') The killing of another in self-defense, upon a sudden and unpremeditated encounter.\n{{smaller block|The prisoner pleaded inadvertency; and the jury were going to bring it in ''chancemedley'', had not several witnesses been produced against the said Elizabeth Makebate, that she was an old offender.\n{{right|''Addison'', Cases of False Delicacy.}}}}\nHence—'''2†.''' Misadventure.\n{{smaller block|May he cut a collier’s throat with his razor, by ''chance-medley'', and yet be hanged for’t.\n{{right|''B. Jonson'', Epicœne, iii. 2.}}}}\n'''3.''' A haphazard mixture; a fortuitous combination.\n{{smaller block|Wherefore they are no twain, but one flesh; this is true in the general right of marriage, but not in the ''chance-medley'' of every particular match.\n{{right|''Milton'', Tetrachordon (Ord MS.).}}}}\n{{smaller block|<poem>Who there will court thy friendship, with what views,\nAnd, artless as thou art, whom thou wilt choose, . . .\nIs all ''chance-medley'', and unknown to me.</poem>\n{{right|''Cowper'', Tirocinium.}}}}\n'''II.''' ''a.'' Haphazard.\n{{smaller block|The Moors’ line was broken by the shock, squadron after squadron was thrown into confusion, Moors and Christians were intermingled, until the field became one scene of desperate ''chance-medley'' fighting.\n{{right|''Irving'', Moorish Chronicles, p. 73.}}}}\n\n'''chancer†''' (chȧn′sėr), ''v. t.''   [Formed from ''chancery.'']   To adjust according to principles of equity, as would be done by a court of chancery: as, to ''chancer'' a forfeiture.   ''Mass. Prov. Laws.''\n\n'''chancery''' (chȧn′se-ri), ''n.''   [Contr. from earlier *''chancelry'', ''chancelery'', < ME. ''chancelerie'', ''chauncellerie'', < OF. ''chancellerie'', F. ''chancellerie'' = Pr. ''cancellaria'' = Cat. ''cancelleria'' = Sp. ''cancellería'' (''cancelaria'', the papal chancery) = Pg. ''chancellaria'' = It. ''cancelleria'' = D. ''kanselarij'' = G. ''kanzlei'', ''kanzelei'' = Dan. ''kancelli'' = Sw. ''kansli'' = Russ. ''kantsellariya'', ''kantselyariya'', < ML. ''cancellaria'', a chancery court, orig. the record-office of a chancellor: see ''chancellor''.]   '''1.''' Originally, the office of a chancellor, notary, or secretary, where the records were kept and official documents were prepared, sealed, and despatched.\n{{smaller block|As soon as the day and place of session were fixed, the writs of summons were prepared in the royal ''chancery'' and issued under the great seal. {{right|''Stubbs'', Const. Hist., § 739.}}}}\n{{smaller block|That class of clerks of the King’s chapel or ''chancery'' who had so large a share in the administration of the kingdom. {{right|''E. A. Freeman'', Hist. Norm. Conq., V. 89.}}}}\n'''2.''' In England, formerly, the highest court of justice next to Parliament, presided over by the lord chancellor, but since 1873 a division of the High Court of Justice. {{smaller|It once consisted of two distinct tribunals—one ordinary, or legal; the other extraordinary, or a court of equity.}}\n'''3.''' In Scotland, an office in the general register-house at Edinburgh, in which are recorded charters, patents of dignities, gifts of office, remissions, legitimations, and all other writs appointed to pass the great or the quarter seal. Also ''chancellery''.—'''4.''' In the United States, a court of equity. See ''equity''.—'''5.''' In ''pugilism'', the position of a boxer’s head when it is under his adversary’s arm, so that it may be held and pommeled severely, the victim meanwhile being unable to retaliate effectively: in the phrase ''in chancery''. {{smaller|So called because of its supposed resemblance to the position of a suitor among the chancery lawyers. [Slang.]}}—'''In chancery.''' {{smaller|(''a'') In litigation, as an estate, in a court of equity. (''b'') In an awkward predicament. [Slang.] (''c'') See 5, above.}}—'''Inns of chancery.''' {{smaller|See ''inn''.}}—'''Master in chancery.''' {{smaller|See ''master''.}}—'''Ward in chancery.''' {{smaller|See ''ward''.}}\n\n'''chançon''' (F. pron. shoṅ-sôṅ′), ''n.'' See ''chanson''.\n\n'''chancre''' (shang′kėr), ''n.''   [F.: see ''canker''.]   A sore or ulcer arising from the direct application of syphilitic poison. {{smaller|Chancres are of two kinds: (1) the true chancre, consisting of an ulcer with a hard indurated base, occurring at the point of infection; the initial lesion of syphilis; (2) the soft chancre. See ''chancroid''.}}\n\n'''chancrelle''' (shang′krel), ''n.'' Same as ''chancroid''.\n\n'''chancroid''' (shang′kroid), ''a.'' and ''n.''   [< ''chancre'' + ''-oid''.]   '''I.''' ''a.'' Resembling a chancre.\n\n'''II.''' ''n.'' A virulent ulcer, almost always situated on the genitals, and communicated in sexual intercourse by contact of its pus, usually with a breach of surface. {{smaller|It does not infect the system, though it often gives rise to suppurating inguinal lymphadenitis. It is the ''chancre'' of German authors. Also called ''local'', ''soft'', ''non-indurating'', ''non-infecting'', or ''simple chancre'', ''venereal sore'', and ''chancrelle''.}}\n\n'''chancroidal''' (shang-kroi′da̤l), ''a.''   [< ''chancroid'' + ''-al''.]   Pertaining to or of the nature of a chancroid.\n\n'''chancrous''' (shang′krus), ''a.''   [< ''chancre'' + ''-ous.'']   Having the qualities of a chancre; ulcerous.\n\n'''chancy''' (chȧn′si), ''a.''   [< ''chance'' + ''-y''<sup>1</sup>.]   '''1.''' Uncertain; changeful. [Rare or colloq.]\n{{smaller block|By a roundabout course even a gentleman may make of himself a ''chancy'' personage, raising an uncertainty as to what he may do next.\n{{right|''George Eliot'', Daniel Deronda, xxviii.}}}}\n'''2.''' Fortunate; lucky; propitious; foreboding good: applied to either persons or things, and generally used with a negative in the sense of uncanny: thus, persons suspected of possessing magical arts are regarded as ''not'' (or ''no'') ''chancy.'' [Scotch.]—'''3.''' Favorable; safe: as, a ''chancy'' wind: generally used with a negative: as, ''not chancy'' (that is, dangerous). [Scotch.]\n\n'''chandala, chandaul''' (chan-dä′lä̤, -dâl′), ''n.''   [Hind., etc., ''chandal, chandāl.'']   In India, a person of mixed caste, whose touch, breath, or presence is a pollution; theoretically, one sprung from a Sudra father and a Brahman mother; an outcast.   ''Wilson.'' {{smaller|The chandalas are the scavengers and executioners of India, and, like lepers, live in separate villages.}}\n\n'''chandelier''' (shan-de-lēr′), ''n.''   [< F. ''chandelier'' = Pr. ''candelier, candelar'' = Sp. ''candelero'' = Pg. ''candeeiro, candieiro'' = It. ''candelliere'' = D. ''kandelaar,'' < ML. ''candelarius,'' m., ''candelaria,'' f., a candlestick, < L. ''candela,'' a candle: see ''candle.'' Cf. ''chandler,'' which is the older E. form.]   '''1.''' A branched cluster of lights suspended from a ceiling by means of a tubular rod (as is usual when gas is used), or by a chain or other device. {{smaller|Originally the word signified a candlestick, then a cluster of candlesticks; finally the distinction became established between a candelabrum, which is a standard, and a chandelier, which is a pendant. Compare ''luster''.}}<noinclude><references/></noinclude>"
+}

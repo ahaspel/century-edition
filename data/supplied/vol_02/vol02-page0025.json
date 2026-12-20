@@ -1,0 +1,322 @@
+{
+ "volume": 2,
+ "page_number": 25,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n24.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n24.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 939,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     177
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     177,
+     854,
+     1188
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1188,
+     854,
+     1540
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1540,
+     854,
+     2561
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     429,
+     1660,
+     854,
+     2320
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2561,
+     854,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     854,
+     166,
+     1601,
+     1258
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     854,
+     1258,
+     1601,
+     2128
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     854,
+     2128,
+     1601,
+     3134
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     854,
+     3134,
+     1601,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1601,
+     160,
+     2549,
+     1241
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1694,
+     396,
+     2232,
+     824
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1601,
+     1241,
+     2549,
+     2244
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1694,
+     1239,
+     2250,
+     1866
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1601,
+     2244,
+     2549,
+     3032
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1601,
+     3032,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Cepphus|893|ceratiid}}",
+   "c1s1": "nonymous with ''Colymbus'' or ''Urinator''. ''Moehring'', 1752. (''b'') A genus of ''Alcidæ'' founded by P. S. Pallas in 1769, now commonly called ''Uria''; the black guillemots. {{smaller|There are several species, inhabiting the North Atlantic, North Pacific, and Arctic oceans. The common black guillemot is ''C. grylle''; the pigeon-guillemot is ''C. columba''; the sooty guillemot is ''C. carbo''.}} (''c''†) A genus of altricial grallatorial birds, the umbrettes: now called ''Scopus''. ''J. Wagler'', 1827.\n\n¶\n'''cera''' (sē′rä̤), ''n.'' [L., wax: see ''cere''.] Same as ''cere''.\n\n'''cera-'''. See ''cerato-''.\n\n'''Cerabranchia''' (ser-ạ-brang′ki-ä̤), ''n. pl.'' Same as ''Ceratobranchia''.\n\n'''ceraceous''' (sẹ̄-rā′shius), ''a.'' [< NL. ''ceraceus'', < L. ''cera'', wax: see ''cere''.] In ''bot.'', waxy: applied to bodies which have the texture and color of new wax, as the pollen-masses of many orchids.\n\n'''cerago''' (sẹ̄-rā′gō), ''n.'' [NL., < L. ''cera'', wax.] Bee-bread, a substance consisting chiefly of the pollen of flowers, used by bees as food.\n\n'''cerain''' (sē′rạ-in), ''n.'' [< L. ''cera'', wax, + ''-in''<sup>2</sup>. Cf. ''cerin''.] That portion of beeswax which is sparingly soluble in alcohol and is not saponified by potash.\n\n'''ceral''' (sē′ral), ''a.'' [< ''cera'' + ''-al''.] In ''ornith.'', of or pertaining to the cere. ''Coues''.\n\n'''cerambycid''' (se-ram′bi-sid), ''n.'' A beetle of the family ''Cerambycidæ''.\n\n'''Cerambycidæ''' (ser-am-bis′i-dē), ''n. pl.'' [NL., < ''Cerambyx'' (''-byc-'') + ''-idæ''.] A family of phytophagous ''Coleoptera'', with antennæ having a diffused sensitive surface, the tarsi generally di-",
+   "c1s2": "lated and spongy beneath, the submentum not pedunculate, the antennæ usually long or greatly developed, frequently inserted upon frontal prominences, the front often vertical, large and quadrate, and the tibial spurs distinct.\n\n'''Cerambycinæ''' (se-ram-bi-sī′nē), ''n. pl.'' [NL., < ''Cerambyx'' (''-byc-'') + ''-inæ''.] The typical subfamily of ''Cerambycidæ'', in which the prothorax is not margined, the palpi are not acutely pointed, and the fore tibiæ are without grooves on the inner side.",
+   "c1s3": "¶\n'''cerambycine''' (se-ram′bi-sin), ''a.'' Of or pertaining to the ''Cerambycinæ'' or ''Cerambycidæ''.\n\n'''Cerambycini''' (se-ram-bi-sī′nī), ''n. pl.'' [NL., <\n[[FIGURE]]\n{{c|{{smaller|Musk-beetle (''Cerambyx moschata''), natural size.}}}}\n''Cerambyx'' (''-byc-'') + ''-ini''.] In Latreille’s system of classification, a prime division of longicorn beetles, approximately equivalent to the modern family ''Cerambycidæ''.\n\n'''Cerambyx''' (se-ram′biks), ''n.'' [NL., < Gr. κεράμβυξ, a kind of horned beetle, perhaps < κάραβος, a beetle, with simulation of κέρας, horn.] A genus of longicorn beetles, typical of the family ''Cerambycidæ'', formerly of great extent, but now restricted to the typical musk-beetles.\n\n'''ceramia''', ''n.'' Plural of ''ceramium'', 2.\n\n'''Ceramiaceæ''' (se-rā-mi-ā′sẹ̄-ē), ''n. pl.'' [NL., < ''Ceramium'' + ''-aceæ''.] The rose-tangles considered as a natural order: same as ''Ceramieæ''.",
+   "c1s4": "¶\n'''ceramic, keramic''' (se-, ke-ram′ik), ''a.'' [= F. ''céramique'' = Sp. ''cerámico'' = Pg. It. ''ceramico'', < NL. ''ceramicus'', < Gr. κεραμικός, < κέραμος, potters’ clay, a piece of pottery, jar, etc.] Of or belonging to pottery or to the fictile arts; pertaining to the manufacture of porcelain, stoneware, earthenware, and terra-cotta: as, ''ceramic'' decoration.\n\n'''ceramics, keramics''' (se-, ke-ram′iks), ''n.'' [Pl. of ''ceramic, keramic:'' see ''-ics''.] The fictile arts collectively; the art or industry of making jars, vases, etc., from clay which is molded and baked; also, collectively, the things so made. See ''ceramic''.\n\n'''ceramidium''' (ser-a̤-mid′i-um), ''n.''; pl. ''ceramidia'' (-ä̤). [NL., < Gr. κεραμίδιον, dim. of κεραμίς, a vase, a tile, < κέραμος, potters’ clay, pottery: see ''ceramic''.] In ''bot.'', an ovate or urn-shaped conceptacle found in certain algæ, having an apical pore and containing a tuft of pear-shaped spores arising from the base. ''Harvey.''\n\n'''Ceramieæ''' (ser-a̤-mī′ẹ̄-ē,) ''n. pl.'' [NL., < ''Ceramium'' + ''-eæ''.] A suborder of seaweeds or algæ, consisting of thread-like jointed plants of a",
+   "c2s1": "red or brown-red hue; the rose-tangles. The spores are in masses surrounded by a gelatinous envelop. Also, classed as an order, ''Ceramiaceæ.''\n\n'''ceramioid''' (se-ram′i-oid), ''a.'' [< ''Ceramium'' + ''-oid.''] Having the character or appearance of algæ of the suborder ''Ceramieæ.''\n\n'''ceramist''' (ser′a̤-mist), ''n.'' [< ''ceram-ic'' + ''-ist.''] A person devoted to the ceramic art, whether as a manufacturer, a designer and decorator, or as a student or connoisseur.\n{{smaller block|Archeologists, ''ceramists,'' musicians.{{right|''Science'', IX. 534.}}}}\n\n'''Ceramium''' (se-rā′mi-um), ''n.'' [NL. (so called from the incurved tips of the forked filaments, which resemble the handles of a pitcher), < Gr. κεράμιον, a jar or pitcher, dim. of κέραμος, potters’ clay, pottery, a jar.] '''1.''' A large genus of delicate red algæ, typical of the suborder ''Ceramieæ.'' {{smaller|The plant consists of branching filaments, each having a single row of cells and a cortical band at the nodes. The tips of the filaments are incurved. In some species, as the common ''Ceramium rubrum'', the cortical layer extends throughout.}}\n\n'''2.''' [''l. c.''; pl. ''ceramia'' (-ä̤).] An ancient liquid measure. {{smaller|In Egypt under the Ptolemies it was equal to the artab, or 39.4 liters; later, to the cube of a Roman cubit, or 88.6 liters. In Greece the name was used for the Roman amphora.}}\n\n'''ceramographic''' (ser″a̤-mọ̄-graf′ik), ''a.'' [< ''ceramography'' + ''-ic''; = F. ''céramographique'' = Sp. ''ceramográfico.''] Pertaining to ceramography.\n\n'''ceramography''' (ser-a̤-mog′ra̤-fi), ''n.'' [= F. ''céramographie'', < Gr. κέραμος, pottery, + -γραφία, < γράφειν, write.] '''1.''' The study of ceramics; a description of ceramic ware, as of porcelain or terra-cotta.—'''2.''' Decoration of fictile ware, as",
+   "c2s2": "pottery, porcelain, etc.\n\n{{smaller block|Painting, or rather colouring, as it would be more properly described in its earliest phase, in which it was entirely subservient to architecture and ''ceramography'', is said to have been first elevated to an art by Cleanthes of Corinth.\n{{right|''Encyc. Brit.'', II. 353.}}}}\n\n{{smaller block|There is no progress and no promise in Cyprian ''ceramography;'' it would seem to have mechanically reproduced the same patterns, century after century.\n{{right|''Edinburgh Rev.'', CLXIII. 227.}}}}\n\n'''Ceraphron''' (ser′a̤-fron), ''n.'' [NL., said to be < Gr. κέρας, a horn (antenna), + ἄφρων, senseless, < ἀ- priv. + φρήν, mind.] A genus of pupivorous hymenopterous insects, of the family ''Proctotrypidæ'', of minute size and parasitic habits. {{smaller|Some of them prey on injurious insects. ''C. pusillus'' lives on the larvæ of bark-boring beetles. It is calculated that not more than one in ten escapes these enemies. ''C. carpenteri'' deposits its eggs in female plant-lice. About 60 species are described.}}\n\n'''Ceraphroninæ''' (ser″a̤-frō-nī′nē), ''n. pl.'' [NL., < ''Ceraphron'' + ''-inæ''.] A subfamily of ''Proctotrypidæ'', typified by the genus ''Ceraphron'', and characterized by the two-spurred front tibiæ.\n\n'''Cerapus''' (ser′a̤-pus), ''n.'' [NL., < Gr. κέρας, horn, + πούς = E. ''foot''.] A genus of amphipod crustaceans which live in a tube, like the caddis-worms among insects; the caddis-shrimps. {{smaller|They belong to the family ''Corophiidæ''. ''C. tubularis'' is a species which is found among sertularians on the Atlantic coast of the}}",
+   "c2s3": "{{smaller|United States.}}\n\n'''cerargyrite''' (se-rär′ji-rīt), ''n.'' [< Gr. κέρας, horn, + ἀργυρίτης, of silver, < ἄργυρος, silver.] Native silver chlorid, a mineral occurring crystallized in cubes, also more commonly massive. {{smaller|It looks a little like wax, and is so sectile that it may be cut with a knife; hence it is called ''horn-silver''. The color is nearly white when fresh, but on exposure to the light it darkens and becomes brown. It is an important ore of silver. Also written ''kerargyrite''.}}\n\n'''ceras''' (ser′as), ''n.''; pl. ''cerata'' (-a-tä). [NL., < Gr. κέρας, a horn, akin to L. ''cornu'' = E. ''horn'', and the source of ''carat'': see ''horn'', ''carat'', ''cerato-'', etc.] In ''zoöl.'', a horn, or a horn-like part, process, or organ; specifically, one of the dorsal papillæ or false gills of a pygobranchiate or notobranchiate mollusk, as a sea-slug.\n{{smaller block|These diverticula extend usually one into each of the dorsal papillæ or ''cerata'' when these are present.\n{{right|''E. R. Lankester'', Encyc. Brit., XVI. 659.}}}}\n\n'''cerasin''' (ser′a-sin), ''n.'' [= F. ''cérasine'' = Sp. ''cerasina'', < NL. ''cerasina'', < L. ''cerasus'', a cherry-tree: see ''Cerasus'', ''cherry''<sup>1</sup>.] A kind of gum which exudes from cherry-trees and plum-trees. It is distinguished from gum arabic by being insoluble in cold water.\n\n'''cerasine''' (ser′a-sin), ''a.'' [< Gr. κέρας, horn, + ''-ine''<sup>1</sup>.] In ''mineral.'', horny; corneous. Often ''kerasine''.\n\n'''cerasinous''' (se-ras′i-nus), ''a.'' [< L. ''cerasinus'', < Gr. *κεράσινος, pertaining to the cherry, < κερασός, cherry: see ''Cerasus'', ''cherry''<sup>1</sup>.] '''1.''' Pertaining to or containing cerasin.—'''2.''' Cherry-colored;",
+   "c2s4": "deep-red. [Rare.]\n\n¶\n'''cerasite''' (ser′ạ-sīt), ''n.'' [< L. ''cerasus'', a cherry-tree, + ''-ite''<sup>2</sup>.] A cherry-like petrifaction.\n\n'''cerastes''' (se-ras′tēz), ''n.'' [= F. ''céraste'' = Sp. ''cerasta'', ''ceraste'', ''cerastes'' = Pg. It. ''cerasta'', < L.",
+   "c3s1": "''cerastes'', < Gr. κεράστης, a horned serpent, prop. adj., horned, < κέρας, horn: see ''ceras'', ''cerato-''.] '''1.''' Some horned viper.\n{{smaller block|''Cerastes'' horn’d, hydrus, and elops drear.\n{{right|''Milton'', P. L., x. 525.}}}}\n'''2.''' [''cap.''] [NL. (Laurenti, 1768).] A genus of very venomous African and Indian serpents,\n[[FIGURE]]\n{{c|{{smaller|Horned Viper (''Cerastes vipera'' or ''hasselquisti'').}}}}\nthe horned vipers, of the suborder ''Solenoglypha'' and family ''Viperidæ'', having a horn over each eye, and the tail distinct from the body. ''C. vipera'' or ''hasselquisti'' is the horned viper of northern Africa, a species known to the ancients.\n\n'''Cerastium''' (se-ras′ti-um), ''n.'' [NL. (so called from the horn-shaped capsules of many of the species), < Gr. κέρας, a horn.] A genus of plants, natural order ''Caryophyllaceæ'', consisting of pubescent herbs with small leaves and white flowers, the petals bifid, and the cylindrical capsules",
+   "c3s2": "[[FIGURE]]\n{{c|{{smaller|Branch of Mouse-ear Chickweed (''Cerastium nutans''), with flower and dehiscent capsule on larger scale. (From Gray’s “Genera of the Plants of the United States.”)}}}}\noften curved, opening regularly by twice as many teeth as there are styles. {{smaller|The species, known as ''mouse-ear chickweed'' and ''field-chickweed'', are numerous and widely distributed, but are of no economic value. A few are cultivated for ornament, and several are very common weeds in all temperate and cool regions.}}\n\n'''Cerasus''' (ser′a̤-sus), ''n.'' [NL., < L. ''cerasus'', < Gr. κερασός, the cherry-tree: see ''cherry''<sup>1</sup>.] A former genus of trees, natural order ''Rosaceæ'', now considered a section of the genus ''Prunus''. See",
+   "c3s3": "''cherry''<sup>1</sup>.\n\n¶\n'''cerata''', ''n.'' Plural of ''ceras''.\n\n'''cerate'''<sup>1</sup> (sē′rāt), ''a.'' and ''n.'' [< L. ''ceratus'', pp. of ''cerare'', wax, < ''cera'', wax: see ''cere''.] '''I.''' ''a.'' In ''ornith.'', cered; having a cere.\n\n'''II.''' ''n.'' [< L. ''ceratum'', prop. neut. of ''ceratus'', pp.] A thick ointment composed of wax, lard, or oil, with other ingredients, applied externally for various medical purposes.—'''Simple cerate.''' {{smaller|Same as ''ceratum''.—'''Turner’s cerate''', cerate composed of prepared calamin, yellow wax, and olive-oil.}}\n\n'''cerate'''<sup>2</sup> (ser′āt), ''n.'' [< Gr. κέρας (κερατ-), horn: see ''ceras''.] Chlorid of silver; horn-silver. See ''cerargyrite''. Also ''kerate''.\n\n'''cerated''' (sē′rạ̄-ted), ''a.'' [< L. ''ceratus'', pp. of ''cerare'', cover with wax: see ''cerate''<sup>1</sup>.] Covered with wax.\n\n'''ceratheca''' (ser-a̤-thē′kä̤), ''n.'' [NL.] Same as ''cerato­theca''.\n\n'''ceratia''', ''n.'' Plural of ''ceratium'', 1.\n\n'''Ceratiaceæ''' (se-rā-ti-ā′sẹ̄-ē), ''n. pl.'' [NL., < ''Ceratium'' + ''-aceæ''.] A division of ''Myxomycetes'', containing those which have the plasmodium fused and exosporous. ''Van Tieghem.''\n\n'''ceratiaceous''' (se-rā-ti-ā′shius), ''a.'' Of or per-",
+   "c3s4": "taining to the ''Ceratiaceæ.''\n\n'''Ceratias''' (se-rā′ti-as), ''n.'' [NL. (Kröyer, 1845), < L. ''ceratias,'' < Gr. κερατίας, < κέρας (κερατ-), a horn.] A genus of pediculate fishes, typical of the family ''Ceratiidæ.''\n\n'''ceratiid''' (se-rā′ti-id), ''a.'' and ''n.'' '''I.''' ''a.'' Of or pertaining to the ''Ceratiidæ.''\n\n'''II.''' ''n.'' A fish of the family ''Ceratiidæ.''"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0025 c1f1.png",
+   "c3f1": "century v02 p0025 c3f1.png",
+   "c3f2": "century v02 p0025 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     441,
+     1672,
+     851,
+     2308
+    ],
+    "caption": [
+     454,
+     2329,
+     838,
+     2373
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     456,
+     1621,
+     845,
+     2315
+    ]
+   },
+   {
+    "box": [
+     1706,
+     408,
+     2220,
+     812
+    ],
+    "caption": [
+     1722,
+     828,
+     2234,
+     852
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1709,
+     456,
+     2211,
+     820
+    ]
+   },
+   {
+    "box": [
+     1706,
+     1251,
+     2238,
+     1854
+    ],
+    "caption": [
+     1632,
+     1862,
+     2348,
+     1930
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1690,
+     1246,
+     2315,
+     1859
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ],
+   "3": [
+    2,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 8306,
+    "output_tokens": 240,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12014,
+    "output_tokens": 9132,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right",
+   "c3f1": "left"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Cepphus|893|ceratiid}}</noinclude>nonymous with ''Colymbus'' or ''Urinator''.   ''Moehring'', 1752. (''b'') A genus of ''Alcidæ'' founded by P. S. Pallas in 1769, now commonly called ''Uria''; the black guillemots. {{smaller|There are several species, inhabiting the North Atlantic, North Pacific, and Arctic oceans. The common black guillemot is ''C. grylle''; the pigeon-guillemot is ''C. columba''; the sooty guillemot is ''C. carbo''.}} (''c''†) A genus of altricial grallatorial birds, the umbrettes: now called ''Scopus''.   ''J. Wagler'', 1827.\n\n'''cera''' (sē′rä̤), ''n.''   [L., wax: see ''cere''.]   Same as ''cere''.\n\n'''cera-'''. See ''cerato-''.\n\n'''Cerabranchia''' (ser-ạ-brang′ki-ä̤), ''n. pl.'' Same as ''Ceratobranchia''.\n\n'''ceraceous''' (sẹ̄-rā′shius), ''a.''   [< NL. ''ceraceus'', < L. ''cera'', wax: see ''cere''.]   In ''bot.'', waxy: applied to bodies which have the texture and color of new wax, as the pollen-masses of many orchids.\n\n'''cerago''' (sẹ̄-rā′gō), ''n.''   [NL., < L. ''cera'', wax.]   Bee-bread, a substance consisting chiefly of the pollen of flowers, used by bees as food.\n\n'''cerain''' (sē′rạ-in), ''n.''   [< L. ''cera'', wax, + ''-in''<sup>2</sup>. Cf. ''cerin''.]   That portion of beeswax which is sparingly soluble in alcohol and is not saponified by potash.\n\n'''ceral''' (sē′ral), ''a.''   [< ''cera'' + ''-al''.]   In ''ornith.'', of or pertaining to the cere.   ''Coues''.\n\n'''cerambycid''' (se-ram′bi-sid), ''n.'' A beetle of the family ''Cerambycidæ''.\n\n'''Cerambycidæ''' (ser-am-bis′i-dē), ''n. pl.''   [NL., < ''Cerambyx'' (''-byc-'') + ''-idæ''.]   A family of phytophagous ''Coleoptera'', with antennæ having a diffused sensitive surface, the tarsi generally dilated and spongy beneath, the submentum not pedunculate, the antennæ usually long or greatly developed, frequently inserted upon frontal prominences, the front often vertical, large and quadrate, and the tibial spurs distinct.\n\n'''Cerambycinæ''' (se-ram-bi-sī′nē), ''n. pl.''   [NL., < ''Cerambyx'' (''-byc-'') + ''-inæ''.]   The typical subfamily of ''Cerambycidæ'', in which the prothorax is not margined, the palpi are not acutely pointed, and the fore tibiæ are without grooves on the inner side.\n\n'''cerambycine''' (se-ram′bi-sin), ''a.'' Of or pertaining to the ''Cerambycinæ'' or ''Cerambycidæ''.\n\n'''Cerambycini''' (se-ram-bi-sī′nī), ''n. pl.''   [NL., < {{img float|file=century v02 p0025 c1f1.png|width=163px|align=right|cap={{smaller|Musk-beetle (''Cerambyx moschata''), natural size.}}}} ''Cerambyx'' (''-byc-'') + ''-ini''.]   In Latreille’s system of classification, a prime division of longicorn beetles, approximately equivalent to the modern family ''Cerambycidæ''.\n\n'''Cerambyx''' (se-ram′biks), ''n.''   [NL., < Gr. κεράμβυξ, a kind of horned beetle, perhaps < κάραβος, a beetle, with simulation of κέρας, horn.]   A genus of longicorn beetles, typical of the family ''Cerambycidæ'', formerly of great extent, but now restricted to the typical musk-beetles.\n\n'''ceramia''', ''n.'' Plural of ''ceramium'', 2.\n\n'''Ceramiaceæ''' (se-rā-mi-ā′sẹ̄-ē), ''n. pl.''   [NL., < ''Ceramium'' + ''-aceæ''.]   The rose-tangles considered as a natural order: same as ''Ceramieæ''.\n\n'''ceramic, keramic''' (se-, ke-ram′ik), ''a.''   [= F. ''céramique'' = Sp. ''cerámico'' = Pg. It. ''ceramico'', < NL. ''ceramicus'', < Gr. κεραμικός, < κέραμος, potters’ clay, a piece of pottery, jar, etc.]   Of or belonging to pottery or to the fictile arts; pertaining to the manufacture of porcelain, stoneware, earthenware, and terra-cotta: as, ''ceramic'' decoration.\n\n'''ceramics, keramics''' (se-, ke-ram′iks), ''n.''   [Pl. of ''ceramic, keramic:'' see ''-ics''.]   The fictile arts collectively; the art or industry of making jars, vases, etc., from clay which is molded and baked; also, collectively, the things so made. See ''ceramic''.\n\n'''ceramidium''' (ser-a̤-mid′i-um), ''n.''; pl. ''ceramidia'' (-ä̤).   [NL., < Gr. κεραμίδιον, dim. of κεραμίς, a vase, a tile, < κέραμος, potters’ clay, pottery: see ''ceramic''.]   In ''bot.'', an ovate or urn-shaped conceptacle found in certain algæ, having an apical pore and containing a tuft of pear-shaped spores arising from the base.   ''Harvey.''\n\n'''Ceramieæ''' (ser-a̤-mī′ẹ̄-ē,) ''n. pl.''   [NL., < ''Ceramium'' + ''-eæ''.]   A suborder of seaweeds or algæ, consisting of thread-like jointed plants of a red or brown-red hue; the rose-tangles. The spores are in masses surrounded by a gelatinous envelop. Also, classed as an order, ''Ceramiaceæ.''\n\n'''ceramioid''' (se-ram′i-oid), ''a.''   [< ''Ceramium'' + ''-oid.'']   Having the character or appearance of algæ of the suborder ''Ceramieæ.''\n\n'''ceramist''' (ser′a̤-mist), ''n.''   [< ''ceram-ic'' + ''-ist.'']   A person devoted to the ceramic art, whether as a manufacturer, a designer and decorator, or as a student or connoisseur.\n{{smaller block|Archeologists, ''ceramists,'' musicians.{{right|''Science'', IX. 534.}}}}\n\n'''Ceramium''' (se-rā′mi-um), ''n.''   [NL. (so called from the incurved tips of the forked filaments, which resemble the handles of a pitcher), < Gr. κεράμιον, a jar or pitcher, dim. of κέραμος, potters’ clay, pottery, a jar.]   '''1.''' A large genus of delicate red algæ, typical of the suborder ''Ceramieæ.'' {{smaller|The plant consists of branching filaments, each having a single row of cells and a cortical band at the nodes. The tips of the filaments are incurved. In some species, as the common ''Ceramium rubrum'', the cortical layer extends throughout.}}\n\n'''2.''' [''l. c.''; pl. ''ceramia'' (-ä̤).] An ancient liquid measure. {{smaller|In Egypt under the Ptolemies it was equal to the artab, or 39.4 liters; later, to the cube of a Roman cubit, or 88.6 liters. In Greece the name was used for the Roman amphora.}}\n\n'''ceramographic''' (ser″a̤-mọ̄-graf′ik), ''a.''   [< ''ceramography'' + ''-ic''; = F. ''céramographique'' = Sp. ''ceramográfico.'']   Pertaining to ceramography.\n\n'''ceramography''' (ser-a̤-mog′ra̤-fi), ''n.''   [= F. ''céramographie'', < Gr. κέραμος, pottery, + -γραφία, < γράφειν, write.]   '''1.''' The study of ceramics; a description of ceramic ware, as of porcelain or terra-cotta.—'''2.''' Decoration of fictile ware, as pottery, porcelain, etc.\n\n{{smaller block|Painting, or rather colouring, as it would be more properly described in its earliest phase, in which it was entirely subservient to architecture and ''ceramography'', is said to have been first elevated to an art by Cleanthes of Corinth.\n{{right|''Encyc. Brit.'', II. 353.}}}}\n\n{{smaller block|There is no progress and no promise in Cyprian ''ceramography;'' it would seem to have mechanically reproduced the same patterns, century after century.\n{{right|''Edinburgh Rev.'', CLXIII. 227.}}}}\n\n'''Ceraphron''' (ser′a̤-fron), ''n.''   [NL., said to be < Gr. κέρας, a horn (antenna), + ἄφρων, senseless, < ἀ- priv. + φρήν, mind.]   A genus of pupivorous hymenopterous insects, of the family ''Proctotrypidæ'', of minute size and parasitic habits. {{smaller|Some of them prey on injurious insects. ''C. pusillus'' lives on the larvæ of bark-boring beetles. It is calculated that not more than one in ten escapes these enemies. ''C. carpenteri'' deposits its eggs in female plant-lice. About 60 species are described.}}\n\n'''Ceraphroninæ''' (ser″a̤-frō-nī′nē), ''n. pl.''   [NL., < ''Ceraphron'' + ''-inæ''.]   A subfamily of ''Proctotrypidæ'', typified by the genus ''Ceraphron'', and characterized by the two-spurred front tibiæ.\n\n'''Cerapus''' (ser′a̤-pus), ''n.''   [NL., < Gr. κέρας, horn, + πούς = E. ''foot''.]   A genus of amphipod crustaceans which live in a tube, like the caddis-worms among insects; the caddis-shrimps. {{smaller|They belong to the family ''Corophiidæ''. ''C. tubularis'' is a species which is found among sertularians on the Atlantic coast of the United States.}}\n\n'''cerargyrite''' (se-rär′ji-rīt), ''n.''   [< Gr. κέρας, horn, + ἀργυρίτης, of silver, < ἄργυρος, silver.]   Native silver chlorid, a mineral occurring crystallized in cubes, also more commonly massive. {{smaller|It looks a little like wax, and is so sectile that it may be cut with a knife; hence it is called ''horn-silver''. The color is nearly white when fresh, but on exposure to the light it darkens and becomes brown. It is an important ore of silver. Also written ''kerargyrite''.}}\n\n'''ceras''' (ser′as), ''n.''; pl. ''cerata'' (-a-tä).   [NL., < Gr. κέρας, a horn, akin to L. ''cornu'' = E. ''horn'', and the source of ''carat'': see ''horn'', ''carat'', ''cerato-'', etc.]   In ''zoöl.'', a horn, or a horn-like part, process, or organ; specifically, one of the dorsal papillæ or false gills of a pygobranchiate or notobranchiate mollusk, as a sea-slug.\n{{smaller block|These diverticula extend usually one into each of the dorsal papillæ or ''cerata'' when these are present.\n{{right|''E. R. Lankester'', Encyc. Brit., XVI. 659.}}}}\n\n'''cerasin''' (ser′a-sin), ''n.''   [= F. ''cérasine'' = Sp. ''cerasina'', < NL. ''cerasina'', < L. ''cerasus'', a cherry-tree: see ''Cerasus'', ''cherry''<sup>1</sup>.]   A kind of gum which exudes from cherry-trees and plum-trees. It is distinguished from gum arabic by being insoluble in cold water.\n\n'''cerasine''' (ser′a-sin), ''a.''   [< Gr. κέρας, horn, + ''-ine''<sup>1</sup>.]   In ''mineral.'', horny; corneous. Often ''kerasine''.\n\n'''cerasinous''' (se-ras′i-nus), ''a.''   [< L. ''cerasinus'', < Gr. *κεράσινος, pertaining to the cherry, < κερασός, cherry: see ''Cerasus'', ''cherry''<sup>1</sup>.]   '''1.''' Pertaining to or containing cerasin.—'''2.''' Cherry-colored; deep-red. [Rare.]\n\n'''cerasite''' (ser′ạ-sīt), ''n.''   [< L. ''cerasus'', a cherry-tree, + ''-ite''<sup>2</sup>.]   A cherry-like petrifaction.\n\n'''cerastes''' (se-ras′tēz), ''n.''   [= F. ''céraste'' = Sp. ''cerasta'', ''ceraste'', ''cerastes'' = Pg. It. ''cerasta'', < L. ''cerastes'', < Gr. κεράστης, a horned serpent, prop. adj., horned, < κέρας, horn: see ''ceras'', ''cerato-''.]   '''1.''' Some horned viper.\n{{smaller block|''Cerastes'' horn’d, hydrus, and elops drear.\n{{right|''Milton'', P. L., x. 525.}}}}\n'''2.''' [''cap.''] [NL. (Laurenti, 1768).] A genus of very venomous African and Indian serpents, {{img float|file=century v02 p0025 c3f1.png|width=206px|align=left|cap={{smaller|Horned Viper (''Cerastes vipera'' or ''hasselquisti'').}}}} the horned vipers, of the suborder ''Solenoglypha'' and family ''Viperidæ'', having a horn over each eye, and the tail distinct from the body. ''C. vipera'' or ''hasselquisti'' is the horned viper of northern Africa, a species known to the ancients.\n\n'''Cerastium''' (se-ras′ti-um), ''n.''   [NL. (so called from the horn-shaped capsules of many of the species), < Gr. κέρας, a horn.]   A genus of plants, natural order ''Caryophyllaceæ'', consisting of pubescent herbs with small leaves and white flowers, the petals bifid, and the cylindrical capsules often curved, opening regularly by twice as many teeth as there are styles. {{smaller|The species, known as ''mouse-ear chickweed'' and ''field-chickweed'', are numerous and widely distributed, but are of no economic value. A few are cultivated for ornament, and several are very common weeds in all temperate and cool regions.}}\n\n[[File:century v02 p0025 c3f2.png|center|213px]]\n{{c|{{smaller|Branch of Mouse-ear Chickweed (''Cerastium nutans''), with flower and dehiscent capsule on larger scale. (From Gray’s “Genera of the Plants of the United States.”)}}}}\n\n'''Cerasus''' (ser′a̤-sus), ''n.''   [NL., < L. ''cerasus'', < Gr. κερασός, the cherry-tree: see ''cherry''<sup>1</sup>.]   A former genus of trees, natural order ''Rosaceæ'', now considered a section of the genus ''Prunus''. See ''cherry''<sup>1</sup>.\n\n'''cerata''', ''n.'' Plural of ''ceras''.\n\n'''cerate'''<sup>1</sup> (sē′rāt), ''a.'' and ''n.''   [< L. ''ceratus'', pp. of ''cerare'', wax, < ''cera'', wax: see ''cere''.]   '''I.''' ''a.'' In ''ornith.'', cered; having a cere.\n\n'''II.''' ''n.'' [< L. ''ceratum'', prop. neut. of ''ceratus'', pp.] A thick ointment composed of wax, lard, or oil, with other ingredients, applied externally for various medical purposes.—'''Simple cerate.''' {{smaller|Same as ''ceratum''.—'''Turner’s cerate''', cerate composed of prepared calamin, yellow wax, and olive-oil.}}\n\n'''cerate'''<sup>2</sup> (ser′āt), ''n.''   [< Gr. κέρας (κερατ-), horn: see ''ceras''.]   Chlorid of silver; horn-silver. See ''cerargyrite''. Also ''kerate''.\n\n'''cerated''' (sē′rạ̄-ted), ''a.''   [< L. ''ceratus'', pp. of ''cerare'', cover with wax: see ''cerate''<sup>1</sup>.]   Covered with wax.\n\n'''ceratheca''' (ser-a̤-thē′kä̤), ''n.''   [NL.]   Same as ''cerato­theca''.\n\n'''ceratia''', ''n.'' Plural of ''ceratium'', 1.\n\n'''Ceratiaceæ''' (se-rā-ti-ā′sẹ̄-ē), ''n. pl.''   [NL., < ''Ceratium'' + ''-aceæ''.]   A division of ''Myxomycetes'', containing those which have the plasmodium fused and exosporous.   ''Van Tieghem.''\n\n'''ceratiaceous''' (se-rā-ti-ā′shius), ''a.'' Of or pertaining to the ''Ceratiaceæ.''\n\n'''Ceratias''' (se-rā′ti-as), ''n.''   [NL. (Kröyer, 1845), < L. ''ceratias,'' < Gr. κερατίας, < κέρας (κερατ-), a horn.]   A genus of pediculate fishes, typical of the family ''Ceratiidæ.''\n\n'''ceratiid''' (se-rā′ti-id), ''a.'' and ''n.'' '''I.''' ''a.'' Of or pertaining to the ''Ceratiidæ.''\n\n'''II.''' ''n.'' A fish of the family ''Ceratiidæ.''<noinclude><references/></noinclude>"
+}

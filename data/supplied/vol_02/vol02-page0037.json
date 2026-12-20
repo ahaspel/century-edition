@@ -1,0 +1,280 @@
+{
+ "volume": 2,
+ "page_number": 37,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n36.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n36.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-19",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 952,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     170
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     170,
+     857,
+     1206
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1206,
+     857,
+     2289
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2289,
+     857,
+     3387
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3387,
+     857,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     168,
+     1604,
+     1081
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     1081,
+     1604,
+     2120
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     2120,
+     1604,
+     3007
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     857,
+     3007,
+     1604,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     168,
+     2549,
+     1267
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1981,
+     282,
+     2337,
+     745
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     1267,
+     2549,
+     2287
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     2287,
+     2549,
+     3218
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1617,
+     2730,
+     2019,
+     3181
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1604,
+     3218,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|cestus|905|Cetraria}}",
+   "c1s1": "ed ''cestuarii'') to render their blows more effective. {{smaller|At first the cestus was worn reaching no higher than the wrist, but it was afterward extended to the elbows, was more heavily weighted, and became, particularly among the Romans, a terrible weapon.}}\n\n¶\n'''cestuy''', ''n.'' See ''cestui.''\n\n'''cestvaen''' (kest′vā-en or -vān), ''n.'' Same as ''cist''<sup>2</sup>.\n\n'''cesura, cæsura''' (sẹ̄-zū′rä̤), ''n.''; pl. ''cesuras, cæsuræ'' (-rä̤z, -rē). [= F. ''césure'' = Sp. Pg. It. ''cesura'' = D. ''caesuur'' = G. ''cäsur'' = Dan. ''cæsur'', < L. ''cæsura'', lit. a cutting, < ''cædere'', pp. ''cæsus'', cut.] In ''pros.'', a division made in a line by the termination of a word, especially when this coincides with a pause in delivery or recitation. {{smaller|Strictly, cesura is the division made by the termination of a word within a foot, the division occasioned by the concurrence of the end of a word with the end of a foot being called ''dieresis.'' This distinction of terms is not, however, generally observed in treating of modern poetry. A ''masculine cesura'' is one which immediately follows a syllable bearing the ictus or metrical accent; a ''feminine cesura'' is one which succeeds a metrically unaccented syllable. A cesura is called ''trithemimeral, penthemimeral,'' or ''hephthemimeral,'' according as it occurs in the middle of the second, third, or fourth foot. In the dactylic hexameter the cesura after the first of the two short syllables of the dactyl is called the ''trochaic cesura'' or ''cesura after the trochee'' (of the second, third, or fourth foot, as the case may be). In the same kind of verse a division at the end of the fourth foot is called a ''bucolic cesura,'' more accurately a ''bucolic dieresis.'' In the following examples the cesura is marked by a dagger (†), the dieresis by a parallel (‖). Thus, in the lines of English heroic verse (iambic pentapody) given below there is a dieresis after the third foot of the first line, and a cesura in the fourth and third feet of the second and third lines respectively.}}",
+   "c1s2": "{{smaller block|<poem>Bĕfōre | thĕ hīlls | ăppēar’d, ‖ ŏr fōun | taĭn flōw’d,\nThōu wĭth | Ētĕr | năl Wīs | dŏm † dĭdst | cŏnvērse,\nWīsdŏm | thȳ sĭs | tĕr, † ănd | wĭth hĕr | dĭdst | plāy.</poem>\n{{right|''Milton'', P. L., vii. 8.}}}}\n{{smaller block|A cesura occurs in the fourth foot of this iambic hexapody (trimeter):}}\n{{smaller block|<poem>Tŏ dēath’s | bĕnūm | mĭng ō | pĭŭm † ăs | mȳ ōn | lȳ cūre.</poem>\n{{right|''Milton'', S. A., l. 630.}}}}\n{{smaller block|The remaining examples show different cesuras in the dactylic hexameter. One of the most usual is the penthemimeral: as,}}\n{{smaller block|<poem>Nāught bŭt trā | dĭtiŏn rĕ | māins † ŏf thĕ | beāutĭfŭl | vīllăge ŏf | Grănd-Prē.</poem>\n{{right|''Longfellow'', Evangeline, Int.}}}}\n{{smaller block|The trochaic cesura of the third foot is also very frequent: as,}}\n{{smaller block|<poem>Thīs ĭs thĕ | fōrĕst prĭ | mēvăl. † Thĕ | mūrmŭrĭng | pīnes ănd thĕ | hēmlŏcks.</poem>\n{{right|''Longfellow'', Evangeline, Int.}}}}\n{{smaller block|An example of the bucolic cesura (dieresis) combined (as is frequent) with the penthemimeral is:}}\n{{smaller block|<poem>Wē ōur | cōuntrȳ | flȳ, † thōu, | Tītȳrŭs, ‖ strētched ĭn thĕ | shădōw.</poem>\n{{right|''Longfellow'', tr. of Virgil’s Eclogue, i.}}}}\n{{smaller block|The hephthemimeral is generally preceded by a trithemimeral as secondary cesura: as,}}\n{{smaller block|<poem>Beārdĕd wĭth | mōss, † ănd ĭn | gārmĕnts | grēen, † ĭndĭs | tīnct ĭn thĕ | twīlīght.</poem>\n{{right|''Longfellow'', Evangeline, Int.}}}}\n\n'''cesural, cæsural''' (sẹ̄-zū′ra̤l), ''a.'' [< ''cesura'', ''cæsura'', + ''-al.''] Pertaining to or constituting a cesura.\n{{smaller block|It is but a ''cæsural'' pause, and anon the curtain lifts.\n{{right|''D. G. Mitchell'', Wet Days.}}}}\n\n'''cesure†''', ''n.'' [Cf. F. ''cesure'', cutting, section, now ''césure'', cesura, < L. ''cæsura'': see ''cesura.''] Same as ''cesura.''\n{{smaller block|<poem>Vulgar languages that want\nWords, and sweetness, and be scant\nOf true measure,</poem>}}",
+   "c1s3": "Tyrant rhyme hath so abused,\nThat they long since have refused\nOther ''cesure.''\n{{right|''B. Jonson'', Underwoods, xlviii.}}\n\n'''cesuric, cæsuric''' (sẹ̄-zū′rik), ''a.'' [< ''cesura'', ''cæsura'', + ''-ic''.] Of, pertaining to, or produced by cesura or pause.\n{{smaller block|The great goal before the poet is to compel the listener to expect his ''cæsuric'' effects.\n{{right|''Encyc. Brit.'', XIX. 262.}}}}\n\n'''Ceta''' (sē′tä̤), ''n. pl.'' [NL., prop. ''Cete'' or ''Cetea'', < Gr. κήτεα, contr. κήτη: see ''Cete''<sup>3</sup>.] Same as ''Cete''<sup>3</sup>.\n\n'''Cetacea''' (sẹ̄-tā′sẹ̄-ä̤), ''n. pl.'' [NL. (Blumenbach, 1799), neut. pl. of ''cetaceus'': see ''cetaceous''.] '''1.''' Formerly, the systematic name of animals of the whale kind in general, including the sirenians or herbivorous cetaceans and the cetaceans proper: same as ''Cetomorpha''.—'''2.''' Same as ''Cete''<sup>3</sup>, 1.\n\n'''cetacean''' (sẹ̄-tā′shian), ''a.'' and ''n.'' [< ''Cetacea'' + ''-an''.] '''I.''' ''a.'' Pertaining to the whale, or to the ''Cetacea''.\n\n'''II.''' ''n.'' An animal of the order ''Cete''; a whale, or one of the whale kind.—{{smaller|'''Herbivorous cetaceans.''' See ''herbivorous''.}}\n\n'''cetaceous''' (sẹ̄-tā′shius), ''a.'' [= Sp. ''cetáceo'' = Pg. It. ''cetaceo'', < NL. ''cetaceus'', < L. ''cetus'', < Gr. κῆτος, a whale: see ''cete''<sup>2</sup> and ''cetus''.] Pertaining to the whale; belonging to the ''Cetacea'' or whale kind.\n\n'''cetaceum''' (sẹ̄-tā′sẹ̄-um), ''n.'' [NL., neut. of ''cetaceus'': see ''cetaceous''.] An oily, semi-transparent",
+   "c1s4": "",
+   "c2s1": "crystalline matter obtained from the cavity of the cranium of spermaceti and other whales.\n\n'''cetate''' (sē′tāt), ''n.'' [< ''cet''(''ic'') + ''-ate''<sup>1</sup>.] A salt of cetic acid.\n\n'''cete'''<sup>1</sup> (sēt), ''n.'' [< L. ''cœtus'', an assembly, gathering: see ''coitus.''] A company; a number together: said of badgers. ''Strutt'', Sports and Pastimes, p. 80.\n\n'''cete'''<sup>2</sup>† (sēt), ''n.'' [< L. ''cetus'', < Gr. κῆτος, a whale: see ''cetus'', and cf. ''Cete''<sup>3</sup>.] A whale.\n\n'''Cete'''<sup>3</sup> (sē′tē), ''n. pl.'' [NL., < Gr. κήτη, uncontr. κήτεα, pl. of κῆτος, any sea-monster or large fish, particularly a whale: see ''cetus'', and cf. ''cete''<sup>2</sup>, ''Cetacea.''] '''1.''' An order of monodelphian ''Mammalia'', superorder ''Educabilia'', containing the true cetaceans, as whales, dolphins, etc. {{smaller|It is naturally divisible into three suborders: the ''Zeuglodontes'', mostly extinct; the ''Denticete'', or toothed cetaceans, as the sperm whales, dolphins, and porpoises; and the ''Mysticete'', or whalebone whales. The genera and species are very numerous, and are arranged under 10 families. The ''Cete'' are characterized by having the pelvis and hind limbs more or less completely atrophied; a fish-like body, specialized for aquatic progression, and ending in a horizontal tail or flukes; short fore limbs like fins or flippers, one at least of the digits having more than 3 phalanges; the neck usually short; and a greater or less number of the cervical vertebræ ankylosed together. The dentition is monophyodont, and the teeth are conic or compressed when present. Also ''Ceta, Cetacea.''}}\n'''2.''' In some systems of zoölogical classification,",
+   "c2s2": "a suborder of ''Cetomorpha''. Also ''Ceta''.\n\n¶\n'''cetene''' (sē′tēn), ''n.'' [For ''cetylene'', < ''cetyl'' + ''-ene''.] A colorless, oily, liquid hydrocarbon (C<sub>16</sub>H<sub>32</sub>) obtained from cetylic alcohol. Also called ''cetylene''.\n\n'''Ceteosaurus''', ''n.'' See ''Cetiosaurus''.\n\n'''ceterach''' (set′e-rak), ''n.'' [= F. ''cétérac'' = It. ''cetracca'', < ML. ''ceterah'' = MGr. κιταράκ; of Eastern origin.] The scaly fern or miltwaste, ''Asplenium Ceterach'', a native of Europe and western Asia.\n\n'''ceteris paribus''' (set′ẹ-ris par′i-bus). [L.: ''ceteris'', abl. pl. of ''ceterum'', neut. of ''ceterus'', other; ''paribus'', abl. pl. of ''par'', equal: see ''par''.] Literally, other things being equal; being evenly matched in other respects; other conditions corresponding, etc.: as, ''ceteris paribus'', a large man is generally stronger than a small one.\n\n'''cetewale†''', ''n.'' An obsolete name of zedoary. ''Chaucer''.\n\n'''cetic''' (sē′tik), ''a.'' [< L. ''cetus'', a whale (see ''cetus''), + ''-ic''.] Pertaining to the whale.—{{smaller|'''Cetic acid''', an acid produced, according to Heintz, in very small quantity in the saponification of spermaceti. It crystallizes in nacreous scales, grouped in stars, melting at 53.5° C.}}\n\n'''ceticide''' (sē′ti-sīd), ''n.'' [< L. ''cetus'', a whale (see ''cetus''), + ''-cida'', a killer, < ''cædere'', kill.] A whale-killer. ''Southey''. [Rare.]\n\n'''cetin, cetine''' (sē′tin), ''n.'' [< L. ''cetus'', a whale (see ''cetus''), + ''-in''<sup>2</sup>, ''-ine''<sup>2</sup>.] The fatty crystallizable matter which forms the essential part of spermaceti.\n\n'''cetin-elaic''' (sē″tin-e-lā′ik), ''a.'' Derived from",
+   "c2s3": "cetin-elaine.—{{smaller|'''Cetin-elaic acid''', a fatty acid obtained from cetin-elaine by saponification with an alkali. It resembles but is distinct from oleic acid. ''U. S. Disp.'', p. 396.}}\n\n¶\n'''cetin-elaine''' (sē″tin-e-lā′in), ''n.'' A fat dissolved by alcohol from spermaceti, and obtained by evaporating the alcoholic solution.\n\n'''cetiosaurian''' (sē″ti-ọ̄-sâ′ri-a̤n), ''n.'' [< ''Cetiosaurus.'' Cf. ''saurian.''] A member of the genus ''Cetiosaurus.''\n\n'''Cetiosaurus, Ceteosaurus''' (sē″ti-, sē″tē-ọ̄-sâ′rus), ''n.'' [NL., < Gr. κήτειος, of sea-monsters, monstrous (< κῆτος, a sea-monster, a whale: see ''cetus''), + σαῦρος, a lizard.] A genus of gigantic fossil dinosaurian reptiles, the species of which attained a length of from 60 to 70 feet, found in the Oölite and Wealden formations.\n\n'''cetochilid''' (sē-tō-kil′id), ''n.'' A crustacean of the family ''Cetochilidæ.''\n\n'''Cetochilidæ''' (sē-tọ̄-kil′i-dē), ''n. pl.'' [NL., < ''Cetochilus'' + ''-idæ.''] A family of copepods, taking name from the genus ''Cetochilus.''\n\n'''Cetochilus''' (sē-tọ̄-kī′lus), ''n.'' [NL., < Gr. κῆτος, a whale, + χιλός, fodder, forage.] A genus of copepod crustaceans, typical of a family ''Cetochilidæ'', or referred to a family ''Calanidæ:'' so called because a species, ''Cetochilus septentrionalis'', forms a principal part of the food of whales.",
+   "c2s4": "¶\n'''cetological''' (sē-tọ̄-loj′i-kạl), ''a.'' [< ''cetology'' + ''-ical'': see ''logical''.] Pertaining to cetology.\n\n'''cetologist''' (sē-tol′ọ̄-jist), ''n.'' [< ''cetology'' + ''-ist''.] One versed in cetology.\n\n'''cetology''' (sē-tol′ọ̄-ji), ''n.'' [< Gr. κῆτος, a whale, + -λογία, < λέγειν, speak: see ''-ology''.] The description or natural history of cetaceous animals.\n\n'''Cetomorpha''' (sē-tọ̄-môr′fä̤), ''n. pl.'' [NL., < Gr. κῆτος, a whale, + μορφή, form.] A series of whale-",
+   "c3s1": "like mammals, including the ''Sirenia'', or herbivorous cetaceans, as they were formerly called (the manatee, halicore, dugong, etc.), with the\n[[FIGURE]]\n{{c|{{smaller|Rose-beetle (''Cetonia aurata''). Vertical line shows natural size.}}}}\n''Cete'' or ''Cetacea'' proper, as the whales, porpoises, dolphins, etc.\n\n'''cetomorphic''' (sē-tọ̄-môr′fik), ''a.'' [As ''Cetomorpha'' + ''-ic.''] Formed like a whale; having cetacean structure or affinities; of or pertaining to the ''Cetomorpha.''\n\n'''Cetonia''' (sē-tō′ni-ä̤), ''n.'' [NL.] A genus of lamellicorn beetles, referred to the ''Scarabæidæ'', and made type of a subfamily ''Cetoniinæ'', or furnishing the name of a distinct family ''Cetoniidæ''. ''C. aurata'' is the rose-beetle or rose-chafer.\n\n'''cetonian''' (sē-tō′ni-ạn), ''a.'' and ''n.'' [< ''Cetonia'' + ''-an.''] '''I.''' ''a.'' Of or pertaining to the ''Cetoniinæ.''\n\n'''II.''' ''n.'' A scarabæoid beetle of the subfamily ''Cetoniinæ.''\n\n'''Cetoniidæ''' (sē-tọ̄-nī′i-dē), ''n. pl.'' [NL., < ''Cetonia'' + ''-idæ.''] The subfamily ''Cetoniinæ'' elevated to the rank of a family. Also written ''Cetoniadæ.''\n\n'''Cetoniinæ''' (sē-tō-ni-ī′nē), ''n. pl.'' [NL., < ''Cetonia'' + ''-inæ.''] A subfamily of the ''Scarabæidæ'', typified by the genus ''Cetonia''; a group of beautiful beetles, the floral beetles, living among",
+   "c3s2": "plants and flowers. {{smaller|They have short 10-jointed antennæ, the last three joints being elongated and lamelliform. Nothing can exceed the brilliancy of the colors with which many of them are adorned. The typical genus is ''Cetonia''.}}\n\n{{smaller block|The sub-family ''Cetoniinæ'' is often treated as a distinct family; it is differentiated chiefly by the position of the mesothoracic epimera.\n{{right|''Pascoe'', Zoöl. Class., p. 141.}}}}\n\n'''cetorhinid''' (sē-tọ̄-rin′id), ''n.'' A selachian of the family ''Cetorhinidæ.''\n\n'''Cetorhinidæ''' (sē-tọ̄-rin′i-dē), ''n. pl.'' [NL., < ''Cetorhinus'' + ''-idæ.''] A family of anarthrous sharks, represented by the genus ''Cetorhinus.'' {{smaller|The teeth are excessively small; the branchiæ have long fringes; the five branchial apertures are extremely cleft, almost girdling the neck, and the eyes are very small. The only certain species is the basking-shark, ''Cetorhinus maximus''.}}\n\n'''cetorhinoid''' (sē-tọ̄-rī′noid), ''a.'' and ''n.'' [< ''Cetorhinus'' + ''-oid.''] '''I.''' ''a.'' Of or resembling the ''Cetorhinidæ.''\n\n'''II.''' ''n.'' A cetorhinid.\n\n'''Cetorhinus''' (sē-tọ̄-rī′nus), ''n.'' [NL., < Gr. κῆτος, a whale, + ῥίνη, a shark with a rough skin used like shagreen for polishing wood, etc., lit. a file or rasp.] The typical genus of sharks of the family ''Cetorhinidæ,'' containing a species of great size, approaching a whale in dimensions, whence the name. This is the basking-shark, ''C. maximus,'' which attains a length of 30 feet. See cut under ''basking-shark.''\n\n'''cetotolite''' (sẹ̄-tot′ọ̄-līt), ''n.'' [< Gr. κῆτος, a whale, + οὖς (ὠτ-), an ear, + λίθος, a stone.] A name of certain fossil cetaceous ear-bones, occurring",
+   "c3s3": "in such profusion in the Upper Tertiary formation, as the red crag of Suffolk, England, that superphosphate of potash is prepared from them on an extensive scale, and used as manure for land. {{smaller|The ear-bones are the tympanic and petrosal, a characteristic and very durable part of the skull of cetaceans, readily detached from the rest.}}\n\n¶\n'''cetrarate''' (sẹ̄-trā′rāt), ''n.'' [< ''cetrar''(''ic'') + ''-ate''<sup>1</sup>.] A compound formed by the combination of cetraric acid with another substance.—{{smaller|'''Ammonium cetrarate,''' a compound of cetraric acid with ammonia.}}\n\n'''Cetraria''' (sẹ̄-trā′ri-ä̤), ''n.'' [NL. (so called from the shape of the apothecia), < L. ''cetra'', better ''cætra'', a short Spanish shield, prob. of Hispanic\n[[FIGURE]]\n{{c|{{smaller|''Cetraria.''}}}}\norigin.] A genus of lichens, related to ''Lecidea''. {{smaller|They have a rigid, erect, and branching brown thallus, with lateral apothecia. The best-known species is ''C. Islandica'', or Iceland moss, which is abundant in high northern latitudes and found in many other parts of the globe. It has a slightly bitter taste, and when wet becomes soft and mucilaginous. Boiling water extracts a large proportion of lichenin or lichen-starch, which is a modification of cellulose.}}",
+   "c3s4": "{{smaller block|Iceland moss had repute formerly as a remedy in pulmonary complaints, and is still used as a mild mucilaginous tonic and as a nutritious article of diet.}}"
+  },
+  "figure_files": {
+   "c3f1": "century v02 p0037 c3f1.png",
+   "c3f2": "century v02 p0037 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1993,
+     294,
+     2325,
+     733
+    ],
+    "caption": [
+     1998,
+     746,
+     2330,
+     799
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1986,
+     361,
+     2324,
+     748
+    ]
+   },
+   {
+    "box": [
+     1629,
+     2742,
+     2007,
+     3169
+    ],
+    "caption": [
+     1762,
+     3175,
+     1866,
+     3197
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1625,
+     2769,
+     2010,
+     3202
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    2,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 6020,
+    "output_tokens": 179,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12048,
+    "output_tokens": 12408,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f1": "right",
+   "c3f2": "left"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|cestus|905|Cetraria}}</noinclude>ed ''cestuarii'') to render their blows more effective. {{smaller|At first the cestus was worn reaching no higher than the wrist, but it was afterward extended to the elbows, was more heavily weighted, and became, particularly among the Romans, a terrible weapon.}}\n\n'''cestuy''', ''n.'' See ''cestui.''\n\n'''cestvaen''' (kest′vā-en or -vān), ''n.'' Same as ''cist''<sup>2</sup>.\n\n'''cesura, cæsura''' (sẹ̄-zū′rä̤), ''n.''; pl. ''cesuras, cæsuræ'' (-rä̤z, -rē).   [= F. ''césure'' = Sp. Pg. It. ''cesura'' = D. ''caesuur'' = G. ''cäsur'' = Dan. ''cæsur'', < L. ''cæsura'', lit. a cutting, < ''cædere'', pp. ''cæsus'', cut.]   In ''pros.'', a division made in a line by the termination of a word, especially when this coincides with a pause in delivery or recitation. {{smaller|Strictly, cesura is the division made by the termination of a word within a foot, the division occasioned by the concurrence of the end of a word with the end of a foot being called ''dieresis.'' This distinction of terms is not, however, generally observed in treating of modern poetry. A ''masculine cesura'' is one which immediately follows a syllable bearing the ictus or metrical accent; a ''feminine cesura'' is one which succeeds a metrically unaccented syllable. A cesura is called ''trithemimeral, penthemimeral,'' or ''hephthemimeral,'' according as it occurs in the middle of the second, third, or fourth foot. In the dactylic hexameter the cesura after the first of the two short syllables of the dactyl is called the ''trochaic cesura'' or ''cesura after the trochee'' (of the second, third, or fourth foot, as the case may be). In the same kind of verse a division at the end of the fourth foot is called a ''bucolic cesura,'' more accurately a ''bucolic dieresis.'' In the following examples the cesura is marked by a dagger (†), the dieresis by a parallel (‖). Thus, in the lines of English heroic verse (iambic pentapody) given below there is a dieresis after the third foot of the first line, and a cesura in the fourth and third feet of the second and third lines respectively. <poem>Bĕfōre | thĕ hīlls | ăppēar’d, ‖ ŏr fōun | taĭn flōw’d,\nThōu wĭth | Ētĕr | năl Wīs | dŏm † dĭdst | cŏnvērse,\nWīsdŏm | thȳ sĭs | tĕr, † ănd | wĭth hĕr | dĭdst | plāy.</poem>\n{{right|''Milton'', P. L., vii. 8.}}}}\n{{smaller block|A cesura occurs in the fourth foot of this iambic hexapody (trimeter):}}\n{{smaller block|<poem>Tŏ dēath’s | bĕnūm | mĭng ō | pĭŭm † ăs | mȳ ōn | lȳ cūre.</poem>\n{{right|''Milton'', S. A., l. 630.}}}}\n{{smaller block|The remaining examples show different cesuras in the dactylic hexameter. One of the most usual is the penthemimeral: as,}}\n{{smaller block|<poem>Nāught bŭt trā | dĭtiŏn rĕ | māins † ŏf thĕ | beāutĭfŭl | vīllăge ŏf | Grănd-Prē.</poem>\n{{right|''Longfellow'', Evangeline, Int.}}}}\n{{smaller block|The trochaic cesura of the third foot is also very frequent: as,}}\n{{smaller block|<poem>Thīs ĭs thĕ | fōrĕst prĭ | mēvăl. † Thĕ | mūrmŭrĭng | pīnes ănd thĕ | hēmlŏcks.</poem>\n{{right|''Longfellow'', Evangeline, Int.}}}}\n{{smaller block|An example of the bucolic cesura (dieresis) combined (as is frequent) with the penthemimeral is:}}\n{{smaller block|<poem>Wē ōur | cōuntrȳ | flȳ, † thōu, | Tītȳrŭs, ‖ strētched ĭn thĕ | shădōw.</poem>\n{{right|''Longfellow'', tr. of Virgil’s Eclogue, i.}}}}\n{{smaller block|The hephthemimeral is generally preceded by a trithemimeral as secondary cesura: as,}}\n{{smaller block|<poem>Beārdĕd wĭth | mōss, † ănd ĭn | gārmĕnts | grēen, † ĭndĭs | tīnct ĭn thĕ | twīlīght.</poem>\n{{right|''Longfellow'', Evangeline, Int.}}}}\n\n'''cesural, cæsural''' (sẹ̄-zū′ra̤l), ''a.''   [< ''cesura'', ''cæsura'', + ''-al.'']   Pertaining to or constituting a cesura.\n{{smaller block|It is but a ''cæsural'' pause, and anon the curtain lifts.\n{{right|''D. G. Mitchell'', Wet Days.}}}}\n\n'''cesure†''', ''n.''   [Cf. F. ''cesure'', cutting, section, now ''césure'', cesura, < L. ''cæsura'': see ''cesura.'']   Same as ''cesura.''\n{{smaller block|<poem>Vulgar languages that want\nWords, and sweetness, and be scant\nOf true measure,</poem>}} Tyrant rhyme hath so abused,\nThat they long since have refused\nOther ''cesure.''\n{{right|''B. Jonson'', Underwoods, xlviii.}}\n\n'''cesuric, cæsuric''' (sẹ̄-zū′rik), ''a.''   [< ''cesura'', ''cæsura'', + ''-ic''.]   Of, pertaining to, or produced by cesura or pause.\n{{smaller block|The great goal before the poet is to compel the listener to expect his ''cæsuric'' effects.\n{{right|''Encyc. Brit.'', XIX. 262.}}}}\n\n'''Ceta''' (sē′tä̤), ''n. pl.''   [NL., prop. ''Cete'' or ''Cetea'', < Gr. κήτεα, contr. κήτη: see ''Cete''<sup>3</sup>.]   Same as ''Cete''<sup>3</sup>.\n\n'''Cetacea''' (sẹ̄-tā′sẹ̄-ä̤), ''n. pl.''   [NL. (Blumenbach, 1799), neut. pl. of ''cetaceus'': see ''cetaceous''.]   '''1.''' Formerly, the systematic name of animals of the whale kind in general, including the sirenians or herbivorous cetaceans and the cetaceans proper: same as ''Cetomorpha''.—'''2.''' Same as ''Cete''<sup>3</sup>, 1.\n\n'''cetacean''' (sẹ̄-tā′shian), ''a.'' and ''n.''   [< ''Cetacea'' + ''-an''.]   '''I.''' ''a.'' Pertaining to the whale, or to the ''Cetacea''.\n\n'''II.''' ''n.'' An animal of the order ''Cete''; a whale, or one of the whale kind.—{{smaller|'''Herbivorous cetaceans.''' See ''herbivorous''.}}\n\n'''cetaceous''' (sẹ̄-tā′shius), ''a.''   [= Sp. ''cetáceo'' = Pg. It. ''cetaceo'', < NL. ''cetaceus'', < L. ''cetus'', < Gr. κῆτος, a whale: see ''cete''<sup>2</sup> and ''cetus''.]   Pertaining to the whale; belonging to the ''Cetacea'' or whale kind.\n\n'''cetaceum''' (sẹ̄-tā′sẹ̄-um), ''n.''   [NL., neut. of ''cetaceus'': see ''cetaceous''.]   An oily, semi-transparent crystalline matter obtained from the cavity of the cranium of spermaceti and other whales.\n\n'''cetate''' (sē′tāt), ''n.''   [< ''cet''(''ic'') + ''-ate''<sup>1</sup>.]   A salt of cetic acid.\n\n'''cete'''<sup>1</sup> (sēt), ''n.''   [< L. ''cœtus'', an assembly, gathering: see ''coitus.'']   A company; a number together: said of badgers.   ''Strutt'', Sports and Pastimes, p. 80.\n\n'''cete'''<sup>2</sup>† (sēt), ''n.''   [< L. ''cetus'', < Gr. κῆτος, a whale: see ''cetus'', and cf. ''Cete''<sup>3</sup>.]   A whale.\n\n'''Cete'''<sup>3</sup> (sē′tē), ''n. pl.''   [NL., < Gr. κήτη, uncontr. κήτεα, pl. of κῆτος, any sea-monster or large fish, particularly a whale: see ''cetus'', and cf. ''cete''<sup>2</sup>, ''Cetacea.'']   '''1.''' An order of monodelphian ''Mammalia'', superorder ''Educabilia'', containing the true cetaceans, as whales, dolphins, etc. {{smaller|It is naturally divisible into three suborders: the ''Zeuglodontes'', mostly extinct; the ''Denticete'', or toothed cetaceans, as the sperm whales, dolphins, and porpoises; and the ''Mysticete'', or whalebone whales. The genera and species are very numerous, and are arranged under 10 families. The ''Cete'' are characterized by having the pelvis and hind limbs more or less completely atrophied; a fish-like body, specialized for aquatic progression, and ending in a horizontal tail or flukes; short fore limbs like fins or flippers, one at least of the digits having more than 3 phalanges; the neck usually short; and a greater or less number of the cervical vertebræ ankylosed together. The dentition is monophyodont, and the teeth are conic or compressed when present. Also ''Ceta, Cetacea.''}}\n'''2.''' In some systems of zoölogical classification, a suborder of ''Cetomorpha''. Also ''Ceta''.\n\n'''cetene''' (sē′tēn), ''n.''   [For ''cetylene'', < ''cetyl'' + ''-ene''.]   A colorless, oily, liquid hydrocarbon (C<sub>16</sub>H<sub>32</sub>) obtained from cetylic alcohol. Also called ''cetylene''.\n\n'''Ceteosaurus''', ''n.'' See ''Cetiosaurus''.\n\n'''ceterach''' (set′e-rak), ''n.''   [= F. ''cétérac'' = It. ''cetracca'', < ML. ''ceterah'' = MGr. κιταράκ; of Eastern origin.]   The scaly fern or miltwaste, ''Asplenium Ceterach'', a native of Europe and western Asia.\n\n'''ceteris paribus''' (set′ẹ-ris par′i-bus).   [L.: ''ceteris'', abl. pl. of ''ceterum'', neut. of ''ceterus'', other; ''paribus'', abl. pl. of ''par'', equal: see ''par''.]   Literally, other things being equal; being evenly matched in other respects; other conditions corresponding, etc.: as, ''ceteris paribus'', a large man is generally stronger than a small one.\n\n'''cetewale†''', ''n.'' An obsolete name of zedoary.   ''Chaucer''.\n\n'''cetic''' (sē′tik), ''a.''   [< L. ''cetus'', a whale (see ''cetus''), + ''-ic''.]   Pertaining to the whale.—{{smaller|'''Cetic acid''', an acid produced, according to Heintz, in very small quantity in the saponification of spermaceti. It crystallizes in nacreous scales, grouped in stars, melting at 53.5° C.}}\n\n'''ceticide''' (sē′ti-sīd), ''n.''   [< L. ''cetus'', a whale (see ''cetus''), + ''-cida'', a killer, < ''cædere'', kill.]   A whale-killer.   ''Southey''. [Rare.]\n\n'''cetin, cetine''' (sē′tin), ''n.''   [< L. ''cetus'', a whale (see ''cetus''), + ''-in''<sup>2</sup>, ''-ine''<sup>2</sup>.]   The fatty crystallizable matter which forms the essential part of spermaceti.\n\n'''cetin-elaic''' (sē″tin-e-lā′ik), ''a.'' Derived from cetin-elaine.—{{smaller|'''Cetin-elaic acid''', a fatty acid obtained from cetin-elaine by saponification with an alkali. It resembles but is distinct from oleic acid. ''U. S. Disp.'', p. 396.}}\n\n'''cetin-elaine''' (sē″tin-e-lā′in), ''n.'' A fat dissolved by alcohol from spermaceti, and obtained by evaporating the alcoholic solution.\n\n'''cetiosaurian''' (sē″ti-ọ̄-sâ′ri-a̤n), ''n.''   [< ''Cetiosaurus.'' Cf. ''saurian.'']   A member of the genus ''Cetiosaurus.''\n\n'''Cetiosaurus, Ceteosaurus''' (sē″ti-, sē″tē-ọ̄-sâ′rus), ''n.''   [NL., < Gr. κήτειος, of sea-monsters, monstrous (< κῆτος, a sea-monster, a whale: see ''cetus''), + σαῦρος, a lizard.]   A genus of gigantic fossil dinosaurian reptiles, the species of which attained a length of from 60 to 70 feet, found in the Oölite and Wealden formations.\n\n'''cetochilid''' (sē-tō-kil′id), ''n.'' A crustacean of the family ''Cetochilidæ.''\n\n'''Cetochilidæ''' (sē-tọ̄-kil′i-dē), ''n. pl.''   [NL., < ''Cetochilus'' + ''-idæ.'']   A family of copepods, taking name from the genus ''Cetochilus.''\n\n'''Cetochilus''' (sē-tọ̄-kī′lus), ''n.''   [NL., < Gr. κῆτος, a whale, + χιλός, fodder, forage.]   A genus of copepod crustaceans, typical of a family ''Cetochilidæ'', or referred to a family ''Calanidæ:'' so called because a species, ''Cetochilus septentrionalis'', forms a principal part of the food of whales.\n\n'''cetological''' (sē-tọ̄-loj′i-kạl), ''a.''   [< ''cetology'' + ''-ical'': see ''logical''.]   Pertaining to cetology.\n\n'''cetologist''' (sē-tol′ọ̄-jist), ''n.''   [< ''cetology'' + ''-ist''.]   One versed in cetology.\n\n'''cetology''' (sē-tol′ọ̄-ji), ''n.''   [< Gr. κῆτος, a whale, + -λογία, < λέγειν, speak: see ''-ology''.]   The description or natural history of cetaceous animals.\n\n'''Cetomorpha''' (sē-tọ̄-môr′fä̤), ''n. pl.''   [NL., < Gr. κῆτος, a whale, + μορφή, form.]   A series of whalelike mammals, including the ''Sirenia'', or herbivorous cetaceans, as they were formerly called (the manatee, halicore, dugong, etc.), with the {{img float|file=century v02 p0037 c3f1.png|width=135px|align=right|cap={{smaller|Rose-beetle (''Cetonia aurata''). Vertical line shows natural size.}}}} ''Cete'' or ''Cetacea'' proper, as the whales, porpoises, dolphins, etc.\n\n'''cetomorphic''' (sē-tọ̄-môr′fik), ''a.''   [As ''Cetomorpha'' + ''-ic.'']   Formed like a whale; having cetacean structure or affinities; of or pertaining to the ''Cetomorpha.''\n\n'''Cetonia''' (sē-tō′ni-ä̤), ''n.''   [NL.]   A genus of lamellicorn beetles, referred to the ''Scarabæidæ'', and made type of a subfamily ''Cetoniinæ'', or furnishing the name of a distinct family ''Cetoniidæ''. ''C. aurata'' is the rose-beetle or rose-chafer.\n\n'''cetonian''' (sē-tō′ni-ạn), ''a.'' and ''n.''   [< ''Cetonia'' + ''-an.'']   '''I.''' ''a.'' Of or pertaining to the ''Cetoniinæ.''\n\n'''II.''' ''n.'' A scarabæoid beetle of the subfamily ''Cetoniinæ.''\n\n'''Cetoniidæ''' (sē-tọ̄-nī′i-dē), ''n. pl.''   [NL., < ''Cetonia'' + ''-idæ.'']   The subfamily ''Cetoniinæ'' elevated to the rank of a family. Also written ''Cetoniadæ.''\n\n'''Cetoniinæ''' (sē-tō-ni-ī′nē), ''n. pl.''   [NL., < ''Cetonia'' + ''-inæ.'']   A subfamily of the ''Scarabæidæ'', typified by the genus ''Cetonia''; a group of beautiful beetles, the floral beetles, living among plants and flowers. {{smaller|They have short 10-jointed antennæ, the last three joints being elongated and lamelliform. Nothing can exceed the brilliancy of the colors with which many of them are adorned. The typical genus is ''Cetonia''.}}\n\n{{smaller block|The sub-family ''Cetoniinæ'' is often treated as a distinct family; it is differentiated chiefly by the position of the mesothoracic epimera.\n{{right|''Pascoe'', Zoöl. Class., p. 141.}}}}\n\n'''cetorhinid''' (sē-tọ̄-rin′id), ''n.'' A selachian of the family ''Cetorhinidæ.''\n\n'''Cetorhinidæ''' (sē-tọ̄-rin′i-dē), ''n. pl.''   [NL., < ''Cetorhinus'' + ''-idæ.'']   A family of anarthrous sharks, represented by the genus ''Cetorhinus.'' {{smaller|The teeth are excessively small; the branchiæ have long fringes; the five branchial apertures are extremely cleft, almost girdling the neck, and the eyes are very small. The only certain species is the basking-shark, ''Cetorhinus maximus''.}}\n\n'''cetorhinoid''' (sē-tọ̄-rī′noid), ''a.'' and ''n.''   [< ''Cetorhinus'' + ''-oid.'']   '''I.''' ''a.'' Of or resembling the ''Cetorhinidæ.''\n\n'''II.''' ''n.'' A cetorhinid.\n\n'''Cetorhinus''' (sē-tọ̄-rī′nus), ''n.''   [NL., < Gr. κῆτος, a whale, + ῥίνη, a shark with a rough skin used like shagreen for polishing wood, etc., lit. a file or rasp.]   The typical genus of sharks of the family ''Cetorhinidæ,'' containing a species of great size, approaching a whale in dimensions, whence the name. This is the basking-shark, ''C. maximus,'' which attains a length of 30 feet. See cut under ''basking-shark.''\n\n'''cetotolite''' (sẹ̄-tot′ọ̄-līt), ''n.''   [< Gr. κῆτος, a whale, + οὖς (ὠτ-), an ear, + λίθος, a stone.]   A name of certain fossil cetaceous ear-bones, occurring in such profusion in the Upper Tertiary formation, as the red crag of Suffolk, England, that superphosphate of potash is prepared from them on an extensive scale, and used as manure for land. {{smaller|The ear-bones are the tympanic and petrosal, a characteristic and very durable part of the skull of cetaceans, readily detached from the rest.}}\n\n'''cetrarate''' (sẹ̄-trā′rāt), ''n.''   [< ''cetrar''(''ic'') + ''-ate''<sup>1</sup>.]   A compound formed by the combination of cetraric acid with another substance.—{{smaller|'''Ammonium cetrarate,''' a compound of cetraric acid with ammonia.}}\n\n'''Cetraria''' (sẹ̄-trā′ri-ä̤), ''n.''   [NL. (so called from the shape of the apothecia), < L. ''cetra'', better ''cætra'', a short Spanish shield, prob. of Hispanic {{img float|file=century v02 p0037 c3f2.png|width=152px|align=left|cap={{smaller|''Cetraria.''}}}} origin.]   A genus of lichens, related to ''Lecidea''. {{smaller|They have a rigid, erect, and branching brown thallus, with lateral apothecia. The best-known species is ''C. Islandica'', or Iceland moss, which is abundant in high northern latitudes and found in many other parts of the globe. It has a slightly bitter taste, and when wet becomes soft and mucilaginous. Boiling water extracts a large proportion of lichenin or lichen-starch, which is a modification of cellulose. Iceland moss had repute formerly as a remedy in pulmonary complaints, and is still used as a mild mucilaginous tonic and as a nutritious article of diet.}}<noinclude><references/></noinclude>"
+}
