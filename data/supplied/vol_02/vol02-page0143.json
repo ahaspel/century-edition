@@ -1,0 +1,207 @@
+{
+ "volume": 2,
+ "page_number": 143,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n142.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n142.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 934,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2539,
+     189
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     189,
+     846,
+     1173
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1173,
+     846,
+     2208
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2208,
+     846,
+     3217
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3217,
+     846,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     846,
+     173,
+     1692,
+     1272
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     846,
+     1272,
+     1692,
+     2342
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     846,
+     2342,
+     1692,
+     3386
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     846,
+     3386,
+     1692,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     168,
+     2539,
+     1206
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     1206,
+     2539,
+     2137
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     2137,
+     2539,
+     3059
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1692,
+     3059,
+     2539,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|circumference|1011|circumligation}}",
+   "c1s1": "¶\n'''circumference''' (sėr-kum′fe̤-re̤ns), ''n.'' [< ME. ''circumference'', < OF. ''circonference'', F. ''circonférence'' = Pr. ''circumferensa'' = Sp. ''circunferencia'' = Pg. ''circumferencia'' = It. ''circonferenza'', < LL. ''circumferentia'', circumference, < L. ''circumferen(t-)s'', surrounding: see ''circumferent''. Cf. ''periphery''.] '''1.''' The line that bounds a circle; by extension, the bounding line of any regular plane curvilinear figure; a periphery: as, the ''circumference'' of a circle or an ellipse. The circumference of a sphere is that of a great circle of the sphere.\n{{smaller block|The bubble, being looked on by the light of the clouds reflected from it, seemed red at its apparent ''circumference.''\n{{right|''Newton'', Opticks.}}}}\nHence—'''2.''' Loosely, any bounding line: as, the ''circumference'' of a city.—'''3.''' The space included in a circle; anything circular in form. [Rare.]\n{{smaller block|<poem>His ponderous shield . . .\nBehind him cast; the broad ''circumference''\nHung on his shoulders like the moon.</poem>\n{{right|''Milton'', P. L., i. 286.}}}}\n'''4†.''' A going about; circumlocution. [Rare.]\n{{smaller block|Come, we spend time in a vain ''circumference.''\n{{right|''B. Jonson'', Case is Altered, iv. 3.}}}}\n\n'''circumference†''' (sėr-kum′fe̤-re̤ns), ''v. t.'' [< ''circumference'', ''n.''] To include in a circular or spherical space.\n{{smaller block|Nor is the vigour of this great body included onely in itself, or ''circumferenced'' by its surface.\n{{right|''Sir T. Browne'', Vulg. Err., ii. 2.}}}}",
+   "c1s2": "¶\n'''circumferent''' (sėr-kum′fe̤-rent), ''a.'' [< L. ''circumferen(t-)s'', ppr. of ''circumferre'', carry or move around, < ''circum'', around, + ''ferre'' = Gr. φέρειν = E. ''bear''<sup>1</sup>.] Surrounding; encircling; specifically, of or pertaining to a circumference.\n{{smaller block|<poem>This is soft and pliant to your arm\nIn a ''circumferent'' flexure.</poem>\n{{right|''Chapman'', Gentleman Usher, iv. 1.}}\n<poem>The round year\nIn her ''circumferent'' arms will fold us all.</poem>\n{{right|''Middleton and Rowley'', World Tost at Tennis, Ind.}}\nTo bring out the general perfectness of the great curve and ''circumferent'' stateliness of the whole tree.\n{{right|''Ruskin'', Elem. of Drawing, p. 195.}}}}\n\n'''circumferential''' (sėr-kum-fe̤-ren′shal), ''a.'' [= Sp. ''circunferencial'' = It. ''circonferenziale'', < ML. *''circumferentialis'' (in neut. ''circumferentiale'', circumference; cf. ''circumferentialiter'', adv.), < LL. ''circumferentia'', circumference: see ''circumference'', ''n.''] '''1.''' Relating or pertaining to the circumference; situated in the circumference; surrounding.\n{{smaller block|In many Compositæ and Umbelliferæ, and in some other plants, the ''circumferential'' flowers have their corollas much more developed than those of the centre.\n{{right|''Darwin'', Origin of Species, p. 129.}}\nThe spaces between the rays are in great part filled up by the ''circumferential'' network.\n{{right|''W. B. Carpenter'', Micros., § 502.}}\nA ''circumferential'' velocity of 24 feet per minute.\n{{right|''Sci. Amer.'', LIV. 22.}}}}\n'''2.''' Indirect; circuitous.\n{{smaller block|He preferred death in a direct line before a ''circumferential'' passage thereunto. {{right|''Fuller'', Worthies, III. 406.}}}}",
+   "c1s3": "¶\n'''Circumferential cartilage.''' {{smaller|See ''cartilage.''}}\n\n'''circumferentially''' (sėr-kum-fe̤-ren′shạl-i), ''adv.'' In a circumferential manner; around, in, or as regards the circumference.\n\n{{smaller block|In some of the earlier patterns of Siemens’ machines the cores of the drum are of wood, overspun with iron wire ''circumferentially'' before receiving the longitudinal windings. {{right|''S. P. Thompson,'' Dynamo-Elect. Mach., p. 134.}}}}\n\n{{smaller block|''Circumferentially'' corrugated wrought iron and steel tubes. {{right|''London Engineer,'' Dec. 31, 1886.}}}}\n\n'''circumferentor''' (sėr-kum-fe̤-ren′to̤r), ''n.'' [Irreg. < ''circumferent'' + ''-or.''] '''1.''' An instrument used by surveyors for taking angles. {{smaller|It consists of a graduated brass circle and an index, all of one piece, and carrying a magnetic needle suspended above the center of the circle. The index being directed to an object, the angle which it makes with the magnetic meridian is noted. The index is then directed to the second object, and the angle it makes with the same meridian observed in like manner. The difference or sum (as the case may be) of the two observed angles gives the angle between the two objects. ''Brande and Cox.'' Also called ''circumventor'' and ''land-compass.''}} '''2.''' A device for measuring the length of the tire of a wheel, consisting of a wheel of known circumference, which is rolled over the tire.\n\n'''circumflant†''' (sėr′kum-flant), ''a.'' [< L. ''circumflan(t-)s,'' ppr. of ''circumflare,'' blow around, < ''circum,'' around, + ''flare'' = E. ''blow''<sup>1</sup>.] Blowing around: as, “''circumflant'' air,” ''Evelyn.''\n\n'''circumflect''' (sėr-kum-flekt′), ''v. t.'' [= It. ''circonflettere,'' < L. ''circumflectere,'' bend around, < ''circum,'' around, + ''flectere,'' bend: see ''flexion.''] To bend around.—'''2.''' To place the circumflex",
+   "c1s4": "accent on; circumflex.\n\n'''circumflection, circumflexion''' (sėr-kum-flek′-sho̤n), ''n.'' [= Pg. ''circumflexão'' = It. ''circonfl''",
+   "c2s1": "''sione'', < LL. ''circumflexio''(''n''-), < L. ''circumflectere'', pp. ''circumflexus'', bend around: see ''circumflect.''] '''1.''' The act of circumflecting. {{smaller|(''a'') The act of bending into a curved form, or of bending around something else. (''b'') The act of marking with the circumflex accent.}} '''2.''' A turning; a winding about; a circuity.\n\n{{smaller block|To go by his power and omniscience, is a far quicker way than by the ''circumflections'' of Nature and second causes.\n{{right|''Feltham'', Resolves, ii. 33.}}}}\n¶\n'''circumflex''' (sėr′kum-fleks), ''a.'' and ''n.'' [= G. Dan. Sw. ''circumflex'' = F. ''circonflexe'' = Pr. ''circumflec'' = Sp. ''circunflejo'' = Pg. ''circumflexo'' = It. ''circonflesso'', < L. ''circumflexus'', bent round, pp. of ''circumflectere'': see ''circumflect.''] '''I.''' ''a.'' '''1†.''' Moved or turned round. ''Swift.'' [Rare.]—'''2.''' Curved; winding about: used in anatomy in the specific description of several parts. See below.—'''3.''' Pronounced with or indicating the tone called circumflex.—'''4.''' Marked with the accentual sign designating such pronunciation. {{smaller|—'''Circumflex artery.''' (''a'') Of the arm, one of two branches, anterior and posterior, of the axillary artery, which wind round the neck of the humerus. (''b'') Of the thigh, one of two branches, anterior and posterior, of the profunda femoris artery, supplying muscles of the thigh.—'''Circumflex iliac artery.''' See ''iliac''<sup>1</sup>.—'''Circumflex muscle of the palate.''' Same as ''circumflexus'', (''a'').—'''Circumflex nerve''', the axillary nerve, a branch of the posterior cord of the brachial plexus, arising in common with the musculospiral nerve, supplying muscles and other parts about the shoulder.}}\n\n'''II.''' ''n.'' '''1.''' A certain accent or tone of voice in the utterance of a syllable, consisting in a higher or acute tone followed by a lower or grave tone within the same syllable. {{smaller|This tone is recognized as belonging to certain syllables in Greek, in Latin, and in Sanskrit; in the first two languages it is}}",
+   "c2s2": "limited to long vowels.\n\n'''2.''' The sign used to mark a vowel so accented.\n{{smaller block|It is theoretically made by combining the sign for acute tone and that for grave, and has various forms, as ^, or ⌒, or ∽.}}\n\n'''3.''' The same mark (^, ⌒, ∼) used as the sign of a long vowel in certain languages, and as a diacritical mark in phonetic notation.—'''4.''' In ''elocution'', a combined rising and falling or falling and rising inflection on a word or syllable, to express surprise, mockery, etc.\n\n'''circumflex''' (sėr′kum-fleks), ''v. t.'' [< ''circumflex'', ''n.''] '''1.''' To pronounce with the accent or intonation called the circumflex.—'''2.''' To mark or designate with the sign of such accentuation.\n\n'''circumflexion,''' ''n.'' See ''circumflection.''\n\n'''circumflexus''' (sėr-kum-flek′sus), ''n.'' [NL., < L. ''circumflexus'', bent around: see ''circumflex'', ''a.''] In ''anat.'': (''a'') The tensor palati, a muscle of the palate which serves to stretch it; the circumflex muscle of the palate. (''b'') The circumflex nerve (which see, under ''circumflex'').\n\n'''circumfluence''' (sėr-kum′flö-ens), ''n.'' [< ''circumfluent'' (see ''-ence''); = Pg. ''circumfluencia'' = It. ''circonfluenza.''] A flowing around on all sides; an inclosure as by water.\n\n'''circumfluent''' (sėr-kum′flö-e̤nt), ''a.'' [= Pg. ''circumfluente'', < L. ''circumfluen(t-)s'', ppr. of ''circumfluere'', flow around, < ''circum'', around, + ''fluere'', flow.] Flowing around; surrounding as a fluid.\n{{smaller block|The deep ''circumfluent'' waves.\n{{right|''Pope'', Odyssey, i. 230.}}}}\n\n'''circumfluous''' (sėr-kum′flö-us), ''a.'' [< L. ''circumfluus'', flowing around, < ''circumfluere'', flow",
+   "c2s3": "around: see ''circumfluent.''] Flowing around; encompassing as a fluid; circumfluent.\n{{smaller block|Built on ''circumfluous'' waters calm.\n{{right|''Milton'', P. L., vii. 270.}}\nLove scooped this boat, and with soft motion\nPiloted it round the ''circumfluous'' ocean.\n{{right|''Shelley'', Witch of Atlas, xxxiii.}}}}\n\n¶\n'''circumforanean''' (sėr″kum-fọ̄-rā′nẹ̄-ạn), ''a.'' Same as ''circumforaneous.''\n\n'''circumforaneous''' (sėr″kum-fọ̄-rā′nẹ̄-us), ''a.'' [= Pg. ''circumforaneo'', < L. ''circumforaneus'', about the market-place, < ''circum'', about, + ''forum'', market-place: see ''forum.''] Going about, as from market-place to market-place; walking or wandering from house to house; vagrant; vagabond.\n{{smaller block|Not borrowed from ''circumforaneous'' rogues and gipsies.\n{{right|''Burton'', Anat. of Mel., p. 58.}}}}\n\n'''circumfulgent''' (sėr-kum-ful′jent), ''a.'' [< L. ''circumfulgen(t-)s'', ppr. of ''circumfulgere'' (> It. ''circonfulgere''), shine around, < ''circum'', around, + ''fulgere'', shine: see ''fulgent.''] Shining around; shining widely.\n\n'''circumfuse''' (sėr-kum-fūz′), ''v. t.''; pret. and pp. ''circumfused'', ppr. ''circumfusing''. [< L. ''circumfusus'', pp. of ''circumfundere'', < ''circum'', around, + ''fundere'', pour: see ''fuse.''] To pour around; spread about; suffuse.\n{{smaller block|Appeared a face all ''circumfused'' with light.\n{{right|''B. Jonson'', Masque of Blackness.}}}}",
+   "c2s4": "",
+   "c3s1": "{{smaller block|n forms and substances are ''circumfused''\nhat transparent veil [poesy] with light divine.\n{{right|''Wordsworth'', Prelude, v.}}}}\n\n'''fusile''' (sėr-kum-fū′zil), ''a.'' [< L. ''circum'', l, + ''fusilis'', fusile. Cf. ''circumfuse''.] Capabeing poured or spread around. [Rare.]\n{{smaller block|<poem>rtist divine, whose skilful hands infold\nhe victim’s horn with ''circumfusile'' gold.</poem>\n{{right|''Pope'', Odyssey, iii. 541.}}}}\n\n'''fusion''' (sėr-kum-fū′zhọn), ''n.'' [< LL. ''fusio(n-)'', < L. ''circumfundere'': see ''circum-'' The act of circumfusing, or pouring or ling around; the state of being poured d. ''Swift.''\n\n'''gestation†''' (sėr″kum-jes-tā′shọn), ''n.'' [< if *''circumgestatio(n-)'', < ''circumgestare'', pp. ''gestatus'', carry around, < ''circum'', around, ''tare'', freq. of ''gerere'', carry.] The act of ing around or about.\n{{smaller block|''umgestation'' of the eucharist.\n{{right|''Jer. Taylor'', Diss. from Popery, i. § 11.}}}}\n\n'''gyrate''' (sėr-kum-jī′rāt), ''v.''; pret. and ''rcumgyrated'', ppr. ''circumgyrating''. [< ML. ''ngyratus'', pp. of ''circumgyrare'', ''-girare'', turn d: see ''circumgyre'', and cf. ''gyrate''.] '''I.''' . To cause to roll or turn round.\n{{smaller block|els curled, ''circumgyrated'', and complicated together.\n{{right|''Ray'', Works of Creation.}}}}\n''intrans.'' To roll or turn round; revolve.\n\n'''ngyration''' (sėr″kum-jī-rā′shọn), ''n.'' [< ''ngyrate'': see ''-ation''.] The act of circuming; rolling or revolving.",
+   "c3s2": "{{smaller block|heavenly bodies are said to delight in movement ''rcumgyration.'' {{right|''Howell'', Foreign Travel, p. 11.}}}}\n\n'''ngyratory''' (sėr-kum-jī′rạ-tọ̄-ri), ''a.'' [< ''mgyrate'' + ''-ory.''] Revolving; rotatory; ng over and over.\n{{smaller block|t functionary, however, had not failed, during his ''ngyratory'' movements, to bestow a thought upon the tant object of securing the epistle. {{right|''Poe'', Tales, I. 5.}}}}\n\n'''mgyre†''' (sėr-kum-jīr′), ''v. i.'' [< ML. ''circumre'', ''-girare'', < L. ''circum'', around, + ''gyrare'', around: see ''gyre'', ''v.'', and cf. ''circumgyrate.''] ircumgyrate; move circuitously.\n{{smaller block|weet river, which after 20 miles ''circumgyring'', or ng to and fro, discharges itself into the ocean. {{right|''Sir T. Herbert'', Travels, p. 43.}}}}\n\n'''mincession''' (sėr″kum-in-sesh′ọn), ''n.'' [< ''circumincessio(n-)'', < L. ''circum'', around, + ''ssus'', a going, a walking, < ''incedere'', pp. ''ins'', go unto or against, < ''in'', unto, + ''cedere'', see ''cession'', and cf. ''incession.''] In ''theol.'', reciprocal existence in one another of the e persons in the Godhead.\n{{smaller block|allow student of theology confesses that he is fairly lled by the hypostatic ''circumincession.'' {{right|''F. Hall'', Mod. Eng., p. 38.}}}}\n\n'''minsular''' (sėr-kum-in′sụ̄-lär), ''a.'' [< L. ''um'', around, + ''insula'', island (see ''isle''<sup>1</sup>), + .] Surrounding an island; specifically, in ''t.'', surrounding the so-called island of Reil",
+   "c3s3": "{{smaller|he brain.}}\n\n'''umition†''' (sėr-kum-ish′ọn), ''n.'' [< L. ''circum-''(''n''-), ''circuitio''(''n''-), a going around: see ''cir-ion.''] A going about; the act of going nd. ''Bailey.''\n\n'''umjacence, circumjacency''' (sėr-kum-jā′-s, -sen-si), ''n.'' [< ''circumjacent:'' see ''-ence,'' ''y.''] '''1.''' The state or condition of being cir-jacent.—'''2.''' That which is circumjacent.\n{{smaller block|l the mongrel curs of the ''circumjacencies'' yelp, yelp, , at their heels. {{right|''Richardson,'' Clarissa Harlowe, iv. 16.}}}}\n\n'''umjacent''' (sėr-kum-jā′sẹnt), ''a.'' [= F. ''cir-jacent'' = Pg. ''circumjacente,'' < L. ''circumja-''(''t''-)''s,'' ppr. of ''circumjacere,'' lie around, < ''cir-ı,'' around, + ''jacere,'' lie.] Lying about; bor-ing on every side.\n{{smaller block|’e had an entire prospect of y<sup>e</sup> whole citty, which lyes hape of a theatre upon the sea brinke, with all the ''umjacent'' islands. {{right|''Evelyn,'' Diary, Jan. 31, 1645.}}\nhe Euxine . . . made dreadful havoc on the ''circum-nt'' coasts. {{right|''A. Drummond,'' Travels through Germany, p. 132.}}\nlarge extent of ''circumjacent'' country . . . was an-ed to each city. {{right|''Prescott,'' Ferd. and Isa., Int.}}}}\n\n'''umjovial''' (sėr-kum-jō′vi-ạl), ''a.'' and ''n.'' [< ''circum,'' around, + ''Jovis,'' gen. of ''Jupiter'' (see ''e, jovial''), + ''-al.''] '''I.''' ''a.'' Surrounding or ving about the planet Jupiter.\n\n'''II.''' ''n.'' One of the planet Jupiter’s moons or",
+   "c3s4": "ellites. ''Derham.''\n\n'''cumligation†''' (sėr″kum-li-gā′sho̤n), ''n.'' [< L. if *''circumligatio''(''n''-), < ''circumligare'', pp. ''cirmligatus'', bind around, < ''circum'', around, + ''are'', bind.] '''1.''' A binding or tying about. ''E. illips'', 1706.—'''2.''' The bond with which anying is encompassed. ''Johnson.''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2781,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12158,
+    "output_tokens": 14460,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|circumference|1011|circumligation}}</noinclude>{{nop}}'''circumference''' (sėr-kum′fe̤-re̤ns), ''n.''   [< ME. ''circumference'', < OF. ''circonference'', F. ''circonférence'' = Pr. ''circumferensa'' = Sp. ''circunferencia'' = Pg. ''circumferencia'' = It. ''circonferenza'', < LL. ''circumferentia'', circumference, < L. ''circumferen(t-)s'', surrounding: see ''circumferent''. Cf. ''periphery''.]   '''1.''' The line that bounds a circle; by extension, the bounding line of any regular plane curvilinear figure; a periphery: as, the ''circumference'' of a circle or an ellipse. The circumference of a sphere is that of a great circle of the sphere.\n{{smaller block|The bubble, being looked on by the light of the clouds reflected from it, seemed red at its apparent ''circumference.''\n{{right|''Newton'', Opticks.}}}}\nHence—'''2.''' Loosely, any bounding line: as, the ''circumference'' of a city.—'''3.''' The space included in a circle; anything circular in form. [Rare.]\n{{smaller block|<poem>His ponderous shield . . .\nBehind him cast; the broad ''circumference''\nHung on his shoulders like the moon.</poem>\n{{right|''Milton'', P. L., i. 286.}}}}\n'''4†.''' A going about; circumlocution. [Rare.]\n{{smaller block|Come, we spend time in a vain ''circumference.''\n{{right|''B. Jonson'', Case is Altered, iv. 3.}}}}\n\n'''circumference†''' (sėr-kum′fe̤-re̤ns), ''v. t.''   [< ''circumference'', ''n.'']   To include in a circular or spherical space.\n{{smaller block|Nor is the vigour of this great body included onely in itself, or ''circumferenced'' by its surface.\n{{right|''Sir T. Browne'', Vulg. Err., ii. 2.}}}}\n\n'''circumferent''' (sėr-kum′fe̤-rent), ''a.''   [< L. ''circumferen(t-)s'', ppr. of ''circumferre'', carry or move around, < ''circum'', around, + ''ferre'' = Gr. φέρειν = E. ''bear''<sup>1</sup>.]   Surrounding; encircling; specifically, of or pertaining to a circumference.\n{{smaller block|<poem>This is soft and pliant to your arm\nIn a ''circumferent'' flexure.</poem>\n{{right|''Chapman'', Gentleman Usher, iv. 1.}}}}\n{{smaller block|<poem>The round year\nIn her ''circumferent'' arms will fold us all.</poem>\n{{right|''Middleton and Rowley'', World Tost at Tennis, Ind.}}}}\n{{smaller block|To bring out the general perfectness of the great curve and ''circumferent'' stateliness of the whole tree.\n{{right|''Ruskin'', Elem. of Drawing, p. 195.}}}}\n\n'''circumferential''' (sėr-kum-fe̤-ren′shal), ''a.''   [= Sp. ''circunferencial'' = It. ''circonferenziale'', < ML. *''circumferentialis'' (in neut. ''circumferentiale'', circumference; cf. ''circumferentialiter'', adv.), < LL. ''circumferentia'', circumference: see ''circumference'', ''n.'']   '''1.''' Relating or pertaining to the circumference; situated in the circumference; surrounding.\n{{smaller block|In many Compositæ and Umbelliferæ, and in some other plants, the ''circumferential'' flowers have their corollas much more developed than those of the centre.\n{{right|''Darwin'', Origin of Species, p. 129.}}}}\n{{smaller block|The spaces between the rays are in great part filled up by the ''circumferential'' network.\n{{right|''W. B. Carpenter'', Micros., § 502.}}}}\n{{smaller block|A ''circumferential'' velocity of 24 feet per minute.\n{{right|''Sci. Amer.'', LIV. 22.}}}}\n'''2.''' Indirect; circuitous.\n{{smaller block|He preferred death in a direct line before a ''circumferential'' passage thereunto. {{right|''Fuller'', Worthies, III. 406.}}}}\n\n'''Circumferential cartilage.''' {{smaller|See ''cartilage.''}}\n\n'''circumferentially''' (sėr-kum-fe̤-ren′shạl-i), ''adv.'' In a circumferential manner; around, in, or as regards the circumference.\n\n{{smaller block|In some of the earlier patterns of Siemens’ machines the cores of the drum are of wood, overspun with iron wire ''circumferentially'' before receiving the longitudinal windings. {{right|''S. P. Thompson,'' Dynamo-Elect. Mach., p. 134.}}}}\n\n{{smaller block|''Circumferentially'' corrugated wrought iron and steel tubes. {{right|''London Engineer,'' Dec. 31, 1886.}}}}\n\n'''circumferentor''' (sėr-kum-fe̤-ren′to̤r), ''n.''   [Irreg. < ''circumferent'' + ''-or.'']   '''1.''' An instrument used by surveyors for taking angles. {{smaller|It consists of a graduated brass circle and an index, all of one piece, and carrying a magnetic needle suspended above the center of the circle. The index being directed to an object, the angle which it makes with the magnetic meridian is noted. The index is then directed to the second object, and the angle it makes with the same meridian observed in like manner. The difference or sum (as the case may be) of the two observed angles gives the angle between the two objects.   ''Brande and Cox.'' Also called ''circumventor'' and ''land-compass.''}} '''2.''' A device for measuring the length of the tire of a wheel, consisting of a wheel of known circumference, which is rolled over the tire.\n\n'''circumflant†''' (sėr′kum-flant), ''a.''   [< L. ''circumflan(t-)s,'' ppr. of ''circumflare,'' blow around, < ''circum,'' around, + ''flare'' = E. ''blow''<sup>1</sup>.]   Blowing around: as, “''circumflant'' air,” ''Evelyn.''\n\n'''circumflect''' (sėr-kum-flekt′), ''v. t.''   [= It. ''circonflettere,'' < L. ''circumflectere,'' bend around, < ''circum,'' around, + ''flectere,'' bend: see ''flexion.'']   To bend around.—'''2.''' To place the circumflex accent on; circumflex.\n\n'''circumflection, circumflexion''' (sėr-kum-flek′-sho̤n), ''n.''   [= Pg. ''circumflexão'' = It. ''circonfl sione'', < LL. ''circumflexio''(''n''-), < L. ''circumflectere'', pp. ''circumflexus'', bend around: see ''circumflect.'']   '''1.''' The act of circumflecting. {{smaller|(''a'') The act of bending into a curved form, or of bending around something else. (''b'') The act of marking with the circumflex accent.}} '''2.''' A turning; a winding about; a circuity.\n\n{{smaller block|To go by his power and omniscience, is a far quicker way than by the ''circumflections'' of Nature and second causes.\n{{right|''Feltham'', Resolves, ii. 33.}}}}\n'''circumflex''' (sėr′kum-fleks), ''a.'' and ''n.''   [= G. Dan. Sw. ''circumflex'' = F. ''circonflexe'' = Pr. ''circumflec'' = Sp. ''circunflejo'' = Pg. ''circumflexo'' = It. ''circonflesso'', < L. ''circumflexus'', bent round, pp. of ''circumflectere'': see ''circumflect.'']   '''I.''' ''a.'' '''1†.''' Moved or turned round.   ''Swift.'' [Rare.]—'''2.''' Curved; winding about: used in anatomy in the specific description of several parts. See below.—'''3.''' Pronounced with or indicating the tone called circumflex.—'''4.''' Marked with the accentual sign designating such pronunciation. {{smaller|—'''Circumflex artery.''' (''a'') Of the arm, one of two branches, anterior and posterior, of the axillary artery, which wind round the neck of the humerus. (''b'') Of the thigh, one of two branches, anterior and posterior, of the profunda femoris artery, supplying muscles of the thigh.—'''Circumflex iliac artery.''' See ''iliac''<sup>1</sup>.—'''Circumflex muscle of the palate.''' Same as ''circumflexus'', (''a'').—'''Circumflex nerve''', the axillary nerve, a branch of the posterior cord of the brachial plexus, arising in common with the musculospiral nerve, supplying muscles and other parts about the shoulder.}}\n\n'''II.''' ''n.'' '''1.''' A certain accent or tone of voice in the utterance of a syllable, consisting in a higher or acute tone followed by a lower or grave tone within the same syllable. {{smaller|This tone is recognized as belonging to certain syllables in Greek, in Latin, and in Sanskrit; in the first two languages it is}} limited to long vowels.\n\n'''2.''' The sign used to mark a vowel so accented.\n{{smaller block|It is theoretically made by combining the sign for acute tone and that for grave, and has various forms, as ^, or ⌒, or ∽.}}\n\n'''3.''' The same mark (^, ⌒, ∼) used as the sign of a long vowel in certain languages, and as a diacritical mark in phonetic notation.—'''4.''' In ''elocution'', a combined rising and falling or falling and rising inflection on a word or syllable, to express surprise, mockery, etc.\n\n'''circumflex''' (sėr′kum-fleks), ''v. t.''   [< ''circumflex'', ''n.'']   '''1.''' To pronounce with the accent or intonation called the circumflex.—'''2.''' To mark or designate with the sign of such accentuation.\n\n'''circumflexion,''' ''n.'' See ''circumflection.''\n\n'''circumflexus''' (sėr-kum-flek′sus), ''n.''   [NL., < L. ''circumflexus'', bent around: see ''circumflex'', ''a.'']   In ''anat.'': (''a'') The tensor palati, a muscle of the palate which serves to stretch it; the circumflex muscle of the palate. (''b'') The circumflex nerve (which see, under ''circumflex'').\n\n'''circumfluence''' (sėr-kum′flö-ens), ''n.''   [< ''circumfluent'' (see ''-ence''); = Pg. ''circumfluencia'' = It. ''circonfluenza.'']   A flowing around on all sides; an inclosure as by water.\n\n'''circumfluent''' (sėr-kum′flö-e̤nt), ''a.''   [= Pg. ''circumfluente'', < L. ''circumfluen(t-)s'', ppr. of ''circumfluere'', flow around, < ''circum'', around, + ''fluere'', flow.]   Flowing around; surrounding as a fluid.\n{{smaller block|The deep ''circumfluent'' waves.\n{{right|''Pope'', Odyssey, i. 230.}}}}\n\n'''circumfluous''' (sėr-kum′flö-us), ''a.''   [< L. ''circumfluus'', flowing around, < ''circumfluere'', flow around: see ''circumfluent.'']   Flowing around; encompassing as a fluid; circumfluent.\n{{smaller block|Built on ''circumfluous'' waters calm.\n{{right|''Milton'', P. L., vii. 270.}}}}\n{{smaller block|Love scooped this boat, and with soft motion\nPiloted it round the ''circumfluous'' ocean.\n{{right|''Shelley'', Witch of Atlas, xxxiii.}}}}\n\n'''circumforanean''' (sėr″kum-fọ̄-rā′nẹ̄-ạn), ''a.'' Same as ''circumforaneous.''\n\n'''circumforaneous''' (sėr″kum-fọ̄-rā′nẹ̄-us), ''a.''   [= Pg. ''circumforaneo'', < L. ''circumforaneus'', about the market-place, < ''circum'', about, + ''forum'', market-place: see ''forum.'']   Going about, as from market-place to market-place; walking or wandering from house to house; vagrant; vagabond.\n{{smaller block|Not borrowed from ''circumforaneous'' rogues and gipsies.\n{{right|''Burton'', Anat. of Mel., p. 58.}}}}\n\n'''circumfulgent''' (sėr-kum-ful′jent), ''a.''   [< L. ''circumfulgen(t-)s'', ppr. of ''circumfulgere'' (> It. ''circonfulgere''), shine around, < ''circum'', around, + ''fulgere'', shine: see ''fulgent.'']   Shining around; shining widely.\n\n'''circumfuse''' (sėr-kum-fūz′), ''v. t.''; pret. and pp. ''circumfused'', ppr. ''circumfusing''.   [< L. ''circumfusus'', pp. of ''circumfundere'', < ''circum'', around, + ''fundere'', pour: see ''fuse.'']   To pour around; spread about; suffuse.\n{{smaller block|Appeared a face all ''circumfused'' with light.\n{{right|''B. Jonson'', Masque of Blackness.}}}}\n{{smaller block|n forms and substances are ''circumfused''\nhat transparent veil [poesy] with light divine.\n{{right|''Wordsworth'', Prelude, v.}}}}\n\n'''fusile''' (sėr-kum-fū′zil), ''a.''   [< L. ''circum'', l, + ''fusilis'', fusile. Cf. ''circumfuse''.]   Capabeing poured or spread around. [Rare.]\n{{smaller block|<poem>rtist divine, whose skilful hands infold\nhe victim’s horn with ''circumfusile'' gold.</poem>\n{{right|''Pope'', Odyssey, iii. 541.}}}}\n\n'''fusion''' (sėr-kum-fū′zhọn), ''n.''   [< LL. ''fusio(n-)'', < L. ''circumfundere'': see ''circum-'' The act of circumfusing, or pouring or ling around; the state of being poured d. ''Swift.''\n\n'''gestation†''' (sėr″kum-jes-tā′shọn), ''n.''   [< if *''circumgestatio(n-)'', < ''circumgestare'', pp. ''gestatus'', carry around, < ''circum'', around, ''tare'', freq. of ''gerere'', carry.]   The act of ing around or about.\n{{smaller block|''umgestation'' of the eucharist.\n{{right|''Jer. Taylor'', Diss. from Popery, i. § 11.}}}}\n\n'''gyrate''' (sėr-kum-jī′rāt), ''v.''; pret. and ''rcumgyrated'', ppr. ''circumgyrating''.   [< ML. ''ngyratus'', pp. of ''circumgyrare'', ''-girare'', turn d: see ''circumgyre'', and cf. ''gyrate''.]   '''I.''' . To cause to roll or turn round.\n{{smaller block|els curled, ''circumgyrated'', and complicated together.\n{{right|''Ray'', Works of Creation.}}}}\n''intrans.'' To roll or turn round; revolve.\n\n'''ngyration''' (sėr″kum-jī-rā′shọn), ''n.''   [< ''ngyrate'': see ''-ation''.]   The act of circuming; rolling or revolving. {{smaller block|heavenly bodies are said to delight in movement ''rcumgyration.'' {{right|''Howell'', Foreign Travel, p. 11.}}}}\n\n'''ngyratory''' (sėr-kum-jī′rạ-tọ̄-ri), ''a.''   [< ''mgyrate'' + ''-ory.'']   Revolving; rotatory; ng over and over.\n{{smaller block|t functionary, however, had not failed, during his ''ngyratory'' movements, to bestow a thought upon the tant object of securing the epistle. {{right|''Poe'', Tales, I. 5.}}}}\n\n'''mgyre†''' (sėr-kum-jīr′), ''v. i.''   [< ML. ''circumre'', ''-girare'', < L. ''circum'', around, + ''gyrare'', around: see ''gyre'', ''v.'', and cf. ''circumgyrate.'']   ircumgyrate; move circuitously.\n{{smaller block|weet river, which after 20 miles ''circumgyring'', or ng to and fro, discharges itself into the ocean. {{right|''Sir T. Herbert'', Travels, p. 43.}}}}\n\n'''mincession''' (sėr″kum-in-sesh′ọn), ''n.''   [< ''circumincessio(n-)'', < L. ''circum'', around, + ''ssus'', a going, a walking, < ''incedere'', pp. ''ins'', go unto or against, < ''in'', unto, + ''cedere'', see ''cession'', and cf. ''incession.'']   In ''theol.'', reciprocal existence in one another of the e persons in the Godhead.\n{{smaller block|allow student of theology confesses that he is fairly lled by the hypostatic ''circumincession.'' {{right|''F. Hall'', Mod. Eng., p. 38.}}}}\n\n'''minsular''' (sėr-kum-in′sụ̄-lär), ''a.''   [< L. ''um'', around, + ''insula'', island (see ''isle''<sup>1</sup>), + .]   Surrounding an island; specifically, in ''t.'', surrounding the so-called island of Reil {{smaller|he brain.}}\n\n'''umition†''' (sėr-kum-ish′ọn), ''n.''   [< L. ''circum-''(''n''-), ''circuitio''(''n''-), a going around: see ''cir-ion.'']   A going about; the act of going nd. ''Bailey.''\n\n'''umjacence, circumjacency''' (sėr-kum-jā′-s, -sen-si), ''n.''   [< ''circumjacent:'' see ''-ence,'' ''y.'']   '''1.''' The state or condition of being cir-jacent.—'''2.''' That which is circumjacent.\n{{smaller block|l the mongrel curs of the ''circumjacencies'' yelp, yelp, , at their heels. {{right|''Richardson,'' Clarissa Harlowe, iv. 16.}}}}\n\n'''umjacent''' (sėr-kum-jā′sẹnt), ''a.''   [= F. ''cir-jacent'' = Pg. ''circumjacente,'' < L. ''circumja-''(''t''-)''s,'' ppr. of ''circumjacere,'' lie around, < ''cir-ı,'' around, + ''jacere,'' lie.]   Lying about; bor-ing on every side.\n{{smaller block|’e had an entire prospect of y<sup>e</sup> whole citty, which lyes hape of a theatre upon the sea brinke, with all the ''umjacent'' islands. {{right|''Evelyn,'' Diary, Jan. 31, 1645.}}}}\n{{smaller block|he Euxine . . . made dreadful havoc on the ''circum-nt'' coasts. {{right|''A. Drummond,'' Travels through Germany, p. 132.}}}}\n{{smaller block|large extent of ''circumjacent'' country . . . was an-ed to each city. {{right|''Prescott,'' Ferd. and Isa., Int.}}}}\n\n'''umjovial''' (sėr-kum-jō′vi-ạl), ''a.'' and ''n.''   [< ''circum,'' around, + ''Jovis,'' gen. of ''Jupiter'' (see ''e, jovial''), + ''-al.'']   '''I.''' ''a.'' Surrounding or ving about the planet Jupiter.\n\n'''II.''' ''n.'' One of the planet Jupiter’s moons or ellites. ''Derham.''\n\n'''cumligation†''' (sėr″kum-li-gā′sho̤n), ''n.''   [< L. if *''circumligatio''(''n''-), < ''circumligare'', pp. ''cirmligatus'', bind around, < ''circum'', around, + ''are'', bind.]   '''1.''' A binding or tying about. ''E. illips'', 1706.—'''2.''' The bond with which anying is encompassed. ''Johnson.''<noinclude><references/></noinclude>"
+}

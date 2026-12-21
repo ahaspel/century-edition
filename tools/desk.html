@@ -140,6 +140,16 @@ details.help p { margin: .5em 0; }
 .render div[style*="font-size:83%"]:has(> div[style*="text-align:right"]:last-child) { text-indent: 1.5em; }
 .render div[style*="font-size:83%"] > div[style*="text-align:right"]:last-child { float: right; text-indent: 0; margin-left: 1em; }
 .render div[style*="font-size:83%"] .verse { text-indent: 0; }
+/* Small type inside a paragraph is set as close as a small block's (1.7 of
+   its own size, as the print sets it: alaemmle, 2026-12-21).  A line takes
+   at least its paragraph's own spacing, so a paragraph holding small type is
+   spaced for the small and its full-size runs keep theirs (`sized()`): a
+   line with any full-size type in it is as tall as before.  The paragraph's
+   own line is shorter than the small type's: set on the full-size baseline,
+   one as tall would stand 1.3px proud of the small's and space it so. */
+.render p.sized { line-height: 1.2rem; }
+.render p.sized > span[style*="font-size:83%"] { line-height: calc(1.7rem * .83); }
+.render p.sized > .full { line-height: 1.7rem; }
 .render .leak { background: #f6d5cc; color: #8f2a14; border-bottom: 2px solid #b4452e; font-family: var(--ui); font-size: .85em; }
 .render .rh { display: flex; align-items: baseline; border-bottom: 1px solid #d8d0bf; margin-bottom: .6em; padding-bottom: .2em; }
 .render .rh > span:nth-child(2) { flex: 1; text-align: center; }
@@ -495,6 +505,7 @@ function paint() {
   // only between paragraphs), so an entry opening the page hangs too
   box.innerHTML = headHtml(head) + "<p>" + out;
   entries(box);
+  sized(box);
   state.anchors = null;
   markFlags(box, pg.flags || []);
   paintIssues(pg, leaks);
@@ -509,6 +520,22 @@ function entries(box) {
     let first = p.firstChild;
     while (first && first.nodeType === Node.TEXT_NODE && !first.data.trim()) first = first.nextSibling;
     if (first && first.nodeName === "B" && !sense.test(first.textContent.trim())) p.classList.add("entry");
+  }
+}
+/* A paragraph holding small type in its line: everything in it that is not
+   small is wrapped to keep the full-size spacing (the CSS at p.sized). */
+const SMALL = 'span[style*="font-size:83%"]';
+function sized(box) {
+  for (const p of box.querySelectorAll(":scope > p")) {
+    if (!p.querySelector(":scope > " + SMALL)) continue;
+    p.classList.add("sized");
+    for (const n of [...p.childNodes]) {
+      if (n.nodeType === Node.ELEMENT_NODE && n.matches(SMALL)) continue;
+      if (n.nodeType === Node.TEXT_NODE && !n.data.trim()) continue;
+      const full = document.createElement("span");
+      full.className = "full";
+      p.insertBefore(full, n); full.appendChild(n);
+    }
   }
 }
 function schedulePaint() { clearTimeout(state.renderTimer); state.renderTimer = setTimeout(paint, 150); }

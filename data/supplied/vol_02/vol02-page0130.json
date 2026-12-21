@@ -1,0 +1,285 @@
+{
+ "volume": 2,
+ "page_number": 130,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n129.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n129.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 947,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     176
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     176,
+     953,
+     922
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     922,
+     953,
+     2014
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     216,
+     965,
+     953,
+     1783
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2014,
+     953,
+     3074
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3074,
+     953,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     173,
+     1687,
+     1012
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     1012,
+     1687,
+     2004
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     2004,
+     1687,
+     3096
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     3096,
+     1687,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1687,
+     172,
+     2549,
+     1248
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1699,
+     912,
+     2433,
+     1227
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1687,
+     1248,
+     2549,
+     2196
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1687,
+     2196,
+     2549,
+     3182
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1687,
+     3182,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Cicadaria|998|Cicindela}}",
+   "c1s1": "¶\n'''Cicadaria''' (sik-a̤-dā′ri-ä̤), ''n.'' Same as ''Cicadariæ.''\n\n'''Cicadariæ''' (sik-a̤-dā′ri-ē), ''n. pl.'' [NL., < ''Cicada'', 2 (''a''), + ''-ariæ''.] In Latreille’s system of classification, the first family of homopterous ''Hemiptera'', approximately equivalent to the suborder ''Homoptera'' as now restricted, including the several modern families of ''Cicadidæ'', ''Fulgoridæ'', ''Cixidæ'', etc.\n\n'''Cicadella, Cicadellina''' (sik-a̤-del′a̤, sik″a̤-de-lī′nä̤), ''n. pl.'' [NL., dim. of L. ''cicada'': see ''cicada''.] A group of homopterous hemipterous insects, distinguishing the frog-hoppers or hopping cicadas, such as the ''Cercopinæ'', from the cicadas proper. [Not in use.]\n\n'''Cicadellidæ''' (sik-a̤-del′i-dē), ''n. pl.'' [NL., < ''Cicadella'' + ''-idæ''.] A large group of homopterous insects, considered as a family: approximately the same as ''Cicadella'', including several families, as ''Jassidæ'', ''Ledridæ'', ''Cercopidæ'', etc.\n\n'''Cicadellina,''' ''n. pl.'' See ''Cicadella.''\n\n'''Cicadidæ''' (si-kad′i-dē), ''n. pl.'' [NL., < ''Cicada'', 2 (''a''), + ''-idæ''.] A family of homopterous hemipterous insects; the cicadas proper: a group for-",
+   "c1s2": "merly of great extent, now restricted to forms\n[[FIGURE]]\n{{c|{{smaller|Periodical Cicada (''Cicada septendecim'').}}}}\n{{c|{{smaller|''a'', pupa; ''b'', cast pupa-shell; ''c'', imago; ''d'', punctured twig; ''e'', two egg ''c'' natural size; ''d'' and ''e'' enlarged.)}}}}\nclosely related to the genus ''Cicada''. {{smaller|As characterized by Westwood in 1840, the ''Cicadidæ'' have heavy subconical bodies, blunt head, prominent eyes, ridged epistoma, setiform antennæ socketed beneath the edge of the vertex, large mesothorax, scale-like metathorax, ellip-}}",
+   "c1s3": "{{smaller|tical wing-covers of parchment-like consistency, short stout legs, bristly hind tibiæ, and large fluted stridulating organs at the base of the abdomen. It is a widely distributed family, well represented in the United States. Some species, like the seventeen-year locust or periodical cicada, are noted for their length of life underground.}}\n\n'''cicala''' (si-kä′lä̤), ''n.'' [It., < L. ''cicada'': see ''cicada.''] A cicada.\n{{smaller block|At eve a dry ''cicala'' sung.\n{{right|''Tennyson'', Mariana in the South.}}}}\n\n'''cicatrice''' (sik′a̤-tris), ''n.'' [< ME. ''cicatrice'', < F. ''cicatrice'' = Sp. Pg. ''cicatriz'' = It. ''cicatrice'', < L. ''cicatrix'' (''cicatric-''), a scar.] '''1.''' A scar; a seam or elevation of flesh remaining after a wound or ulcer is healed: also extended to scars on the bark of trees. See ''cicatrix.''\n{{smaller block|<poem>Thus graffe under the rynde a bough or tree,\nThere ''cicatrice'' is noon but plaine and clene.</poem>\n{{right|''Palladius'', Husbondrie (E. E. T. S.), p. 73.}}\nOne Captain Spurio with his ''cicatrice'', an emblem of war, here on his sinister cheek. ''Shak.'', All’s Well, ii. 1.}}\n'''2.''' Mark; impression. [Rare.]\n{{smaller block|<poem>Lean upon a rush,\nThe ''cicatrice'' and capable impressure\nThy palm some moment keeps.</poem>\n{{right|''Shak.'', As you Like it, iii. 5.}}}}\n'''3.''' A cicatrix, in any sense.\n\n'''cicatrices''', ''n.'' Plural of ''cicatrix.''\n\n'''cicatricial''' (sik-a̤-trish′a̤l), ''a.'' [< ''cicatrice'' + ''-ial''; = F. ''cicatriciel'', etc.] Pertaining to, marked by, or forming a cicatrice or scar: as, a ''cicatricial'' process.—'''Cicatricial tissue''', {{smaller|a form of tissue closely resembling ordinary dense connective tissue, into which the granulation tissue filling up and repairing}}",
+   "c1s4": "wounds and other losses of substance becomes converted.\n\n'''cicatricle''' (sik′a̤-tri-kl), ''n.'' '''1.''' Same as ''cicatricula.''—'''2.''' In ''bot.'': (''a'') The hilum of a seed. (''b'') The scar left by a fallen leaf. [Rare.]\n\n'''cicatricose''' (sik′a̤-tri-kōs), ''a.'' [< L. ''cicatrix'' (''cicatric-''), a scar, + ''-ose.''] '''1.''' Covered with scars.—'''2.''' In ''entom.'', having elevated spots like scars",
+   "c2s1": "of a different color from the rest of the surface: specifically said of the sculpture of insects.\n\nAlso ''cicatrisate'', ''cicatrose''.\n\n¶\n'''cicatricula''' (sik-a-trik′ū-lä), ''n.''; pl. ''cicatriculæ'' (-lē). [L. (> F. ''cicatricule''), dim. of ''cicatrix'' (''cicatric-''), a scar.] The germinating or formative point in the yolk of an egg. {{smaller|It is also called the ''tread'', appearing as a small but very apparent disk on the upper side of the yolk, and is the germ-yolk proper as distinguished from the food-yolk of a meroblastic egg. It is that portion from which alone the embryo is formed. Even in fresh-laid eggs it has already reached the stage of a morula by segmentation of the vitellus. Also ''cicatricle''.}}\n{{smaller block|Within the shell, and suspended in the white of the egg, is the rounded yellow mass of the yolk, and on one side of the yolk is a small round patch, the ''cicatricula'' (Lat. diminutive of ''cicatrix'', a scar). Though apparently homogeneous, the microscope shows that the ''cicatricula'' is made up of minute nucleated cells.\n{{right|''Huxley'', Physiography, p. 225.}}}}\n\n'''cicatrisant''', ''n.'' and ''a.'' See ''cicatrizant''.\n\n'''cicatrisate''' (sik′a-tri-zāt), ''a.'' [For *''cicatrizate'', < ''cicatrize'' + ''-ate''<sup>1</sup>.] Same as ''cicatricose''.\n\n'''cicatrisation, cicatrise.''' See ''cicatrization'', ''cicatrize''.\n\n'''cicatrisive''' (sik′a-trī-siv), ''a.'' [For *''cicatrizive'', < ''cicatrize'' + ''-ive''.] Tending to promote the formation of a cicatrix.",
+   "c2s2": "",
+   "c2s3": "¶\n'''cicatrize''' (sik′a-trīz), ''v.''; pret. and pp. ''cicatrized'', ppr. ''cicatrizing''. [< ''cicatr''(''ice'') + ''-ize''; after F. ''cicatriser'' (= Sp. Pg. ''cicatrizar'' = It. ''cicatrizzare''), < ''cicatrice'': see ''cicatrice.''] '''I.''' ''trans.'' To induce the formation of a cicatrice on; heal up (a wound).\n\n'''II.''' ''intrans.'' To form a cicatrice in healing; skin over: as, the wound ''cicatrized.''\n\nAlso spelled ''cicatrise.''\n\n'''cicatrose''' (sik′a-trōs), ''a.'' [< ''cicatr''(''ice'') + ''-ose.'' Cf. L. ''cicatricosus.''] Same as ''cicatricose.''\n\n'''cicely''' (sis′ẹ-li), ''n.'' [Early mod. E. also ''cisley''; a corrupt form of ''seseli'', q. v.] A popular name of several umbelliferous plants. See ''Seseli.'' {{smaller|—'''Rough cicely,''' ''Caucalis Anthriscus.''—'''Sweet cicely.''' (''a'') ''Myrrhis odorata.'' Also called ''sweet chervil.'' (''b'') In North America, the species of ''Osmorrhiza.''—'''Wild cicely,''' ''Chærophyllum sylvestre.''}}\n\n'''Cicer''' (sī′sėr), ''n.'' [L., > ult. E. ''chich''<sup>1</sup>, a chick-pea, vetch: see ''chich''<sup>1</sup>.] A genus of leguminous plants allied to the vetch, consisting of annual or perennial herbs, natives of central Asia and of the countries bordering the Mediterranean. See ''chick-pea.''\n\n'''cicerone''' (sis-ẹ-rō′nē; It. pron. chē-chā-rō′ne), ''n.''; pl. ''ciceroni'' (-nē). [It., a particular application, in allusion to the loquacity of guides, of the name ''Cicerone'', < L. ''Cicero''(''n''-), the celebrated Roman orator.] In Italy, one who acts as a guide in exhibiting and explaining antiquities, curiosities, etc.; hence, in general, one who explains the interesting features or associations or the curiosities of a place; a guide.\n{{smaller block|I must own to you it surprised me to see my ''cicerone'' so well acquainted with the busts and statues of all the great}}",
+   "c2s4": "{{smaller block|people of antiquity.{{right|''Addison'', Ancient Medals, i.}}}}\n\n'''Ciceronian''' (sis-ẹ-rō′ni-a̤n), ''a.'' and ''n.'' [< L. ''Ciceronianus'', < ''Cicero(n-)'', Cicero.] '''I.''' ''a.'' Pertaining to or characteristic of Cicero (Marcus Tullius Cicero, 106–43 {{sc|b. c.}}, often called ''Tully''), the Roman orator, or his orations and writings.",
+   "c3s1": "¶\n{{smaller block|As for his [Maimbourg’s] style, it is rather ''Ciceronian'' — copious, florid, and figurative — than succinct.\n{{right|''Dryden'', Post. to Hist. of League.}}}}\n{{smaller block|His delivery of the commonest matters of fact was ''Ciceronian''.\n{{right|''Lamb'', My First Play.}}}}\n'''II.''' ''n.'' A student or an imitator of Cicero.\n{{smaller block|Let the best ''Ciceronian'' in Italy read Tullies familiar epistles aduisedly ouer, and I beleve he shall finde small difference for the Latin tong, either in propriety of wordes or framing of the stile, betwixt Tullie and those that write unto him.\n{{right|''Ascham'', The Scholemaster, p. 150.}}}}\n\n'''Ciceronianism''' (sis-e̤-rō′ni-a̤n-izm), ''n.'' [< ''Ciceronian'' + ''-ism''.] The manner or style of Cicero; a Ciceronian phrase or form of expression.\n\n'''Ciceronianist''' (sis-e̤-rō′ni-a̤n-ist), ''n.'' [< ''Ciceronian'' + ''-ist''.] An imitator, especially an affected imitator, of Cicero.\n{{smaller block|Men threw themselves into the new world of thought thus revealed with an eager avidity that left little leisure for that elaborate polishing of periods which had been the delight of the ''Ciceronianists''.\n{{right|''Encyc. Brit.'', XIV. 342.}}}}\n\n'''Cichla''' (sik′lä), ''n.'' [NL., < Gr. κίχλη, a bird like the thrush (''Turdus''), also a sea-fish (''Labrus'').] '''1.''' A genus of fishes inhabiting the fresh wa-\n[[FIGURE]]\n{{c|{{smaller|''Cichla ocellaris.''}}}}",
+   "c3s2": "ters of South America, and typical of the family ''Cichlidæ''. ''Schneider'', 1801.—'''2†.''' A genus of birds. ''Wagler'', 1827.\n\n'''cichlid''' (sik′lid), ''n.'' A fish of the family ''Cichlidæ''.\n\n'''Cichlidæ''' (sik′li-dē), ''n. pl.'' [NL., < ''Cichla'', 1, + ''-idæ''.] A family of acanthopterygian fishes, typified by the genus ''Cichla'': more generally known as ''Chromides'', ''Chromidæ'', or ''Chromididæ''. {{smaller|They have an oblong or somewhat elongated body, moderate cycloid or ctenoid scales, interrupted or deflected lateral line, compressed head, terminal mouth, toothless palate, single nostrils, united lower pharyngeal bones, and four complete rows of gills; the dorsal is long, and its spinous portion forms the greater part of it, while its soft portion and that of the anal are opposite and equal. The species are mostly confined to the fresh waters of tropical Africa and America, but a few are found in Palestine, and one in Texas. They take care of their young, and have considerable superficial resemblance to the centrarchids or sunfishes of the United States. Nearly 150 species are known.}}\n\n'''cichling†''', ''n.'' An obsolete form of ''chichling''.\n\n'''cichloid''' (sik′loid), ''a.'' and ''n.'' [< ''Cichla'', 1, + ''-oid''.] '''I.''' ''a.'' Of or pertaining to the ''Cichlidæ''.\n\n'''II.''' ''n.'' One of the ''Cichlidæ''.\n\n'''Cichlomorphæ''' (sik-lọ-môr′fē), ''n. pl.'' [NL., < Gr. κίχλη, a bird like the thrush (''Turdus''), + μορφή, form.] In Sundevall’s system of classification, the first and highest group or cohort of birds, embracing eight superfamily groups or phalanges, and approximately equivalent to the turdoid ''Passeres'' or dentirostral ''Oscines'' of",
+   "c3s3": "authors in general: one of the six cohorts of this author’s ''Oscines laminiplantares.''\n\n¶\n'''cichlomorphic''' (sik-lọ̄-môr′fik), ''a.'' [< ''Cichlomorphæ'' + ''-ic.''] Resembling a thrush in structure; turdiform or turdoid; specifically, of or pertaining to the ''Cichlomorphæ.''\n\n'''Cichoriaceæ''' (si-kō-ri-ā′sē-ē), ''n. pl.'' [NL., < ''Cichorium'' + ''-aceæ.''] In ''bot.'', a tribe of the natural order ''Compositæ'', characterized by having only perfect flowers with the corollas all ligulate, and by milky juice: coextensive with the suborder ''Ligulifloræ.'' {{smaller|There are about 50 genera and 750 species, of which much the greater number belong to the old world. It includes the chicory, endive, lettuce, salsify, dandelion, etc.}}\n\n'''cichoriaceous''' (si-kō-ri-ā′shius), ''a.'' Belonging to or having the characters of the ''Cichoriaceæ.'' Also written ''chicoriaceous.''\n\n'''Cichorium''' (si-kō′ri-um), ''n.'' [L., < Gr. κιχώριον, > E. ''cichory'', ''chicory'', and ''succory'', q. v.] A genus of plants, of the natural order ''Compositæ.'' {{smaller|There are two species, perennial herbs of the old world, the common chicory (''C. Intybus'') and endive (''C. Endivia'') of gardens. See ''chicory'' and ''endive.''}}\n\n'''cichory†''' (sik′ọ̄-ri), ''n.'' A former spelling of ''chicory.''\n\n'''cichpea†''', ''n.'' An obsolete form of ''chick-pea.''\n\n'''cicindel''' (si-sin′del), ''n.'' [< ''Cicindela.''] A beetle of the family ''Cicindelidæ''; a tiger-beetle.\n\n'''Cicindela''' (sis-in-dē′lä), ''n.'' [NL., < L. ''cicindela'', a glow-worm, redupl. of ''candela'', a candle: see ''candle.''] A genus of the family ''Cicindelidæ'',",
+   "c3s4": "or tiger-beetles. {{smaller|Its technical characters are contiguous posterior coxæ, large prominent eyes, and maxillary palpi with the third joint shorter than the fourth. From their elegance of form, as well as beauty and brilliancy of}}"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0130 c1f1.png",
+   "c3f1": "century v02 p0130 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     228,
+     977,
+     970,
+     1771
+    ],
+    "caption": [
+     234,
+     1779,
+     970,
+     1852
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     232,
+     1014,
+     1065,
+     1727
+    ]
+   },
+   {
+    "box": [
+     1711,
+     924,
+     2421,
+     1215
+    ],
+    "caption": [
+     1974,
+     1217,
+     2155,
+     1237
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1709,
+     931,
+     2343,
+     1209
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c2s2": "1 figure mark(s) for 0 figure(s)"
+  },
+  "rejected": {
+   "c2s2": "¶\n[[FIGURE]]\n{{c|rs. (''a'', ''b'', and}}\n'''cicatrix''' (si-kā′triks), ''n.''; pl. ''cicatrices'' (sik-a̤-trī′sēz). [L.: see ''cicatrice.''] '''1.''' A cicatrice or scar.—'''2.''' In ''conch.'', the impression or mark of the muscular or ligamentous attachment in a bivalve shell; the ciborium.—'''3.''' In ''entom.'', a small, roughened, or depressed space on a surface, resembling a scar.—'''4.''' In ''bot.'', the mark of attachment of a seed or leaf.\n\n'''cicatrizant''' (sik′a̤-trī-za̤nt), ''n.'' and ''a.'' [After F. ''cicatrisant'' (= Sp. Pg. ''cicatrizante'', etc.), ppr. of ''cicatriser'': see ''cicatrize.''] '''I.''' ''n.'' That which cicatrizes; a medicine or an application that promotes the formation of a cicatrice.\n\n'''II.''' ''a.'' Tending to form a cicatrice; showing a tendency to heal; cicatrisive.\n\nAlso spelled ''cicatrisant.''\n\n'''cicatrization''' (sik″a̤-tri-zā′sho̤n), ''n.'' [After F. ''cicatrisation'' (= Sp. ''cicatrizacion'', etc.), < ''cicatriser'': see ''cicatrize.''] The process of healing (as a wound) or forming a cicatrice, or the state of being healed, cicatrized, or skinned over. Also spelled ''cicatrisation.''\n{{smaller block|[Coughing] . . . hindering the conglutination and ''cicatrization'' of the vein.\n{{right|''Harvey.''}}}}"
+  },
+  "disagreements": {
+   "1": [
+    1,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 6243,
+    "output_tokens": 163,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 14,
+    "input_tokens": 13069,
+    "output_tokens": 11075,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 55524
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|Cicadaria|998|Cicindela}}</noinclude>{{nop}}'''Cicadaria''' (sik-a̤-dā′ri-ä̤), ''n.'' Same as ''Cicadariæ.''\n\n'''Cicadariæ''' (sik-a̤-dā′ri-ē), ''n. pl.''   [NL., < ''Cicada'', 2 (''a''), + ''-ariæ''.]   In Latreille’s system of classification, the first family of homopterous ''Hemiptera'', approximately equivalent to the suborder ''Homoptera'' as now restricted, including the several modern families of ''Cicadidæ'', ''Fulgoridæ'', ''Cixidæ'', etc.\n\n'''Cicadella, Cicadellina''' (sik-a̤-del′a̤, sik″a̤-de-lī′nä̤), ''n. pl.''   [NL., dim. of L. ''cicada'': see ''cicada''.]   A group of homopterous hemipterous insects, distinguishing the frog-hoppers or hopping cicadas, such as the ''Cercopinæ'', from the cicadas proper. [Not in use.]\n\n'''Cicadellidæ''' (sik-a̤-del′i-dē), ''n. pl.''   [NL., < ''Cicadella'' + ''-idæ''.]   A large group of homopterous insects, considered as a family: approximately the same as ''Cicadella'', including several families, as ''Jassidæ'', ''Ledridæ'', ''Cercopidæ'', etc.\n\n'''Cicadellina,''' ''n. pl.'' See ''Cicadella.''\n\n'''Cicadidæ''' (si-kad′i-dē), ''n. pl.''   [NL., < ''Cicada'', 2 (''a''), + ''-idæ''.]   A family of homopterous hemipterous insects; the cicadas proper: a group formerly of great extent, now restricted to forms\nclosely related to the genus ''Cicada''. {{smaller|As characterized by Westwood in 1840, the ''Cicadidæ'' have heavy subconical bodies, blunt head, prominent eyes, ridged epistoma, setiform antennæ socketed beneath the edge of the vertex, large mesothorax, scale-like metathorax, elliptical wing-covers of parchment-like consistency, short stout legs, bristly hind tibiæ, and large fluted stridulating organs at the base of the abdomen. It is a widely distributed family, well represented in the United States. Some species, like the seventeen-year locust or periodical cicada, are noted for their length of life underground.}}\n\n[[File:century v02 p0130 c1f1.png|center|280px]]\n{{c|{{smaller|Periodical Cicada (''Cicada septendecim'').}}}}\n{{c|{{smaller|''a'', pupa; ''b'', cast pupa-shell; ''c'', imago; ''d'', punctured twig; ''e'', two egg ''c'' natural size; ''d'' and ''e'' enlarged.)}}}}\n\n'''cicala''' (si-kä′lä̤), ''n.''   [It., < L. ''cicada'': see ''cicada.'']   A cicada.\n{{smaller block|At eve a dry ''cicala'' sung.\n{{right|''Tennyson'', Mariana in the South.}}}}\n\n'''cicatrice''' (sik′a̤-tris), ''n.''   [< ME. ''cicatrice'', < F. ''cicatrice'' = Sp. Pg. ''cicatriz'' = It. ''cicatrice'', < L. ''cicatrix'' (''cicatric-''), a scar.]   '''1.''' A scar; a seam or elevation of flesh remaining after a wound or ulcer is healed: also extended to scars on the bark of trees. See ''cicatrix.''\n{{smaller block|<poem>Thus graffe under the rynde a bough or tree,\nThere ''cicatrice'' is noon but plaine and clene.</poem>\n{{right|''Palladius'', Husbondrie (E. E. T. S.), p. 73.}}}}\n{{smaller block|One Captain Spurio with his ''cicatrice'', an emblem of war, here on his sinister cheek.\n{{right|''Shak.'', All’s Well, ii. 1.}}}}\n'''2.''' Mark; impression. [Rare.]\n{{smaller block|<poem>Lean upon a rush,\nThe ''cicatrice'' and capable impressure\nThy palm some moment keeps.</poem>\n{{right|''Shak.'', As you Like it, iii. 5.}}}}\n'''3.''' A cicatrix, in any sense.\n\n'''cicatrices''', ''n.'' Plural of ''cicatrix.''\n\n'''cicatricial''' (sik-a̤-trish′a̤l), ''a.''   [< ''cicatrice'' + ''-ial''; = F. ''cicatriciel'', etc.]   Pertaining to, marked by, or forming a cicatrice or scar: as, a ''cicatricial'' process.—'''Cicatricial tissue''', {{smaller|a form of tissue closely resembling ordinary dense connective tissue, into which the granulation tissue filling up and repairing}} wounds and other losses of substance becomes converted.\n\n'''cicatricle''' (sik′a̤-tri-kl), ''n.'' '''1.''' Same as ''cicatricula.''—'''2.''' In ''bot.'': (''a'') The hilum of a seed. (''b'') The scar left by a fallen leaf. [Rare.]\n\n'''cicatricose''' (sik′a̤-tri-kōs), ''a.''   [< L. ''cicatrix'' (''cicatric-''), a scar, + ''-ose.'']   '''1.''' Covered with scars.—'''2.''' In ''entom.'', having elevated spots like scars of a different color from the rest of the surface: specifically said of the sculpture of insects.\n\nAlso ''cicatrisate'', ''cicatrose''.\n\n'''cicatricula''' (sik-a-trik′ū-lä), ''n.''; pl. ''cicatriculæ'' (-lē).   [L. (> F. ''cicatricule''), dim. of ''cicatrix'' (''cicatric-''), a scar.]   The germinating or formative point in the yolk of an egg. {{smaller|It is also called the ''tread'', appearing as a small but very apparent disk on the upper side of the yolk, and is the germ-yolk proper as distinguished from the food-yolk of a meroblastic egg. It is that portion from which alone the embryo is formed. Even in fresh-laid eggs it has already reached the stage of a morula by segmentation of the vitellus. Also ''cicatricle''.}}\n{{smaller block|Within the shell, and suspended in the white of the egg, is the rounded yellow mass of the yolk, and on one side of the yolk is a small round patch, the ''cicatricula'' (Lat. diminutive of ''cicatrix'', a scar). Though apparently homogeneous, the microscope shows that the ''cicatricula'' is made up of minute nucleated cells.\n{{right|''Huxley'', Physiography, p. 225.}}}}\n\n'''cicatrisant''', ''n.'' and ''a.'' See ''cicatrizant''.\n\n'''cicatrisate''' (sik′a-tri-zāt), ''a.''   [For *''cicatrizate'', < ''cicatrize'' + ''-ate''<sup>1</sup>.]   Same as ''cicatricose''.\n\n'''cicatrisation, cicatrise.''' See ''cicatrization'', ''cicatrize''.\n\n'''cicatrisive''' (sik′a-trī-siv), ''a.''   [For *''cicatrizive'', < ''cicatrize'' + ''-ive''.]   Tending to promote the formation of a cicatrix.\n\n'''cicatrize''' (sik′a-trīz), ''v.''; pret. and pp. ''cicatrized'', ppr. ''cicatrizing''.   [< ''cicatr''(''ice'') + ''-ize''; after F. ''cicatriser'' (= Sp. Pg. ''cicatrizar'' = It. ''cicatrizzare''), < ''cicatrice'': see ''cicatrice.'']   '''I.''' ''trans.'' To induce the formation of a cicatrice on; heal up (a wound).\n\n'''II.''' ''intrans.'' To form a cicatrice in healing; skin over: as, the wound ''cicatrized.''\n\nAlso spelled ''cicatrise.''\n\n'''cicatrose''' (sik′a-trōs), ''a.''   [< ''cicatr''(''ice'') + ''-ose.'' Cf. L. ''cicatricosus.'']   Same as ''cicatricose.''\n\n'''cicely''' (sis′ẹ-li), ''n.''   [Early mod. E. also ''cisley''; a corrupt form of ''seseli'', q. v.]   A popular name of several umbelliferous plants. See ''Seseli.'' {{smaller|—'''Rough cicely,''' ''Caucalis Anthriscus.''—'''Sweet cicely.''' (''a'')   ''Myrrhis odorata.'' Also called ''sweet chervil.'' (''b'') In North America, the species of ''Osmorrhiza.''—'''Wild cicely,''' ''Chærophyllum sylvestre.''}}\n\n'''Cicer''' (sī′sėr), ''n.''   [L., > ult. E. ''chich''<sup>1</sup>, a chick-pea, vetch: see ''chich''<sup>1</sup>.]   A genus of leguminous plants allied to the vetch, consisting of annual or perennial herbs, natives of central Asia and of the countries bordering the Mediterranean. See ''chick-pea.''\n\n'''cicerone''' (sis-ẹ-rō′nē; It. pron. chē-chā-rō′ne), ''n.''; pl. ''ciceroni'' (-nē).   [It., a particular application, in allusion to the loquacity of guides, of the name ''Cicerone'', < L. ''Cicero''(''n''-), the celebrated Roman orator.]   In Italy, one who acts as a guide in exhibiting and explaining antiquities, curiosities, etc.; hence, in general, one who explains the interesting features or associations or the curiosities of a place; a guide.\n{{smaller block|I must own to you it surprised me to see my ''cicerone'' so well acquainted with the busts and statues of all the great people of antiquity.{{right|''Addison'', Ancient Medals, i.}}}}\n\n'''Ciceronian''' (sis-ẹ-rō′ni-a̤n), ''a.'' and ''n.''   [< L. ''Ciceronianus'', < ''Cicero(n-)'', Cicero.]   '''I.''' ''a.'' Pertaining to or characteristic of Cicero (Marcus Tullius Cicero, 106–43 {{sc|b. c.}}, often called ''Tully''), the Roman orator, or his orations and writings.\n\n{{smaller block|As for his [Maimbourg’s] style, it is rather ''Ciceronian'' — copious, florid, and figurative — than succinct.\n{{right|''Dryden'', Post. to Hist. of League.}}}}\n{{smaller block|His delivery of the commonest matters of fact was ''Ciceronian''.\n{{right|''Lamb'', My First Play.}}}}\n'''II.''' ''n.'' A student or an imitator of Cicero.\n{{smaller block|Let the best ''Ciceronian'' in Italy read Tullies familiar epistles aduisedly ouer, and I beleve he shall finde small difference for the Latin tong, either in propriety of wordes or framing of the stile, betwixt Tullie and those that write unto him.\n{{right|''Ascham'', The Scholemaster, p. 150.}}}}\n\n'''Ciceronianism''' (sis-e̤-rō′ni-a̤n-izm), ''n.''   [< ''Ciceronian'' + ''-ism''.]   The manner or style of Cicero; a Ciceronian phrase or form of expression.\n\n'''Ciceronianist''' (sis-e̤-rō′ni-a̤n-ist), ''n.''   [< ''Ciceronian'' + ''-ist''.]   An imitator, especially an affected imitator, of Cicero.\n{{smaller block|Men threw themselves into the new world of thought thus revealed with an eager avidity that left little leisure for that elaborate polishing of periods which had been the delight of the ''Ciceronianists''.\n{{right|''Encyc. Brit.'', XIV. 342.}}}}\n\n'''Cichla''' (sik′lä), ''n.''   [NL., < Gr. κίχλη, a bird like the thrush (''Turdus''), also a sea-fish (''Labrus'').]   '''1.''' A genus of fishes inhabiting the fresh waters of South America, and typical of the family ''Cichlidæ''.   ''Schneider'', 1801.—'''2†.''' A genus of birds.   ''Wagler'', 1827.\n\n[[File:century v02 p0130 c3f1.png|center|279px]]\n{{c|{{smaller|''Cichla ocellaris.''}}}}\n\n'''cichlid''' (sik′lid), ''n.'' A fish of the family ''Cichlidæ''.\n\n'''Cichlidæ''' (sik′li-dē), ''n. pl.''   [NL., < ''Cichla'', 1, + ''-idæ''.]   A family of acanthopterygian fishes, typified by the genus ''Cichla'': more generally known as ''Chromides'', ''Chromidæ'', or ''Chromididæ''. {{smaller|They have an oblong or somewhat elongated body, moderate cycloid or ctenoid scales, interrupted or deflected lateral line, compressed head, terminal mouth, toothless palate, single nostrils, united lower pharyngeal bones, and four complete rows of gills; the dorsal is long, and its spinous portion forms the greater part of it, while its soft portion and that of the anal are opposite and equal. The species are mostly confined to the fresh waters of tropical Africa and America, but a few are found in Palestine, and one in Texas. They take care of their young, and have considerable superficial resemblance to the centrarchids or sunfishes of the United States. Nearly 150 species are known.}}\n\n'''cichling†''', ''n.'' An obsolete form of ''chichling''.\n\n'''cichloid''' (sik′loid), ''a.'' and ''n.''   [< ''Cichla'', 1, + ''-oid''.]   '''I.''' ''a.'' Of or pertaining to the ''Cichlidæ''.\n\n'''II.''' ''n.'' One of the ''Cichlidæ''.\n\n'''Cichlomorphæ''' (sik-lọ-môr′fē), ''n. pl.''   [NL., < Gr. κίχλη, a bird like the thrush (''Turdus''), + μορφή, form.]   In Sundevall’s system of classification, the first and highest group or cohort of birds, embracing eight superfamily groups or phalanges, and approximately equivalent to the turdoid ''Passeres'' or dentirostral ''Oscines'' of authors in general: one of the six cohorts of this author’s ''Oscines laminiplantares.''\n\n'''cichlomorphic''' (sik-lọ̄-môr′fik), ''a.''   [< ''Cichlomorphæ'' + ''-ic.'']   Resembling a thrush in structure; turdiform or turdoid; specifically, of or pertaining to the ''Cichlomorphæ.''\n\n'''Cichoriaceæ''' (si-kō-ri-ā′sē-ē), ''n. pl.''   [NL., < ''Cichorium'' + ''-aceæ.'']   In ''bot.'', a tribe of the natural order ''Compositæ'', characterized by having only perfect flowers with the corollas all ligulate, and by milky juice: coextensive with the suborder ''Ligulifloræ.'' {{smaller|There are about 50 genera and 750 species, of which much the greater number belong to the old world. It includes the chicory, endive, lettuce, salsify, dandelion, etc.}}\n\n'''cichoriaceous''' (si-kō-ri-ā′shius), ''a.'' Belonging to or having the characters of the ''Cichoriaceæ.'' Also written ''chicoriaceous.''\n\n'''Cichorium''' (si-kō′ri-um), ''n.''   [L., < Gr. κιχώριον, > E. ''cichory'', ''chicory'', and ''succory'', q. v.]   A genus of plants, of the natural order ''Compositæ.'' {{smaller|There are two species, perennial herbs of the old world, the common chicory (''C. Intybus'') and endive (''C. Endivia'') of gardens. See ''chicory'' and ''endive.''}}\n\n'''cichory†''' (sik′ọ̄-ri), ''n.'' A former spelling of ''chicory.''\n\n'''cichpea†''', ''n.'' An obsolete form of ''chick-pea.''\n\n'''cicindel''' (si-sin′del), ''n.''   [< ''Cicindela.'']   A beetle of the family ''Cicindelidæ''; a tiger-beetle.\n\n'''Cicindela''' (sis-in-dē′lä), ''n.''   [NL., < L. ''cicindela'', a glow-worm, redupl. of ''candela'', a candle: see ''candle.'']   A genus of the family ''Cicindelidæ'', or tiger-beetles. {{smaller|Its technical characters are contiguous posterior coxæ, large prominent eyes, and maxillary palpi with the third joint shorter than the fourth. From their elegance of form, as well as beauty and brilliancy of}}<noinclude><references/></noinclude>"
+}

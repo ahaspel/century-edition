@@ -1,0 +1,358 @@
+{
+ "volume": 2,
+ "page_number": 154,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n153.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n153.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 877,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     190,
+     0,
+     2549,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     190,
+     172,
+     931,
+     945
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     190,
+     945,
+     931,
+     1977
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     703,
+     994,
+     931,
+     1258
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     190,
+     1977,
+     931,
+     3039
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     190,
+     3039,
+     931,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     170,
+     1674,
+     1266
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1483,
+     386,
+     1619,
+     1078
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     1266,
+     1674,
+     2005
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     2005,
+     1674,
+     3097
+    ]
+   },
+   {
+    "name": "c2f2",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1283,
+     2085,
+     1674,
+     2483
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     3097,
+     1674,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1674,
+     167,
+     2549,
+     936
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     2140,
+     252,
+     2416,
+     568
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1674,
+     936,
+     2549,
+     1876
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1674,
+     1876,
+     2549,
+     2959
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1674,
+     2959,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|clack-door|1022|claim}}",
+   "c1s1": "¶\n'''clack-door''' (klak′dōr), ''n.'' A plate of iron or brass covering an aperture in the side of a clack-box. {{smaller|It is attached by screws, and can be removed to give access to the valve-seat or recess into which the valve fits.}}\n\n'''clacker''' (klak′ėr), ''n.'' '''1.''' One who or that which clacks; the clack of a mill; the clapper.\n{{smaller block|This they find by the noise of those boat mills; their ''clackers'' beat much slower.\n{{right|''Sir H. Blount'', Voyage to the Levant, p. 18.}}}}\n'''2.''' A rattle used to frighten birds. See ''clack'', ''n.'', 5.\n\n'''clacket†''', ''n.'' [< ''clack'' + dim. ''-et.''] Same as ''clack'', 5.\n\n'''clack-goose''' (klak′gös), ''n.'' [Sc. also ''claik-goose'', ''claik.''] Same as ''barnacle''<sup>1</sup>, 1.\n\n'''clack-mill''' (klak′mil), ''n.'' Same as ''clack'', 5.\n\n'''clack-piece''' (klak′pēs), ''n.'' The casting in which a clack-door is placed, and which forms the valve-chamber. See ''clack-door'' and ''clack'', 4.\n\n'''clack-seat''' (klak′sēt), ''n.'' In a locomotive, one of the two recesses in each pump into which the clacks fit.\n\n'''clack-valve''' (klak′valv), ''n.'' A valve with a",
+   "c1s2": "single flap, hinged at one edge, and consisting\n[[FIGURE]]\n{{c|{{smaller|Clack-valve.}}}}\nof a plate of leather a little larger than the valve-aperture, used in pumps. {{smaller|The leather plate is strengthened above by a plate of iron a little larger than the opening, and below by another iron plate a little smaller than the opening. The diameter of the valve-box is generally one half more than that of the valve-opening. Also called ''clapper.''}}\n\n'''clad''' (klad). [< ME. ''clad, cled, cladd,'' contr. from ''clathed,'' earlier form of ''clothed'': see ''clothe.''] Preterit and past participle of ''clothe.''\n\n'''clad†''' (klad), ''v. t.'' [Var. of ''clothe, clathe,'' after ''clad,'' pret. and pp.] To clothe.\n{{smaller block|What, shall I ''clad'' me like a country maid?\n{{right|''Greene,'' James IV., iii. 3.}}}}\n\n'''cladanthus''' (kla-dan′thus), ''n.''; pl. ''cladanthi'' (-thī). [NL., < Gr. κλάδος, a shoot, branch (see ''cladus''), + ἄνθος, a flower: see ''anther.''] In mosses, a flower terminating a lateral branch.\n\n'''cladding''' (klad′ing), ''n.'' [Verbal n. of ''clad, v.'' Cf. ''clothing.''] Clothing; clothes. [Rare.]\n{{smaller block|There were countless lords and ladies of high degree in ''claddings'' of past centuries.\n{{right|''New York Tribune,'' March 27, 1885.}}}}\n\n'''cladenchyma''' (kla-deng′ki-mä̤), ''n.'' [NL., < Gr. κλάδος, a branch, + ἔγχυμα, an infusion, < ἐγχεῖν, infuse, pour in, < ἐν, = E. ''in,'' + χεῖν, pour; cf. E. ''gush.''] In ''bot.,'' tissue composed of branching cells.",
+   "c1s3": "¶\n'''cladgy''' (klaj′i), ''a.'' [Assibilated form of ''claggy'' (q. v.) = ''cledgy'', q. v.] Stiff; tenacious; cledgy. [Rare.]\n\n'''cladi''', ''n.'' Plural of ''cladus'', 1.\n\n'''cladine''' (klad′in), ''a.'' [< ''cladus'' + ''-ine''<sup>1</sup>.] Same as ''cladose''. ''W. J. Sollas.''\n\n'''Cladobranchia''' (klad-ō-brang′ki-ä), ''n. pl.'' [NL., < Gr. κλάδος, a branch, + βράγχια, gills.] A small superfamily of nudibranchiate opisthobranchiate gastropods, having foliaceous, plumose, or ramose branchiæ, whence the name.\n\n'''cladobranchiate''' (klad-ọ̄-brang′ki-āt), ''a.'' [< ''Cladobranchia'' + ''-ate''<sup>1</sup>.] Pertaining to the ''Cladobranchia.''\n\n'''Cladocarpi''' (klad-ọ̄-kär′pī), ''n. pl.'' [NL., pl. of ''cladocarpus'': see ''cladocarpous''.] One of the three groups into which the true mosses, ''Bryaceæ'', are divided. {{smaller|They are characterized by having the capsules borne at the ends of short lateral branches. The group includes the ''Fontinaleæ'', or aquatic mosses.}}\n\n'''cladocarpous''' (klad-ō-kär′pus), ''a.'' [< NL. ''cladocarpus'', < Gr. κλάδος, a shoot, a branch, + καρπός, fruit.] In ''bot.'', having the fruit terminal upon short lateral branchlets: as, ''cladocarpous'' mosses. Also ''cladogenous''.\n\n'''Cladocera''' (kla-dos′ẹ-rä), ''n. pl.'' [NL., neut. pl. of ''cladocerus'': see ''cladocerous''.] '''1.''' In Latreille’s system of classification, a section of his ''Branchiopoda lophopoda'', equivalent to the ''Daphnides'' of Strauss or the ''Daphniacea'' of others. {{smaller|The section included such genera as ''Latona'', ''Sida'', and ''Polyphemus'', and was practically equivalent to the following group of the same name.}}\n\n'''2.''' An order of ''Entomostraca'' or a suborder of",
+   "c1s4": "''Phyllopoda'', comprising the small crustaceans known as water-fleas, abounding in fresh water. {{smaller|They are very prolific, produce ephippial eggs, molt frequently, are more or less transparent, have a bivalvular carapace hinged on the back, a single large eye, from 4 to 6 foliaceous feet bearing branchiæ, and large ramose or branched antennæ (whence the name) acting as swimming-organs. Leading families are ''Daphniidæ'', ''Polyphemidæ'', ''Lynceidæ'', and ''Sididæ''. Also ''Cladocerata''.}}",
+   "c2s1": "¶\n'''cladocerous''' (kla-dos′e̤-rus), ''a.'' [< NL. ''cladocerus'', < Gr. κλάδος, a branch, + κέρας = E. ''horn.''] Having branched or ramose antennæ; specifically, pertaining to the ''Cladocera.''\n\n'''Cladodactyla''' (klad-ō-dak′ti-lä̤), ''n.'' [NL., < Gr. κλάδος, a branch, + δάκτυλος, finger.] A genus\n[[FIGURE]]\n{{c|{{smaller|Cladode of ''Phyllanthus angustifolius.''}}}}\nof dendrochirotous pedate holothurians: so called from the much-branched tentacular processes. ''C. crocea'' is a saffron-colored species inhabiting the southern seas. ''Brandt.''\n\n'''cladode, cladodium''' (klad′ōd, kla-dō′di-um), ''n.''; pl. ''cladodes, cladodia'' (-ōdz, -ä). [NL. ''cladodium'', < Gr. κλαδώδης, with many branches, lit. branch-like, < κλάδος, a branch (cf. dim. κλάδιον, a branchlet), + εἶδος, form.] In ''bot.'', a leaf-like flattened branch or peduncle, as in ''Ruscus'' and some species of ''Phyllanthus.'' Also ''cladophyl.''\n\n'''cladodont''' (klad′ọ̄-dont), ''a.'' [< Gr. κλάδος, a branch, + ὀδούς (ὀδοντ-) = E. ''tooth.''] Same as ''hybodont.''\n\n'''Cladodus''' (klad′ọ̄-dus), ''n.'' [NL., < Gr. κλάδος, a branch, + ὀδούς = E. ''tooth.''] A genus of fossil placoid fishes of the Devonian and Carboniferous periods, having teeth of the kind called cladodont or hybodont. ''Agassiz'', 1843.",
+   "c2s2": "¶\n'''cladogenous''' (kla-doj′e-nus), ''a.'' [< Gr. κλάδος, a branch, + -γενης, producing: see ''-genous''.] Same as ''cladocarpous''.\n\n'''cladome''' (klad′ōm), ''n.'' [< Gr. κλάδος, a branch: see ''cladus'' and ''-oma''.] The branching arms or rays of a sponge-spicule of the rhabdus type, collectively considered. Each branch of the cladome is a cladus.\n{{smaller block|The secondary rays are the arms or cladi, collectively the head or ''cladome'' of the spicule.\n{{right|''Encyc. Brit.'', XXII. 417.}}}}\n\n'''Cladonema''' (klad-ọ-nē′mä), ''n.'' [NL. (Dujardin, 1843), < Gr. κλάδος, a branch, + νῆμα, a thread, < νεῖν, spin.] The typical genus of ''Cladonemidæ'', having branched or cladose tentacles, whence the name.\n\n'''Cladonemidæ''' (klad-ọ-nem′i-dē), ''n. pl.'' [NL., < ''Cladonema'' + ''-idæ''.] A family of ''Anthomedusæ'', typified by the genus ''Cladonema'', having branched tentacles, 4 or 8 simple or branched radial canals, and 4 or 8 gastral gonads. {{smaller|The medusæ bud on polyp-colonies which contain alimentary zoöids or gastrozoöids, together with scattered capitate tentacles.}}",
+   "c2s3": "¶\n'''Cladonia''' (kla-dō′ni-ä), ''n.'' [NL., < Gr. κλαδών (κλαδον-), a branch, < κλάδος, a branch: see ''cladus''.] A genus of lichens, representative of the family ''Cladoniei''. {{smaller|The apothecia are mostly capitate, variously colored (not black), and borne on the vertical portion of the thallus (podetium). The latter is either simple, and often cup-shaped or funnel-shaped, or very much branched. The branching is shown in the reindeer-moss, ''Cladonia rangiferina''. See ''reindeer-moss''.}}\n[[FIGURE]]\n{{c|{{smaller|1. ''Cladonia subcornuta.'' 2. ''Cladonia extensa.'' These illustrate two forms of podetia, one much branched, the other nearly simple.}}}}\n\n'''cladonic''' (kla-don′-ik), ''a.'' [< ''Cladonia'' + ''-ic''.] Pertaining to or derived from the genus ''Cladonia''.—{{smaller|'''Cladonic acid''', an acid obtained from ''Cladonia rangiferina''.}}\n\n'''Cladoniei''' (klad-ọ̄-nī′ẹ̄-ī), ''n. pl.'' [NL., < ''Cladonia''.] A family of lichens, belonging to the tribe ''Lecideacei'', and having a twofold thallus, a vertical one, called the ''podetium'', ascending from a horizontal, squamulose, or granulose one. The latter is sometimes wanting.\n\n'''cladonieine''' (klad-ọ̄-nī′ẹ̄-in), ''a.'' [< ''Cladoniei'' + ''-ine''<sup>1</sup>.] Belonging to or having the characters of the family ''Cladoniei''.\n\n'''cladoniine''' (kla-dō′ni-in), ''a.'' [< ''Cladonia'' + ''-ine''<sup>1</sup>.] Belonging to or having the characters of the genus ''Cladonia''.\n\n'''cladonioid''' (kla-dō′ni-oid), ''a.'' [< ''Cladonia'' +",
+   "c2s4": "''-oid.''] Resembling lichens of the genus ''Cladonia.''\n{{smaller block|''Cladonioid'' variation of the parmeliaceous thallus.\n{{right|''E. Tuckerman'', Genera Lichenum, p. 6.}}}}\n\n'''Cladophora''' (kla-dof′ọ̄-rä̤), ''n.'' [NL., < Gr. κλάδος, a branch, + -φόρος, -bearing, < φέρειν = E. ''bear''<sup>1</sup>.]",
+   "c3s1": "'''1.''' In ''bot.'', a large genus of green algæ, including a large part of the ''Chlorosporeæ.'' {{smaller|It consists\n[[FIGURE]]\n{{c|{{smaller|''Cladophora nuda'', with branched filament magnified.}}}}\nof firm, not gelatinous filaments, which branch throughout. The species grow in fresh or salt water, on rocks, and in tide-pools and ditches, usually in tufts, sometimes forming layers.}}\n\n'''2.''' In ''zoöl.'': (''a'') A genus of coleopterous insects. ''Dejean'', 1834. (''b'') A genus of mollusks. ''J. E. Gray'', 1840.\n\n¶\n'''cladophyl, cladophyll''' (klad′-ō-fil), ''n.'' [< Gr. κλάδος, a branch, + φύλλον = L. ''folium'', leaf.] Same as ''cladode.''\n\n'''cladoptosis''' (klad-op-tō′sis), ''n.'' [NL., < Gr. κλάδος, a branch, + πτῶσις, a fall, < πίπτειν, fall.] In ''bot.'', the annual falling of leafy twigs instead of individual leaves, such as takes place in many of the cypress family.\n\n'''cladose''' (klā′dōs), ''a.'' [< NL. ''cladosus'', < ''cladus'', < Gr. κλάδος, a branch: see ''cladus.''] Branched or ramose, as a sponge-spicule: as, a ''cladose'' rhabdus. ''W. J. Sollas.'' Also ''cladine.''",
+   "c3s2": "¶\n'''Cladosporium''' (klad-ō-spō′ri-um), ''n.'' [NL., < Gr. ''κλάδος'', a branch, + ''σπόρος'', a seed.] A large genus of hyphomycetous fungi, having subdecumbent, intricately branched, olivaceous hyphæ, and typically uniseptate conidia.\n\n'''Cladothrix''' (klad′ọ̄-thriks), ''n.'' [NL., < Gr. κλάδος, a branch, + θρίξ, a hair.] A genus of bacteria growing in the form of filaments, and especially characterized by what is called ''false branching''—that is, the formation of a filament by the side of another, which, soon diverging, gives the appearance of branching. {{smaller|The principal species, ''Cladothrix dichotoma'', occurs in stagnant or running water containing much organic matter, especially when putrefying.}}\n\n'''Cladrastis''' (kla-dras′tis), ''n.'' [NL. (Rafinesque), irreg. < Gr. κλάδος, a branch, + θραυστός, brittle.] A peculiar leguminous genus of Kentucky and Tennessee; the yellow-wood. {{smaller|The only species, ''C. tinctoria'', is a handsome tree with pinnate leaves and ample panicles of white flowers. It is cultivated as an ornamental shade-tree; the wood is very hard, heavy, strong, of a bright-yellow color changing to brown, and yields a yellow dye.}}\n\n'''cladus''' (klā′dus), ''n.'' [NL., < Gr. κλάδος, a branch, a young slip or shoot, prob. < κλᾶν, break.] '''1.''' Pl. ''cladi'' (-dī). One of the secondary arms, rays, or branches of a ramose sponge-spicule, which collectively form the cladome. ''W. J. Sollas.''—'''2.''' [''cap.''] A genus of coleopterous insects.",
+   "c3s3": "¶\n'''claes''' (klāz), ''n. pl.'' [Also written ''clais'', ''clase'', formerly ''clayis'', etc.; contr. of ME. ''clathes'', clothes.] Clothes. [Scotch.]\n\n'''clag<sup>1</sup>''' (klag), ''n.'' [North. E. and Sc.: see ''clog'' and ''clay''.] '''1.''' A clot; a mass of sticky or adhesive matter: as, a ''clag'' of mud on one’s shoe.—'''2.''' A clog, encumbrance, or burden, as on property.\n\n'''clag<sup>1</sup>''' (klag), ''v.''; pret. and pp. ''clagged'', ppr. ''clagging''. [North. E. and Sc.: see ''clog'', ''v.''] '''I.''' ''trans.'' To clog; encumber with something adhesive, as clay.\n{{smaller block|Thoult read a satyre or a sonnet now,<br>''Clagging'' their ayery humour.\n{{right|''Marston'', What you Will, iv. 1.}}}}\n\n'''II.''' ''intrans.'' To stick or adhere. ''Brockett.''\n\n'''clag<sup>2</sup>''' (klag), ''n.'' [Gael. ''clag'', a bell: see ''clock''<sup>2</sup>.] A portable bell used by the early Scotch Christians, apparently in the service of the mass, and also carried before the host when taken out of the church, and before a dead body when carried to the grave.\n\n'''claggy''' (klag′i), ''a.'' [Sc. (also ''cladgy'', ''cledgy'', q. v.), < ''clag'' + ''-y''<sup>1</sup>. Cf. ''clayey''.] Sticky; adhesive. [Great Britain.]\n\n'''claik, claik-goose''' (klāk, klāk′gös), ''n.'' Same as ''clack-goose''.\n\n'''claim<sup>1</sup>''' (klām), ''v.'' [Early mod. E. also ''claime'', ''clame'', < ME. ''claimen'', ''cleimen'', ''clamen'', < OF. ''claimer'', ''cleimer'', ''clamer'', call, cry out, claim, challenge, = Sp. ''llamar'', formerly ''clamar'', = Pg. ''clamar'' = It. ''chiamare'', call, name, send for, ''clamare'', speak loud, bawl, < L. ''clamare'', call, cry out, connected with ''calare'', call (see ''calends''), = Gr. καλεῖν, call, convoke. From the same L.",
+   "c3s4": "verb come ''clamor'', ''acclaim'', ''declaim'', ''exclaim'', ''proclaim'', ''reclaim'', etc.; and ''class'', ''calendar'', ''ecclesiastic'', etc., are related.] '''I.''' ''intrans.'' '''1†.''' To call; call out; cry out.\n{{smaller block|And aftre that, where that evere thei gon, ever more thei ''cleymen'' for Mynstralle of the grete Chane.\n{{right|''Mandeville'', Travels, p. 238.}}}}\n{{smaller block|<poem>“Is that soth,” saide william, “mi swete lady hende [gentle]?\n''Cleymeth'' he after clothes for cristes loue in heuen?”</poem>\n{{right|''William of Palerne'' (E. E. T. S.), l. 4481.}}}}"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0154 c1f1.png",
+   "c2f1": "century v02 p0154 c2f1.png",
+   "c2f2": "century v02 p0154 c2f2.png",
+   "c3f1": "century v02 p0154 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     715,
+     1006,
+     920,
+     1246
+    ],
+    "caption": [
+     752,
+     1269,
+     884,
+     1291
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     695,
+     1014,
+     921,
+     1255
+    ]
+   },
+   {
+    "box": [
+     1495,
+     398,
+     1607,
+     1066
+    ],
+    "caption": [
+     1470,
+     1077,
+     1667,
+     1143
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1461,
+     410,
+     1625,
+     1060
+    ]
+   },
+   {
+    "box": [
+     2152,
+     264,
+     2404,
+     556
+    ],
+    "caption": [
+     2155,
+     565,
+     2404,
+     626
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2088,
+     250,
+     2345,
+     567
+    ]
+   },
+   {
+    "box": [
+     1295,
+     2097,
+     1664,
+     2471
+    ],
+    "caption": [
+     1287,
+     2480,
+     1669,
+     2560
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1278,
+     2095,
+     1639,
+     2473
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    1,
+    0
+   ],
+   "2": [
+    2,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 8588,
+    "output_tokens": 341,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 11218,
+    "output_tokens": 10493,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right",
+   "c2f1": "right",
+   "c2f2": "right",
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|clack-door|1022|claim}}</noinclude>{{nop}}'''clack-door''' (klak′dōr), ''n.'' A plate of iron or brass covering an aperture in the side of a clack-box. {{smaller|It is attached by screws, and can be removed to give access to the valve-seat or recess into which the valve fits.}}\n\n'''clacker''' (klak′ėr), ''n.'' '''1.''' One who or that which clacks; the clack of a mill; the clapper.\n{{smaller block|This they find by the noise of those boat mills; their ''clackers'' beat much slower.\n{{right|''Sir H. Blount'', Voyage to the Levant, p. 18.}}}}\n'''2.''' A rattle used to frighten birds. See ''clack'', ''n.'', 5.\n\n'''clacket†''', ''n.''   [< ''clack'' + dim. ''-et.'']   Same as ''clack'', 5.\n\n'''clack-goose''' (klak′gös), ''n.''   [Sc. also ''claik-goose'', ''claik.'']   Same as ''barnacle''<sup>1</sup>, 1.\n\n'''clack-mill''' (klak′mil), ''n.'' Same as ''clack'', 5.\n\n'''clack-piece''' (klak′pēs), ''n.'' The casting in which a clack-door is placed, and which forms the valve-chamber. See ''clack-door'' and ''clack'', 4.\n\n'''clack-seat''' (klak′sēt), ''n.'' In a locomotive, one of the two recesses in each pump into which the clacks fit.\n\n'''clack-valve''' (klak′valv), ''n.'' A valve with a single flap, hinged at one edge, and consisting {{img float|file=century v02 p0154 c1f1.png|width=94px|align=right|cap={{smaller|Clack-valve.}}}} of a plate of leather a little larger than the valve-aperture, used in pumps. {{smaller|The leather plate is strengthened above by a plate of iron a little larger than the opening, and below by another iron plate a little smaller than the opening. The diameter of the valve-box is generally one half more than that of the valve-opening. Also called ''clapper.''}}\n\n'''clad''' (klad).   [< ME. ''clad, cled, cladd,'' contr. from ''clathed,'' earlier form of ''clothed'': see ''clothe.'']   Preterit and past participle of ''clothe.''\n\n'''clad†''' (klad), ''v. t.''   [Var. of ''clothe, clathe,'' after ''clad,'' pret. and pp.]   To clothe.\n{{smaller block|What, shall I ''clad'' me like a country maid?\n{{right|''Greene,'' James IV., iii. 3.}}}}\n\n'''cladanthus''' (kla-dan′thus), ''n.''; pl. ''cladanthi'' (-thī).   [NL., < Gr. κλάδος, a shoot, branch (see ''cladus''), + ἄνθος, a flower: see ''anther.'']   In mosses, a flower terminating a lateral branch.\n\n'''cladding''' (klad′ing), ''n.''   [Verbal n. of ''clad, v.'' Cf. ''clothing.'']   Clothing; clothes. [Rare.]\n{{smaller block|There were countless lords and ladies of high degree in ''claddings'' of past centuries.\n{{right|''New York Tribune,'' March 27, 1885.}}}}\n\n'''cladenchyma''' (kla-deng′ki-mä̤), ''n.''   [NL., < Gr. κλάδος, a branch, + ἔγχυμα, an infusion, < ἐγχεῖν, infuse, pour in, < ἐν, = E. ''in,'' + χεῖν, pour; cf. E. ''gush.'']   In ''bot.,'' tissue composed of branching cells.\n\n'''cladgy''' (klaj′i), ''a.''   [Assibilated form of ''claggy'' (q. v.) = ''cledgy'', q. v.]   Stiff; tenacious; cledgy. [Rare.]\n\n'''cladi''', ''n.'' Plural of ''cladus'', 1.\n\n'''cladine''' (klad′in), ''a.''   [< ''cladus'' + ''-ine''<sup>1</sup>.]   Same as ''cladose''.   ''W. J. Sollas.''\n\n'''Cladobranchia''' (klad-ō-brang′ki-ä), ''n. pl.''   [NL., < Gr. κλάδος, a branch, + βράγχια, gills.]   A small superfamily of nudibranchiate opisthobranchiate gastropods, having foliaceous, plumose, or ramose branchiæ, whence the name.\n\n'''cladobranchiate''' (klad-ọ̄-brang′ki-āt), ''a.''   [< ''Cladobranchia'' + ''-ate''<sup>1</sup>.]   Pertaining to the ''Cladobranchia.''\n\n'''Cladocarpi''' (klad-ọ̄-kär′pī), ''n. pl.''   [NL., pl. of ''cladocarpus'': see ''cladocarpous''.]   One of the three groups into which the true mosses, ''Bryaceæ'', are divided. {{smaller|They are characterized by having the capsules borne at the ends of short lateral branches. The group includes the ''Fontinaleæ'', or aquatic mosses.}}\n\n'''cladocarpous''' (klad-ō-kär′pus), ''a.''   [< NL. ''cladocarpus'', < Gr. κλάδος, a shoot, a branch, + καρπός, fruit.]   In ''bot.'', having the fruit terminal upon short lateral branchlets: as, ''cladocarpous'' mosses. Also ''cladogenous''.\n\n'''Cladocera''' (kla-dos′ẹ-rä), ''n. pl.''   [NL., neut. pl. of ''cladocerus'': see ''cladocerous''.]   '''1.''' In Latreille’s system of classification, a section of his ''Branchiopoda lophopoda'', equivalent to the ''Daphnides'' of Strauss or the ''Daphniacea'' of others. {{smaller|The section included such genera as ''Latona'', ''Sida'', and ''Polyphemus'', and was practically equivalent to the following group of the same name.}}\n\n'''2.''' An order of ''Entomostraca'' or a suborder of ''Phyllopoda'', comprising the small crustaceans known as water-fleas, abounding in fresh water. {{smaller|They are very prolific, produce ephippial eggs, molt frequently, are more or less transparent, have a bivalvular carapace hinged on the back, a single large eye, from 4 to 6 foliaceous feet bearing branchiæ, and large ramose or branched antennæ (whence the name) acting as swimming-organs. Leading families are ''Daphniidæ'', ''Polyphemidæ'', ''Lynceidæ'', and ''Sididæ''. Also ''Cladocerata''.}}\n\n'''cladocerous''' (kla-dos′e̤-rus), ''a.''   [< NL. ''cladocerus'', < Gr. κλάδος, a branch, + κέρας = E. ''horn.'']   Having branched or ramose antennæ; specifically, pertaining to the ''Cladocera.''\n\n'''Cladodactyla''' (klad-ō-dak′ti-lä̤), ''n.''   [NL., < Gr. κλάδος, a branch, + δάκτυλος, finger.]   A genus {{img float|file=century v02 p0154 c2f1.png|width=60px|align=right|cap={{smaller|Cladode of ''Phyllanthus angustifolius.''}}}} of dendrochirotous pedate holothurians: so called from the much-branched tentacular processes. ''C. crocea'' is a saffron-colored species inhabiting the southern seas.   ''Brandt.''\n\n'''cladode, cladodium''' (klad′ōd, kla-dō′di-um), ''n.''; pl. ''cladodes, cladodia'' (-ōdz, -ä).   [NL. ''cladodium'', < Gr. κλαδώδης, with many branches, lit. branch-like, < κλάδος, a branch (cf. dim. κλάδιον, a branchlet), + εἶδος, form.]   In ''bot.'', a leaf-like flattened branch or peduncle, as in ''Ruscus'' and some species of ''Phyllanthus.'' Also ''cladophyl.''\n\n'''cladodont''' (klad′ọ̄-dont), ''a.''   [< Gr. κλάδος, a branch, + ὀδούς (ὀδοντ-) = E. ''tooth.'']   Same as ''hybodont.''\n\n'''Cladodus''' (klad′ọ̄-dus), ''n.''   [NL., < Gr. κλάδος, a branch, + ὀδούς = E. ''tooth.'']   A genus of fossil placoid fishes of the Devonian and Carboniferous periods, having teeth of the kind called cladodont or hybodont.   ''Agassiz'', 1843.\n\n'''cladogenous''' (kla-doj′e-nus), ''a.''   [< Gr. κλάδος, a branch, + -γενης, producing: see ''-genous''.]   Same as ''cladocarpous''.\n\n'''cladome''' (klad′ōm), ''n.''   [< Gr. κλάδος, a branch: see ''cladus'' and ''-oma''.]   The branching arms or rays of a sponge-spicule of the rhabdus type, collectively considered. Each branch of the cladome is a cladus.\n{{smaller block|The secondary rays are the arms or cladi, collectively the head or ''cladome'' of the spicule.\n{{right|''Encyc. Brit.'', XXII. 417.}}}}\n\n'''Cladonema''' (klad-ọ-nē′mä), ''n.''   [NL. (Dujardin, 1843), < Gr. κλάδος, a branch, + νῆμα, a thread, < νεῖν, spin.]   The typical genus of ''Cladonemidæ'', having branched or cladose tentacles, whence the name.\n\n'''Cladonemidæ''' (klad-ọ-nem′i-dē), ''n. pl.''   [NL., < ''Cladonema'' + ''-idæ''.]   A family of ''Anthomedusæ'', typified by the genus ''Cladonema'', having branched tentacles, 4 or 8 simple or branched radial canals, and 4 or 8 gastral gonads. {{smaller|The medusæ bud on polyp-colonies which contain alimentary zoöids or gastrozoöids, together with scattered capitate tentacles.}}\n\n'''Cladonia''' (kla-dō′ni-ä), ''n.''   [NL., < Gr. κλαδών (κλαδον-), a branch, < κλάδος, a branch: see ''cladus''.]   A genus of lichens, representative of the family ''Cladoniei''. {{smaller|The apothecia are mostly capitate, variously colored (not black), and borne on the vertical portion of the thallus (podetium). The latter is either simple, and often cup-shaped or funnel-shaped, or very much branched. The branching is shown in the reindeer-moss, ''Cladonia rangiferina''. See ''reindeer-moss''.}} {{img float|file=century v02 p0154 c2f2.png|width=161px|align=right|cap={{smaller|1. ''Cladonia subcornuta.'' 2.   ''Cladonia extensa.'' These illustrate two forms of podetia, one much branched, the other nearly simple.}}}}\n\n'''cladonic''' (kla-don′-ik), ''a.''   [< ''Cladonia'' + ''-ic''.]   Pertaining to or derived from the genus ''Cladonia''.—{{smaller|'''Cladonic acid''', an acid obtained from ''Cladonia rangiferina''.}}\n\n'''Cladoniei''' (klad-ọ̄-nī′ẹ̄-ī), ''n. pl.''   [NL., < ''Cladonia''.]   A family of lichens, belonging to the tribe ''Lecideacei'', and having a twofold thallus, a vertical one, called the ''podetium'', ascending from a horizontal, squamulose, or granulose one. The latter is sometimes wanting.\n\n'''cladonieine''' (klad-ọ̄-nī′ẹ̄-in), ''a.''   [< ''Cladoniei'' + ''-ine''<sup>1</sup>.]   Belonging to or having the characters of the family ''Cladoniei''.\n\n'''cladoniine''' (kla-dō′ni-in), ''a.''   [< ''Cladonia'' + ''-ine''<sup>1</sup>.]   Belonging to or having the characters of the genus ''Cladonia''.\n\n'''cladonioid''' (kla-dō′ni-oid), ''a.''   [< ''Cladonia'' + ''-oid.'']   Resembling lichens of the genus ''Cladonia.''\n{{smaller block|''Cladonioid'' variation of the parmeliaceous thallus.\n{{right|''E. Tuckerman'', Genera Lichenum, p. 6.}}}}\n\n'''Cladophora''' (kla-dof′ọ̄-rä̤), ''n.''   [NL., < Gr. κλάδος, a branch, + -φόρος, -bearing, < φέρειν = E. ''bear''<sup>1</sup>.]   '''1.''' In ''bot.'', a large genus of green algæ, including a large part of the ''Chlorosporeæ.'' {{smaller|It consists {{img float|file=century v02 p0154 c3f1.png|width=113px|align=right|cap={{smaller|''Cladophora nuda'', with branched filament magnified.}}}} of firm, not gelatinous filaments, which branch throughout. The species grow in fresh or salt water, on rocks, and in tide-pools and ditches, usually in tufts, sometimes forming layers.}}\n\n'''2.''' In ''zoöl.'': (''a'') A genus of coleopterous insects.   ''Dejean'', 1834. (''b'') A genus of mollusks.   ''J. E. Gray'', 1840.\n\n'''cladophyl, cladophyll''' (klad′-ō-fil), ''n.''   [< Gr. κλάδος, a branch, + φύλλον = L. ''folium'', leaf.]   Same as ''cladode.''\n\n'''cladoptosis''' (klad-op-tō′sis), ''n.''   [NL., < Gr. κλάδος, a branch, + πτῶσις, a fall, < πίπτειν, fall.]   In ''bot.'', the annual falling of leafy twigs instead of individual leaves, such as takes place in many of the cypress family.\n\n'''cladose''' (klā′dōs), ''a.''   [< NL. ''cladosus'', < ''cladus'', < Gr. κλάδος, a branch: see ''cladus.'']   Branched or ramose, as a sponge-spicule: as, a ''cladose'' rhabdus.   ''W. J. Sollas.'' Also ''cladine.''\n\n'''Cladosporium''' (klad-ō-spō′ri-um), ''n.''   [NL., < Gr. ''κλάδος'', a branch, + ''σπόρος'', a seed.]   A large genus of hyphomycetous fungi, having subdecumbent, intricately branched, olivaceous hyphæ, and typically uniseptate conidia.\n\n'''Cladothrix''' (klad′ọ̄-thriks), ''n.''   [NL., < Gr. κλάδος, a branch, + θρίξ, a hair.]   A genus of bacteria growing in the form of filaments, and especially characterized by what is called ''false branching''—that is, the formation of a filament by the side of another, which, soon diverging, gives the appearance of branching. {{smaller|The principal species, ''Cladothrix dichotoma'', occurs in stagnant or running water containing much organic matter, especially when putrefying.}}\n\n'''Cladrastis''' (kla-dras′tis), ''n.''   [NL. (Rafinesque), irreg. < Gr. κλάδος, a branch, + θραυστός, brittle.]   A peculiar leguminous genus of Kentucky and Tennessee; the yellow-wood. {{smaller|The only species, ''C. tinctoria'', is a handsome tree with pinnate leaves and ample panicles of white flowers. It is cultivated as an ornamental shade-tree; the wood is very hard, heavy, strong, of a bright-yellow color changing to brown, and yields a yellow dye.}}\n\n'''cladus''' (klā′dus), ''n.''   [NL., < Gr. κλάδος, a branch, a young slip or shoot, prob. < κλᾶν, break.]   '''1.''' Pl. ''cladi'' (-dī). One of the secondary arms, rays, or branches of a ramose sponge-spicule, which collectively form the cladome.   ''W. J. Sollas.''—'''2.''' [''cap.''] A genus of coleopterous insects.\n\n'''claes''' (klāz), ''n. pl.''   [Also written ''clais'', ''clase'', formerly ''clayis'', etc.; contr. of ME. ''clathes'', clothes.]   Clothes. [Scotch.]\n\n'''clag<sup>1</sup>''' (klag), ''n.''   [North. E. and Sc.: see ''clog'' and ''clay''.]   '''1.''' A clot; a mass of sticky or adhesive matter: as, a ''clag'' of mud on one’s shoe.—'''2.''' A clog, encumbrance, or burden, as on property.\n\n'''clag<sup>1</sup>''' (klag), ''v.''; pret. and pp. ''clagged'', ppr. ''clagging''.   [North. E. and Sc.: see ''clog'', ''v.'']   '''I.''' ''trans.'' To clog; encumber with something adhesive, as clay.\n{{smaller block|<poem>Thoult read a satyre or a sonnet now,\n''Clagging'' their ayery humour.</poem>\n{{right|''Marston'', What you Will, iv. 1.}}}}\n\n'''II.''' ''intrans.'' To stick or adhere.   ''Brockett.''\n\n'''clag<sup>2</sup>''' (klag), ''n.''   [Gael. ''clag'', a bell: see ''clock''<sup>2</sup>.]   A portable bell used by the early Scotch Christians, apparently in the service of the mass, and also carried before the host when taken out of the church, and before a dead body when carried to the grave.\n\n'''claggy''' (klag′i), ''a.''   [Sc. (also ''cladgy'', ''cledgy'', q. v.), < ''clag'' + ''-y''<sup>1</sup>. Cf. ''clayey''.]   Sticky; adhesive. [Great Britain.]\n\n'''claik, claik-goose''' (klāk, klāk′gös), ''n.'' Same as ''clack-goose''.\n\n'''claim<sup>1</sup>''' (klām), ''v.''   [Early mod. E. also ''claime'', ''clame'', < ME. ''claimen'', ''cleimen'', ''clamen'', < OF. ''claimer'', ''cleimer'', ''clamer'', call, cry out, claim, challenge, = Sp. ''llamar'', formerly ''clamar'', = Pg. ''clamar'' = It. ''chiamare'', call, name, send for, ''clamare'', speak loud, bawl, < L. ''clamare'', call, cry out, connected with ''calare'', call (see ''calends''), = Gr. καλεῖν, call, convoke. From the same L. verb come ''clamor'', ''acclaim'', ''declaim'', ''exclaim'', ''proclaim'', ''reclaim'', etc.; and ''class'', ''calendar'', ''ecclesiastic'', etc., are related.]   '''I.''' ''intrans.'' '''1†.''' To call; call out; cry out.\n{{smaller block|And aftre that, where that evere thei gon, ever more thei ''cleymen'' for Mynstralle of the grete Chane.\n{{right|''Mandeville'', Travels, p. 238.}}}}\n{{smaller block|<poem>“Is that soth,” saide william, “mi swete lady hende [gentle]?\n''Cleymeth'' he after clothes for cristes loue in heuen?”</poem>\n{{right|''William of Palerne'' (E. E. T. S.), l. 4481.}}}}<noinclude><references/></noinclude>"
+}

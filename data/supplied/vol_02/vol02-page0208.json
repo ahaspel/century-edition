@@ -1,0 +1,190 @@
+{
+ "volume": 2,
+ "page_number": 208,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n207.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n207.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 942,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     186,
+     939,
+     1186
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1186,
+     939,
+     2219
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2219,
+     939,
+     3292
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     939,
+     180,
+     1685,
+     986
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     939,
+     986,
+     1685,
+     2065
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     939,
+     2065,
+     1685,
+     2841
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     939,
+     2841,
+     1685,
+     3292
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1685,
+     178,
+     2549,
+     1170
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1685,
+     1170,
+     2549,
+     2122
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1685,
+     2122,
+     2549,
+     3034
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1685,
+     3034,
+     2549,
+     3292
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Cochlearia|1076|cock}}",
+   "c1s1": "herbs, including 25 species, found in northern temperate and arctic regions, mostly near the sea-coast. {{smaller|''C. officinalis'', the scurvy-grass, is a celebrated antiscorbutic, and is often eaten as a salad. The root of ''C. Armoracia'', the horse-radish, is used as a condiment.}}\n{{smaller block|In common with other species of ''Cochlearia'', the horse-radish was formerly in high repute as an antiscorbutic.\n{{right|''Encyc. Brit.'', XII. 207.}}}}\n\n'''cochlearia<sup>2</sup>''', ''n.'' Plural of ''cochlear''<sup>2</sup> and ''cochleare''.\n\n'''cochleariform''' (kok-lẹ̄-ar′i-fôrm), ''a.'' [< L. *''cochlearis'', adj. (used only as neut. noun ''cochlear'', ''cochleare'', a spoon; cf. NL. ''cochlearis'': see ''cochlear''<sup>1</sup>, ''cochlear''<sup>2</sup>, ''a.'') (< ''cochlea'', a snail’s shell), + ''forma'', shape.] Having the form of a snail’s shell; helicine; helicoid.—{{smaller|'''Cochleariform process''', the thin plate of bone which separates the tensor tympani, or tensor muscle of the tympanum, from the Eustachian tube.}}\n\n'''Cochleariidæ''' (kok″lẹ̄-ạ-rī′i-dē), ''n. pl.'' [NL., < ''Cochlearius'' + ''-idæ''.] Boat-billed herons, regarded as a family: synonymous with ''Cancromidæ''.\n\n'''Cochlearius''' (kok-lẹ̄-ā′ri-us), ''n.'' [NL. (Brisson, 1760), < L. ''cochlear'', a spoon: see ''cochlear''<sup>2</sup>, ''n.''] A genus of boat-billed herons, typical of the family ''Cochleariidæ''. See ''Cancroma'', and cut under ''boatbill''.\n\n'''cochleary''' (kok′lẹ̄-ā-ri), ''a.'' [< ''cochlea'' + ''-ary''<sup>1</sup>.] '''1.''' Pertaining to winding stairs. ''Coles.''—'''2.''' Same as ''cochleate''.\n{{smaller block|Wreathy spires and ''cochleary'' turnings.\n{{right|''Sir T. Browne'', Vulg. Err., iii. 23.}}}}",
+   "c1s2": "¶\n'''cochleate, cochleated''' (kok′lẹ̄-āt, -ā-ted), ''a.'' [< L. ''cochleatus'', ''cocleatus'', spiral, < ''cochlea'', ''coclea'', a snail’s shell: see ''cochlea''.] Having the form of a snail’s shell; cochleariform; spiral: used especially in ''entom.'' and ''bot.'', and applied in the latter case to leaves, pods, seeds, etc. Also ''cochlean'', ''cochleary''.\n\n'''cochleoid''' (kok′lẹ̄-oid), ''n.'' [< L. ''cochlea'', a snail’s shell, + ''-oid''.] A curve defined by the equation <math>(x^2 + y^2)\\ \\mathrm{arctan}.\\ \\frac{y}{x} = \\pi r y</math>.\n\n'''cochleous''' (kok′lẹ̄-us), ''a.'' [< L. ''cochlea'', a snail’s shell, + ''-ous''.] Of a spiral form; cochleate.\n\n'''Cochlides''' (kok′li-dēz), ''n. pl.'' [NL., < Gr. κοχλίς, pl. κοχλίδες, a small snail, dim. of κόχλος, a shellfish, a snail: see ''cochlea''.] '''1.''' A name of the ''Gastropoda'' (which see).—'''2.''' In E. R. Lankester’s classification, the unsymmetrical gastropods: equivalent to ''Gastropoda'' of other authors without ''Amphomœa''. [Little used.]\n\n'''cochliodontid''' (kok″li-ọ̄-don′tid), ''n.'' A shark of the family ''Cochliodontidæ''.\n\n'''Cochliodontidæ''' (kok″li-ọ̄-don′ti-dē), ''n. pl.'' [NL., < ''Cochliodus'' (''-odont-'') + ''-idæ''.] An extinct family of sharks, typified by the genus ''Cochliodus''. {{smaller|They lived in the Paleozoic seas, and were related to the ''Heterodontidæ'', but had subspirally ridged and furrowed lateral teeth.}}\n\n'''cochliodontoid''' (kok″li-ọ̄-don′toid), ''a.'' and ''n.'' [< ''Cochliodus'' (''-odont-'') + ''-oid''.] '''I.''' ''a.'' Resembling or having the characters of the ''Cochliodontidæ''.\n\n'''II.''' ''n.'' A cochliodontid.",
+   "c1s3": "¶\n'''Cochliodus''' (kok-lī′ọ̄-dus), ''n.'' [NL. (Agassiz), < Gr. κόχλος, shell-fish, + ὀδούς, tooth.] An extinct genus of sharks which had lateral teeth subspirally ridged and grooved like a univalve shell, typical of the family ''Cochliodontidæ.''\n\n'''Cochlospermum''' (kok-lọ̄-spėr′mum), ''n.'' [NL., < Gr. κόχλος, a shell-fish, a snail, + σπέρμα, seed.] A genus of trees or shrubs, of the natural order ''Bixaceæ'', found in the tropics of both hemispheres. {{smaller|They have palmately lobed leaves, large yellow flowers, and pear-shaped fruits, with numerous coiled seeds covered with a silky down. ''C. Gossypium'' of the East Indies, growing to a height of 60 feet, yields the kuteera gum, used as a substitute for tragacanth.}}\n\n'''cocinate''' (kō′si-nāt), ''n.'' [< ''cocin''(''ic'') + ''-ate''<sup>1</sup>.] A salt obtained from cocinic acid.\n\n'''cocinic''' (kō-sin′ik), ''a.'' [< *''cocin'' (< ''cocoa''<sup>1</sup>) + ''-ic.''] Of or pertaining to or derived from cocoa or cocoanut.—{{smaller|'''Cocinic acid,''' C<sub>13</sub>H<sub>26</sub>O<sub>2</sub>, an acid found in the butter of the cocoanut, combined with glycerin. It is a volatile acid forming snow-white crystalline scales. Also called ''cocostearic acid.''}}\n\n'''cocinin''' (kō′si-nin), ''n.'' [As ''cocin-ic'' + ''-in''<sup>2</sup>.] A fatty substance which is the chief constituent of cocoanut-oil. By saponification it yields glycerin and cocinic acid.\n\n'''co-citizen''' (kō-sit′i-zn), ''n.'' [< ''co-''<sup>1</sup> + ''citizen.''] A fellow-citizen; especially, a citizen of the same city or borough.\n{{smaller block|In 1414, the indenture shows that the lord mayor and thirteen ''co-citizens'', having full power from the whole community, chose two citizens. {{right|''Stubbs'', Const. Hist., § 422.}}}}\n\n'''cock'''<sup>1</sup> (kok), ''n.'' [Early mod. E. also ''cocke'', < ME. ''cock, cok, coc'', < AS. ''coc, cocc'' = MD. ''kocke'' = Icel. ''kokkr'' = Dan. ''kok'', a cock; cf. OF. ''coc'',",
+   "c2s1": "F. ''coq'' = Bret. ''kok'' = ML. ''coccus'' = Wall. ''cocos'' = Albanian ''cocos'', a cock, Gr. κοκκοβόας ὄρνις, a poet. name of the cock, lit. the ‘“cock”-crying bird’ (as Chaucer says of the cock: “No thing ne liste him thanne for to crow, But cryde anon ''cok! cok!'' and up he sterte,” Nun’s Priest’s Tale, l. 455); cf. Gr. κίκιρρος, κίκκος, a cock, κίκκα, a hen, Skt. ''kukkuta'', a cock, Malay ''kukuk'', the crowing of a cock, L. ''coco'', an imitation of the clucking of the hen; all directly or ult. imitative of the crowing or the chucking of the domestic cock; for other similar imitative words, see ''chuck''<sup>1</sup>, ''clock''<sup>1</sup> = ''cluck'', ''cuckoo'', ''cackle'', etc., ''gaggle'', ''croak'', ''chough'', etc., ''gowk'', a cuckoo, etc., all containing (orig.) a repeated guttural consonant ''c'', ''k'', ''g'', ''h''. The older Teut. name of the cock, which appears in Goth. ''hana'' = OHG. ''hano'', MHG. ''han'', G. ''hahn'' = AS. ''hana'', a cock, and in fem. form in AS. ''henn'', E. ''hen'', had also orig. ref. to the crowing of the cock, being lit. ‘the singer’: see ''hen''. The name ''cock'' has been applied, from a real or a fancied resemblance, to various mechanical contrivances, and to other things having no obvious relation to the name of the bird; and it",
+   "c2s2": "also enters, actually or allusively (often in connection with ''cock''<sup>2</sup>), into various popular adjectives and phrases, as ''cockish'', ''cocky'', ''cocket''<sup>3</sup>, ''cock-a-hoop'', ''cockapert'', etc. See these words, and ''cock''<sup>2</sup>.] '''1.''' The male of the domestic fowl; specifically, a male chicken one year old or older, one less than a year old being properly called a ''cockerel.'' {{smaller|The cock is celebrated for his lordly demeanor, his pugnacity, and his crowing before dawn or in token of victory.}}\n{{smaller block|''Coc'' is kene [bold] on his owune mixenne.\n{{right|''Ancren Riwle'', p. 140.}}\nThe ''kok'' that orloge is of thorpis lyte.\n{{right|''Chaucer'', Parliament of Fowls, l. 350.}}\n''Wittoll.'' Ay, Bully, a Devilish smart Fellow: ’a will fight like a ''Cock.''\n''Bluffe.'' Say you so? then I honour him.—But has he been abroad? for every ''Cock'' will fight upon his own Dunghil.\n{{right|''Congreve'', Old Batchelor, ii. 2.}}}}\n'''2.''' The male of any other bird, particularly of the gallinaceous kind: in this use especially in composition, as in ''peacock'', ''turkey-cock'', ''cock-robin'', ''cock-sparrow'', etc.—'''3.''' A bird, particularly a gallinaceous bird, without reference to sex: usually in composition or with a distinctive epithet or qualifying phrase, as in ''blackcock'', ''logcock'', ''woodcock'', and the phrasal names below.—'''4†.''' Cock-crowing; the time when cocks crow in the morning.\n{{smaller block|At the fryst ''cokke'' roose he.\n{{right|''Ipomedon'' (Weber’s Metr. Rom., II.), l. 783.}}\nWe were carousing till the second ''cock.''\n{{right|''Shak.'', Macbeth, ii. 3.}}}}\n'''5.''' A leader; a chief person; a ruling spirit: as, ''cock'' of the school. [Eng.]",
+   "c2s3": "{{smaller block|Up ros oure hoste, and was oure aller [=of us all] ''cok.''\n{{right|''Chaucer'', Gen. Prol. to C. T., l. 823.}}}}\n{{smaller block|Sir Andrew is the ''cock'' of the club. {{right|''Addison.''}}}}\n'''6.''' A fellow; chap: a familiar term of address or appellation, usually preceded by ''old'', and used much in the same way as ''fellow, chap, boy'', etc.\n{{smaller block|He has drawn blood of him yet; well done, ''old cock!''\n{{right|''Massinger'', Unnatural Combat, ii. 1.}}}}\n{{smaller block|He was an honest ''old cock'', and loved his pipe and a tankard of cyder as well as the best of us.\n{{right|''Graves'', Spiritual Quixote, viii. 24.}}}}\n'''7.''' A vane in the shape of a cock; a weathercock.\n{{smaller block|<poem>You cataracts and hurricanoes, spout\nTill you have drench’d our steeples, drown’d the ''cocks!''</poem>\n{{right|''Shak.'', Lear, iii. 2.}}}}\n'''8.''' A faucet or turn-valve, contrived for the purpose of permitting or arresting the flow of fluids or air through a pipe, usually taking its special name from its peculiar use or construction: as, air-''cock'', feed-''cock'', gage-''cock'', etc.\n{{smaller block|Sighing one to another, and gasping, as if each of them expected a ''cock'' from the fountain to be brought into his mouth. {{right|''B. Jonson'', Cynthia’s Revels, ii. 1.}}}}",
+   "c2s4": "'''9.''' [Cf. Turk. ''khoros'', the cock of a gun, lit. a cock (fowl).] The portion of the lock of a firearm which by its fall, when released through the action of the trigger, produces the discharge; in a flint-lock, the part that holds the flint; in a percussion-lock, the hammer.—'''10.''' In a firearm, the position into which the hammer is brought by being pulled back to the first or second catch. See ''at full cock'', ''at half cock'', below.—'''11.''' The style or gnomon of a dial.—'''12.''' The needle of a balance. ''Johnson.''—'''13.''' The piece which forms the bearing of the balance in a clock or watch.—'''14.''' Same as ''cockee''. [Scotch.]—'''15.''' A fictitious narrative, in verse",
+   "c3s1": "or prose, sold in the streets as a true account; a cock-and-bull story; a canard.\n{{smaller block|News of the apocryphal nature known as ''cocks.''\n{{right|''G. A. Sala.''}}}}\n{{smaller|'''At full cock''', in ''firearms'', having the hammer pulled clear back, and held by the scear in the firing-notch of the tumbler.—'''At half cock''', having the hammer pulled half-way back, and held fast by the scear in the safety-notch of the tumbler.—'''Blow-off cock, blow-through cock.''' See ''blow-off'', ''blow-through''.—'''Cock of the game†''', a game-cock.}}\n{{smaller block|“''Cocks of the game'' are yet,” that is, at the close of the sixteenth century, “cherished by divers men for their pleasures, much money being laid on their heads when they fight in pits, whereof some are costly made for that purpose.” {{right|''Strutt'', Sports and Pastimes, p. 376.}}}}\n{{smaller|'''Cock of the plains''', the sage-cock, ''Centrocercus urophasianus'', the largest kind of grouse in America. See cut under ''Centrocercus''.—'''Cock of the rock''', ''Rupicola aurantia'', a beautiful bird, with orange plumage, which inhabits Guiana, and forms the type of the genus ''Rupicola''.—'''Cock of the walk, cock of the loft''', one who has become the chief or head of a set or party by overcoming all opponents: commonly applied to an arbitrary, overbearing, and domineering fellow.}}\n{{smaller block|<poem>Who seem’d by his talk,\nAnd the airs he assumed, to be ''Cock of the walk.''</poem>\n{{right|''Barham'', Ingoldsby Legends, II. 198.}}}}\n{{smaller|'''Cock of the woods, mountain cock''', the capercaillie.—'''That cock won’t fight''', that plan will not do; that story will not go down. [Colloq.]}}\n{{smaller block|I tried to see the arms on the carriage, but there were none; so ''that cock wouldn’t fight.''\n{{right|''Kingsley'', Alton Locke, xxiv.}}}}\n{{smaller|'''To go off at half cock''', to go off when the hammer is at half cock and therefore supposed to be perfectly secure:}}",
+   "c3s2": "{{smaller|said of a gun; hence, to act or start unexpectedly; act before one is ready; act on imperfect information.—'''To set the cock on hoop''' or '''on the hoop''' or '''a-hoop''', literally, to set the cock or spigot on the hoop of the barrel, that is, to take it out and let the liquor flow freely; hence, to give a loose rein to convivial enjoyment. See ''cock-a-hoop'' and quotations there. The association with ''cock'' the fowl is apparently merely allusive.}}\n{{smaller block|I have good cause to ''set the cocke on the hope'', and make gaudye chere.\n{{right|''Palsgrave'' (1530).}}\n<poem>He maketh havok and ''setteth the cock on hoope'';\nHe is so lavies the stooke beginneth to droope.</poem>\n{{right|''Heywood.''}}\nHowever, it is to be noted that the effigy of a cock (the fowl) stuck above a hoop was a common tavern sign in the olden time. The ''Cock on the Hoop'' is mentioned in a Clause Roll, 30 Henry VI., and still existed as a sign in Holborn in 1795.\n{{right|''Larwood and Hotten'', Hist. of Signboards, p. 504.}}}}\n\n'''cock<sup>1</sup>''' (kok), ''v.'' [< ''cock''<sup>1</sup>, ''n.''] '''I.''' ''trans.'' To raise or draw back the cock or hammer of (a gun or pistol), as a preliminary to firing: as, he ''cocked'' his rifle.\n{{smaller block|He runs almost upon the bear, levels his weapon, with hands shaking with excitement, full upon it, ''cocks'' one barrel, and pulls desperately away at the trigger of the other.\n{{right|''W. M. Baker'', New Timothy, p. 205.}}}}\n\n'''II.''' ''intrans.'' To set cocks to fighting, or to train them for fighting. [Rare.]\n\n'''cock<sup>2</sup>''' (kok), ''v.'' [Popularly associated with ''cock''<sup>1</sup>, as if meaning ‘strut as a cock’ or ‘set up like a cock’s tail’; but perhaps of Celtic origin: cf. Gael. ''coc'', cock, ''coc-shron'', a cocked nose,",
+   "c3s3": "coc-shronach'', cock-nosed, and see ''cockeye''. See ''cock''<sup>1</sup>, ''n.'', etym., at end, and ''cocky'', ''cockish'', ''cocket''<sup>3</sup>, etc.] '''I.''' ''trans.'' To turn up or to one side in a jaunty or significant way; give a pert, knowing, or inquiring turn to: as, to ''cock'' the head; to ''cock'' the eye at a person; to ''cock'' the brim of a hat; the horse ''cocked'' up his ears.\n{{smaller block|<poem>I prun’d my Feathers, ''cock’d'' my Tail,\nAnd set my Heart again to Sale.</poem>\n{{right|''Prior'', The Turtle and Sparrow.}}\nI saw an alert young fellow that ''cocked'' his hat upon a friend of his who entered just at the same time as myself.\n{{right|''Addison'', Coffee House Politicians.}}\n<poem>Our Lightfoot barks and ''cocks'' his ears.</poem>\n{{right|''Gay'', Shepherd’s Week, Thursday, l. 131.}}\n“And she came to see thee?” said Kester, ''cocking'' his eye at Sylvia with the old shrewd look.\n{{right|''Mrs. Gaskell'', Sylvia’s Lovers, xliii.}}}}\n{{smaller block|'''Cocked hat''', a turned-up hat, such as naval and military officers wear on full-dress occasions. Such hats were in general use in the last century.\n<poem>The priest came panting to the shore,—\nHis grave ''cocked hat'' was gone.</poem>\n{{right|''Whittier'', The Exiles.}}\n'''To knock into a cocked hat''', to knock over or to pieces; demolish, literally or figuratively: as, he received a blow that ''knocked'' him ''into a cocked hat''; this sarcasm ''knocked'' the speaker’s argument ''into a cocked hat''. [Slang.]}}\n'''II.†''' ''intrans.'' To hold up the head; look big, pert, or domineering.\n{{smaller block|Every one ''cocks'' and struts upon it. {{right|''Addison'', Guardian.}}}}",
+   "c3s4": "¶\n'''cock<sup>2</sup>''' (kok), ''n.'' [< ''cock''<sup>2</sup>, ''v.''] '''1.''' The act of turning up or to one side in a jaunty or significant way, as the head or a hat; the position of anything thus placed.—'''2.''' A particular shape given to a hat, especially by turning up and fastening the brim.\n{{smaller block|You see many a smart rhetorician turning his hat in his hands, moulding it into several different ''cocks.''\n{{right|''Addison.''}}}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2781,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 11311,
+    "output_tokens": 10564,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 47592
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Cochlearia|1076|cock}}</noinclude>herbs, including 25 species, found in northern temperate and arctic regions, mostly near the sea-coast. {{smaller|''C. officinalis'', the scurvy-grass, is a celebrated antiscorbutic, and is often eaten as a salad. The root of ''C. Armoracia'', the horse-radish, is used as a condiment.}}\n{{smaller block|In common with other species of ''Cochlearia'', the horse-radish was formerly in high repute as an antiscorbutic.\n{{right|''Encyc. Brit.'', XII. 207.}}}}\n\n'''cochlearia<sup>2</sup>''', ''n.'' Plural of ''cochlear''<sup>2</sup> and ''cochleare''.\n\n'''cochleariform''' (kok-lẹ̄-ar′i-fôrm), ''a.''   [< L. *''cochlearis'', adj. (used only as neut. noun ''cochlear'', ''cochleare'', a spoon; cf. NL. ''cochlearis'': see ''cochlear''<sup>1</sup>, ''cochlear''<sup>2</sup>, ''a.'') (< ''cochlea'', a snail’s shell), + ''forma'', shape.]   Having the form of a snail’s shell; helicine; helicoid.—{{smaller|'''Cochleariform process''', the thin plate of bone which separates the tensor tympani, or tensor muscle of the tympanum, from the Eustachian tube.}}\n\n'''Cochleariidæ''' (kok″lẹ̄-ạ-rī′i-dē), ''n. pl.''   [NL., < ''Cochlearius'' + ''-idæ''.]   Boat-billed herons, regarded as a family: synonymous with ''Cancromidæ''.\n\n'''Cochlearius''' (kok-lẹ̄-ā′ri-us), ''n.''   [NL. (Brisson, 1760), < L. ''cochlear'', a spoon: see ''cochlear''<sup>2</sup>, ''n.'']   A genus of boat-billed herons, typical of the family ''Cochleariidæ''. See ''Cancroma'', and cut under ''boatbill''.\n\n'''cochleary''' (kok′lẹ̄-ā-ri), ''a.''   [< ''cochlea'' + ''-ary''<sup>1</sup>.]   '''1.''' Pertaining to winding stairs.   ''Coles.''—'''2.''' Same as ''cochleate''.\n{{smaller block|Wreathy spires and ''cochleary'' turnings.\n{{right|''Sir T. Browne'', Vulg. Err., iii. 23.}}}}\n\n'''cochleate, cochleated''' (kok′lẹ̄-āt, -ā-ted), ''a.''   [< L. ''cochleatus'', ''cocleatus'', spiral, < ''cochlea'', ''coclea'', a snail’s shell: see ''cochlea''.]   Having the form of a snail’s shell; cochleariform; spiral: used especially in ''entom.'' and ''bot.'', and applied in the latter case to leaves, pods, seeds, etc. Also ''cochlean'', ''cochleary''.\n\n'''cochleoid''' (kok′lẹ̄-oid), ''n.''   [< L. ''cochlea'', a snail’s shell, + ''-oid''.]   A curve defined by the equation <math>(x^2 + y^2)\\ \\mathrm{arctan}.\\ \\frac{y}{x} = \\pi r y</math>.\n\n'''cochleous''' (kok′lẹ̄-us), ''a.''   [< L. ''cochlea'', a snail’s shell, + ''-ous''.]   Of a spiral form; cochleate.\n\n'''Cochlides''' (kok′li-dēz), ''n. pl.''   [NL., < Gr. κοχλίς, pl. κοχλίδες, a small snail, dim. of κόχλος, a shellfish, a snail: see ''cochlea''.]   '''1.''' A name of the ''Gastropoda'' (which see).—'''2.''' In E. R. Lankester’s classification, the unsymmetrical gastropods: equivalent to ''Gastropoda'' of other authors without ''Amphomœa''. [Little used.]\n\n'''cochliodontid''' (kok″li-ọ̄-don′tid), ''n.'' A shark of the family ''Cochliodontidæ''.\n\n'''Cochliodontidæ''' (kok″li-ọ̄-don′ti-dē), ''n. pl.''   [NL., < ''Cochliodus'' (''-odont-'') + ''-idæ''.]   An extinct family of sharks, typified by the genus ''Cochliodus''. {{smaller|They lived in the Paleozoic seas, and were related to the ''Heterodontidæ'', but had subspirally ridged and furrowed lateral teeth.}}\n\n'''cochliodontoid''' (kok″li-ọ̄-don′toid), ''a.'' and ''n.''   [< ''Cochliodus'' (''-odont-'') + ''-oid''.]   '''I.''' ''a.'' Resembling or having the characters of the ''Cochliodontidæ''.\n\n'''II.''' ''n.'' A cochliodontid.\n\n'''Cochliodus''' (kok-lī′ọ̄-dus), ''n.''   [NL. (Agassiz), < Gr. κόχλος, shell-fish, + ὀδούς, tooth.]   An extinct genus of sharks which had lateral teeth subspirally ridged and grooved like a univalve shell, typical of the family ''Cochliodontidæ.''\n\n'''Cochlospermum''' (kok-lọ̄-spėr′mum), ''n.''   [NL., < Gr. κόχλος, a shell-fish, a snail, + σπέρμα, seed.]   A genus of trees or shrubs, of the natural order ''Bixaceæ'', found in the tropics of both hemispheres. {{smaller|They have palmately lobed leaves, large yellow flowers, and pear-shaped fruits, with numerous coiled seeds covered with a silky down. ''C. Gossypium'' of the East Indies, growing to a height of 60 feet, yields the kuteera gum, used as a substitute for tragacanth.}}\n\n'''cocinate''' (kō′si-nāt), ''n.''   [< ''cocin''(''ic'') + ''-ate''<sup>1</sup>.]   A salt obtained from cocinic acid.\n\n'''cocinic''' (kō-sin′ik), ''a.''   [< *''cocin'' (< ''cocoa''<sup>1</sup>) + ''-ic.'']   Of or pertaining to or derived from cocoa or cocoanut.—{{smaller|'''Cocinic acid,''' C<sub>13</sub>H<sub>26</sub>O<sub>2</sub>, an acid found in the butter of the cocoanut, combined with glycerin. It is a volatile acid forming snow-white crystalline scales. Also called ''cocostearic acid.''}}\n\n'''cocinin''' (kō′si-nin), ''n.''   [As ''cocin-ic'' + ''-in''<sup>2</sup>.]   A fatty substance which is the chief constituent of cocoanut-oil. By saponification it yields glycerin and cocinic acid.\n\n'''co-citizen''' (kō-sit′i-zn), ''n.''   [< ''co-''<sup>1</sup> + ''citizen.'']   A fellow-citizen; especially, a citizen of the same city or borough.\n{{smaller block|In 1414, the indenture shows that the lord mayor and thirteen ''co-citizens'', having full power from the whole community, chose two citizens. {{right|''Stubbs'', Const. Hist., § 422.}}}}\n\n'''cock'''<sup>1</sup> (kok), ''n.''   [Early mod. E. also ''cocke'', < ME. ''cock, cok, coc'', < AS. ''coc, cocc'' = MD. ''kocke'' = Icel. ''kokkr'' = Dan. ''kok'', a cock; cf. OF. ''coc'', F. ''coq'' = Bret. ''kok'' = ML. ''coccus'' = Wall. ''cocos'' = Albanian ''cocos'', a cock, Gr. κοκκοβόας ὄρνις, a poet. name of the cock, lit. the ‘“cock”-crying bird’ (as Chaucer says of the cock: “No thing ne liste him thanne for to crow, But cryde anon ''cok! cok!'' and up he sterte,” Nun’s Priest’s Tale, l. 455); cf. Gr. κίκιρρος, κίκκος, a cock, κίκκα, a hen, Skt. ''kukkuta'', a cock, Malay ''kukuk'', the crowing of a cock, L. ''coco'', an imitation of the clucking of the hen; all directly or ult. imitative of the crowing or the chucking of the domestic cock; for other similar imitative words, see ''chuck''<sup>1</sup>, ''clock''<sup>1</sup> = ''cluck'', ''cuckoo'', ''cackle'', etc., ''gaggle'', ''croak'', ''chough'', etc., ''gowk'', a cuckoo, etc., all containing (orig.) a repeated guttural consonant ''c'', ''k'', ''g'', ''h''. The older Teut. name of the cock, which appears in Goth. ''hana'' = OHG. ''hano'', MHG. ''han'', G. ''hahn'' = AS. ''hana'', a cock, and in fem. form in AS. ''henn'', E. ''hen'', had also orig. ref. to the crowing of the cock, being lit. ‘the singer’: see ''hen''. The name ''cock'' has been applied, from a real or a fancied resemblance, to various mechanical contrivances, and to other things having no obvious relation to the name of the bird; and it also enters, actually or allusively (often in connection with ''cock''<sup>2</sup>), into various popular adjectives and phrases, as ''cockish'', ''cocky'', ''cocket''<sup>3</sup>, ''cock-a-hoop'', ''cockapert'', etc. See these words, and ''cock''<sup>2</sup>.]   '''1.''' The male of the domestic fowl; specifically, a male chicken one year old or older, one less than a year old being properly called a ''cockerel.'' {{smaller|The cock is celebrated for his lordly demeanor, his pugnacity, and his crowing before dawn or in token of victory.}}\n{{smaller block|''Coc'' is kene [bold] on his owune mixenne.\n{{right|''Ancren Riwle'', p. 140.}}}}\n{{smaller block|The ''kok'' that orloge is of thorpis lyte.\n{{right|''Chaucer'', Parliament of Fowls, l. 350.}}}}\n{{smaller block|''Wittoll.'' Ay, Bully, a Devilish smart Fellow: ’a will fight like a ''Cock.''\n''Bluffe.'' Say you so? then I honour him.—But has he been abroad? for every ''Cock'' will fight upon his own Dunghil.\n{{right|''Congreve'', Old Batchelor, ii. 2.}}}}\n'''2.''' The male of any other bird, particularly of the gallinaceous kind: in this use especially in composition, as in ''peacock'', ''turkey-cock'', ''cock-robin'', ''cock-sparrow'', etc.—'''3.''' A bird, particularly a gallinaceous bird, without reference to sex: usually in composition or with a distinctive epithet or qualifying phrase, as in ''blackcock'', ''logcock'', ''woodcock'', and the phrasal names below.—'''4†.''' Cock-crowing; the time when cocks crow in the morning.\n{{smaller block|At the fryst ''cokke'' roose he.\n{{right|''Ipomedon'' (Weber’s Metr. Rom., II.), l. 783.}}}}\n{{smaller block|We were carousing till the second ''cock.''\n{{right|''Shak.'', Macbeth, ii. 3.}}}}\n'''5.''' A leader; a chief person; a ruling spirit: as, ''cock'' of the school. [Eng.] {{smaller block|Up ros oure hoste, and was oure aller [=of us all] ''cok.''\n{{right|''Chaucer'', Gen. Prol. to C. T., l. 823.}}}}\n{{smaller block|Sir Andrew is the ''cock'' of the club. {{right|''Addison.''}}}}\n'''6.''' A fellow; chap: a familiar term of address or appellation, usually preceded by ''old'', and used much in the same way as ''fellow, chap, boy'', etc.\n{{smaller block|He has drawn blood of him yet; well done, ''old cock!''\n{{right|''Massinger'', Unnatural Combat, ii. 1.}}}}\n{{smaller block|He was an honest ''old cock'', and loved his pipe and a tankard of cyder as well as the best of us.\n{{right|''Graves'', Spiritual Quixote, viii. 24.}}}}\n'''7.''' A vane in the shape of a cock; a weathercock.\n{{smaller block|<poem>You cataracts and hurricanoes, spout\nTill you have drench’d our steeples, drown’d the ''cocks!''</poem>\n{{right|''Shak.'', Lear, iii. 2.}}}}\n'''8.''' A faucet or turn-valve, contrived for the purpose of permitting or arresting the flow of fluids or air through a pipe, usually taking its special name from its peculiar use or construction: as, air-''cock'', feed-''cock'', gage-''cock'', etc.\n{{smaller block|Sighing one to another, and gasping, as if each of them expected a ''cock'' from the fountain to be brought into his mouth. {{right|''B. Jonson'', Cynthia’s Revels, ii. 1.}}}} '''9.''' [Cf. Turk. ''khoros'', the cock of a gun, lit. a cock (fowl).] The portion of the lock of a firearm which by its fall, when released through the action of the trigger, produces the discharge; in a flint-lock, the part that holds the flint; in a percussion-lock, the hammer.—'''10.''' In a firearm, the position into which the hammer is brought by being pulled back to the first or second catch. See ''at full cock'', ''at half cock'', below.—'''11.''' The style or gnomon of a dial.—'''12.''' The needle of a balance.   ''Johnson.''—'''13.''' The piece which forms the bearing of the balance in a clock or watch.—'''14.''' Same as ''cockee''. [Scotch.]—'''15.''' A fictitious narrative, in verse or prose, sold in the streets as a true account; a cock-and-bull story; a canard.\n{{smaller block|News of the apocryphal nature known as ''cocks.''\n{{right|''G. A. Sala.''}}}}\n{{smaller|'''At full cock''', in ''firearms'', having the hammer pulled clear back, and held by the scear in the firing-notch of the tumbler.—'''At half cock''', having the hammer pulled half-way back, and held fast by the scear in the safety-notch of the tumbler.—'''Blow-off cock, blow-through cock.''' See ''blow-off'', ''blow-through''.—'''Cock of the game†''', a game-cock.}}\n{{smaller block|“''Cocks of the game'' are yet,” that is, at the close of the sixteenth century, “cherished by divers men for their pleasures, much money being laid on their heads when they fight in pits, whereof some are costly made for that purpose.” {{right|''Strutt'', Sports and Pastimes, p. 376.}}}}\n{{smaller|'''Cock of the plains''', the sage-cock, ''Centrocercus urophasianus'', the largest kind of grouse in America. See cut under ''Centrocercus''.—'''Cock of the rock''', ''Rupicola aurantia'', a beautiful bird, with orange plumage, which inhabits Guiana, and forms the type of the genus ''Rupicola''.—'''Cock of the walk, cock of the loft''', one who has become the chief or head of a set or party by overcoming all opponents: commonly applied to an arbitrary, overbearing, and domineering fellow.}}\n{{smaller block|<poem>Who seem’d by his talk,\nAnd the airs he assumed, to be ''Cock of the walk.''</poem>\n{{right|''Barham'', Ingoldsby Legends, II. 198.}}}}\n{{smaller|'''Cock of the woods, mountain cock''', the capercaillie.—'''That cock won’t fight''', that plan will not do; that story will not go down. [Colloq.]}}\n{{smaller block|I tried to see the arms on the carriage, but there were none; so ''that cock wouldn’t fight.''\n{{right|''Kingsley'', Alton Locke, xxiv.}}}}\n{{smaller|'''To go off at half cock''', to go off when the hammer is at half cock and therefore supposed to be perfectly secure: said of a gun; hence, to act or start unexpectedly; act before one is ready; act on imperfect information.—'''To set the cock on hoop''' or '''on the hoop''' or '''a-hoop''', literally, to set the cock or spigot on the hoop of the barrel, that is, to take it out and let the liquor flow freely; hence, to give a loose rein to convivial enjoyment. See ''cock-a-hoop'' and quotations there. The association with ''cock'' the fowl is apparently merely allusive.}}\n{{smaller block|I have good cause to ''set the cocke on the hope'', and make gaudye chere.\n{{right|''Palsgrave'' (1530).}}}}\n{{smaller block|<poem>He maketh havok and ''setteth the cock on hoope'';\nHe is so lavies the stooke beginneth to droope.</poem>\n{{right|''Heywood.''}}}}\n{{smaller block|However, it is to be noted that the effigy of a cock (the fowl) stuck above a hoop was a common tavern sign in the olden time. The ''Cock on the Hoop'' is mentioned in a Clause Roll, 30 Henry VI., and still existed as a sign in Holborn in 1795.\n{{right|''Larwood and Hotten'', Hist. of Signboards, p. 504.}}}}\n\n'''cock<sup>1</sup>''' (kok), ''v.''   [< ''cock''<sup>1</sup>, ''n.'']   '''I.''' ''trans.'' To raise or draw back the cock or hammer of (a gun or pistol), as a preliminary to firing: as, he ''cocked'' his rifle.\n{{smaller block|He runs almost upon the bear, levels his weapon, with hands shaking with excitement, full upon it, ''cocks'' one barrel, and pulls desperately away at the trigger of the other.\n{{right|''W. M. Baker'', New Timothy, p. 205.}}}}\n\n'''II.''' ''intrans.'' To set cocks to fighting, or to train them for fighting. [Rare.]\n\n'''cock<sup>2</sup>''' (kok), ''v.''   [Popularly associated with ''cock''<sup>1</sup>, as if meaning ‘strut as a cock’ or ‘set up like a cock’s tail’; but perhaps of Celtic origin: cf. Gael. ''coc'', cock, ''coc-shron'', a cocked nose, coc-shronach'', cock-nosed, and see ''cockeye''. See ''cock''<sup>1</sup>, ''n.'', etym., at end, and ''cocky'', ''cockish'', ''cocket''<sup>3</sup>, etc.]   '''I.''' ''trans.'' To turn up or to one side in a jaunty or significant way; give a pert, knowing, or inquiring turn to: as, to ''cock'' the head; to ''cock'' the eye at a person; to ''cock'' the brim of a hat; the horse ''cocked'' up his ears.\n{{smaller block|<poem>I prun’d my Feathers, ''cock’d'' my Tail,\nAnd set my Heart again to Sale.</poem>\n{{right|''Prior'', The Turtle and Sparrow.}}}}\n{{smaller block|I saw an alert young fellow that ''cocked'' his hat upon a friend of his who entered just at the same time as myself.\n{{right|''Addison'', Coffee House Politicians.}}}}\n{{smaller block|<poem>Our Lightfoot barks and ''cocks'' his ears.</poem>\n{{right|''Gay'', Shepherd’s Week, Thursday, l. 131.}}}}\n{{smaller block|“And she came to see thee?” said Kester, ''cocking'' his eye at Sylvia with the old shrewd look.\n{{right|''Mrs. Gaskell'', Sylvia’s Lovers, xliii.}}}}\n{{smaller block|'''Cocked hat''', a turned-up hat, such as naval and military officers wear on full-dress occasions. Such hats were in general use in the last century.\n<poem>The priest came panting to the shore,—\nHis grave ''cocked hat'' was gone.</poem>\n{{right|''Whittier'', The Exiles.}}}}\n{{smaller block|'''To knock into a cocked hat''', to knock over or to pieces; demolish, literally or figuratively: as, he received a blow that ''knocked'' him ''into a cocked hat''; this sarcasm ''knocked'' the speaker’s argument ''into a cocked hat''. [Slang.]}}\n'''II.†''' ''intrans.'' To hold up the head; look big, pert, or domineering.\n{{smaller block|Every one ''cocks'' and struts upon it. {{right|''Addison'', Guardian.}}}}\n\n'''cock<sup>2</sup>''' (kok), ''n.''   [< ''cock''<sup>2</sup>, ''v.'']   '''1.''' The act of turning up or to one side in a jaunty or significant way, as the head or a hat; the position of anything thus placed.—'''2.''' A particular shape given to a hat, especially by turning up and fastening the brim.\n{{smaller block|You see many a smart rhetorician turning his hat in his hands, moulding it into several different ''cocks.''\n{{right|''Addison.''}}}}<noinclude><references/></noinclude>"
+}

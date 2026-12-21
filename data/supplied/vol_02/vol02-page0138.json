@@ -1,0 +1,361 @@
+{
+ "volume": 2,
+ "page_number": 138,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n137.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n137.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 944,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     179
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     179,
+     943,
+     1266
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1266,
+     943,
+     2346
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     210,
+     1529,
+     598,
+     2157
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2346,
+     943,
+     3416
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3416,
+     943,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     943,
+     174,
+     1696,
+     1246
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1372,
+     781,
+     1688,
+     1142
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     943,
+     1246,
+     1696,
+     2158
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     943,
+     2158,
+     1696,
+     3230
+    ]
+   },
+   {
+    "name": "c2f2",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     1012,
+     2158,
+     1626,
+     2686
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     943,
+     3230,
+     1696,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1696,
+     173,
+     2549,
+     1017
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1975,
+     272,
+     2433,
+     692
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1696,
+     1017,
+     2549,
+     2100
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1696,
+     2100,
+     2549,
+     3158
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1696,
+     3158,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|cipherer|1006|circle}}",
+   "c1s1": "¶\n'''cipherer''' (sī′fėr-ėr), ''n.'' '''1.''' One who ciphers; one who performs arithmetical processes.—'''2.''' One skilled in writing in cipher.\n\n{{smaller block|The Chancellor sallied forth with his Sovereign to do the diplomatic work of the campaign at the head of a devoted band of privy-councillors, secretaries, ''cipherers'', newspaper-hacks, couriers, and cooks. {{right|''Lowe'', Bismarck, I. 526.}}}}\n\n'''cipherhood''' (sī′fėr-hu̇d), ''n.'' [< ''cipher'' + ''-hood.''] The state of being a cipher; insignificance; nothingness. [Rare.]\n\n{{smaller block|Therefore God, to confute him and bring him to his native ''cipherhood'', threatened to bring a sword against him. {{right|''Goodwin'', Works, V. 443.}}}}\n\n'''ciphering''' (sī′fėr-ing), ''n.'' [Verbal n. of ''cipher'', ''v.''] '''1.''' The act of using figures, as in arithmetic.—'''2.''' The sounding of an organ-pipe, in consequence of some mechanical derangement or misadjustment, independently of the action of the player.\n\n'''ciphering-book''' (sī′fėr-ing-bu̇k), ''n.'' A book in which to solve arithmetical problems or enter them when worked.\n\n'''ciphering-slate''' (sī′fėr-ing-slāt), ''n.'' A slate on which to work arithmetical problems.\n\n'''cipher-key''' (sī′fėr-kē), ''n.'' A key to a system of writing in cipher.\n\n'''cipher-tunnel''' (sī′fėr-tun″el), ''n.'' A mock chimney; a chimney built merely for outward show.\n\n{{smaller block|The device of ''cypher-tunnels'' or mock chimneys merely for uniformity of building. {{right|''Fuller'', Ch. Hist., V. iii. 46.}}}}\n\n'''ciphus''', ''n.'' See ''scyphus.''\n\n'''cipolin''' (sip′ọ-lin), ''n.'' [= F. ''cipolin'', < It. ''cipollino'', a granular limestone (so called from its being veined or stratified like an onion), < ''ci-''",
+   "c1s2": "polla'', an onion: see ''cibol''.] Same as ''cipollino''.\n\n'''cipollino''' (sip-ọ-lē′nō; It. pron. chē-pōl-lē′nọ̄), ''n.'' [It.: see ''cipolin''.] In ''geol.'', a granular limestone containing mica.—{{smaller|'''Italian cipollino,''' marble or gypsum having a thinly laminated and concretionary structure, resembling that of the onion.}}\n\n'''cippus''' (sip′us), ''n.''; pl. ''cippi'' (-ī). [L. (>F. ''cippe''), also ''cipus'', a stake, post, pillar, perhaps akin\n[[FIGURE]]\n{{c|{{smaller|Roman Funeral Cippus, British Museum.}}}}\nto ''scipio'', a staff, and that prob. to Gr. σκῆπτρον, a scepter: see ''scepter''.] '''1.''' In ''Rom. antiq.'', a post or pillar, or even a large stake, of wood or stone, used for forming a palisade (for which purpose tree-trunks stripped of their branches were commonly used), or as a mark or monument; specifically, such a monument marking a grave or a sacred place. {{smaller|The cippus was either cylindrical or square, and sometimes had a base and a capital, and more or less sculptured ornament. Many cippi bear the inscription S. T. T. L. (''Sit tibi terra levis'', May the earth be light to thee); but many other forms of inscription appear. Cippi were also used to display decrees of the senate and other public notices.}}\n\n'''2.''' In ''Rom. milit. hist.'', a palisade for military",
+   "c1s3": "purposes.\n\n'''circ''' (sėrk), ''n.'' [< L. ''circus'', a circle: see ''circus'', ''cirque''.] A prehistoric stone circle.\n{{smaller block|''Circs'' of the same sort are still to be seen in Cornwall.\n{{right|''T. Warton'', Hist. Eng. Poetry, I. i.}}}}\n\n'''circ.''' An abbreviation of ''circa''.\n\n'''circa''' (sėr′kä̤), ''adv.'' [L., adv. and prep., about, around, equiv. to ''circum'', about: see ''circum-''.] About; at or near a date given, when the exact time is not known: as, ''circa'' {{sc|a. d.}} 500. Abbreviated ''circ.'', ''ca.'', or ''c.''\n\n'''Circæan''', ''a.'' See ''Circean.''\n\n'''Circaëtus''' (sėr-kā′e-tus), ''n.'' [NL. (Vieillot, 1816), < Gr. κίρκος, a kind of hawk flying in circles (see ''circus''), + ἀετός, an eagle.] A genus of small eagles or large hawks with the tarsi partly feathered, the nostrils oval and perpendicular, the head crested with lanceolate feathers, and the wing more than half as long again as the tail. The type is ''C. gallicus'', a European species, otherwise known as ''Aquila brachydactyla.''\n\n'''circar''', ''n.'' See ''sircar''.\n\n'''Circassian''' (sėr-kash′ia̤n), ''a.'' and ''n.'' [= F. ''Circassien'', < ''Circassia'', a Latinized form (F. ''Circassie'') of the Russian name ''Zemlya Cherkesovŭ'', lit. the land of the Circassians: ''zemlya'', land; ''Cherkesovŭ'', gen. pl. of ''Cherkesŭ'', a Circassian, > G. ''Tscherkesse'', a Circassian, ''Tscherkessien'', Circassia, E. also ''Cherkesses'', pl. The Circassians call",
+   "c1s4": "",
+   "c2s1": "themselves ''Adighe''.] '''I.''' ''a.'' Pertaining to or inhabiting Circassia, a district of Russia (until 1864 an independent territory) situated on the northern slope of the Caucasus, and bordering on the Black Sea.\n\n'''II.''' ''n.'' '''1.''' A native or an inhabitant of Circassia; specifically, one of the native race of Circassia, distinguished for the fine physical formation of its members, especially its women. —'''2.''' [''l. c.''] Same as ''circassienne''.\n\n'''circassienne''' (sėr-kas-i-en′), ''n.'' [F., fem. (sc. ''étoffe'' = E. ''stuff'') of ''Circassien'': see ''Circassian''. But the name is arbitrarily given.] A variety of light cashmere made of silk and mohair.\n\n'''Circe''' (sėr′sē), ''n.'' [A NL. use of L. ''Circe'', < Gr. Κίρκη, Circe, a sorceress. See ''Circean''.] '''1.''' In ''ornith.'', a genus of humming-birds, the type of which is ''C. latirostris'' of Mexico. ''J. Gould'', 1861.—'''2.''' In ''conch.'', a genus of siphonate bivalves, of the family ''Cyprinidæ'', containing such species as ''C. corrugata''. ''Schumacher'', 1817.—'''3.''' A genus of ''Trachymedusæ'': synonymous with ''Trachynema'' (which see).—{{smaller|'''Circe’s cup.''' See ''cup''.}}\n[[FIGURE]]\n{{c|{{smaller|''Circe corrugata.''}}}}\n\n'''Circeadæ''', ''n. pl.'' See ''Circeidæ''.\n\n'''Circean, Circæan''' (sėr-sē′an), ''a.'' [< L. ''Circæus'', < Gr. Κιρκαῖος, pertaining to Circe, < Κίρκη, L. ''Circe'': see def.] Pertaining to Circe, in Greek",
+   "c2s2": "mythology a beautiful sorceress, who is represented by Homer as having converted the companions of Ulysses into swine by means of an enchanted beverage; hence, fascinating but brutifying; infatuating and depraving: as, a ''Circean'' draught.\n\n{{smaller block|Many sober English men not sufficiently awake to consider this, like men inchanted with the ''Circæan'' cup of servitude, will not be held back from running thir heads into the Yoke of Bondage. {{right|''Milton'', Eikonoklastes, xiii.}}}}\n\n'''Circeidæ, Circeadæ''' (sėr-sē′i-dē, -a̤-dē), ''n. pl.'' [NL., prop. *''Circidæ'', < ''Circe'', 3, + ''-idæ'', ''-adæ''.] A family of ''Trachymedusæ'', represented by and taking name from the genus ''Circe''. See ''Trachynemidæ''.\n\n'''circensial''' (sėr-sen′shi̤al), ''a.'' Same as ''circensian''.\n\n'''circensian''' (sėr-sen′shi̤an), ''a.'' [< L. ''circenses'' (sc. ''ludi''), games of the circus, pl. of ''circensis'', a., < ''circus'': see ''circus''.] Pertaining to or taking place in the circus in Rome, where athletic games of various kinds were practised, as chariot-races, running, wrestling, combats, etc. Circensian games took place in connection with the frequent public festivals.\n\n'''Circinæ''' (sėr-sī′nē), ''n. pl.'' [NL., < ''Circus'', 4, + ''-inæ''.] A subfamily of hawks, of the family ''Falconidæ'', the harriers, having an incomplete",
+   "c2s3": "[[FIGURE]]\n{{c|{{smaller|Marsh-hawk, or Harrier (''Circus hudsonius'').}}}}\nfacial disk and large ear-parts, as in some owls, a weak toothless bill, and lengthened wings, tail, and legs: a small group represented by the genus ''Circus'' and its subdivisions, containing 15 or 20 species, of various parts of the world.\n\n'''circinal''' (sėr′si-nal), ''a.'' [< L. ''circinus'' (see ''circinate'', ''v.'') + ''-al''.] '''1.''' In ''bot.'', rolled spirally downward. See ''circinate'', ''a.''—'''2.''' In ''entom.'', rolled spirally backward and inward: applied to the proboscis of a haustellate insect, as a butterfly.\n\n'''circinate†''' (sėr′si-nāt), ''v. t.'' or ''i.'' [< L. ''circinatus'', pp. of ''circinare'', make round, < ''circinus'', < Gr. κίρκινος, a pair of compasses, < κίρκος = L. ''circus'', a circle, ring: see ''circle'', ''circus'', and (ult. < L.",
+   "c2s4": "''circinus'') ''cerne.''] To make a circle (upon) with a pair of compasses. ''Bailey.''",
+   "c3s1": "¶\n'''circinate''' (sėr′si-nāt), ''a.'' [< L. ''circinatus'', pp.: see the verb.] Circular or ring-shaped: as, a ''circinate'' eruption: specifically, in ''bot.'', applied to that mode of vernation or foliation in which the leaf is rolled up on its axis from the apex toward the base, like a shepherd’s crook, as in the fronds of ferns and the leaves of the sundew;\n[[FIGURE]]\n{{c|{{smaller|Circinate.<br>''a'', inflorescence of forget-me-not; ''b'', young fronds of a fern.}}}}\nbut the term is also sometimes used when the coil simply forms a ring.\n{{smaller block|The vernation . . . of the ferns and cycads is ''circinate.''\n{{right|''Lindley'', Introd. to Botany.}}}}\n\n'''circinately''' (sėr′si-nāt-li), ''adv.'' In a circinate manner, form, or arrangement.\n{{smaller block|''Circinately'' or fasciately convolute.\n{{right|''H. C. Wood'', Fresh-water Algæ, p. 40.}}}}",
+   "c3s2": "¶\n'''circination''' (sėr-si-nā′shon), ''n.'' [< L. ''circinatio''(''n''-), circumference, orbit, < ''circinare'', pp. ''circinatus'', make round: see ''circinate'', ''v.''] '''1.''' The state of being circinate.—'''2†.''' A circling or turning round. ''Bailey.''\n\n'''circingle†''', ''n.'' A misspelling of ''surcingle''.\n\n'''Circinus''' (sėr′si-nus), ''n.'' [NL., < L. ''circinus'', a pair of compasses: see ''circinate'', ''v.''] The Compasses, a small southern constellation made by Lacaille in 1752.\n\n'''circle''' (sėr′kl), ''n.'' [The spelling with ''i'' is due to mod. imitation of the Latin; < ME. ''cercle'', ''sercle'', < OF. ''cercle'', F. ''cercle'' = Pr. ''cercle'', ''sercle'' = Sp. ''círculo'' = Pg. ''circulo'' = It. ''circolo'', also ''cerchio'', = AS. ''circul'', ''circol'' = D. Sw. Dan. ''cirkel'' = OHG. ''zirkil'', MHG. G. ''zirkel'', < L. ''circulus'', a circle (in nearly all senses), dim. of ''circus'' = Gr. κίρκος, usually κρίκος, a circle, a ring (perhaps = AS. ''hring'', E. ''ring''<sup>1</sup>, q. v.): see ''circus''.] '''1.''' In ''elementary geom.'', a plane figure whose periphery is everywhere equally distant from a point within it, the center; in ''modern geom.'', the periphery of such a figure; a circumference.—'''2.''' A circular formation or arrangement; a circlet; a ring: as, a ''circle'' of stones or of lights.\n{{smaller block|On hir heed she hadde a ''cercle'' of goolde bright shynynge.\n{{right|''Merlin'' (E. E. T. S.), iii. 430.}}}}\n'''3.''' A round body; a sphere; an orb.\n{{smaller block|It is he that sitteth upon the ''circle'' of the earth.\n{{right|Isa. xl. 22.}}}}\n'''4†.''' Circuit; course.\n{{smaller block|<poem>The sun in his ''sercle'' sette vpo lofte;\nAll clerit the course, clensit the aire.</poem>\n{{right|''Destruction of Troy'' (E. E. T. S.), l. 7633.}}}}",
+   "c3s3": "{{smaller block|I went my winter ''circle'' thro’ my district, Rochester & other places. {{right|''Evelyn'', Diary, Nov. 14, 1666.}}}}\n'''5.''' Compass; inclosure.\n{{smaller block|In the ''circle'' of this forest. {{right|''Shak.'', As you Like it, v. 4.}}}}\n{{smaller block|Certainly there is no happiness within this ''circle'' of flesh. {{right|''Sir T. Browne'', Religio Medici, i. 44.}}}}\n'''6.''' Something conceived as analogous to a circle; specifically, a number of persons intimately related to a central interest, person, or event; hence, a number of persons associated by any tie; a coterie; a set: as, a ''circle'' of ideas; to move in the higher ''circles'' of society; the ''circles'' of fashion; the family ''circle''.\n{{smaller block|As his name gradually became known the ''circle'' of his acquaintance widened. {{right|''Macaulay.''}}}}\n{{smaller block|In private ''circles'', indeed, he [Sunderland] was in the habit of talking with profane contempt of the most sacred things. {{right|''Macaulay'', Hist. Eng., vi.}}}}\n'''7.''' A series ending where it begins, and perpetually repeated.\n{{smaller block|<poem>Thus in a ''circle'' runs the peasant’s pain,\nAnd the year rolls within itself again.</poem>\n{{right|''Dryden'', tr. of Virgil’s Georgics, ii. 556.}}}}\n'''8.''' A complete system, involving several subordinate divisions: as, the ''circle'' of the sciences.\n{{smaller block|When he has gone thus far, he has shown you the whole ''circle'' of his accomplishments. {{right|''Addison'', The Man of the Town.}}}}\n'''9.''' Circumlocution; indirect form of speech. [Rare.]\n{{smaller block|<poem>Has he given the lye\nIn ''circle'' or oblique, or semi-circle,\nOr direct parallel? You must challenge him.</poem>\n{{right|''Fletcher (and another)'', Queen of Corinth, iv. 1.}}}}",
+   "c3s4": "'''10.''' In ''logic'', an inconclusive form of argument, in which two or more unproved statements, or their equivalents, are used to prove each other: often called a ''vicious circle'', or ''argument in a''"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0138 c1f1.png",
+   "c2f1": "century v02 p0138 c2f1.png",
+   "c2f2": "century v02 p0138 c2f2.png",
+   "c3f1": "century v02 p0138 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     222,
+     1541,
+     586,
+     2145
+    ],
+    "caption": [
+     239,
+     2158,
+     567,
+     2200
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     232,
+     1519,
+     607,
+     2158
+    ]
+   },
+   {
+    "box": [
+     1384,
+     793,
+     1676,
+     1130
+    ],
+    "caption": [
+     1441,
+     1134,
+     1622,
+     1155
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     1384,
+     787,
+     1690,
+     1139
+    ]
+   },
+   {
+    "box": [
+     1987,
+     284,
+     2421,
+     680
+    ],
+    "caption": [
+     1983,
+     689,
+     2423,
+     760
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1968,
+     273,
+     2426,
+     690
+    ]
+   },
+   {
+    "box": [
+     1024,
+     2170,
+     1614,
+     2674
+    ],
+    "caption": [
+     1084,
+     2702,
+     1538,
+     2728
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     1070,
+     2158,
+     1644,
+     2686
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ],
+   "2": [
+    2,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 9224,
+    "output_tokens": 309,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12014,
+    "output_tokens": 7475,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "left",
+   "c2f1": "right",
+   "c3f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|cipherer|1006|circle}}</noinclude>{{nop}}'''cipherer''' (sī′fėr-ėr), ''n.'' '''1.''' One who ciphers; one who performs arithmetical processes.—'''2.''' One skilled in writing in cipher.\n\n{{smaller block|The Chancellor sallied forth with his Sovereign to do the diplomatic work of the campaign at the head of a devoted band of privy-councillors, secretaries, ''cipherers'', newspaper-hacks, couriers, and cooks. {{right|''Lowe'', Bismarck, I. 526.}}}}\n\n'''cipherhood''' (sī′fėr-hu̇d), ''n.''   [< ''cipher'' + ''-hood.'']   The state of being a cipher; insignificance; nothingness. [Rare.]\n\n{{smaller block|Therefore God, to confute him and bring him to his native ''cipherhood'', threatened to bring a sword against him. {{right|''Goodwin'', Works, V. 443.}}}}\n\n'''ciphering''' (sī′fėr-ing), ''n.''   [Verbal n. of ''cipher'', ''v.'']   '''1.''' The act of using figures, as in arithmetic.—'''2.''' The sounding of an organ-pipe, in consequence of some mechanical derangement or misadjustment, independently of the action of the player.\n\n'''ciphering-book''' (sī′fėr-ing-bu̇k), ''n.'' A book in which to solve arithmetical problems or enter them when worked.\n\n'''ciphering-slate''' (sī′fėr-ing-slāt), ''n.'' A slate on which to work arithmetical problems.\n\n'''cipher-key''' (sī′fėr-kē), ''n.'' A key to a system of writing in cipher.\n\n'''cipher-tunnel''' (sī′fėr-tun″el), ''n.'' A mock chimney; a chimney built merely for outward show.\n\n{{smaller block|The device of ''cypher-tunnels'' or mock chimneys merely for uniformity of building. {{right|''Fuller'', Ch. Hist., V. iii. 46.}}}}\n\n'''ciphus''', ''n.'' See ''scyphus.''\n\n'''cipolin''' (sip′ọ-lin), ''n.''   [= F. ''cipolin'', < It. ''cipollino'', a granular limestone (so called from its being veined or stratified like an onion), < ''cipolla'''', an onion: see ''cibol''.]   Same as ''cipollino''.\n\n'''cipollino''' (sip-ọ-lē′nō; It. pron. chē-pōl-lē′nọ̄), ''n.''   [It.: see ''cipolin''.]   In ''geol.'', a granular limestone containing mica.—{{smaller|'''Italian cipollino,''' marble or gypsum having a thinly laminated and concretionary structure, resembling that of the onion.}}\n\n'''cippus''' (sip′us), ''n.''; pl. ''cippi'' (-ī).   [L. (>F. ''cippe''), also ''cipus'', a stake, post, pillar, perhaps akin {{img float|file=century v02 p0138 c1f1.png|width=148px|align=left|cap={{smaller|Roman Funeral Cippus, British Museum.}}}} to ''scipio'', a staff, and that prob. to Gr. σκῆπτρον, a scepter: see ''scepter''.]   '''1.''' In ''Rom. antiq.'', a post or pillar, or even a large stake, of wood or stone, used for forming a palisade (for which purpose tree-trunks stripped of their branches were commonly used), or as a mark or monument; specifically, such a monument marking a grave or a sacred place. {{smaller|The cippus was either cylindrical or square, and sometimes had a base and a capital, and more or less sculptured ornament. Many cippi bear the inscription S. T. T. L. (''Sit tibi terra levis'', May the earth be light to thee); but many other forms of inscription appear. Cippi were also used to display decrees of the senate and other public notices.}}\n\n'''2.''' In ''Rom. milit. hist.'', a palisade for military purposes.\n\n'''circ''' (sėrk), ''n.''   [< L. ''circus'', a circle: see ''circus'', ''cirque''.]   A prehistoric stone circle.\n{{smaller block|''Circs'' of the same sort are still to be seen in Cornwall.\n{{right|''T. Warton'', Hist. Eng. Poetry, I. i.}}}}\n\n'''circ.''' An abbreviation of ''circa''.\n\n'''circa''' (sėr′kä̤), ''adv.''   [L., adv. and prep., about, around, equiv. to ''circum'', about: see ''circum-''.]   About; at or near a date given, when the exact time is not known: as, ''circa'' {{sc|a. d.}} 500. Abbreviated ''circ.'', ''ca.'', or ''c.''\n\n'''Circæan''', ''a.'' See ''Circean.''\n\n'''Circaëtus''' (sėr-kā′e-tus), ''n.''   [NL. (Vieillot, 1816), < Gr. κίρκος, a kind of hawk flying in circles (see ''circus''), + ἀετός, an eagle.]   A genus of small eagles or large hawks with the tarsi partly feathered, the nostrils oval and perpendicular, the head crested with lanceolate feathers, and the wing more than half as long again as the tail. The type is ''C. gallicus'', a European species, otherwise known as ''Aquila brachydactyla.''\n\n'''circar''', ''n.'' See ''sircar''.\n\n'''Circassian''' (sėr-kash′ia̤n), ''a.'' and ''n.''   [= F. ''Circassien'', < ''Circassia'', a Latinized form (F. ''Circassie'') of the Russian name ''Zemlya Cherkesovŭ'', lit. the land of the Circassians: ''zemlya'', land; ''Cherkesovŭ'', gen. pl. of ''Cherkesŭ'', a Circassian, > G. ''Tscherkesse'', a Circassian, ''Tscherkessien'', Circassia, E. also ''Cherkesses'', pl. The Circassians call themselves ''Adighe''.]   '''I.''' ''a.'' Pertaining to or inhabiting Circassia, a district of Russia (until 1864 an independent territory) situated on the northern slope of the Caucasus, and bordering on the Black Sea.\n\n'''II.''' ''n.'' '''1.''' A native or an inhabitant of Circassia; specifically, one of the native race of Circassia, distinguished for the fine physical formation of its members, especially its women. —'''2.''' [''l. c.''] Same as ''circassienne''.\n\n'''circassienne''' (sėr-kas-i-en′), ''n.''   [F., fem. (sc. ''étoffe'' = E. ''stuff'') of ''Circassien'': see ''Circassian''. But the name is arbitrarily given.]   A variety of light cashmere made of silk and mohair.\n\n'''Circe''' (sėr′sē), ''n.''   [A NL. use of L. ''Circe'', < Gr. Κίρκη, Circe, a sorceress. See ''Circean''.]   '''1.''' In ''ornith.'', a genus of humming-birds, the type of which is ''C. latirostris'' of Mexico.   ''J. Gould'', 1861.—'''2.''' In ''conch.'', a genus of siphonate bivalves, of the family ''Cyprinidæ'', containing such species as ''C. corrugata''.   ''Schumacher'', 1817.—'''3.''' A genus of ''Trachymedusæ'': synonymous with ''Trachynema'' (which see).—{{smaller|'''Circe’s cup.''' See ''cup''.}} {{img float|file=century v02 p0138 c2f1.png|width=121px|align=right|cap={{smaller|''Circe corrugata.''}}}}\n\n'''Circeadæ''', ''n. pl.'' See ''Circeidæ''.\n\n'''Circean, Circæan''' (sėr-sē′an), ''a.''   [< L. ''Circæus'', < Gr. Κιρκαῖος, pertaining to Circe, < Κίρκη, L. ''Circe'': see def.]   Pertaining to Circe, in Greek mythology a beautiful sorceress, who is represented by Homer as having converted the companions of Ulysses into swine by means of an enchanted beverage; hence, fascinating but brutifying; infatuating and depraving: as, a ''Circean'' draught.\n\n{{smaller block|Many sober English men not sufficiently awake to consider this, like men inchanted with the ''Circæan'' cup of servitude, will not be held back from running thir heads into the Yoke of Bondage. {{right|''Milton'', Eikonoklastes, xiii.}}}}\n\n'''Circeidæ, Circeadæ''' (sėr-sē′i-dē, -a̤-dē), ''n. pl.''   [NL., prop. *''Circidæ'', < ''Circe'', 3, + ''-idæ'', ''-adæ''.]   A family of ''Trachymedusæ'', represented by and taking name from the genus ''Circe''. See ''Trachynemidæ''.\n\n'''circensial''' (sėr-sen′shi̤al), ''a.'' Same as ''circensian''.\n\n'''circensian''' (sėr-sen′shi̤an), ''a.''   [< L. ''circenses'' (sc. ''ludi''), games of the circus, pl. of ''circensis'', a., < ''circus'': see ''circus''.]   Pertaining to or taking place in the circus in Rome, where athletic games of various kinds were practised, as chariot-races, running, wrestling, combats, etc. Circensian games took place in connection with the frequent public festivals.\n\n'''Circinæ''' (sėr-sī′nē), ''n. pl.''   [NL., < ''Circus'', 4, + ''-inæ''.]   A subfamily of hawks, of the family ''Falconidæ'', the harriers, having an incomplete facial disk and large ear-parts, as in some owls, a weak toothless bill, and lengthened wings, tail, and legs: a small group represented by the genus ''Circus'' and its subdivisions, containing 15 or 20 species, of various parts of the world.\n\n[[File:century v02 p0138 c2f2.png|center|234px]]\n{{c|{{smaller|Marsh-hawk, or Harrier (''Circus hudsonius'').}}}}\n\n'''circinal''' (sėr′si-nal), ''a.''   [< L. ''circinus'' (see ''circinate'', ''v.'') + ''-al''.]   '''1.''' In ''bot.'', rolled spirally downward. See ''circinate'', ''a.''—'''2.''' In ''entom.'', rolled spirally backward and inward: applied to the proboscis of a haustellate insect, as a butterfly.\n\n'''circinate†''' (sėr′si-nāt), ''v. t.'' or ''i.''   [< L. ''circinatus'', pp. of ''circinare'', make round, < ''circinus'', < Gr. κίρκινος, a pair of compasses, < κίρκος = L. ''circus'', a circle, ring: see ''circle'', ''circus'', and (ult. < L. ''circinus'') ''cerne.'']   To make a circle (upon) with a pair of compasses.   ''Bailey.''\n\n'''circinate''' (sėr′si-nāt), ''a.''   [< L. ''circinatus'', pp.: see the verb.]   Circular or ring-shaped: as, a ''circinate'' eruption: specifically, in ''bot.'', applied to that mode of vernation or foliation in which the leaf is rolled up on its axis from the apex toward the base, like a shepherd’s crook, as in the fronds of ferns and the leaves of the sundew; {{img float|file=century v02 p0138 c3f1.png|width=175px|align=right|cap={{smaller|Circinate. ''a'', inflorescence of forget-me-not; ''b'', young fronds of a fern.}}}} but the term is also sometimes used when the coil simply forms a ring.\n{{smaller block|The vernation . . . of the ferns and cycads is ''circinate.''\n{{right|''Lindley'', Introd. to Botany.}}}}\n\n'''circinately''' (sėr′si-nāt-li), ''adv.'' In a circinate manner, form, or arrangement.\n{{smaller block|''Circinately'' or fasciately convolute.\n{{right|''H. C. Wood'', Fresh-water Algæ, p. 40.}}}}\n\n'''circination''' (sėr-si-nā′shon), ''n.''   [< L. ''circinatio''(''n''-), circumference, orbit, < ''circinare'', pp. ''circinatus'', make round: see ''circinate'', ''v.'']   '''1.''' The state of being circinate.—'''2†.''' A circling or turning round.   ''Bailey.''\n\n'''circingle†''', ''n.'' A misspelling of ''surcingle''.\n\n'''Circinus''' (sėr′si-nus), ''n.''   [NL., < L. ''circinus'', a pair of compasses: see ''circinate'', ''v.'']   The Compasses, a small southern constellation made by Lacaille in 1752.\n\n'''circle''' (sėr′kl), ''n.''   [The spelling with ''i'' is due to mod. imitation of the Latin; < ME. ''cercle'', ''sercle'', < OF. ''cercle'', F. ''cercle'' = Pr. ''cercle'', ''sercle'' = Sp. ''círculo'' = Pg. ''circulo'' = It. ''circolo'', also ''cerchio'', = AS. ''circul'', ''circol'' = D. Sw. Dan. ''cirkel'' = OHG. ''zirkil'', MHG. G. ''zirkel'', < L. ''circulus'', a circle (in nearly all senses), dim. of ''circus'' = Gr. κίρκος, usually κρίκος, a circle, a ring (perhaps = AS. ''hring'', E. ''ring''<sup>1</sup>, q. v.): see ''circus''.]   '''1.''' In ''elementary geom.'', a plane figure whose periphery is everywhere equally distant from a point within it, the center; in ''modern geom.'', the periphery of such a figure; a circumference.—'''2.''' A circular formation or arrangement; a circlet; a ring: as, a ''circle'' of stones or of lights.\n{{smaller block|On hir heed she hadde a ''cercle'' of goolde bright shynynge.\n{{right|''Merlin'' (E. E. T. S.), iii. 430.}}}}\n'''3.''' A round body; a sphere; an orb.\n{{smaller block|It is he that sitteth upon the ''circle'' of the earth.\n{{right|Isa. xl. 22.}}}}\n'''4†.''' Circuit; course.\n{{smaller block|<poem>The sun in his ''sercle'' sette vpo lofte;\nAll clerit the course, clensit the aire.</poem>\n{{right|''Destruction of Troy'' (E. E. T. S.), l. 7633.}}}}\n{{smaller block|I went my winter ''circle'' thro’ my district, Rochester & other places. {{right|''Evelyn'', Diary, Nov. 14, 1666.}}}}\n'''5.''' Compass; inclosure.\n{{smaller block|In the ''circle'' of this forest. {{right|''Shak.'', As you Like it, v. 4.}}}}\n{{smaller block|Certainly there is no happiness within this ''circle'' of flesh. {{right|''Sir T. Browne'', Religio Medici, i. 44.}}}}\n'''6.''' Something conceived as analogous to a circle; specifically, a number of persons intimately related to a central interest, person, or event; hence, a number of persons associated by any tie; a coterie; a set: as, a ''circle'' of ideas; to move in the higher ''circles'' of society; the ''circles'' of fashion; the family ''circle''.\n{{smaller block|As his name gradually became known the ''circle'' of his acquaintance widened. {{right|''Macaulay.''}}}}\n{{smaller block|In private ''circles'', indeed, he [Sunderland] was in the habit of talking with profane contempt of the most sacred things. {{right|''Macaulay'', Hist. Eng., vi.}}}}\n'''7.''' A series ending where it begins, and perpetually repeated.\n{{smaller block|<poem>Thus in a ''circle'' runs the peasant’s pain,\nAnd the year rolls within itself again.</poem>\n{{right|''Dryden'', tr. of Virgil’s Georgics, ii. 556.}}}}\n'''8.''' A complete system, involving several subordinate divisions: as, the ''circle'' of the sciences.\n{{smaller block|When he has gone thus far, he has shown you the whole ''circle'' of his accomplishments. {{right|''Addison'', The Man of the Town.}}}}\n'''9.''' Circumlocution; indirect form of speech. [Rare.]\n{{smaller block|<poem>Has he given the lye\nIn ''circle'' or oblique, or semi-circle,\nOr direct parallel? You must challenge him.</poem>\n{{right|''Fletcher (and another)'', Queen of Corinth, iv. 1.}}}} '''10.''' In ''logic'', an inconclusive form of argument, in which two or more unproved statements, or their equivalents, are used to prove each other: often called a ''vicious circle'', or ''argument in a''<noinclude><references/></noinclude>"
+}

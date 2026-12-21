@@ -1,0 +1,249 @@
+{
+ "volume": 2,
+ "page_number": 179,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n178.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n178.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 940,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2547,
+     174
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     174,
+     853,
+     664
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     664,
+     853,
+     2034
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     438,
+     668,
+     852,
+     1182
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2034,
+     853,
+     3131
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3131,
+     853,
+     3287
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     853,
+     168,
+     1611,
+     971
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     853,
+     971,
+     1611,
+     1717
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     853,
+     1717,
+     1611,
+     2684
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     853,
+     2684,
+     1611,
+     3287
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     161,
+     2547,
+     1223
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     1223,
+     2547,
+     1832
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     1832,
+     2547,
+     2835
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1611,
+     2835,
+     2547,
+     3287
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|clinant|1047|clinkumbell}}",
+   "c1s1": "¶\n'''clinant''' (klī′na̤nt), ''a.'' [< L. *''clinan(t-)s'', ppr. (cf. ''clinatus'', pp.) of *''clinare'', lean, incline: see ''cline.''] In ''math.'', relating to angles considered as differences or remainders.\n\n'''clinanthium''' (kli-nan′thi-um), ''n.''; pl. ''clinanthia'' (-ä). [NL., < Gr. κλίνη, a bed (< κλίνειν, slope: see ''cline''), + ἄνθος, a flower: see ''anther.''] In ''bot.'', the receptacle of a composite plant. Also called ''cœnanthium.''\n\n'''clinch,''' ''v.'' and ''n.'' See ''clench.''\n\n'''clinch-built''' (klinch′bilt), ''a.'' Same as ''clincher-built.''\n\n'''clincher,''' ''n.'' See ''clencher.''\n\n'''clincher-built, clinker-built''' (klin′chėr-, kling′kėr-bilt), ''a.'' [The form ''clinker-'', as also",
+   "c1s2": "[[FIGURE]]\n{{c|{{smaller|(Paasch’s “From Keel to Truck.”)}}}}\nin ''clinker-work'', after D., G., or Dan.; cf. Dan. ''klinkbygget'', or ''bygget paa klink'', clincher-built (''bygget'', pp. of ''bygge'', built: see ''big''<sup>2</sup>).] Made of pieces, as boards or plates of metal, which overlap one another: as, ''clincher-built'' boats. {{smaller|In woodwork the upper edge of each strake or plank is overlapped by the lower edge of the one above, and these are secured to one another by nails driven through the laps or bands. In metal-work plates of metal are lapped in the same manner and riveted. Also ''clinch-built.''}}\n\n'''clincher-plating, clinker-plating''' (klin′chėr-, kling′kėr-plā″ting), ''n.'' Plates of metal used in clincher-built structures.\n\n'''clincher-work, clinker-work''' (klin′chėr-, kling′kėr-wėrk), ''n.'' [Cf. D. ''klinkwerk'' = G. ''klinkerwerk'' (= Sw. ''klink''), clincher-work.] In ''ship-building'', ''boiler-making'', etc., work which is clincher-built: opposed to ''carvel-work.'' See ''clincher-built.'' Also called ''lap-jointed work.''\n\n'''cline†''', ''v. i.'' [ME. ''clinen'', ''clynen'', < OF. ''cliner'' = Pr. ''clinar'' = OIt. ''clinare'' (usually in comp.: It. ''inclinare'' = OF. ''encliner'', > ME. ''enclinen'' (of which ''clinen'' is rather a clipped form), mod. E. ''encline'', ''incline'', q. v.), < L. *''clinare'', lean, incline (in pp. ''clinatus'' and in comp. ''inclinare'', etc.), = Gr. κλίνειν, lean, slope, bend, incline, recline, decline, = AS. ''hlinian'', E. ''lean'': see ''lean''<sup>1</sup>. Hence ult. (from L.) ''decline'', ''encline'', ''incline'', ''recline'', ''clivous'', ''acclivous'', ''acclivity'', ''declivity'', ''proclivity'', etc., (from Gr.) ''clinic'', ''enclitic'', ''proclitic'', etc.] To incline; bend or bow down.\n{{smaller block|With alle mekenes I ''clyne'' to this acorde,<br>Bowynge down my face.\n{{right|''Coventry Mysteries'', p. 114.}}}}",
+   "c1s3": "{{smaller block|''Clynyn'' or declynen, declino. ''Clyne'' or bowe down, declino, inclino.\n{{right|''Prompt. Parv.'', p. 82.}}}}\n\n'''cling''' (kling), ''v.''; pret. and pp. ''clung'', ppr. ''clinging''. [< (1) ME. ''clingen'' (pret. ''clang'', pl. *''clungen'', ''clonge'', pp. ''clungen'', ''clongen''), adhere closely, also shrink, shrivel, < AS. ''clingan'' (pret. ''clang'', pl. *''clungon'', pp. ''ge-clungen''), shrink, shrivel, in comp. ''be-clingan'', hold in, surround; (2) mixed with ME. ''clengen'' (pret. ''clenged''), prop. factitive of preceding, = G. ''klingen'', climb, = Dan. ''klynge'', cluster, crowd (''klynge'', a cluster, ''klynge op'', hang up, ''klynge sig op'', clamber up), = Sw. ''klänga'', climb (''klänge'', a tendril); associated in sense, and perhaps ult. in origin (ult. √ *''kli'' ?), with ''climb'', ''clamber'', ''clam''<sup>1</sup>, ''clam''<sup>2</sup>, etc., ''clive''<sup>1</sup>, ''cleave''<sup>1</sup>, etc.: see these words.] '''I.''' ''intrans.'' '''1.''' To adhere closely; be attached; stick: as, a wet garment ''clings'' to the limbs.\n{{smaller block|Ferly [wondrous] fayre watȝ the folde [earth], for the forst [frost] ''clenged''.\n{{right|''Sir Gawayne and the Green Knight'' (E. E. T. S.), l. 1694.}}}}\n{{smaller block|All night long a cloud ''clings'' to the hills.\n{{right|''Tennyson'', Merlin and Vivien.}}}}\n\n'''2.''' To hold fast, especially by the hands or by coiling round or embracing, or, figuratively, by refusing to abandon or give up.\n{{smaller block|As two spent swimmers, that do ''cling'' together.\n{{right|''Shak.'', Macbeth, i. 2.}}}}\n{{smaller block|Two babes of love close ''clinging'' to her waist.\n{{right|''Pope'', Dunciad, ii. 158.}}}}\n{{smaller block|<poem>Ida station’d there\nUnshaken, ''clinging'' to her purpose, firm.</poem>\n{{right|''Tennyson'', Princess, v.}}}}\n\n'''3.''' To rush with violence. [Prov. Eng.]",
+   "c1s4": "{{smaller block|Sir Clegis ''clynges'' in, and clekes [clutches] another.\n{{right|''Morte Arthure'' (E. E. T. S.), l. 1865}}}}\n'''4†.''' To wither; shrivel.\n{{smaller block|In coold clay now schal y ''clinge.''\n{{right|''Hymns to Virgin,'' etc. (E. E. T. S.), p. 85}}}}",
+   "c2s1": "{{smaller block|<poem>Out of this erthe into the erthe,\nThere to ''clinge'' as a clot of clay.</poem>\n{{right|''Hymns to Virgin'', etc. (E. E. T. S.), p. 89.}}}}\n\n'''II.''' ''trans.'' '''1.''' To cause to adhere closely; apply firmly and closely. [Rare.]\n{{smaller block|I ''clung'' my legs as close to his sides as I could. {{right|''Swift.''}}}}\n'''2.''' To consume; waste to leanness; shrivel. [Obsolete or archaic.]\n{{smaller block|<poem>Upon the next tree shalt thou hang alive\nTill famine ''cling'' thee. ''Shak.'', Macbeth, v. 5.</poem>}}\n{{smaller block|<poem>He . . . kept\nThe birds and beasts and famish’d men at bay,\nTill hunger ''clung'' them. ''Byron'', Darkness.</poem>}}\n\n'''cling''' (kling), ''n.'' [< ''cling'', ''v.''] '''1.''' Adherence; attachment; the act of holding fast; embrace. [Rare.]\n{{smaller block|<poem>Fast clasped by th’ arched zodiack of her arms,\nThose closer ''clings'' of love. ''Fletcher'', Poems, p. 254.</poem>}}\n{{smaller block|It is the anchored ''cling'' to solid principles of duty and action, which knows how to swing with the tide, but is never carried away by it — that we demand in public men. {{right|''Lowell'', Study Windows, p. 166.}}}}\n'''2†.''' A bunch; a cluster; an aggregation of several things that cling together.\n{{smaller block|The ''cling'' of big-swoln grapes.\n{{right|''P. Fletcher'', Purple Island, i.}}}}",
+   "c2s2": "¶\n'''clingstone''' (kling′stōn), ''a.'' and ''n.'' '''I.''' ''a.'' Having the pulp adhering firmly to the stone: said of a class of peaches. {{smaller|''Clingstone'' peaches are distinguished from ''freestone'' peaches, the pulp of which separates readily and cleanly from the stone.}}\n\n'''II.''' ''n.'' A peach of this class.\n\n'''clingy''' (kling′i), ''a.'' [< ''cling'' + ''-y''<sup>1</sup>. Cf. ''sticky''.] Apt to cling; adhesive. ''Johnson.'' [Rare.]\n\n'''clinic''' (klin′ik), ''a.'' and ''n.'' [< F. ''clinique'' = Sp. ''clínico'' = Pg. It. ''clinico'', < LL. ''clinicus'', a bed-ridden person, one baptized on a sick-bed, L. a physician, < Gr. κλινικός, pertaining to a bed (ὁ κλινικός, a physician, ἡ κλινική (sc. τέχνη, art), the medical art), < κλίνη, a bed, couch, < κλίνειν, lean, recline: see ''cline''.] '''I.''' ''a.'' Same as ''clinical.''\n\n'''II.''' ''n.'' '''1.''' One confined to bed by sickness. [Rare.]\n{{smaller block|Bring to us a ''clinick'', . . . and we will instantly restore him sound, and in health. ''Killingbeck'', Sermons, p. 131.}}\n\n'''2.''' ''Eccles.'', formerly, one who received baptism on a sick-bed.\n{{smaller block|Suppose the ''clinic'', or death-bed penitent, to be . . . forward in these employments.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 187.}}}}",
+   "c2s3": "¶\n'''3.''' In ''med.'', an examination of a patient by an instructor in the presence of his students, accompanied by remarks on the nature and treatment of the case. Also written ''clinique.''\n\n'''clinical''' (klin′i-kal), ''a.'' [< ''clinic'' + ''-al.''] Pertaining to a sick-bed; pertaining to a clinic.—{{smaller|'''Clinic''' or '''clinical baptism.''' See ''baptism.''—'''Clinical convert,''' one converted on his death-bed.—'''Clinical lecture,''' a discourse delivered by an instructor to students of medicine or surgery, at the bedside or in the presence of patients suffering from the diseases or injuries described, with a view to practical instruction and demonstration.—'''Clinical surgery''' or '''medicine,''' that form of surgical or medical instruction which is imparted to the student at the bedside or in the presence of the patient.}}\n\n'''clinically''' (klin′i-kal-i), ''adv.'' In a clinical manner; by the bedside.\n\n'''clinician''' (kli-nish′an), ''n.'' [< ''clinic'' + ''-ian''; after ''physician, mathematician.''] One who makes a practical study of disease in the persons of those afflicted by it.\n\n'''clinicist''' (klin′i-sist), ''n.'' [< ''clinic'' + ''-ist.''] One who studies diseases at the bedside, and is skilled in the recognition and treatment of them; a clinician.\n\n'''Clinidæ''' (klin′i-dē), ''n. pl.'' [NL., < ''Clinus'' + ''-idæ.''] A family of blennioid fishes, typified by the genus ''Clinus.'' {{smaller|They have a moderately long or oblong body with regular scales, a projecting head, the dorsal fin divided into a long spinous and a short soft portion, and the ventral fins jugular in position and having a spine and two or three rays. The species mainly inhabit tropical and subtropical seas, though several reach the coast}}",
+   "c2s4": "of the United States.\n\n'''clinidium''' (kli-nid′i-um), ''n.''; pl. ''clinidia'' (-ä̤). [NL., < (?) Gr. κλίνειν, incline; cf. Gr. κλινίδιον, dim. of κλίνη, a bed: see ''clinic''. Cf. ''clinode''.] In ''lichenology'', one of the short filaments which, inclosed in a clinosporangium, produce at their summits spore-like bodies called ''clinospores''.\n\n'''clinique''' (kli-nēk′), ''n.'' [F., < LL. ''clinicus'': see ''clinic''.] Same as ''clinic'', 3.\n\n'''clink''' (klingk), ''v.'' [< ME. ''clinken'' (not in AS.) = MD. D. ''klinken'', clink, tinkle, = (with ''ng'' instead of ''nk'') MD. LG. ''klingen'' = OHG. ''chlingan'', MHG. G. ''klingen'' = Dan. ''klinge'', freq. ''klingre'', = Sw. ''klinga'' = Icel. ''klingja'', ring, tinkle, etc.; cf. AS. ''clynian'' (once), ring, as a shield when struck, = OFries. ''klinna'', ring, as a coin. An imitative word, which may be regarded (in E.) as a weakened form of ''clank'': see ''clank'' and ''clang''. In the sense of ‘clench, clinch,’ etc. (see II., 2), ''clink''",
+   "c3s1": "is but a var. of ''clinch'', ''clench'', with which ''clink'' in its orig. sense (def. 1) is closely related: see ''clench'', ''clinch''. Compare ''click''<sup>1</sup>, ''clink'', with ''clack'', ''clank''. As to the imitation, cf. ''chink''<sup>2</sup>, ''tink'', ''tinkle'', ''ring''.] '''I.''' ''intrans.'' '''1.''' To ring or jingle; chink; give forth a sharp metallic sound, or a succession of such sounds, as small metallic or other sonorous bodies in collision.\n{{smaller block|<poem>Many a jewelled sword\n''Clinked'' at the side of knight or lord.</poem>\n{{right|''William Morris'', Earthly Paradise, II. 108.}}}}\n'''2.''' To cause a clinking sound by striking two objects, as glasses, together.\n{{smaller block|So fill up thy can, and ''clink'' with me.\n{{right|''R. H. Stoddard'', In Alsatia.}}}}\n'''3.''' To make a jingle; chime.\n{{smaller block|<poem>And yet I must except the Rhine,\nBecause it ''clinks'' with Caroline. ''Swift.''</poem>}}\n\n'''II.''' ''trans.'' '''1.''' To cause to produce a sharp, ringing sound: as, to ''clink'' glasses in drinking healths.\n{{smaller block|<poem>And I shall ''clinken'' yow so mery a belle,\nThat I shal waken al this companye.</poem>\n{{right|''Chaucer'', Prol. to Shipman’s Tale, l. 24.}}\nBut, while they [the passengers] are at the tables, one may be seen going round among the cars with a lantern and a hammer, intent upon a graver business. He is ''clinking'' the wheels to try if they are sound.\n{{right|''O. W. Holmes'', Old Vol. of Life, pp. 260, 261.}}}}\n'''2.''' To clench; weld; clasp; seize quickly. [Scotch.]\n\n¶\n'''clink''' (klingk), ''n.'' [= MD. ''klincke'', a blow, also a latch, D. ''klink'', a blow, also a latch, rivet, also a clock, = MLG. ''klinke'', ''klenke'', a latch, bolt, =",
+   "c3s2": "MHG. G. ''klinke'', a latch (''klinkbolzen'', a bolt, rivet), = Dan. ''klinke'', a latch, rivet, clinker, = Sw. ''klinka'', a latch, ''klink'', clincher-work; all variously from the verb. In the senses of ‘latch,’ ‘key,’ cf. ''clicket'', < ''click''<sup>1</sup>.] '''1.''' A sharp, ringing sound made by the collision of sonorous (especially metallic) bodies.\n{{smaller block|The ''clynke'' & the clamour claterit in the aire.\n{{right|''Destruction of Troy'' (E. E. T. S.), l. 5853.}}\nThe ''clink'' and fall of swords. {{right|''Shak.'', Othello, ii. 3.}}\nThere is no rustle of silks, no waving of plumes, no ''clink'' of golden spurs. ''Lowell'', Among my Books, 1st ser., p. 229.}}\n'''2.''' A smart stroke. [Scotch.]\n{{smaller block|Ane got a ''clink'' on the head. {{right|''Old Ballad.''}}}}\n'''3.''' Money; chink: as, “needfu’ ''clink'',” ''Burns.'' [Scotch.]—'''4†.''' A latch.\n{{smaller block|<poem>Tho, creeping close behind the Wickets ''clink'',\nPrevelie he peeped out through a chinck.</poem>\n{{right|''Spenser'', Shep. Cal., May.}}}}",
+   "c3s3": "'''5†.''' A key. ''Coles'', 1717.—'''6.''' ''pl.'' Long iron nails. [Prov. Eng.]\n\n¶\n'''clinkant†''', ''a.'' See ''clinquant.''\n\n'''clinker''' (kling′kėr), ''n.'' [< ''clink'' + ''-er''<sup>1</sup>. In the sense of ‘vitrified brick,’ etc., also spelled ''klinker'', being = G. ''klinker'', < D. ''klinker'', a vitrified brick, also a sounder, a vowel, MD. ''klinckaerd'' (> Sw. ''klinkert''), a vitrified brick, also (= MLG. ''klinkart'', ''klinkert'') a certain gold coin; cf. Dan. ''klinke'', a clinker: see ''clink'', ''n.''] '''1.''' That which clinks. Specifically—'''2.''' A metal-heeled shoe used in dancing jigs.—'''3.''' The partly melted and agglutinated residuum of the combustion of coal which has a fusible ash.—'''4.''' A partially vitrified brick or mass of bricks.—'''5.''' A kind of hard Dutch or Flemish brick, used for paving yards and stables.—'''6.''' Vitrified or burnt matter thrown up by a volcano.—'''7.''' A scale of black oxid of iron, formed when iron is heated to redness in the open air.—'''8.''' A deep impression of a horse’s or cow’s foot; a small puddle so formed. ''Grose.'' [Prov. Eng.]\n\n'''clinker''' (kling′kėr), ''v. i.'' [< ''clinker'', ''n.''] To form clinker; become incrusted with clinker.\n{{smaller block|They [boiler-grates] will not ''clinker'' up.\n{{right|''Fibre and Fabric'', V. 17.}}}}\n\n'''clinker-bar''' (kling′kėr-bär), ''n.'' In steam-boilers, a bar fixed across the top of the ash-pit for supporting the rods used for clearing the fire-bars.\n\n'''clinker-built, clinker-plating''', etc. See ''clinch-''",
+   "c3s4": "''er-built'', etc.\n\n'''clinking''' (kling′king), ''n.'' [< ''clink'' + ''-ing''<sup>1</sup>.] Crackling: a term used by file-makers.\n\n'''clink-shell''' (klingk′shel), ''n.'' A shell of the genus ''Anomia'' or family ''Anomiidæ:'' so called because when strung or shuffled together they make a clinking sound.\n\n'''clinkstone''' (klingk′stōn), ''n.'' [< ''clink'' + ''stone;'' from its sonorousness.] Same as ''phonolite.''\n\n'''clinkumbell''' (kling′kum-bel), ''n.'' [Sc., < ''clink'' + ''-um'', an unmeaning syllable, + ''bell''<sup>1</sup>.] One who rings a bell; a bellman.\n{{smaller block|<poem>Now ''Clinkumbell'', wi’ rattlin’ tow [rope],\nBegins to jow and croon. {{right|''Burns'', Holy Fair.}}</poem>}}"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0179 c1f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     450,
+     680,
+     840,
+     1170
+    ],
+    "caption": [
+     460,
+     1177,
+     829,
+     1201
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     445,
+     678,
+     884,
+     1165
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 4437,
+    "output_tokens": 232,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 11476,
+    "output_tokens": 10610,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|clinant|1047|clinkumbell}}</noinclude>{{nop}}'''clinant''' (klī′na̤nt), ''a.''   [< L. *''clinan(t-)s'', ppr. (cf. ''clinatus'', pp.) of *''clinare'', lean, incline: see ''cline.'']   In ''math.'', relating to angles considered as differences or remainders.\n\n'''clinanthium''' (kli-nan′thi-um), ''n.''; pl. ''clinanthia'' (-ä).   [NL., < Gr. κλίνη, a bed (< κλίνειν, slope: see ''cline''), + ἄνθος, a flower: see ''anther.'']   In ''bot.'', the receptacle of a composite plant. Also called ''cœnanthium.''\n\n'''clinch,''' ''v.'' and ''n.'' See ''clench.''\n\n'''clinch-built''' (klinch′bilt), ''a.'' Same as ''clincher-built.''\n\n'''clincher,''' ''n.'' See ''clencher.''\n\n'''clincher-built, clinker-built''' (klin′chėr-, kling′kėr-bilt), ''a.''   [The form ''clinker-'', as also {{img float|file=century v02 p0179 c1f1.png|width=159px|align=right|cap={{smaller|(Paasch’s “From Keel to Truck.”)}}}} in ''clinker-work'', after D., G., or Dan.; cf. Dan. ''klinkbygget'', or ''bygget paa klink'', clincher-built (''bygget'', pp. of ''bygge'', built: see ''big''<sup>2</sup>).]   Made of pieces, as boards or plates of metal, which overlap one another: as, ''clincher-built'' boats. {{smaller|In woodwork the upper edge of each strake or plank is overlapped by the lower edge of the one above, and these are secured to one another by nails driven through the laps or bands. In metal-work plates of metal are lapped in the same manner and riveted. Also ''clinch-built.''}}\n\n'''clincher-plating, clinker-plating''' (klin′chėr-, kling′kėr-plā″ting), ''n.'' Plates of metal used in clincher-built structures.\n\n'''clincher-work, clinker-work''' (klin′chėr-, kling′kėr-wėrk), ''n.''   [Cf. D. ''klinkwerk'' = G. ''klinkerwerk'' (= Sw. ''klink''), clincher-work.]   In ''ship-building'', ''boiler-making'', etc., work which is clincher-built: opposed to ''carvel-work.'' See ''clincher-built.'' Also called ''lap-jointed work.''\n\n'''cline†''', ''v. i.''   [ME. ''clinen'', ''clynen'', < OF. ''cliner'' = Pr. ''clinar'' = OIt. ''clinare'' (usually in comp.: It. ''inclinare'' = OF. ''encliner'', > ME. ''enclinen'' (of which ''clinen'' is rather a clipped form), mod. E. ''encline'', ''incline'', q. v.), < L. *''clinare'', lean, incline (in pp. ''clinatus'' and in comp. ''inclinare'', etc.), = Gr. κλίνειν, lean, slope, bend, incline, recline, decline, = AS. ''hlinian'', E. ''lean'': see ''lean''<sup>1</sup>. Hence ult. (from L.) ''decline'', ''encline'', ''incline'', ''recline'', ''clivous'', ''acclivous'', ''acclivity'', ''declivity'', ''proclivity'', etc., (from Gr.) ''clinic'', ''enclitic'', ''proclitic'', etc.]   To incline; bend or bow down.\n{{smaller block|<poem>With alle mekenes I ''clyne'' to this acorde,\nBowynge down my face.</poem>\n{{right|''Coventry Mysteries'', p. 114.}}}}\n{{smaller block|''Clynyn'' or declynen, declino. ''Clyne'' or bowe down, declino, inclino.\n{{right|''Prompt. Parv.'', p. 82.}}}}\n\n'''cling''' (kling), ''v.''; pret. and pp. ''clung'', ppr. ''clinging''.   [< (1) ME. ''clingen'' (pret. ''clang'', pl. *''clungen'', ''clonge'', pp. ''clungen'', ''clongen''), adhere closely, also shrink, shrivel, < AS. ''clingan'' (pret. ''clang'', pl. *''clungon'', pp. ''ge-clungen''), shrink, shrivel, in comp. ''be-clingan'', hold in, surround; (2) mixed with ME. ''clengen'' (pret. ''clenged''), prop. factitive of preceding, = G. ''klingen'', climb, = Dan. ''klynge'', cluster, crowd (''klynge'', a cluster, ''klynge op'', hang up, ''klynge sig op'', clamber up), = Sw. ''klänga'', climb (''klänge'', a tendril); associated in sense, and perhaps ult. in origin (ult. √ *''kli'' ?), with ''climb'', ''clamber'', ''clam''<sup>1</sup>, ''clam''<sup>2</sup>, etc., ''clive''<sup>1</sup>, ''cleave''<sup>1</sup>, etc.: see these words.]   '''I.''' ''intrans.'' '''1.''' To adhere closely; be attached; stick: as, a wet garment ''clings'' to the limbs.\n{{smaller block|Ferly [wondrous] fayre watȝ the folde [earth], for the forst [frost] ''clenged''.\n{{right|''Sir Gawayne and the Green Knight'' (E. E. T. S.), l. 1694.}}}}\n{{smaller block|All night long a cloud ''clings'' to the hills.\n{{right|''Tennyson'', Merlin and Vivien.}}}}\n\n'''2.''' To hold fast, especially by the hands or by coiling round or embracing, or, figuratively, by refusing to abandon or give up.\n{{smaller block|As two spent swimmers, that do ''cling'' together.\n{{right|''Shak.'', Macbeth, i. 2.}}}}\n{{smaller block|Two babes of love close ''clinging'' to her waist.\n{{right|''Pope'', Dunciad, ii. 158.}}}}\n{{smaller block|<poem>Ida station’d there\nUnshaken, ''clinging'' to her purpose, firm.</poem>\n{{right|''Tennyson'', Princess, v.}}}}\n\n'''3.''' To rush with violence. [Prov. Eng.] {{smaller block|Sir Clegis ''clynges'' in, and clekes [clutches] another.\n{{right|''Morte Arthure'' (E. E. T. S.), l. 1865}}}}\n'''4†.''' To wither; shrivel.\n{{smaller block|In coold clay now schal y ''clinge.''\n{{right|''Hymns to Virgin,'' etc. (E. E. T. S.), p. 85}}}}\n<poem>Out of this erthe into the erthe,\nThere to ''clinge'' as a clot of clay.</poem>\n{{smaller block|{{right|''Hymns to Virgin'', etc. (E. E. T. S.), p. 89.}}}}\n\n'''II.''' ''trans.'' '''1.''' To cause to adhere closely; apply firmly and closely. [Rare.]\n{{smaller block|I ''clung'' my legs as close to his sides as I could. {{right|''Swift.''}}}}\n'''2.''' To consume; waste to leanness; shrivel. [Obsolete or archaic.]\n{{smaller block|<poem>Upon the next tree shalt thou hang alive\nTill famine ''cling'' thee. ''Shak.'', Macbeth, v. 5.</poem>}}\n{{smaller block|<poem>He . . . kept\nThe birds and beasts and famish’d men at bay,\nTill hunger ''clung'' them. ''Byron'', Darkness.</poem>}}\n\n'''cling''' (kling), ''n.''   [< ''cling'', ''v.'']   '''1.''' Adherence; attachment; the act of holding fast; embrace. [Rare.]\n{{smaller block|<poem>Fast clasped by th’ arched zodiack of her arms,\nThose closer ''clings'' of love. ''Fletcher'', Poems, p. 254.</poem>}}\n{{smaller block|It is the anchored ''cling'' to solid principles of duty and action, which knows how to swing with the tide, but is never carried away by it — that we demand in public men. {{right|''Lowell'', Study Windows, p. 166.}}}}\n'''2†.''' A bunch; a cluster; an aggregation of several things that cling together.\n{{smaller block|The ''cling'' of big-swoln grapes.\n{{right|''P. Fletcher'', Purple Island, i.}}}}\n\n'''clingstone''' (kling′stōn), ''a.'' and ''n.'' '''I.''' ''a.'' Having the pulp adhering firmly to the stone: said of a class of peaches. {{smaller|''Clingstone'' peaches are distinguished from ''freestone'' peaches, the pulp of which separates readily and cleanly from the stone.}}\n\n'''II.''' ''n.'' A peach of this class.\n\n'''clingy''' (kling′i), ''a.''   [< ''cling'' + ''-y''<sup>1</sup>. Cf. ''sticky''.]   Apt to cling; adhesive.   ''Johnson.'' [Rare.]\n\n'''clinic''' (klin′ik), ''a.'' and ''n.''   [< F. ''clinique'' = Sp. ''clínico'' = Pg. It. ''clinico'', < LL. ''clinicus'', a bed-ridden person, one baptized on a sick-bed, L. a physician, < Gr. κλινικός, pertaining to a bed (ὁ κλινικός, a physician, ἡ κλινική (sc. τέχνη, art), the medical art), < κλίνη, a bed, couch, < κλίνειν, lean, recline: see ''cline''.]   '''I.''' ''a.'' Same as ''clinical.''\n\n'''II.''' ''n.'' '''1.''' One confined to bed by sickness. [Rare.]\n{{smaller block|Bring to us a ''clinick'', . . . and we will instantly restore him sound, and in health.\n{{right|''Killingbeck'', Sermons, p. 131.}}}}\n\n'''2.''' ''Eccles.'', formerly, one who received baptism on a sick-bed.\n{{smaller block|Suppose the ''clinic'', or death-bed penitent, to be . . . forward in these employments.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 187.}}}}\n\n'''3.''' In ''med.'', an examination of a patient by an instructor in the presence of his students, accompanied by remarks on the nature and treatment of the case. Also written ''clinique.''\n\n'''clinical''' (klin′i-kal), ''a.''   [< ''clinic'' + ''-al.'']   Pertaining to a sick-bed; pertaining to a clinic.—{{smaller|'''Clinic''' or '''clinical baptism.''' See ''baptism.''—'''Clinical convert,''' one converted on his death-bed.—'''Clinical lecture,''' a discourse delivered by an instructor to students of medicine or surgery, at the bedside or in the presence of patients suffering from the diseases or injuries described, with a view to practical instruction and demonstration.—'''Clinical surgery''' or '''medicine,''' that form of surgical or medical instruction which is imparted to the student at the bedside or in the presence of the patient.}}\n\n'''clinically''' (klin′i-kal-i), ''adv.'' In a clinical manner; by the bedside.\n\n'''clinician''' (kli-nish′an), ''n.''   [< ''clinic'' + ''-ian''; after ''physician, mathematician.'']   One who makes a practical study of disease in the persons of those afflicted by it.\n\n'''clinicist''' (klin′i-sist), ''n.''   [< ''clinic'' + ''-ist.'']   One who studies diseases at the bedside, and is skilled in the recognition and treatment of them; a clinician.\n\n'''Clinidæ''' (klin′i-dē), ''n. pl.''   [NL., < ''Clinus'' + ''-idæ.'']   A family of blennioid fishes, typified by the genus ''Clinus.'' {{smaller|They have a moderately long or oblong body with regular scales, a projecting head, the dorsal fin divided into a long spinous and a short soft portion, and the ventral fins jugular in position and having a spine and two or three rays. The species mainly inhabit tropical and subtropical seas, though several reach the coast}} of the United States.\n\n'''clinidium''' (kli-nid′i-um), ''n.''; pl. ''clinidia'' (-ä̤).   [NL., < (?) Gr. κλίνειν, incline; cf. Gr. κλινίδιον, dim. of κλίνη, a bed: see ''clinic''. Cf. ''clinode''.]   In ''lichenology'', one of the short filaments which, inclosed in a clinosporangium, produce at their summits spore-like bodies called ''clinospores''.\n\n'''clinique''' (kli-nēk′), ''n.''   [F., < LL. ''clinicus'': see ''clinic''.]   Same as ''clinic'', 3.\n\n'''clink''' (klingk), ''v.''   [< ME. ''clinken'' (not in AS.) = MD. D. ''klinken'', clink, tinkle, = (with ''ng'' instead of ''nk'') MD. LG. ''klingen'' = OHG. ''chlingan'', MHG. G. ''klingen'' = Dan. ''klinge'', freq. ''klingre'', = Sw. ''klinga'' = Icel. ''klingja'', ring, tinkle, etc.; cf. AS. ''clynian'' (once), ring, as a shield when struck, = OFries. ''klinna'', ring, as a coin. An imitative word, which may be regarded (in E.) as a weakened form of ''clank'': see ''clank'' and ''clang''. In the sense of ‘clench, clinch,’ etc. (see II., 2), ''clink'' is but a var. of ''clinch'', ''clench'', with which ''clink'' in its orig. sense (def. 1) is closely related: see ''clench'', ''clinch''. Compare ''click''<sup>1</sup>, ''clink'', with ''clack'', ''clank''. As to the imitation, cf. ''chink''<sup>2</sup>, ''tink'', ''tinkle'', ''ring''.]   '''I.''' ''intrans.'' '''1.''' To ring or jingle; chink; give forth a sharp metallic sound, or a succession of such sounds, as small metallic or other sonorous bodies in collision.\n{{smaller block|<poem>Many a jewelled sword\n''Clinked'' at the side of knight or lord.</poem>\n{{right|''William Morris'', Earthly Paradise, II. 108.}}}}\n'''2.''' To cause a clinking sound by striking two objects, as glasses, together.\n{{smaller block|So fill up thy can, and ''clink'' with me.\n{{right|''R. H. Stoddard'', In Alsatia.}}}}\n'''3.''' To make a jingle; chime.\n{{smaller block|<poem>And yet I must except the Rhine,\nBecause it ''clinks'' with Caroline. ''Swift.''</poem>}}\n\n'''II.''' ''trans.'' '''1.''' To cause to produce a sharp, ringing sound: as, to ''clink'' glasses in drinking healths.\n{{smaller block|<poem>And I shall ''clinken'' yow so mery a belle,\nThat I shal waken al this companye.</poem>\n{{right|''Chaucer'', Prol. to Shipman’s Tale, l. 24.}}}}\n{{smaller block|But, while they [the passengers] are at the tables, one may be seen going round among the cars with a lantern and a hammer, intent upon a graver business. He is ''clinking'' the wheels to try if they are sound.\n{{right|''O. W. Holmes'', Old Vol. of Life, pp. 260, 261.}}}}\n'''2.''' To clench; weld; clasp; seize quickly. [Scotch.]\n\n'''clink''' (klingk), ''n.''   [= MD. ''klincke'', a blow, also a latch, D. ''klink'', a blow, also a latch, rivet, also a clock, = MLG. ''klinke'', ''klenke'', a latch, bolt, = MHG. G. ''klinke'', a latch (''klinkbolzen'', a bolt, rivet), = Dan. ''klinke'', a latch, rivet, clinker, = Sw. ''klinka'', a latch, ''klink'', clincher-work; all variously from the verb. In the senses of ‘latch,’ ‘key,’ cf. ''clicket'', < ''click''<sup>1</sup>.]   '''1.''' A sharp, ringing sound made by the collision of sonorous (especially metallic) bodies.\n{{smaller block|The ''clynke'' & the clamour claterit in the aire.\n{{right|''Destruction of Troy'' (E. E. T. S.), l. 5853.}}}}\n{{smaller block|The ''clink'' and fall of swords. {{right|''Shak.'', Othello, ii. 3.}}}}\n{{smaller block|There is no rustle of silks, no waving of plumes, no ''clink'' of golden spurs.\n{{right|''Lowell'', Among my Books, 1st ser., p. 229.}}}}\n'''2.''' A smart stroke. [Scotch.]\n{{smaller block|Ane got a ''clink'' on the head. {{right|''Old Ballad.''}}}}\n'''3.''' Money; chink: as, “needfu’ ''clink'',” ''Burns.'' [Scotch.]—'''4†.''' A latch.\n{{smaller block|<poem>Tho, creeping close behind the Wickets ''clink'',\nPrevelie he peeped out through a chinck.</poem>\n{{right|''Spenser'', Shep. Cal., May.}}}} '''5†.''' A key.   ''Coles'', 1717.—'''6.''' ''pl.'' Long iron nails. [Prov. Eng.]\n\n'''clinkant†''', ''a.'' See ''clinquant.''\n\n'''clinker''' (kling′kėr), ''n.''   [< ''clink'' + ''-er''<sup>1</sup>. In the sense of ‘vitrified brick,’ etc., also spelled ''klinker'', being = G. ''klinker'', < D. ''klinker'', a vitrified brick, also a sounder, a vowel, MD. ''klinckaerd'' (> Sw. ''klinkert''), a vitrified brick, also (= MLG. ''klinkart'', ''klinkert'') a certain gold coin; cf. Dan. ''klinke'', a clinker: see ''clink'', ''n.'']   '''1.''' That which clinks. Specifically—'''2.''' A metal-heeled shoe used in dancing jigs.—'''3.''' The partly melted and agglutinated residuum of the combustion of coal which has a fusible ash.—'''4.''' A partially vitrified brick or mass of bricks.—'''5.''' A kind of hard Dutch or Flemish brick, used for paving yards and stables.—'''6.''' Vitrified or burnt matter thrown up by a volcano.—'''7.''' A scale of black oxid of iron, formed when iron is heated to redness in the open air.—'''8.''' A deep impression of a horse’s or cow’s foot; a small puddle so formed.   ''Grose.'' [Prov. Eng.]\n\n'''clinker''' (kling′kėr), ''v. i.''   [< ''clinker'', ''n.'']   To form clinker; become incrusted with clinker.\n{{smaller block|They [boiler-grates] will not ''clinker'' up.\n{{right|''Fibre and Fabric'', V. 17.}}}}\n\n'''clinker-bar''' (kling′kėr-bär), ''n.'' In steam-boilers, a bar fixed across the top of the ash-pit for supporting the rods used for clearing the fire-bars.\n\n'''clinker-built, clinker-plating''', etc. See ''clincher-built'', etc.\n\n'''clinking''' (kling′king), ''n.''   [< ''clink'' + ''-ing''<sup>1</sup>.]   Crackling: a term used by file-makers.\n\n'''clink-shell''' (klingk′shel), ''n.'' A shell of the genus ''Anomia'' or family ''Anomiidæ:'' so called because when strung or shuffled together they make a clinking sound.\n\n'''clinkstone''' (klingk′stōn), ''n.''   [< ''clink'' + ''stone;'' from its sonorousness.]   Same as ''phonolite.''\n\n'''clinkumbell''' (kling′kum-bel), ''n.''   [Sc., < ''clink'' + ''-um'', an unmeaning syllable, + ''bell''<sup>1</sup>.]   One who rings a bell; a bellman.\n{{smaller block|<poem>Now ''Clinkumbell'', wi’ rattlin’ tow [rope],\nBegins to jow and croon. {{right|''Burns'', Holy Fair.}}</poem>}}<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,356 @@
+{
+ "volume": 2,
+ "page_number": 123,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n122.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n122.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 878,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2360,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     173,
+     881,
+     1268
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1268,
+     881,
+     1857
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1857,
+     881,
+     2955
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     635,
+     2062,
+     876,
+     2432
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2955,
+     881,
+     3291
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     881,
+     168,
+     1626,
+     911
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     881,
+     911,
+     1626,
+     1809
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     899,
+     1359,
+     1623,
+     1646
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     881,
+     1809,
+     1626,
+     2858
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     881,
+     2858,
+     1626,
+     3291
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     171,
+     2360,
+     696
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     696,
+     2360,
+     1781
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1652,
+     728,
+     2325,
+     1306
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     1781,
+     2360,
+     2874
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1893,
+     2100,
+     2360,
+     2724
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     2874,
+     2360,
+     3291
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chrysography|991|chrysure}}",
+   "c1s1": "embroidering in gold, of inlaying other metals with gold, and the like.\n\n¶\n'''chrysoid''' (kris′oid), ''n.'' [< Gr. ''χρυσοειδής'', like gold, < ''χρυσός'', gold, + ''εἶδος'', form.] A name for Farmer’s alloys, which resemble gold. They are composed of copper, aluminium, and silver.\n\n'''chrysoidine''' (kri-soi′din), ''n.'' [As ''chrysoid'' + ''-ine''<sup>2</sup>.] A coal-tar color used in dyeing, the hydrochlorid of diamidoazobenzene. {{smaller|It consists of dark-violet crystals soluble in water. It dyes bright yellow on silk and cotton.}}\n\n'''chrysoin''' (kris′ọ̄-in), ''n.'' [Irreg. < Gr. ''χρυσός'', gold, + ''-in''<sup>2</sup>.] Same as ''resorcinal yellow'' (which see, under ''yellow'').\n\n'''chrysolepic''' (kris-ọ̄-lep′ik), ''a.'' [< Gr. ''χρυσός'', gold, + ''λεπίς'', scale, + ''-ic''.] Resembling golden scales.—'''Chrysolepic acid''', {{smaller|another name for ''picric acid''.}}\n\n'''chrysolin''' (kris′ọ̄-lin), ''n.'' [< Gr. ''χρυσός'', gold, + L. ''oleum'', oil, + ''-in''<sup>2</sup>.] A coal-tar color of the phthalein group, used in dyeing. {{smaller|It is the sodium salt of benzyl-fluorescein. It produces a yellow color, similar to that of turmeric, on silk, cotton, and wool.}}\n\n'''chrysolite''' (kris′ọ̄-līt), ''n.'' [Early mod. E. also ''chrisolite'', ''crisolite'', < ME. ''crisolite'' (also ''crisolitus'') = Dan. ''krysolit'', < OF. ''crisolite'', F. ''chrysolithe'' = Pr. ''crisolit'' = Sp. ''crisólito'' = Pg. ''chrysolitho'' = It. ''crisolito'' = G. ''chrysolith'', < L. ''chrysolithos'', < Gr. ''χρυσόλιθος'', a bright-yellow stone, perhaps a topaz, < ''χρυσός'', gold, + ''λίθος'', stone.] A silicate of magnesium and iron, commonly of a yellow or green color, and varying from transparent to translucent. {{smaller|Very fine specimens are found in Egypt and Brazil, but it is not of high repute as a jewelers’ stone. It is common in certain volcanic rocks, like basalt,}}",
+   "c1s2": "{{smaller block|and is also a constituent of many meteorites. It is readily altered to the hydrous magnesium silicate serpentine, and many extensive beds of serpentine have been shown to have had this origin. The chrysolite group of minerals includes a number of orthosilicates having the same general composition and the same crystalline form as chrysolite, as forsterite (Mg<sub>2</sub>SiO<sub>4</sub>), fayalite (Fe<sub>2</sub>SiO<sub>4</sub>), and tephroite (Mn<sub>2</sub>SiO<sub>4</sub>). Also called ''olivin'', and by the French ''peridot''.}}\n\n'''chrysolith''' (kris′ọ̄-lith), ''n.'' [< L. ''chrysolithos'': see ''chrysolite''.] Same as ''chrysolite''.\n\n'''chrysolitic''' (kris-ọ̄-lit′ik), ''a.'' [< ''chrysolite'' + ''-ic''.] Pertaining to, resembling, or containing chrysolite.\n\n'''chrysology''' (kri-sol′ọ̄-ji), ''n.'' [= F. ''chrysologie'' = Sp. ''crisología'', < Gr. as if *χρυσολογία, < χρυσολόγος, speaking of gold, < χρυσός, gold, + λέγειν, speak: see ''-ology''.] That branch of political economy which relates to the production of wealth. ''Brande.'' [Rare.]",
+   "c1s3": "¶\n'''Chrysolophus''' (kri-sol′ọ̄-fus), ''n.'' [NL., < Gr. χρυσόλοφος, with golden crest, < χρυσός, gold, + λόφος, crest.] In ''ornith.'': (''a'') A genus of magnificent pheasants, of the family ''Phasianidæ'', including the golden and Amherstian pheasants, ''C. pictus'' and ''C. amherstiæ'', of the most\n[[FIGURE]]\n{{c|{{smaller|Leaf-beetle (''Chrysomela exclamationis''). (Line shows natural size.)}}}}\ngorgeous and varied colors, crested, and with a frill on the neck. ''J. E. Gray'', 1834. (''b''†) A genus of South American flycatchers, of the family ''Tyrannidæ''. ''Swainson'', 1837.\n\n'''chrysomagnet†''' (kris-ọ̄-mag′-net), ''n.'' [< Gr. χρυσός, gold, + ''magnet.''] A lodestone. ''Addison.'' [Rare.]\n\n'''Chrysomela''' (kris-ọ̄-mē′lä̤), ''n.'' [NL. (with ref. to Gr. χρυσομηλολόνθιον, a term of endearment, lit. a little golden beetle or cockchafer, < χρυσός, gold, + μηλολόνθη, a cockchafer), < Gr. χρυσόμηλον, gold-apple, a quince, < χρυσός, gold, + μῆλον, an apple.] The typical genus of beetles of the family ''Chrysomelidæ''.\n\n'''chrysomelid''' (kris-ọ̄-mel′id), ''a.'' and ''n.'' '''I.''' ''a.'' Of or relating to the ''Chrysomelidæ''.\n\n'''II.''' ''n.'' A beetle of the family ''Chrysomelidæ''.\n\n'''Chrysomelidæ''' (kris-ọ̄-mel′i-dē), ''n. pl.'' [NL., < ''Chrysomela'' + ''-idæ''.] A family of phytophagous ''Coleoptera'' or beetles. {{smaller|Their tarsi are generally dilated and spongy beneath; the submentum is not pedunculate; the antennæ are of moderate length or short, are not inserted upon frontal prominences, and have diffused sensitive surfaces; the pronotum is most}}",
+   "c1s4": "{{smaller|frequently margined; and tibial spurs are usually wanting. The species are very numerous, and are commonly known as ''leaf-beetles.''}}\n\n¶\n'''chrysomelideous''' (kris″ọ̄-me-lid′ẹ̄-us), ''a.'' [< ''Chrysomelidæ'' + ''-eous.''] Pertaining to or having the characters of the ''Chrysomelidæ.''\n\n'''chrysomitra''' (kris-ọ̄-mit′rä), ''n.'' [NL., < Gr. χρυσομίτρης, with a golden girdle, < χρυσός, gold, + μίτρα, belt, girdle.] In ''zoöl.'', the mature sexual medusiform individual of a physophoran hydrozoan of the family ''Velellidæ'' (which",
+   "c2s1": "see), detached from the polyp-stock, and in this state mistaken for a different genus.\n\n'''Chrysomitris''' (kris-ō-mit′ris), ''n.'' [NL., < Gr. χρυσομήτρις (in Aristotle), a kind of bird, according to Sundevall the goldfinch, < χρυσός, gold, + -μητρις, of uncertain meaning.] An Aristotelian name of some small yellowish bird that feeds upon thistles, perhaps the goldfinch, taken by Boie in 1828 as the name of a genus of fringilline birds, including the linnet or siskin (''C. spinus''), and later extended to a number of American linnets, as the pine-finch (''C. pinus''), the American goldfinch (''C. tristis''), etc., having an acutely conic bill, pointed wings, and short forked tail. See cut under ''goldfinch''.\n\n'''Chrysomonadidæ''' (kris″ọ-mọ-nad′i-dē), ''n. pl.'' [NL., < ''Chrysomonas'' (''-nad-'') + ''-idæ''.] A large family of dimastigate eustomatous flagellate infusorians, named from the genus ''Chrysomonas''.\n{{smaller block|The endoplasm includes a pair of lateral olive or yellow pigmentary bands, and the flagella are normally two, of similar or diverse form, though there is only one flagellum in ''Chrysomonas''. The family as composed by Kent includes several families of other authors.}}",
+   "c2s2": "¶\n'''Chrysomonas''' (kri-som′ọ̄-nas), ''n.'' [NL., < Gr. χρυσός, gold, + μονάς (μοναδ-), a unit: see ''monad''.] The typical genus of the family ''Chrysomonadidæ''. It contains soft and plastic animalcules with a single flagellum and no distinct pharynx.\n\n'''Chrysopa''' (kri-sō′pä̤), ''n.'' [NL. (Leach, 1817); cf. Gr. χρυσώψ, gold-colored, < χρυσός, gold, + ὤψ, eye, face. Cf. ''Chrysops''.] A genus of the neuropterous family ''Hemerobiidæ'', characterized by having no ocelli, wings entire, antennæ submoniliform, and labrum entire; the lace-wing flies. {{smaller|The eggs are laid upon long foot-stalks, and the larvæ are carnivorous, feeding upon plant-}}\n[[FIGURE]]\n{{c|{{smaller|Lace-wing Fly (''Chrysopa plorabunda'').}}}}\n{{c|{{smaller|''a'', eggs; ''b'', larva; ''c'', cocoons; ''d'', imago with left wings omitted.}}}}\n{{c|{{smaller|(All natural size.)}}}}\n{{smaller|lice and other small insects. ''C. oculata'' is the common species of the eastern United States, and is often mentioned as a beneficial insect in articles upon economic}}",
+   "c2s3": "entomology.\n\n¶\n'''Chrysopelea''' (kris″ọ̄-pe-lē′ä), ''n.'' [NL. (Boie), < Gr. χρυσός, gold, + πέλειος for πελιός, livid, dark, < πελός, πελλός, dark-colored, dusky, prob. akin to L. ''pallidus'', > ult. E. ''pale''<sup>1</sup>, q. v.] A genus of colubrine serpents, of the family ''Dendrophidæ''. ''C. orna'' is a beautiful tree-snake of southern Asia and the East Indies.\n\n'''chrysophan''' (kris′ọ̄-fan), ''n.'' [< Gr. χρυσοφανής, shining or showing like gold, < χρυσός, gold, + -φανής, < φαίνειν, show, appear.] An orange-colored bitter substance (C<sub>16</sub>H<sub>18</sub>O<sub>8</sub>) found in rhubarb, resolvable into chrysophanic acid and sugar.\n\n'''chrysophanic''' (kris-ọ̄-fan′ik), ''a.'' [< ''chrysophan'' + ''-ic''.] Of, pertaining to, or derived from chrysophan.—{{smaller|'''Chrysophanic acid''', a yellow crystalline coloring matter obtained from the roots of several species of ''Rumex''. It also occurs in the bark of ''Cassia bijuga'', and in the thallus of some lichens. Also called ''rhein'' and ''rhubarbarin''.}}\n\n'''chrysophilite''' (kri-sof′i-līt), ''n.'' [< Gr. χρυσόφιλος, gold-loving (< χρυσός, gold, + φίλος, loving), + ''-ite''<sup>2</sup>.] A lover of gold. [Rare.]\n{{smaller block|The seeing, touching, and handling pleasures of the old ''chrysophilites''.\n{{right|''Lamb'', Ben Jonson.}}}}\n\n'''chrysophyl''' (kris′ọ̄-fil), ''n.'' [< NL. ''chrysophyllum'' (cf. ''Chrysophyllum''), < Gr. χρυσός, gold, + φύλλον = L. ''folium'', leaf.] The bright golden-yellow coloring matter separable from an alcoholic solution of the green chlorophyl pigment of plants: more frequently called ''xanthophyl''.\n\n'''Chrysophyllum''' (kris-ọ̄-fil′um), ''n.'' [NL. (so called from the golden color of the under side",
+   "c2s4": "of their leaves), < Gr. χρυσός, gold, + φύλλον = L. ''folium'', leaf.] A genus of trees of tropical America, natural order ''Sapotaceæ'', with milky juice, and beautiful leaves covered below with golden hairs. {{smaller|Some are cultivated as foliage-plants. ''C. Cainito'' produces a delicious fruit called the star-apple. ''C. glyciphlœum'' of Brazil yields monesia bark, used in medicine as a stimulant and astringent.}}\n\n'''chrysoprase''' (kris′ọ̄-prāz), ''n.'' [< ME. ''crisopace'', ''-pase'', ''-passus'', ''-prassus'' = D. G. ''chrysopras'', < OF. ''crisopace'', F. ''chrysoprase'' = Sp. ''crisoprasio'' = Pg. ''chrysopraso'', ''chrysopasio'' = It. ''crisopazzo'', < L. ''chrysoprasus'', < Gr. χρυσόπρασος, < χρυσός, gold, + πράσον, a leek: see ''prasum''.] A variety",
+   "c3s1": "of chalcedony commonly apple-green in color and often extremely beautiful, so that it is much esteemed in jewelry. {{smaller|It is translucent, or sometimes semi-transparent, and of a hardness little inferior to that of flint.}}\n{{smaller block|<poem>What was the last prescription in his case?\n“A draught of wine with powdered ''chrysoprase.''”</poem>\n{{right|''O. W. Holmes'', The Mysterious Illness.}}}}\n\n'''chrysoprasus''' (kri-sop′ra-zus), ''n.'' [L.: see ''chrysoprase.''] Same as ''chrysoprase.''\n{{smaller block|And the foundations of the wall of the city were garnished with all manner of precious stones. The first foundation was jasper; . . . the tenth, a ''chrysoprasus.''\n{{right|Rev. xxi. 19, 20.}}}}\n\n'''Chrysops''' (krī′sops), ''n.'' [NL. (Meigen, 1803), irreg. < Gr. χρυσωπός, with golden eyes (cf. χρυσώψ, gold-colored), < χρυσός, gold, + ὤψ, eye.",
+   "c3s2": "Cf. ''Chrysopa.''] A genus of hexachætous dip-\n[[FIGURE]]\n{{c|{{smaller|2. Female of Common Cleg (''Chrysops cæcutiens''). 1 and 3. Other species of the same family. (All natural size.)}}}}\nterous insects, of the family ''Tabanidæ'' or gadflies; the clegs. {{smaller|These flies are great blood-suckers, very troublesome to horses and cattle, and even to man. Their larvæ are supposed to live under ground. The name of the genus is derived from the sparkling golden eyes. ''C. cæcutiens'' is the common cleg of Europe.}}\n\n'''chrysorhamnin''' (kris-ọ̄-ram′nin), ''n.'' [< Gr. χρυσός, gold, + ῥάμνος, a prickly shrub (see ''Rhamnus''), + ''-in''<sup>2</sup>.] A name given to the yellow coloring matter existing in French berries. See ''berry''<sup>1</sup> and ''Rhamnus.''\n{{smaller block|Kane distinguishes two coloring matters [in French berries], which he calls respectively ''chrysorhamnine'' and xanthorhamnine.\n{{right|''O’Neill'', Dyeing and Calico Printing, p. 76.}}}}",
+   "c3s3": "¶\n'''chrysosperm†''' (kris′ọ̄-spėrm), ''n.'' [(Cf. Gr. χρυσόσπερμον, a kind of sedum) < Gr. χρυσός, gold, + σπέρμα, seed.] A means of producing gold. ''B. Jonson.'' [Rare.]\n\n'''chrysotannin''' (kris-ọ̄-tan′in), ''n.'' [< Gr. χρυσός, gold, + ''tannin''.] A name of a group of coloring matters in plants, pale-yellow or even colorless, which when oxidized give rise to the various brown substances that cause many of the characteristic tints of autumnal foliage. ''Sachs.''\n\n'''chrysotile''' (kris′ọ̄-til), ''n.'' [< Gr. χρυσωτός, gilded (< χρυσοῦν, gild, < χρυσός, gold), + ''-ile''.] The delicately fibrous variety of the mineral serpentine. It includes much that is called amiantus and asbestos.\n\n'''Chrysotis''' (kri-sō′tis), ''n.'' [NL. (Swainson, 1837), < Gr. χρυσός, gold, + οὖς (ὠτ-) = E. ''ear''<sup>1</sup>.]\n[[FIGURE]]\n{{c|{{smaller|Amazon (''Chrysotis æstiva'').}}}}\nA genus of South American parrots, the amazons, having numerous species, as ''C. amazonica'' and ''C. æstiva''.",
+   "c3s4": "¶\n'''chrysotoluidine''' (kris″ō-tọ-lū′i-din), ''n.'' [< Gr. χρυσός, golden, + ''toluidine.''] One of the aniline colors (C<sub>21</sub>H<sub>21</sub>N<sub>3</sub>), a yellow base related to toluidine. {{smaller|It is formed, together with other bases, as a by-product in the manufacture of rosaniline and fuchsine.}}\n\n'''chrysure''' (kris′ūr), ''n.'' [< NL. ''chrysurus'', specific name of ''Trochilus chrysurus'', a humming-bird with a golden tail, < Gr. χρυσός, gold, + οὐρά, tail.] A humming-bird with a golden-green tail; a humming-bird belonging to any one of several species which together constitute a subgenus variously called ''Chrysuronia'' and ''Chrysurisca.''"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0123 c1f1.png",
+   "c2f1": "century v02 p0123 c2f1.png",
+   "c3f1": "century v02 p0123 c3f1.png",
+   "c3f2": "century v02 p0123 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     647,
+     2074,
+     864,
+     2420
+    ],
+    "caption": [
+     638,
+     2430,
+     872,
+     2515
+    ],
+    "column": 1,
+    "inset": true,
+    "page_box": [
+     695,
+     2072,
+     891,
+     2459
+    ]
+   },
+   {
+    "box": [
+     1664,
+     740,
+     2313,
+     1294
+    ],
+    "caption": [
+     1649,
+     1300,
+     2359,
+     1346
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1644,
+     722,
+     2315,
+     1215
+    ]
+   },
+   {
+    "box": [
+     911,
+     1371,
+     1611,
+     1634
+    ],
+    "caption": [
+     923,
+     1645,
+     1589,
+     1714
+    ],
+    "column": 2,
+    "inset": false,
+    "page_box": [
+     921,
+     1378,
+     1597,
+     1621
+    ]
+   },
+   {
+    "box": [
+     1905,
+     2112,
+     2359,
+     2712
+    ],
+    "caption": [
+     1982,
+     2728,
+     2284,
+     2752
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2014,
+     2084,
+     2315,
+     2713
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    1,
+    0
+   ],
+   "2": [
+    1,
+    0
+   ],
+   "3": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 8871,
+    "output_tokens": 314,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 10702,
+    "output_tokens": 9701,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c1f1": "right",
+   "c3f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|chrysography|991|chrysure}}</noinclude>embroidering in gold, of inlaying other metals with gold, and the like.\n\n'''chrysoid''' (kris′oid), ''n.''   [< Gr. ''χρυσοειδής'', like gold, < ''χρυσός'', gold, + ''εἶδος'', form.]   A name for Farmer’s alloys, which resemble gold. They are composed of copper, aluminium, and silver.\n\n'''chrysoidine''' (kri-soi′din), ''n.''   [As ''chrysoid'' + ''-ine''<sup>2</sup>.]   A coal-tar color used in dyeing, the hydrochlorid of diamidoazobenzene. {{smaller|It consists of dark-violet crystals soluble in water. It dyes bright yellow on silk and cotton.}}\n\n'''chrysoin''' (kris′ọ̄-in), ''n.''   [Irreg. < Gr. ''χρυσός'', gold, + ''-in''<sup>2</sup>.]   Same as ''resorcinal yellow'' (which see, under ''yellow'').\n\n'''chrysolepic''' (kris-ọ̄-lep′ik), ''a.''   [< Gr. ''χρυσός'', gold, + ''λεπίς'', scale, + ''-ic''.]   Resembling golden scales.—'''Chrysolepic acid''', {{smaller|another name for ''picric acid''.}}\n\n'''chrysolin''' (kris′ọ̄-lin), ''n.''   [< Gr. ''χρυσός'', gold, + L. ''oleum'', oil, + ''-in''<sup>2</sup>.]   A coal-tar color of the phthalein group, used in dyeing. {{smaller|It is the sodium salt of benzyl-fluorescein. It produces a yellow color, similar to that of turmeric, on silk, cotton, and wool.}}\n\n'''chrysolite''' (kris′ọ̄-līt), ''n.''   [Early mod. E. also ''chrisolite'', ''crisolite'', < ME. ''crisolite'' (also ''crisolitus'') = Dan. ''krysolit'', < OF. ''crisolite'', F. ''chrysolithe'' = Pr. ''crisolit'' = Sp. ''crisólito'' = Pg. ''chrysolitho'' = It. ''crisolito'' = G. ''chrysolith'', < L. ''chrysolithos'', < Gr. ''χρυσόλιθος'', a bright-yellow stone, perhaps a topaz, < ''χρυσός'', gold, + ''λίθος'', stone.]   A silicate of magnesium and iron, commonly of a yellow or green color, and varying from transparent to translucent. {{smaller|Very fine specimens are found in Egypt and Brazil, but it is not of high repute as a jewelers’ stone. It is common in certain volcanic rocks, like basalt, and is also a constituent of many meteorites. It is readily altered to the hydrous magnesium silicate serpentine, and many extensive beds of serpentine have been shown to have had this origin. The chrysolite group of minerals includes a number of orthosilicates having the same general composition and the same crystalline form as chrysolite, as forsterite (Mg<sub>2</sub>SiO<sub>4</sub>), fayalite (Fe<sub>2</sub>SiO<sub>4</sub>), and tephroite (Mn<sub>2</sub>SiO<sub>4</sub>). Also called ''olivin'', and by the French ''peridot''.}}\n\n'''chrysolith''' (kris′ọ̄-lith), ''n.''   [< L. ''chrysolithos'': see ''chrysolite''.]   Same as ''chrysolite''.\n\n'''chrysolitic''' (kris-ọ̄-lit′ik), ''a.''   [< ''chrysolite'' + ''-ic''.]   Pertaining to, resembling, or containing chrysolite.\n\n'''chrysology''' (kri-sol′ọ̄-ji), ''n.''   [= F. ''chrysologie'' = Sp. ''crisología'', < Gr. as if *χρυσολογία, < χρυσολόγος, speaking of gold, < χρυσός, gold, + λέγειν, speak: see ''-ology''.]   That branch of political economy which relates to the production of wealth.   ''Brande.'' [Rare.]\n\n'''Chrysolophus''' (kri-sol′ọ̄-fus), ''n.''   [NL., < Gr. χρυσόλοφος, with golden crest, < χρυσός, gold, + λόφος, crest.]   In ''ornith.'': (''a'') A genus of magnificent pheasants, of the family ''Phasianidæ'', including the golden and Amherstian pheasants, ''C. pictus'' and ''C. amherstiæ'', of the most {{img float|file=century v02 p0123 c1f1.png|width=99px|align=right|cap={{smaller|Leaf-beetle (''Chrysomela exclamationis''). (Line shows natural size.)}}}} gorgeous and varied colors, crested, and with a frill on the neck.   ''J. E. Gray'', 1834. (''b''†) A genus of South American flycatchers, of the family ''Tyrannidæ''.   ''Swainson'', 1837.\n\n'''chrysomagnet†''' (kris-ọ̄-mag′-net), ''n.''   [< Gr. χρυσός, gold, + ''magnet.'']   A lodestone.   ''Addison.'' [Rare.]\n\n'''Chrysomela''' (kris-ọ̄-mē′lä̤), ''n.''   [NL. (with ref. to Gr. χρυσομηλολόνθιον, a term of endearment, lit. a little golden beetle or cockchafer, < χρυσός, gold, + μηλολόνθη, a cockchafer), < Gr. χρυσόμηλον, gold-apple, a quince, < χρυσός, gold, + μῆλον, an apple.]   The typical genus of beetles of the family ''Chrysomelidæ''.\n\n'''chrysomelid''' (kris-ọ̄-mel′id), ''a.'' and ''n.'' '''I.''' ''a.'' Of or relating to the ''Chrysomelidæ''.\n\n'''II.''' ''n.'' A beetle of the family ''Chrysomelidæ''.\n\n'''Chrysomelidæ''' (kris-ọ̄-mel′i-dē), ''n. pl.''   [NL., < ''Chrysomela'' + ''-idæ''.]   A family of phytophagous ''Coleoptera'' or beetles. {{smaller|Their tarsi are generally dilated and spongy beneath; the submentum is not pedunculate; the antennæ are of moderate length or short, are not inserted upon frontal prominences, and have diffused sensitive surfaces; the pronotum is most frequently margined; and tibial spurs are usually wanting. The species are very numerous, and are commonly known as ''leaf-beetles.''}}\n\n'''chrysomelideous''' (kris″ọ̄-me-lid′ẹ̄-us), ''a.''   [< ''Chrysomelidæ'' + ''-eous.'']   Pertaining to or having the characters of the ''Chrysomelidæ.''\n\n'''chrysomitra''' (kris-ọ̄-mit′rä), ''n.''   [NL., < Gr. χρυσομίτρης, with a golden girdle, < χρυσός, gold, + μίτρα, belt, girdle.]   In ''zoöl.'', the mature sexual medusiform individual of a physophoran hydrozoan of the family ''Velellidæ'' (which see), detached from the polyp-stock, and in this state mistaken for a different genus.\n\n'''Chrysomitris''' (kris-ō-mit′ris), ''n.''   [NL., < Gr. χρυσομήτρις (in Aristotle), a kind of bird, according to Sundevall the goldfinch, < χρυσός, gold, + -μητρις, of uncertain meaning.]   An Aristotelian name of some small yellowish bird that feeds upon thistles, perhaps the goldfinch, taken by Boie in 1828 as the name of a genus of fringilline birds, including the linnet or siskin (''C. spinus''), and later extended to a number of American linnets, as the pine-finch (''C. pinus''), the American goldfinch (''C. tristis''), etc., having an acutely conic bill, pointed wings, and short forked tail. See cut under ''goldfinch''.\n\n'''Chrysomonadidæ''' (kris″ọ-mọ-nad′i-dē), ''n. pl.''   [NL., < ''Chrysomonas'' (''-nad-'') + ''-idæ''.]   A large family of dimastigate eustomatous flagellate infusorians, named from the genus ''Chrysomonas''.\n{{smaller block|The endoplasm includes a pair of lateral olive or yellow pigmentary bands, and the flagella are normally two, of similar or diverse form, though there is only one flagellum in ''Chrysomonas''. The family as composed by Kent includes several families of other authors.}}\n\n'''Chrysomonas''' (kri-som′ọ̄-nas), ''n.''   [NL., < Gr. χρυσός, gold, + μονάς (μοναδ-), a unit: see ''monad''.]   The typical genus of the family ''Chrysomonadidæ''. It contains soft and plastic animalcules with a single flagellum and no distinct pharynx.\n\n'''Chrysopa''' (kri-sō′pä̤), ''n.''   [NL. (Leach, 1817); cf. Gr. χρυσώψ, gold-colored, < χρυσός, gold, + ὤψ, eye, face. Cf. ''Chrysops''.]   A genus of the neuropterous family ''Hemerobiidæ'', characterized by having no ocelli, wings entire, antennæ submoniliform, and labrum entire; the lace-wing flies. {{smaller|The eggs are laid upon long foot-stalks, and the larvæ are carnivorous, feeding upon plant-}}\n{{smaller|lice and other small insects. ''C. oculata'' is the common species of the eastern United States, and is often mentioned as a beneficial insect in articles upon economic}} entomology.\n\n[[File:century v02 p0123 c2f1.png|center|297px]]\n{{c|{{smaller|Lace-wing Fly (''Chrysopa plorabunda'').}}}}\n{{c|{{smaller|''a'', eggs; ''b'', larva; ''c'', cocoons; ''d'', imago with left wings omitted.}}}}\n{{c|{{smaller|(All natural size.)}}}}\n\n'''Chrysopelea''' (kris″ọ̄-pe-lē′ä), ''n.''   [NL. (Boie), < Gr. χρυσός, gold, + πέλειος for πελιός, livid, dark, < πελός, πελλός, dark-colored, dusky, prob. akin to L. ''pallidus'', > ult. E. ''pale''<sup>1</sup>, q. v.]   A genus of colubrine serpents, of the family ''Dendrophidæ''. ''C. orna'' is a beautiful tree-snake of southern Asia and the East Indies.\n\n'''chrysophan''' (kris′ọ̄-fan), ''n.''   [< Gr. χρυσοφανής, shining or showing like gold, < χρυσός, gold, + -φανής, < φαίνειν, show, appear.]   An orange-colored bitter substance (C<sub>16</sub>H<sub>18</sub>O<sub>8</sub>) found in rhubarb, resolvable into chrysophanic acid and sugar.\n\n'''chrysophanic''' (kris-ọ̄-fan′ik), ''a.''   [< ''chrysophan'' + ''-ic''.]   Of, pertaining to, or derived from chrysophan.—{{smaller|'''Chrysophanic acid''', a yellow crystalline coloring matter obtained from the roots of several species of ''Rumex''. It also occurs in the bark of ''Cassia bijuga'', and in the thallus of some lichens. Also called ''rhein'' and ''rhubarbarin''.}}\n\n'''chrysophilite''' (kri-sof′i-līt), ''n.''   [< Gr. χρυσόφιλος, gold-loving (< χρυσός, gold, + φίλος, loving), + ''-ite''<sup>2</sup>.]   A lover of gold. [Rare.]\n{{smaller block|The seeing, touching, and handling pleasures of the old ''chrysophilites''.\n{{right|''Lamb'', Ben Jonson.}}}}\n\n'''chrysophyl''' (kris′ọ̄-fil), ''n.''   [< NL. ''chrysophyllum'' (cf. ''Chrysophyllum''), < Gr. χρυσός, gold, + φύλλον = L. ''folium'', leaf.]   The bright golden-yellow coloring matter separable from an alcoholic solution of the green chlorophyl pigment of plants: more frequently called ''xanthophyl''.\n\n'''Chrysophyllum''' (kris-ọ̄-fil′um), ''n.''   [NL. (so called from the golden color of the under side of their leaves), < Gr. χρυσός, gold, + φύλλον = L. ''folium'', leaf.]   A genus of trees of tropical America, natural order ''Sapotaceæ'', with milky juice, and beautiful leaves covered below with golden hairs. {{smaller|Some are cultivated as foliage-plants. ''C. Cainito'' produces a delicious fruit called the star-apple. ''C. glyciphlœum'' of Brazil yields monesia bark, used in medicine as a stimulant and astringent.}}\n\n'''chrysoprase''' (kris′ọ̄-prāz), ''n.''   [< ME. ''crisopace'', ''-pase'', ''-passus'', ''-prassus'' = D. G. ''chrysopras'', < OF. ''crisopace'', F. ''chrysoprase'' = Sp. ''crisoprasio'' = Pg. ''chrysopraso'', ''chrysopasio'' = It. ''crisopazzo'', < L. ''chrysoprasus'', < Gr. χρυσόπρασος, < χρυσός, gold, + πράσον, a leek: see ''prasum''.]   A variety of chalcedony commonly apple-green in color and often extremely beautiful, so that it is much esteemed in jewelry. {{smaller|It is translucent, or sometimes semi-transparent, and of a hardness little inferior to that of flint.}}\n{{smaller block|<poem>What was the last prescription in his case?\n“A draught of wine with powdered ''chrysoprase.''”</poem>\n{{right|''O. W. Holmes'', The Mysterious Illness.}}}}\n\n'''chrysoprasus''' (kri-sop′ra-zus), ''n.''   [L.: see ''chrysoprase.'']   Same as ''chrysoprase.''\n{{smaller block|And the foundations of the wall of the city were garnished with all manner of precious stones. The first foundation was jasper; . . . the tenth, a ''chrysoprasus.''\n{{right|Rev. xxi. 19, 20.}}}}\n\n'''Chrysops''' (krī′sops), ''n.''   [NL. (Meigen, 1803), irreg. < Gr. χρυσωπός, with golden eyes (cf. χρυσώψ, gold-colored), < χρυσός, gold, + ὤψ, eye. Cf. ''Chrysopa.'']   A genus of hexachætous dipterous insects, of the family ''Tabanidæ'' or gadflies; the clegs. {{smaller|These flies are great blood-suckers, very troublesome to horses and cattle, and even to man. Their larvæ are supposed to live under ground. The name of the genus is derived from the sparkling golden eyes. ''C. cæcutiens'' is the common cleg of Europe.}}\n\n[[File:century v02 p0123 c3f1.png|center|276px]]\n{{c|{{smaller|2. Female of Common Cleg (''Chrysops cæcutiens''). 1 and 3. Other species of the same family. (All natural size.)}}}}\n\n'''chrysorhamnin''' (kris-ọ̄-ram′nin), ''n.''   [< Gr. χρυσός, gold, + ῥάμνος, a prickly shrub (see ''Rhamnus''), + ''-in''<sup>2</sup>.]   A name given to the yellow coloring matter existing in French berries. See ''berry''<sup>1</sup> and ''Rhamnus.''\n{{smaller block|Kane distinguishes two coloring matters [in French berries], which he calls respectively ''chrysorhamnine'' and xanthorhamnine.\n{{right|''O’Neill'', Dyeing and Calico Printing, p. 76.}}}}\n\n'''chrysosperm†''' (kris′ọ̄-spėrm), ''n.''   [(Cf. Gr. χρυσόσπερμον, a kind of sedum) < Gr. χρυσός, gold, + σπέρμα, seed.]   A means of producing gold.   ''B. Jonson.'' [Rare.]\n\n'''chrysotannin''' (kris-ọ̄-tan′in), ''n.''   [< Gr. χρυσός, gold, + ''tannin''.]   A name of a group of coloring matters in plants, pale-yellow or even colorless, which when oxidized give rise to the various brown substances that cause many of the characteristic tints of autumnal foliage.   ''Sachs.''\n\n'''chrysotile''' (kris′ọ̄-til), ''n.''   [< Gr. χρυσωτός, gilded (< χρυσοῦν, gild, < χρυσός, gold), + ''-ile''.]   The delicately fibrous variety of the mineral serpentine. It includes much that is called amiantus and asbestos.\n\n'''Chrysotis''' (kri-sō′tis), ''n.''   [NL. (Swainson, 1837), < Gr. χρυσός, gold, + οὖς (ὠτ-) = E. ''ear''<sup>1</sup>.]   {{img float|file=century v02 p0123 c3f2.png|width=191px|align=right|cap={{smaller|Amazon (''Chrysotis æstiva'').}}}} A genus of South American parrots, the amazons, having numerous species, as ''C. amazonica'' and ''C. æstiva''.\n\n'''chrysotoluidine''' (kris″ō-tọ-lū′i-din), ''n.''   [< Gr. χρυσός, golden, + ''toluidine.'']   One of the aniline colors (C<sub>21</sub>H<sub>21</sub>N<sub>3</sub>), a yellow base related to toluidine. {{smaller|It is formed, together with other bases, as a by-product in the manufacture of rosaniline and fuchsine.}}\n\n'''chrysure''' (kris′ūr), ''n.''   [< NL. ''chrysurus'', specific name of ''Trochilus chrysurus'', a humming-bird with a golden tail, < Gr. χρυσός, gold, + οὐρά, tail.]   A humming-bird with a golden-green tail; a humming-bird belonging to any one of several species which together constitute a subgenus variously called ''Chrysuronia'' and ''Chrysurisca.''<noinclude><references/></noinclude>"
+}

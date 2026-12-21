@@ -1,0 +1,287 @@
+{
+ "volume": 2,
+ "page_number": 121,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n120.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n120.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 880,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     133,
+     2359,
+     178
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     178,
+     882,
+     1008
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1008,
+     882,
+     1982
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1982,
+     882,
+     3039
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3039,
+     882,
+     3296
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     882,
+     173,
+     1626,
+     816
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     882,
+     816,
+     1626,
+     1833
+    ]
+   },
+   {
+    "name": "c2f1",
+    "kind": "figure",
+    "column": 2,
+    "box": [
+     887,
+     893,
+     1227,
+     1406
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     882,
+     1833,
+     1626,
+     2886
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     882,
+     2886,
+     1626,
+     3296
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     174,
+     2359,
+     1078
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     1078,
+     2359,
+     2009
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     2009,
+     2359,
+     3103
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1631,
+     2632,
+     2122,
+     2974
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1626,
+     3103,
+     2359,
+     3296
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|chronogrammatic|989|chrysalis}}",
+   "c1s1": "¶\n'''chronogrammatic, chronogrammatical''' (kron″ọ̄-gra-mat′ik, -i-kal), ''a.'' [< ''chronogram'', after ''grammatic'', etc.; = F. ''chronogrammatique''.] Belonging to a chronogram; containing or of the nature of a chronogram: as, “a ''chronogrammatical'' verse,” ''Howell.''\n\n'''chronogrammatically''' (kron″ō-gra-mat′i-kal-i), ''adv.'' In the manner of a chronogram.\n\n'''chronogrammatist''' (kron-ọ̄-gram′a̤-tist), ''n.'' [< ''chronogram'', after ''epigrammatist'', etc.] A writer of chronograms.\n\n'''chronograph''' (kron′ọ̄-gráf), ''n.'' [< Gr. χρονογράφος, recording events (see ''chronography''), lit. recording time, < χρόνος, time, + γράφειν, write.] '''1.''' A chronogram.—'''2.''' An instrument for recording the exact instant in which an event occurs. {{smaller|The most important instrument of this kind is the astronomical chronograph, the parts of which are: (''a'') a train of clockwork, regulated, not by an ordinary escapement, but in such a way as to move with a continuous and equable motion, and carry forward a sheet or ribbon of paper; (''b'') a pen which draws a continuous line upon the paper, and is so attached to the armature of an electromagnet that whenever the electric current is broken (or made) for an instant a jog is produced in the line drawn by the pen. The electromagnet is put into one circuit with a clock or chronograph which breaks (or makes) the circuit for an instant at every second, or other convenient inter-}}",
+   "c1s2": "{{smaller block|val, and also with an observing-key, which on being pressed (at the moment the observation is taken) produces the same effect. The result is that jogs appear upon the line drawn by the pen at every second, and also every time the key is touched; and the relative distances of these jogs, which can be accurately measured, give the time of the observation correct to a fiftieth of a second. The name ''chronograph'' is also applied to various kinds of watches so contrived that when a button is pressed the second-hand stops, or one of two second-hands stops, or the second-hand leaves a dot of ink upon the dial.}}\n\n'''3.''' An instrument for measuring a small interval of time. {{smaller|The simplest instrument of this description consists of a tuning-fork carrying at the end of one of its prongs a bit of quill, which scratches a wavy line upon a moving piece of blackened paper. At the beginning and at the end of the interval to be measured an induction-spark is made to pass through the paper close to the marking-point. Two little dots are thus made, and the number of waves and fractions of a wave between them gives the interval of time expressed in terms of the period of vibration of the fork as a unit.}}—'''Boulengé’s chronograph,''' {{smaller|an instrument by means of which a small interval of time is determined by measuring the space described by a falling body during the interval. It is the instrument most used for obtaining initial velocities. Bashforth’s chronograph is also used for this purpose.}}\n\n¶\n'''chronographer''' (krō-nog′ra̤-fėr), ''n.'' [< ''chronography'' + ''-er''<sup>1</sup>.] One who writes concerning time or the events of time; a chronicler.\n{{smaller block|Our monkish and succeeding ''chronographers.''\n{{right|''Selden'', On Drayton’s Polyolbion, Pref.}}\nEven Westminster had long ago had her ''chronographer'', and far away in furthest Wales, Geoffrey, the Monmouth man, was making men open their eyes very wide indeed with tales.\n{{right|''Quarterly Rev.'', CLXII. 313.}}}}",
+   "c1s3": "¶\n'''chronographic''' (kron-ọ̄-graf′ik), ''a.'' [< ''chronograph'' + ''-ic.''] Of or pertaining to the chronograph, or to its use in noting time: as, the ''chronographic'' method of recording the transit of a star.\n{{smaller block|When properly controlled, this chronoscope measures the time as accurately as any of the ''chronographic'' methods which have been proposed.\n{{right|''Mind'', XI. 221.}}}}\n\n'''chronography''' (krọ̄-nog′ra̤-fi), ''n.'' [= F. ''chronographie'' = Sp. ''cronografía'' = Pg. ''chronographia'' = It. ''cronografia'', < Gr. χρονογραφία, < χρονογράφος, recording times and events, a chronographer (> L. ''chronographus''), < χρόνος, time, + γράφειν, write.] The description or investigation of past events, with reference to the time of their occurrence; chronology. [Rare.]\n\n'''chronologer''' (krọ̄-nol′ọ̄-jėr), ''n.'' [< ''chronology'' + ''-er''<sup>1</sup>.] One versed in chronology; one who investigates or records the dates of past events and transactions. Also ''chronologist.''\n{{smaller block|[Rome] was built but seven hundred fiftie three yeares before Christ, as . . . most of the best ''Chronologers'' doe record.\n{{right|''Coryat'', Crudities, I. 143.}}}}\n\n'''chronologic''' (kron-ọ̄-loj′ik), ''a.'' [< ''chronology'' + ''-ic''; = F. ''chronologique.''] Same as ''chronological.'' [Rare.]\n\n'''chronological''' (kron-ọ̄-loj′i-ka̤l), ''a.'' [As ''chronologic'' + ''-al.''] Relating to chronology; containing an account of events in the order of time; according to the order of time: as, a ''chronological'' table or narrative; a ''chronological'' arrangement of works of art.—'''Chronological column.''' {{smaller|See ''column'', 1.}}",
+   "c1s4": "¶\n'''chronologically''' (kron-ọ̄-loj′i-kal-i), ''adv.'' In a chronological manner; in a manner according with the order of time, the series of events, or the rules of chronology; with regard to the true order of events; as regards chronology.\n\n'''chronologist''' (krọ̄-nol′ọ̄-jist), ''n.'' [< ''chronology'' + ''-ist''; = F. ''chronologiste''.] Same as ''chronologer''.",
+   "c2s1": "¶\n'''chronologize''' (krọ̄-nol′ọ̄-jīz), ''v. t.''; pret. and pp. ''chronologized'', ppr. ''chronologizing''. [< ''chronology'' + ''-ize''.] To arrange in historical order, as events with their dates.\n{{smaller block|The numerous and contradictory guesses (they deserve no better name) of the Greeks themselves in the attempt to ''chronologize'' their mythical narratives.\n{{right|''Grote'', Hist. Greece, II. 54.}}}}\n\n'''chronology''' (krọ̄-nol′ọ̄-ji), ''n.''; pl. ''chronologies'' (-jiz). [= F. ''chronologie'' = Sp. ''cronologia'' = Pg. ''chronologia'' = It. ''cronologia'', < Gr. as if *χρονολογία, < χρόνος, time, + -λογία, < λέγειν, speak: see ''-ology''.] The science of time. {{smaller|(''a'') The method of measuring or computing time by regular divisions or periods, according to the revolutions of the sun or moon. (''b'') A special system by which such measurement is effected. (''c'') The science of ascertaining the true historical order of past events and their exact dates. (''d'') A particular statement of the supposed proper order of certain past events: as, the ''chronology'' of the Greeks.—'''Astronomical''' or '''mathematical chronology''', the astronomical part of chronology.}}",
+   "c2s2": "¶\n'''chronometer''' (krō-nom′e-tėr), ''n.'' [= F. ''chronomètre'' = Sp. ''cronómetro'' = Pg. ''chronometro'' =\n[[FIGURE]]\n{{c|{{smaller|Chronometer.}}}}\n{{c|{{smaller|''a'', ''a′'', box and lid; ''b'', chronometer suspended in gimbals; ''c'', chronometer-balance.}}}}\nIt. ''cronometro'', < Gr. χρόνος, time, + μέτρον, measure.] '''1.''' Any instrument that measures time, or divides time into equal portions, or is used for that purpose, as a clock, watch, or dial.—'''2.''' Specifically, a time-keeper of great accuracy designed to be used for determining the longitude at sea, or for any other purpose where a very exact measurement of time is required. {{smaller|The marine chronometer differs from the ordinary watch in the principle of its escapement, which is so constructed that the balance is free from the wheels during the greater part of its vibration, and also in being fitted with a compensation adjustment, calculated to prevent the expansion and contraction of the metal by the action of heat and cold from affecting its movements. The balance-spring of the chronometer is helicoidal, that of the watch spiral. The pocket-chronometer does not differ in appearance from a watch, except that it is somewhat larger.}} '''3.''' An instrument intended to set the pace and rhythm for a piece of music; a metronome. {{smaller|—'''Solar chronometer,''' a sun-dial adapted to show solar time.}}",
+   "c2s3": "¶\n'''chronometric, chronometrical''' (kron-ō-met′rik, -ri-kal), ''a.'' [< ''chronometer'' + ''-ic'', ''-ical.'' Cf. F. ''chronométrique'', etc.] '''1.''' Pertaining to or of the nature of chronometry.—'''2.''' Pertaining to the chronometer; measured by a chronometer.\n{{smaller block|The discovery of the different expansibilities of metals by heat gave us the means of correcting our ''chronometrical'' measurements of astronomical periods.\n{{right|''H. Spencer'', Universal Progress, p. 142.}}}}\n{{smaller|'''Chronometric governor''', a device to render the mean velocity of an engine uniform, by means of some kind of time-measurer set to work at a prescribed and equable rate.}}\n\n'''chronometry''' (krọ̄-nom′e-tri), ''n.'' [< ''chronometer'' + ''-y''<sup>3</sup>; = F. ''chronométrie'', etc.] The art or process of measuring time; the measuring of time by periods or divisions.\n{{smaller block|In this recognition of the ''chronometry'' of organic process, there is unquestionably great promise for the future.\n{{right|''E. H. Clarke'', Sex in Education, p. 120.}}}}\n\n'''chronopher''' (kron′ọ̄-fėr), ''n.'' [< Gr. χρόνος, time, + φέρειν = E. ''bear''<sup>1</sup>. Gr. analogies would require *''chronophor.''] An instrument for transmitting records of time (as by a standard clock), by means of electricity, to distant points.\n\n'''chronoscope''' (kron′ọ̄-skōp), ''n.'' [= F. ''chronoscope'' = It. ''cronoscopo'', < Gr. χρόνος, time, + σκοπεῖν, observe.] '''1.''' An instrument for measuring extremely short intervals of time. Specifically—'''2.''' An instrument for measuring the velocity of projectiles. {{smaller|The most general arrangement consists of a series of screens through which a ball is made to pass, the rupture of each screen breaking for a moment the continuity of an electric current, setting in action an electromagnetic machine, and making a per-}}",
+   "c2s4": "{{smaller|manent mark or record.—'''Hipp’s chronoscope,''' a time-measuring instrument consisting of a train of wheels, moved by a weight, with two dials having hands the wheelwork moving which is thrown in and out of gear with the main train by the action of a clutch worked by an electromagnet. The hands, at first stationary, are thrown into gear by the initial event of the period to be measured, and move until, at the final event, they are thrown out of gear and arrested by the clutch. The distance which they have traveled over the dials measures the interval between the two events.}}\n\n'''chronoscopy''' (krō-nos′kō-pi), ''n.'' [< ''chronoscope'' + ''-y''<sup>3</sup>; = F. ''chronoscopie.''] The art or process of measuring the duration of short-lived phenomena; the use of a chronoscope.",
+   "c3s1": "¶\n{{smaller block|The later ''chronoscopy'' has warranted the possibility of determining the educability of the nervous system to a punctual obedience.\n{{right|''Pop. Sci. Mo.'', XXI. 433.}}}}\n\n'''chronostea''', ''n.'' Plural of ''chronosteon.''\n\n'''chronosteal''' (krō-nos′tē-a̤l), ''a.'' [< ''chronosteon'' + ''-al.''] Of or pertaining to the chronosteon: as, ''chronosteal'' elements.\n{{smaller block|The human ''chronosteal'' bones, though completely fused in adult life, differ among themselves in origin, development, structure, position, relation, and function.\n{{right|''Coues'', Amer. Jour. Otology, IV. 19.}}}}\n\n'''chronosteon''' (krō-nos′tē-on), ''n.''; pl. ''chronostea'' (-ä̤). [NL. (Coues, 1882), < Gr. χρόνος, time (in allusion to L. ''tempus'', time, also temple of the head: see ''temple''<sup>2</sup>, ''temporal''<sup>2</sup>), + ὀστέον, bone.] The temporal bone, or os temporis, of human anatomy, morphologically considered to be composed of a number of separate and different bones.\n{{smaller block|To begin with, the term “temporal bone” is obviously objectionable, as applied to that group of bones called temporal. We will substitute the single word ''chronosteon''. . . . The ''chronosteon'' is seen to unite the two great offices of auditory sense organ and suspensorium of the facial segments.\n{{right|''Coues'', Amer. Jour. Otology, IV. 18, 24.}}}}\n\n'''chronothermometer''' (kron″ō-thėr-mom′e-tėr), ''n.'' [< Gr. χρόνος, time, + ''thermometer.''] A chronometer with an uncompensated or anti-compensated balance-wheel, used to show the mean",
+   "c3s2": "temperature.\n\n¶\n'''Chroöcephalus''', ''n.'' Same as ''Chroïcocephalus.''\n\n¶\n'''Chroöcoccaceæ''' (krō″ọ̄-ko-kā′sẹ̄-ē), ''n. pl.'' [NL., < ''Chroöcoccus'' + ''-aceæ.''] A family of blue-green algæ, belonging to the order ''Cryptophyceæ.'' {{smaller|They are microscopic unicellular plants, spherical to cylindrical in shape, and solitary or united in families, often by means of an enveloping jelly. They occur in both fresh and salt water.}}\n\n¶\n'''Chroöcoccus''' (krō-ọ̄-kok′us), ''n.'' [NL., < Gr. χρόα, χροιά, color, + κόκκος, berry.] A genus of algæ, typical of the ''Chroöcoccaceæ'', characterized by globose, oval, or (from pressure) angular cells, without a gelatinous envelop, and existing singly or in free families. They grow in moist places.\n\n¶\n'''chroölepoid''' (krọ̄-ol′e-poid), ''a.'' [< Gr. χρόα, χροιά, color, + λεπίς, scale, + εἶδος, form.] In ''lichenol.'', consisting of minute yellow scales. [Rare.]\n\n¶\n'''chroöpsia''' (krọ̄-op′si-ä), ''n.'' [NL., < Gr. χρόα, χροιά, color, + ὄψις, view.] Same as ''chromatopsia.''\n\n¶\n'''chrotic''' (krō′tik), ''a.'' [< Gr. χρώς (χρωτ-), the skin, + ''-ic.''] Pertaining to the skin.\n\n¶\n'''chrotta†''' (krot′ä), ''n.''; pl. ''chrottæ'' (-ē). [ML.] An ancient musical instrument. See ''crowd''<sup>2</sup> and ''crwth.''\n\n¶\n'''Chrozophora''' (krọ̄-zof′ọ̄-rä̤), ''n.'' [NL., prop. *''Chrosophora'', < χρώς, color, the color of the skin, orig. skin (cf. χρώζειν, tinge), + -φόρος, < φέρειν",
+   "c3s3": "= E. ''bear''<sup>1</sup>.] A small genus of low-growing annual or perennial plants, natural order ''Euphorbiaceæ''. {{smaller|The best-known species is ''C. tinctoria'', a small, prostrate, hoary annual, with slender cylindrical stems and drooping fruit, composed of three blackish rough cells. It is a native of warm places in the south of Europe, and produces a deep-purple dye called ''turnsole''.}}\n\n'''chrys-.''' See ''chryso-''.\n\n'''chrysal, crysal,''' ''n.'' [Origin obscure.] In ''archery'', a kind of pinch or crack in a bow. ''Encyc. Brit.'', II. 378.\n\n'''chrysalid''' (kris′ạ-lid), ''n.'' and ''a.'' [< F. ''chrysalide'' = Sp. ''crisálida'' = Pg. ''chrysalida'' = It. ''crisalide'', < NL. ''chrysalis'', q. v.] '''I.''' ''n.'' Same as ''chrysalis''. '''II.''' ''a.'' Relating to a chrysalis. ''Harris.''\n\n'''chrysalidan''' (kri-sal′i-da̤n), ''n.'' Same as ''chrysalis''.\n\n'''chrysalis''' (kris′ạ-lis), ''n.''; pl. ''chrysalides'' (kri-sal′i-dēz). [NL., < L. ''chrysallis'', < Gr. χρυσαλλίς (-λιδ-), the gold-colored sheath of butterflies,\n[[FIGURE]]\n{{c|{{smaller|1. Chrysalis of the White Butterfly Moth: ''a'', palpi or feelers; ''bb'', wing-case; ''c'', sucker; ''ee'', eyes; ''xx'', antennæ. 2. Same, lateral view. 3. Chrysalis of the Oak Egger-moth. (All natural size.)}}}}\netc., < χρυσός, gold. Cf. L. ''aurelia'', chrysalis, < ''aurum'', gold.] A form which butterflies, moths, and most other insects assume when they abandon the larval or caterpillar state and before they arrive at their winged or per-",
+   "c3s4": "fect state; specifically, the pupa of a butterfly. {{smaller|In the chrysalis form the animal is in a state of rest or insensibility, and exists without nutriment for a length of time varying with the species and season. During this period an elaboration is going on in the interior of the chrysalis, giving to the organs of the future animal their proper development before it breaks its envelop.}}"
+  },
+  "figure_files": {
+   "c2f1": "century v02 p0121 c2f1.png",
+   "c3f1": "century v02 p0121 c3f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     899,
+     905,
+     1215,
+     1394
+    ],
+    "caption": [
+     901,
+     1397,
+     1217,
+     1488
+    ],
+    "column": 2,
+    "inset": true,
+    "page_box": [
+     891,
+     887,
+     1227,
+     1382
+    ]
+   },
+   {
+    "box": [
+     1643,
+     2644,
+     2110,
+     2962
+    ],
+    "caption": [
+     1647,
+     2974,
+     2096,
+     3080
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     1632,
+     2632,
+     2269,
+     3014
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    1,
+    0
+   ],
+   "3": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5794,
+    "output_tokens": 177,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 10245,
+    "output_tokens": 10343,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c2f1": "left"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|chronogrammatic|989|chrysalis}}</noinclude>{{nop}}'''chronogrammatic, chronogrammatical''' (kron″ọ̄-gra-mat′ik, -i-kal), ''a.''   [< ''chronogram'', after ''grammatic'', etc.; = F. ''chronogrammatique''.]   Belonging to a chronogram; containing or of the nature of a chronogram: as, “a ''chronogrammatical'' verse,” ''Howell.''\n\n'''chronogrammatically''' (kron″ō-gra-mat′i-kal-i), ''adv.'' In the manner of a chronogram.\n\n'''chronogrammatist''' (kron-ọ̄-gram′a̤-tist), ''n.''   [< ''chronogram'', after ''epigrammatist'', etc.]   A writer of chronograms.\n\n'''chronograph''' (kron′ọ̄-gráf), ''n.''   [< Gr. χρονογράφος, recording events (see ''chronography''), lit. recording time, < χρόνος, time, + γράφειν, write.]   '''1.''' A chronogram.—'''2.''' An instrument for recording the exact instant in which an event occurs. {{smaller|The most important instrument of this kind is the astronomical chronograph, the parts of which are: (''a'') a train of clockwork, regulated, not by an ordinary escapement, but in such a way as to move with a continuous and equable motion, and carry forward a sheet or ribbon of paper; (''b'') a pen which draws a continuous line upon the paper, and is so attached to the armature of an electromagnet that whenever the electric current is broken (or made) for an instant a jog is produced in the line drawn by the pen. The electromagnet is put into one circuit with a clock or chronograph which breaks (or makes) the circuit for an instant at every second, or other convenient interval, and also with an observing-key, which on being pressed (at the moment the observation is taken) produces the same effect. The result is that jogs appear upon the line drawn by the pen at every second, and also every time the key is touched; and the relative distances of these jogs, which can be accurately measured, give the time of the observation correct to a fiftieth of a second. The name ''chronograph'' is also applied to various kinds of watches so contrived that when a button is pressed the second-hand stops, or one of two second-hands stops, or the second-hand leaves a dot of ink upon the dial.}}\n\n'''3.''' An instrument for measuring a small interval of time. {{smaller|The simplest instrument of this description consists of a tuning-fork carrying at the end of one of its prongs a bit of quill, which scratches a wavy line upon a moving piece of blackened paper. At the beginning and at the end of the interval to be measured an induction-spark is made to pass through the paper close to the marking-point. Two little dots are thus made, and the number of waves and fractions of a wave between them gives the interval of time expressed in terms of the period of vibration of the fork as a unit.}}—'''Boulengé’s chronograph,''' {{smaller|an instrument by means of which a small interval of time is determined by measuring the space described by a falling body during the interval. It is the instrument most used for obtaining initial velocities. Bashforth’s chronograph is also used for this purpose.}}\n\n'''chronographer''' (krō-nog′ra̤-fėr), ''n.''   [< ''chronography'' + ''-er''<sup>1</sup>.]   One who writes concerning time or the events of time; a chronicler.\n{{smaller block|Our monkish and succeeding ''chronographers.''\n{{right|''Selden'', On Drayton’s Polyolbion, Pref.}}}}\n{{smaller block|Even Westminster had long ago had her ''chronographer'', and far away in furthest Wales, Geoffrey, the Monmouth man, was making men open their eyes very wide indeed with tales.\n{{right|''Quarterly Rev.'', CLXII. 313.}}}}\n\n'''chronographic''' (kron-ọ̄-graf′ik), ''a.''   [< ''chronograph'' + ''-ic.'']   Of or pertaining to the chronograph, or to its use in noting time: as, the ''chronographic'' method of recording the transit of a star.\n{{smaller block|When properly controlled, this chronoscope measures the time as accurately as any of the ''chronographic'' methods which have been proposed.\n{{right|''Mind'', XI. 221.}}}}\n\n'''chronography''' (krọ̄-nog′ra̤-fi), ''n.''   [= F. ''chronographie'' = Sp. ''cronografía'' = Pg. ''chronographia'' = It. ''cronografia'', < Gr. χρονογραφία, < χρονογράφος, recording times and events, a chronographer (> L. ''chronographus''), < χρόνος, time, + γράφειν, write.]   The description or investigation of past events, with reference to the time of their occurrence; chronology. [Rare.]\n\n'''chronologer''' (krọ̄-nol′ọ̄-jėr), ''n.''   [< ''chronology'' + ''-er''<sup>1</sup>.]   One versed in chronology; one who investigates or records the dates of past events and transactions. Also ''chronologist.''\n{{smaller block|[Rome] was built but seven hundred fiftie three yeares before Christ, as . . . most of the best ''Chronologers'' doe record.\n{{right|''Coryat'', Crudities, I. 143.}}}}\n\n'''chronologic''' (kron-ọ̄-loj′ik), ''a.''   [< ''chronology'' + ''-ic''; = F. ''chronologique.'']   Same as ''chronological.'' [Rare.]\n\n'''chronological''' (kron-ọ̄-loj′i-ka̤l), ''a.''   [As ''chronologic'' + ''-al.'']   Relating to chronology; containing an account of events in the order of time; according to the order of time: as, a ''chronological'' table or narrative; a ''chronological'' arrangement of works of art.—'''Chronological column.''' {{smaller|See ''column'', 1.}}\n\n'''chronologically''' (kron-ọ̄-loj′i-kal-i), ''adv.'' In a chronological manner; in a manner according with the order of time, the series of events, or the rules of chronology; with regard to the true order of events; as regards chronology.\n\n'''chronologist''' (krọ̄-nol′ọ̄-jist), ''n.''   [< ''chronology'' + ''-ist''; = F. ''chronologiste''.]   Same as ''chronologer''.\n\n'''chronologize''' (krọ̄-nol′ọ̄-jīz), ''v. t.''; pret. and pp. ''chronologized'', ppr. ''chronologizing''.   [< ''chronology'' + ''-ize''.]   To arrange in historical order, as events with their dates.\n{{smaller block|The numerous and contradictory guesses (they deserve no better name) of the Greeks themselves in the attempt to ''chronologize'' their mythical narratives.\n{{right|''Grote'', Hist. Greece, II. 54.}}}}\n\n'''chronology''' (krọ̄-nol′ọ̄-ji), ''n.''; pl. ''chronologies'' (-jiz).   [= F. ''chronologie'' = Sp. ''cronologia'' = Pg. ''chronologia'' = It. ''cronologia'', < Gr. as if *χρονολογία, < χρόνος, time, + -λογία, < λέγειν, speak: see ''-ology''.]   The science of time. {{smaller|(''a'') The method of measuring or computing time by regular divisions or periods, according to the revolutions of the sun or moon. (''b'') A special system by which such measurement is effected. (''c'') The science of ascertaining the true historical order of past events and their exact dates. (''d'') A particular statement of the supposed proper order of certain past events: as, the ''chronology'' of the Greeks.—'''Astronomical''' or '''mathematical chronology''', the astronomical part of chronology.}}\n\n'''chronometer''' (krō-nom′e-tėr), ''n.''   [= F. ''chronomètre'' = Sp. ''cronómetro'' = Pg. ''chronometro'' = {{img float|file=century v02 p0121 c2f1.png|width=139px|align=left|cap={{smaller|Chronometer.}} {{smaller|''a'', ''a′'', box and lid; ''b'', chronometer suspended in gimbals; ''c'', chronometer-balance.}}}} It. ''cronometro'', < Gr. χρόνος, time, + μέτρον, measure.]   '''1.''' Any instrument that measures time, or divides time into equal portions, or is used for that purpose, as a clock, watch, or dial.—'''2.''' Specifically, a time-keeper of great accuracy designed to be used for determining the longitude at sea, or for any other purpose where a very exact measurement of time is required. {{smaller|The marine chronometer differs from the ordinary watch in the principle of its escapement, which is so constructed that the balance is free from the wheels during the greater part of its vibration, and also in being fitted with a compensation adjustment, calculated to prevent the expansion and contraction of the metal by the action of heat and cold from affecting its movements. The balance-spring of the chronometer is helicoidal, that of the watch spiral. The pocket-chronometer does not differ in appearance from a watch, except that it is somewhat larger.}} '''3.''' An instrument intended to set the pace and rhythm for a piece of music; a metronome. {{smaller|—'''Solar chronometer,''' a sun-dial adapted to show solar time.}}\n\n'''chronometric, chronometrical''' (kron-ō-met′rik, -ri-kal), ''a.''   [< ''chronometer'' + ''-ic'', ''-ical.'' Cf. F. ''chronométrique'', etc.]   '''1.''' Pertaining to or of the nature of chronometry.—'''2.''' Pertaining to the chronometer; measured by a chronometer.\n{{smaller block|The discovery of the different expansibilities of metals by heat gave us the means of correcting our ''chronometrical'' measurements of astronomical periods.\n{{right|''H. Spencer'', Universal Progress, p. 142.}}}}\n{{smaller|'''Chronometric governor''', a device to render the mean velocity of an engine uniform, by means of some kind of time-measurer set to work at a prescribed and equable rate.}}\n\n'''chronometry''' (krọ̄-nom′e-tri), ''n.''   [< ''chronometer'' + ''-y''<sup>3</sup>; = F. ''chronométrie'', etc.]   The art or process of measuring time; the measuring of time by periods or divisions.\n{{smaller block|In this recognition of the ''chronometry'' of organic process, there is unquestionably great promise for the future.\n{{right|''E. H. Clarke'', Sex in Education, p. 120.}}}}\n\n'''chronopher''' (kron′ọ̄-fėr), ''n.''   [< Gr. χρόνος, time, + φέρειν = E. ''bear''<sup>1</sup>. Gr. analogies would require *''chronophor.'']   An instrument for transmitting records of time (as by a standard clock), by means of electricity, to distant points.\n\n'''chronoscope''' (kron′ọ̄-skōp), ''n.''   [= F. ''chronoscope'' = It. ''cronoscopo'', < Gr. χρόνος, time, + σκοπεῖν, observe.]   '''1.''' An instrument for measuring extremely short intervals of time. Specifically—'''2.''' An instrument for measuring the velocity of projectiles. {{smaller|The most general arrangement consists of a series of screens through which a ball is made to pass, the rupture of each screen breaking for a moment the continuity of an electric current, setting in action an electromagnetic machine, and making a permanent mark or record.—'''Hipp’s chronoscope,''' a time-measuring instrument consisting of a train of wheels, moved by a weight, with two dials having hands the wheelwork moving which is thrown in and out of gear with the main train by the action of a clutch worked by an electromagnet. The hands, at first stationary, are thrown into gear by the initial event of the period to be measured, and move until, at the final event, they are thrown out of gear and arrested by the clutch. The distance which they have traveled over the dials measures the interval between the two events.}}\n\n'''chronoscopy''' (krō-nos′kō-pi), ''n.''   [< ''chronoscope'' + ''-y''<sup>3</sup>; = F. ''chronoscopie.'']   The art or process of measuring the duration of short-lived phenomena; the use of a chronoscope.\n\n{{smaller block|The later ''chronoscopy'' has warranted the possibility of determining the educability of the nervous system to a punctual obedience.\n{{right|''Pop. Sci. Mo.'', XXI. 433.}}}}\n\n'''chronostea''', ''n.'' Plural of ''chronosteon.''\n\n'''chronosteal''' (krō-nos′tē-a̤l), ''a.''   [< ''chronosteon'' + ''-al.'']   Of or pertaining to the chronosteon: as, ''chronosteal'' elements.\n{{smaller block|The human ''chronosteal'' bones, though completely fused in adult life, differ among themselves in origin, development, structure, position, relation, and function.\n{{right|''Coues'', Amer. Jour. Otology, IV. 19.}}}}\n\n'''chronosteon''' (krō-nos′tē-on), ''n.''; pl. ''chronostea'' (-ä̤).   [NL. (Coues, 1882), < Gr. χρόνος, time (in allusion to L. ''tempus'', time, also temple of the head: see ''temple''<sup>2</sup>, ''temporal''<sup>2</sup>), + ὀστέον, bone.]   The temporal bone, or os temporis, of human anatomy, morphologically considered to be composed of a number of separate and different bones.\n{{smaller block|To begin with, the term “temporal bone” is obviously objectionable, as applied to that group of bones called temporal. We will substitute the single word ''chronosteon''. . . . The ''chronosteon'' is seen to unite the two great offices of auditory sense organ and suspensorium of the facial segments.\n{{right|''Coues'', Amer. Jour. Otology, IV. 18, 24.}}}}\n\n'''chronothermometer''' (kron″ō-thėr-mom′e-tėr), ''n.''   [< Gr. χρόνος, time, + ''thermometer.'']   A chronometer with an uncompensated or anti-compensated balance-wheel, used to show the mean temperature.\n\n'''Chroöcephalus''', ''n.'' Same as ''Chroïcocephalus.''\n\n'''Chroöcoccaceæ''' (krō″ọ̄-ko-kā′sẹ̄-ē), ''n. pl.''   [NL., < ''Chroöcoccus'' + ''-aceæ.'']   A family of blue-green algæ, belonging to the order ''Cryptophyceæ.'' {{smaller|They are microscopic unicellular plants, spherical to cylindrical in shape, and solitary or united in families, often by means of an enveloping jelly. They occur in both fresh and salt water.}}\n\n'''Chroöcoccus''' (krō-ọ̄-kok′us), ''n.''   [NL., < Gr. χρόα, χροιά, color, + κόκκος, berry.]   A genus of algæ, typical of the ''Chroöcoccaceæ'', characterized by globose, oval, or (from pressure) angular cells, without a gelatinous envelop, and existing singly or in free families. They grow in moist places.\n\n'''chroölepoid''' (krọ̄-ol′e-poid), ''a.''   [< Gr. χρόα, χροιά, color, + λεπίς, scale, + εἶδος, form.]   In ''lichenol.'', consisting of minute yellow scales. [Rare.]\n\n'''chroöpsia''' (krọ̄-op′si-ä), ''n.''   [NL., < Gr. χρόα, χροιά, color, + ὄψις, view.]   Same as ''chromatopsia.''\n\n'''chrotic''' (krō′tik), ''a.''   [< Gr. χρώς (χρωτ-), the skin, + ''-ic.'']   Pertaining to the skin.\n\n'''chrotta†''' (krot′ä), ''n.''; pl. ''chrottæ'' (-ē).   [ML.]   An ancient musical instrument. See ''crowd''<sup>2</sup> and ''crwth.''\n\n'''Chrozophora''' (krọ̄-zof′ọ̄-rä̤), ''n.''   [NL., prop. *''Chrosophora'', < χρώς, color, the color of the skin, orig. skin (cf. χρώζειν, tinge), + -φόρος, < φέρειν = E. ''bear''<sup>1</sup>.]   A small genus of low-growing annual or perennial plants, natural order ''Euphorbiaceæ''. {{smaller|The best-known species is ''C. tinctoria'', a small, prostrate, hoary annual, with slender cylindrical stems and drooping fruit, composed of three blackish rough cells. It is a native of warm places in the south of Europe, and produces a deep-purple dye called ''turnsole''.}}\n\n'''chrys-.''' See ''chryso-''.\n\n'''chrysal, crysal,''' ''n.''   [Origin obscure.]   In ''archery'', a kind of pinch or crack in a bow.   ''Encyc. Brit.'', II. 378.\n\n'''chrysalid''' (kris′ạ-lid), ''n.'' and ''a.''   [< F. ''chrysalide'' = Sp. ''crisálida'' = Pg. ''chrysalida'' = It. ''crisalide'', < NL. ''chrysalis'', q. v.]   '''I.''' ''n.'' Same as ''chrysalis''. '''II.''' ''a.'' Relating to a chrysalis.   ''Harris.''\n\n'''chrysalidan''' (kri-sal′i-da̤n), ''n.'' Same as ''chrysalis''.\n\n'''chrysalis''' (kris′ạ-lis), ''n.''; pl. ''chrysalides'' (kri-sal′i-dēz).   [NL., < L. ''chrysallis'', < Gr. χρυσαλλίς (-λιδ-), the gold-colored sheath of butterflies,\netc., < χρυσός, gold. Cf. L. ''aurelia'', chrysalis, < ''aurum'', gold.]   A form which butterflies, moths, and most other insects assume when they abandon the larval or caterpillar state and before they arrive at their winged or perfect state; specifically, the pupa of a butterfly. {{smaller|In the chrysalis form the animal is in a state of rest or insensibility, and exists without nutriment for a length of time varying with the species and season. During this period an elaboration is going on in the interior of the chrysalis, giving to the organs of the future animal their proper development before it breaks its envelop.}}\n\n[[File:century v02 p0121 c3f1.png|center|201px]]\n{{c|{{smaller|1. Chrysalis of the White Butterfly Moth: ''a'', palpi or feelers; ''bb'', wing-case; ''c'', sucker; ''ee'', eyes; ''xx'', antennæ. 2. Same, lateral view. 3. Chrysalis of the Oak Egger-moth. (All natural size.)}}}}<noinclude><references/></noinclude>"
+}

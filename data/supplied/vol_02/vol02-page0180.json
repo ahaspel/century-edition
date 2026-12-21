@@ -1,0 +1,279 @@
+{
+ "volume": 2,
+ "page_number": 180,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n179.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n179.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 943,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     170
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     168,
+     952,
+     1204
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1204,
+     952,
+     2005
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2005,
+     952,
+     3092
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3092,
+     952,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     168,
+     1689,
+     1241
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     1241,
+     1689,
+     2183
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     2183,
+     1689,
+     3192
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     3192,
+     1689,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1689,
+     170,
+     2549,
+     602
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1689,
+     602,
+     2549,
+     1651
+    ]
+   },
+   {
+    "name": "c3f1",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     1780,
+     605,
+     2346,
+     1366
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1689,
+     1651,
+     2549,
+     2709
+    ]
+   },
+   {
+    "name": "c3f2",
+    "kind": "figure",
+    "column": 3,
+    "box": [
+     2193,
+     1954,
+     2436,
+     2283
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1689,
+     2709,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|clinkum-clankum|1048|clip}}",
+   "c1s1": "¶\n'''clinkum-clankum''' (kling′kum-klang′kum), ''n.'' and ''a.'' [A varied redupl. of ''clink.''] '''I.''' ''n.'' Repeated ringing strokes.\n{{smaller block|<poem>Wi’ ''clinkum clankum'' o’er their crowns,\nThe lads began to fa’ then.</poem>\n{{right|''Battle of Killiecrankie'' (Child’s Ballads, VII. 154).}}}}\n'''II.''' ''a.'' Clinking; having a meaningless jingle or sound.\n{{smaller block|He ance tell’d me . . . that the Psalms of David were excellent poetry! as if the holy Psalmist thought o’ rattling rhymes in a blether, like his ain silly ''clinkum-clankum'' things that he ca’s verse.\n{{right|''Scott'', Rob Roy, xxi.}}}}\n\n'''clino-axis''' (klī″nō-ak′sis), ''n.'' [< Gr. κλίνειν, incline (see ''cline''), + ''axis.''] Same as ''clinodiagonal.''\n\n'''clinochlore''' (klī′nọ̄-klōr), ''n.'' [< Gr. κλίνειν, incline, + χλωρός, yellowish-green.] Same as ''ripidolite.''\n\n'''clinoclase''' (klī′nọ̄-klās), ''n.'' [< Gr. κλίνειν, incline, + κλάσις, a breaking, < κλᾶν, break.] A hydrous arseniate of copper, occurring in dark-green monoclinic crystals, and also massive, with radiated fibrous structure.\n\n'''clinoclasite''' (klī-nọ̄-klā′sīt), ''n.'' [< ''clinoclase'' + ''-ite''<sup>2</sup>.] Same as ''clinoclase.''\n\n'''clinode''' (klī′nōd), ''n.'' [< Gr. κλίνη, bed (see ''clinic''), + εἶδος, form; cf. ''clinoid.'' Cf. ''torus.''] In ''mycology'', an organ analogous to the hymenium, springing from the inner wall of a conceptacle, or from the surface of the receptacle, and terminating in simple or branched filaments, each bearing a single spore at its extremity. ''Le Maout and Decaisne.''",
+   "c1s2": "¶\n'''clinodiagonal''' (klī″nō-dī-ag′ọ̄-nạl), ''n.'' and ''a.'' [< Gr. κλίνειν, incline, + ''diagonal.''] '''I.''' ''n.'' In ''crystal.'', that diagonal or lateral axis in monoclinic crystals which forms an oblique angle with the vertical axis. Also called ''clino-axis.''\n\n'''II.''' ''a.'' Pertaining to or in the direction of the clinodiagonal.\n\n'''clinodomatic''' (klī″nọ̄-dọ̄-mat′ik), ''a.'' [< ''clinodome'' + ''-at-ic.''] Pertaining to or resembling a clinodome.\n\n'''clinodome''' (klī′nọ̄-dōm), ''n.'' [< Gr. κλίνειν, incline, + δῶμα, house: see ''dome.''] In ''crystal.'', a name given to planes in the monoclinic system which are parallel to the inclined lateral axis, and meet the other two axes. See ''dome.''\n\n'''clinographic''' (klī-nọ̄-graf′ik), ''a.'' [< Gr. κλίνειν, incline, + γράφειν, write: see ''graphic.''] Pertaining to that mode of projection in drawing in which the rays of light are supposed to fall obliquely on the plane of projection.\n\n'''clinohumite''' (klī-nọ̄-hū′mīt), ''n.'' [< Gr. κλίνειν, incline, + ''humite.''] A fluosilicate of magnesium occurring in small yellow monoclinic crystals at Vesuvius. It is a subspecies under the general head of humite. See ''humite.''",
+   "c1s3": "¶\n'''clinoid''' (klī′noid), ''a.'' [= F. ''clinoïde'', < Gr. κλίνη, a bed (see ''clinic''), + εἶδος, form.] Resembling a bed.—'''Clinoid plate''', {{smaller|a portion of the basisphenoid bone bounding the pituitary fossa posteriorly. The posterior clinoid processes project from the upper corners of this plate.}}—'''Clinoid processes''', {{smaller|in ''anat.'', the four processes (an anterior and a posterior pair) surrounding the sella turcica or pituitary fossa of the sphenoid bone: so called from their resemblance to the posts of a bedstead.}}\n\n'''Clinoidæ''' (kli-noi′dē), ''n. pl.'' An incorrect form of ''Clinidæ''.\n\n'''clinologic''' (klī-nọ̄-loj′ik), ''a.'' [< ''clinology'' + ''-ic''.] Pertaining to clinology; characterized by decline; belonging to the first period of senility.\n{{smaller block|In the clinologic stage of the life of any animal there is a retrogression of the reproductive functions, and a sensible decrease in the prominence, decoration, strength, etc., of the parts of the adult.}}\n\n'''clinology''' (klī-nol′ọ̄-ji), ''n.'' [Irreg. < Gr. κλίνειν, decline (see ''cline''), + -λογία, < λέγειν, speak: see ''-ology''.] The science of the decline or retrogression in form and function of an animal organism after maturity; especially, the doctrine of the correlation between the characteristics of the clinologic stages of one animal and the perfect adult stages of degraded forms of animals belonging to the same group.\n\n'''clinometer''' (klī-nom′e-tėr), ''n.'' [= F. ''clinomètre'', < Gr. κλίνειν, incline, + μέτρον, a measure.] '''1.''' An instrument used to determine the dip of rock-strata. {{smaller|A simple form consists of a small pendulum moving on a graduated arc; it is inclosed in a square case with straight sides, one of which is to be placed parallel to the dip of the inclined strata; a compass-needle is ordinarily added.}}\n\n'''2.''' A carpenters’ tool for comparing slopes and levels.",
+   "c1s4": "Also ''klinometer''.\n\n¶\n'''clinometer-level''' (klī-nom′e-tėr-lev″el), ''n.'' A hand-level with an arc on which angles of elevation and divisions for slopes are shown.\n\n'''clinometric, clinometrical''' (klī-nọ̄-met′rik, -ri-ka̤l), ''a.'' [< ''clinometer'' + ''-ic'', ''-ical''.] '''1.''' Of or",
+   "c2s1": "pertaining to a clinometer; ascertained or determined by a clinometer.—'''2.''' Pertaining to oblique crystalline forms, or to solids which have oblique angles between the axes: as, ''clinometric'' crystals.\n\n'''clinometry''' (klī-nom′e-tri), ''n.'' [< ''clinometer'' + ''-y.''] In ''geol.'', the method or art of measuring the dip of rock-strata.\n\n'''clinopinacoid''' (klī-nō-pin′a̤-koid), ''n.'' [< Gr. κλίνειν, incline, + ''pinacoid.''] In ''crystal.'', either of the two planes of a monoclinic crystal which are parallel to the vertical and inclined lateral axes. See ''pinacoid.'' Also ''klinopinacoid.''\n\n'''clinopinacoidal''' (klī-nō-pin-a-koi′dal), ''a.'' [< ''clinopinacoid'' + ''-al.''] Pertaining to a clinopinacoid.\n{{smaller block|The ''clinopinacoidal'' cleavage. {{right|''Nature'', XXX. 91.}}}}\n\n'''clinoprism''' (klī′nọ̄-prizm), ''n.'' [< Gr. κλίνειν, incline, + πρίσμα, a prism.] A prism of a monoclinic crystal lying between the unit prism and the clinopinacoid.\n\n'''clinopyramid''' (klī-nō-pir′a̤-mid), ''n.'' [< Gr. κλίνειν, incline, + πυραμίς, a pyramid.] A pyramid of a monoclinic crystal lying between the zone of unit pyramids and the clinodomes.\n\n'''clinorhombic''' (klī-nọ̄-rom′bik), ''a.'' [< Gr. κλίνειν, incline, + ῥόμβος, a rhomb, + ''-ic.''] In ''crystal.'', same as ''monoclinic.'' See ''crystallography'' and ''monoclinic.'' Also ''klinorhombic.''\n\n'''clinosporangium''' (klī″nọ̄-spọ̄-ran′ji-um), ''n.''; pl. ''clinosporangia'' (-ä̤). [NL., < Gr. κλίνη, a bed (cf. ''torus''), + ''sporangium.''] In ''lichenology'', a minute conceptacle resembling a spermogone, clothed within with short filaments called ''cli-''",
+   "c2s2": "''nidia'', occurring chiefly in the lower forms belonging to the tribes ''Graphidacei'' and ''Verrucariacei.'' Also called ''pycnidium.'' ''Tuckerman.''\n\n'''clinospore''' (klī′nọ̄-spōr), ''n.'' [< Gr. κλίνη, a bed, + σπόρος, seed (spore).] A spore produced at the summit of a clinidium in a clinosporangium.\n\n'''clinostat''' (klī′nọ̄-stat), ''n.'' [< Gr. κλίνειν, incline, + στατός, verbal n. of ἵστασθαι, stand: see ''static.''] An apparatus for equalizing or regulating the exposure of growing plants to sunlight, consisting essentially of a revolving disk moved by clockwork.\n\n'''clinquant''' (kling′kant; F. pron. klaṅ-koṅ′), ''n.'' and ''a.'' [F., ppr. adj. as noun, < D. ''klinken'' = E. ''clink'', q. v. Cf. G. ''rauschgold'', tinsel, < ''rauschen'', rustle (see ''rush''<sup>2</sup>), + ''gold'' = E. ''gold.''] '''I.''' ''n.'' '''1.''' Yellow copper; Dutch gold; a showy, cheap alloy.—'''2†.''' Tinsel; false glitter.\n\n'''II.†''' ''a.'' Decked with garish finery; glittering; flashy. Also ''clinkant.''\n{{smaller block|<poem>Their eyes sweet splendor seems a Pharos bright,\nWith ''clinquant'' Raies their Body’s clothed light.</poem>\n{{right|''Sylvester'', tr. of Du Bartas’s Weeks, ii., The Magnificence.}}\n<poem>A ''clinquant'' petticoat of some rich stuff,\nTo catch the eye.</poem>\n{{right|''Fletcher and Rowley'', Maid in the Mill, v. 2.}}}}\n\n'''clint'''<sup>1</sup>† (klint), ''v. t.'' [Var. of ''clink'', ''clinch'', ''clench.''] '''1.''' To clench.\n{{smaller block|The statute of præmunire was made, which ''clinted'' the naile which now was driven in. ''Fuller'', Ch. Hist., III. ix. 28.}}",
+   "c2s3": "2. To finish; complete.\n\n'''clint'''<sup>2</sup> (klint), ''n.'' [< ME. ''klynt'' (cf. ''clent'', steep or rocky), < Icel. ''klettr'' (for *''klentr''), a rock, cliff, = Sw. ''klint'', the top of a mountain, = Dan. ''klint'', a cliff.] '''1†.''' A cliff; a rocky shore.\n{{smaller block|So on rockes and ''klyntes'' thay runne and dryve,<br>That all brekes in pecies and sodenly doith ryve.\n{{right|''MS. Lansdowne'', 208, fol. 8. (''Halliwell.'')}}}}\n'''2.''' A hard or flinty rock; any large hard stone; a large coarse stone used in the game of curling. [Scotch.]—'''3.''' ''pl.'' Crevices among bare limestone rocks. [North. Eng.]—'''4.''' ''pl.'' The shelving sides of a river. [Scotch.]\n\n'''clinting''' (klin′ting), ''n.'' [Var. of ''clinking'', verbal n. of ''clink'', ''v.'': see ''clint''<sup>1</sup> and ''-ing''<sup>1</sup>.] A clinking sound. [Rare.]\n{{smaller block|<poem>Mountains stretch’d around,\nGloomy was their tinting,\nAnd the horse’s hoofs\nMade a dismal ''clinting''.</poem>\n{{right|''Thackeray'', Peg of Limavaddy.}}}}\n\n'''Clinton bridge case.''' See ''case''<sup>1</sup>.\n\n'''Clinton group, ore''', etc. See the nouns.\n\n'''Clintonia''' (klin-tō′ni-ä), ''n.'' [NL., named after De Witt ''Clinton'' (1769–1828), a prominent statesman of New York.] A liliaceous genus of plants, consisting of 6 species, divided equally among the Atlantic States, the Pacific coast of North America, and eastern Asia. {{smaller|They are stemless perennials of mountain woods, with rather large, lily-shaped, white or rose-colored flowers, solitary or umbellate on a short peduncle. The species of the Alleghanies and northward are ''C. borealis'' and ''C. umbellata''.}}",
+   "c2s4": "¶\n'''clintonite''' (klin′tọn-īt), ''n.'' and ''a.'' [After De Witt ''Clinton:'' see ''Clintonia.''] '''I.''' ''n.'' A micaceous mineral of a reddish-brown to copper-",
+   "c3s1": "red color, occurring in brittle foliated masses at Amity in New York. Also called ''seybertite.''\n\n'''II.''' ''a.'' Of or pertaining to the Clinton group (which see, under ''group'').\n\n'''clinty''' (klin′ti), ''a.'' [Sc., < ''clint''<sup>2</sup> + ''-y''<sup>1</sup>.] Rocky; stony.\n\n'''Clinus''' (klī′nus), ''n.'' [NL., < (?) Gr. κλίνειν, bend, slope: see ''cline.''] The typical genus of fishes of the family ''Clinidæ.'' It is a Cuvierian genus of blennioids.\n\n'''Clio''' (klī′ō), ''n.'' [L., < Gr. Κλειώ, < κλείειν, κλέειν, tell of, celebrate, > κλέος, fame, glory.] '''1.''' In ''classical myth.'', the muse who sings of glorious",
+   "c3s2": "[[FIGURE]]\n{{c|{{smaller|Clio.—Statue in the Vatican, Rome.}}}}\nactions; specifically, the Muse of History. {{smaller|She is usually represented with a scroll in her hand, and a scrinium, or case for manuscripts, by her side, and sometimes with the trumpet of fame in her hand.}}\n'''2.''' [NL.] In ''zoöl.'', a generic name for pteropods, variously used: (''a'') A genus of thecosomatous pteropods, now generally called ''Cleodora'' (which see). ''Brown'', 1756; ''Linnæus'', 1767;",
+   "c3s3": "''Pelsener'', 1887. (''b'') A genus of gymnosomatous pteropods, founded by O. F. Müller in 1776, now generally called ''Clione'', and typical of the family ''Cliidæ'' (or ''Clionidæ'').\n\n'''Cliona''' (klī′ọ-nä), ''n.'' [NL., < ''Clio''. Cf. ''Clio'', 2.] The typical genus of boring sponges, of the family ''Clionidæ'' and suborder ''Monactinellinæ''. ''Grant.''\n\n'''Clione''' (klī′ọ-nē), ''n.'' [NL. (Pallas, 1774), < ''Clio'', myth. name.] A genus\n[[FIGURE]]\n{{c|{{smaller|''Clione borealis.''}}}}\nof gymnosomatous pteropods, typical of the family ''Clionidæ''. {{smaller|''C. borealis'' swarms in northern seas, constituting a great part of the food of whales, and hence known as ''whale’s-food'' or ''brit''. There are other species, as ''C. papilionacea'', which occasionally occurs on the eastern coast of the United States. Originally called ''Clio''. See ''Clio'', 2 (''b'').}}\n\n'''clionid'''<sup>1</sup> (klī′ọ-nid), ''n.'' [< ''Clionidæ''<sup>1</sup>.] A pteropod of the family ''Clionidæ''.\n\n'''clionid'''<sup>2</sup> (klī′ọ-nid), ''n.'' [< ''Clionidæ''<sup>2</sup>.] A sponge of the family ''Clionidæ''.\n\n'''Clionidæ'''<sup>1</sup> (klī-on′i-dē), ''n. pl.'' [NL. (J. E. Gray, 1840), < ''Clione'' + ''-idæ''.] A family of gymnosomatous pteropods, typified by the genus ''Clione'', to which different limits have been assigned. {{smaller|By the earlier writers some incongruous forms were associated with it. By recent zoölogists it is restricted to species without gills, with a short proboscis, and no jaw, but with 2 or 3 pairs of conical buccal appendages. Few species are certainly known; the most common is ''Clione borealis''. Also ''Cliidæ''.}}\n\n'''Clionidæ'''<sup>2</sup> (klī-on′i-dē), ''n. pl.'' [NL., < ''Cliona''",
+   "c3s4": "+ ''-idæ.''] A remarkable group of the ''Porifera'' or ''Spongida'', the boring sponges, having no fibrous skeleton, but provided with peculiar silicious spicula, by means of which they can burrow into the shells of the mollusks upon which they are parasitic. They existed in the Silurian epoch.\n\n'''clip'''<sup>1</sup> (klip), ''v. t.''; pret. and pp. ''clipped'' (sometimes ''clipt''), ppr. ''clipping.'' [< ME. ''clippen'', ''clyppen'', ''cluppen'', < AS. ''clyppan'', embrace. Connection with ''clip''<sup>2</sup> is uncertain. Cf. ''climp''<sup>1</sup>, ''clamp''<sup>1</sup>.] '''1.''' To embrace; infold; hug; clasp; grasp; grip. [Archaic.]\n{{smaller block|Whan Arthur felte the Geaunte that so hym helde he . . . ''clippid'' his horse in bothe his armes a-boute the nekke.\n{{right|''Merlin'' (E. E. T. S.), ii. 346.}}\n<poem>\nO! let me ''clip'' you\nIn arms as sound as when I woo’d.\n</poem>\n{{right|''Shak.'', Cor., i. 6.}}}}"
+  },
+  "figure_files": {
+   "c3f1": "century v02 p0180 c3f1.png",
+   "c3f2": "century v02 p0180 c3f2.png"
+  },
+  "figures": [
+   {
+    "box": [
+     1792,
+     617,
+     2334,
+     1354
+    ],
+    "caption": [
+     1878,
+     1367,
+     2254,
+     1391
+    ],
+    "column": 3,
+    "inset": false,
+    "page_box": [
+     1790,
+     616,
+     2334,
+     1361
+    ]
+   },
+   {
+    "box": [
+     2205,
+     1966,
+     2424,
+     2271
+    ],
+    "caption": [
+     2227,
+     2286,
+     2396,
+     2307
+    ],
+    "column": 3,
+    "inset": true,
+    "page_box": [
+     2176,
+     1959,
+     2338,
+     2257
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "3": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 5775,
+    "output_tokens": 179,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12007,
+    "output_tokens": 8739,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {
+   "c3f2": "right"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|clinkum-clankum|1048|clip}}</noinclude>{{nop}}'''clinkum-clankum''' (kling′kum-klang′kum), ''n.'' and ''a.''   [A varied redupl. of ''clink.'']   '''I.''' ''n.'' Repeated ringing strokes.\n{{smaller block|<poem>Wi’ ''clinkum clankum'' o’er their crowns,\nThe lads began to fa’ then.</poem>\n{{right|''Battle of Killiecrankie'' (Child’s Ballads, VII. 154).}}}}\n'''II.''' ''a.'' Clinking; having a meaningless jingle or sound.\n{{smaller block|He ance tell’d me . . . that the Psalms of David were excellent poetry! as if the holy Psalmist thought o’ rattling rhymes in a blether, like his ain silly ''clinkum-clankum'' things that he ca’s verse.\n{{right|''Scott'', Rob Roy, xxi.}}}}\n\n'''clino-axis''' (klī″nō-ak′sis), ''n.''   [< Gr. κλίνειν, incline (see ''cline''), + ''axis.'']   Same as ''clinodiagonal.''\n\n'''clinochlore''' (klī′nọ̄-klōr), ''n.''   [< Gr. κλίνειν, incline, + χλωρός, yellowish-green.]   Same as ''ripidolite.''\n\n'''clinoclase''' (klī′nọ̄-klās), ''n.''   [< Gr. κλίνειν, incline, + κλάσις, a breaking, < κλᾶν, break.]   A hydrous arseniate of copper, occurring in dark-green monoclinic crystals, and also massive, with radiated fibrous structure.\n\n'''clinoclasite''' (klī-nọ̄-klā′sīt), ''n.''   [< ''clinoclase'' + ''-ite''<sup>2</sup>.]   Same as ''clinoclase.''\n\n'''clinode''' (klī′nōd), ''n.''   [< Gr. κλίνη, bed (see ''clinic''), + εἶδος, form; cf. ''clinoid.'' Cf. ''torus.'']   In ''mycology'', an organ analogous to the hymenium, springing from the inner wall of a conceptacle, or from the surface of the receptacle, and terminating in simple or branched filaments, each bearing a single spore at its extremity.   ''Le Maout and Decaisne.''\n\n'''clinodiagonal''' (klī″nō-dī-ag′ọ̄-nạl), ''n.'' and ''a.''   [< Gr. κλίνειν, incline, + ''diagonal.'']   '''I.''' ''n.'' In ''crystal.'', that diagonal or lateral axis in monoclinic crystals which forms an oblique angle with the vertical axis. Also called ''clino-axis.''\n\n'''II.''' ''a.'' Pertaining to or in the direction of the clinodiagonal.\n\n'''clinodomatic''' (klī″nọ̄-dọ̄-mat′ik), ''a.''   [< ''clinodome'' + ''-at-ic.'']   Pertaining to or resembling a clinodome.\n\n'''clinodome''' (klī′nọ̄-dōm), ''n.''   [< Gr. κλίνειν, incline, + δῶμα, house: see ''dome.'']   In ''crystal.'', a name given to planes in the monoclinic system which are parallel to the inclined lateral axis, and meet the other two axes. See ''dome.''\n\n'''clinographic''' (klī-nọ̄-graf′ik), ''a.''   [< Gr. κλίνειν, incline, + γράφειν, write: see ''graphic.'']   Pertaining to that mode of projection in drawing in which the rays of light are supposed to fall obliquely on the plane of projection.\n\n'''clinohumite''' (klī-nọ̄-hū′mīt), ''n.''   [< Gr. κλίνειν, incline, + ''humite.'']   A fluosilicate of magnesium occurring in small yellow monoclinic crystals at Vesuvius. It is a subspecies under the general head of humite. See ''humite.''\n\n'''clinoid''' (klī′noid), ''a.''   [= F. ''clinoïde'', < Gr. κλίνη, a bed (see ''clinic''), + εἶδος, form.]   Resembling a bed.—'''Clinoid plate''', {{smaller|a portion of the basisphenoid bone bounding the pituitary fossa posteriorly. The posterior clinoid processes project from the upper corners of this plate.}}—'''Clinoid processes''', {{smaller|in ''anat.'', the four processes (an anterior and a posterior pair) surrounding the sella turcica or pituitary fossa of the sphenoid bone: so called from their resemblance to the posts of a bedstead.}}\n\n'''Clinoidæ''' (kli-noi′dē), ''n. pl.'' An incorrect form of ''Clinidæ''.\n\n'''clinologic''' (klī-nọ̄-loj′ik), ''a.''   [< ''clinology'' + ''-ic''.]   Pertaining to clinology; characterized by decline; belonging to the first period of senility.\n{{smaller block|In the clinologic stage of the life of any animal there is a retrogression of the reproductive functions, and a sensible decrease in the prominence, decoration, strength, etc., of the parts of the adult.}}\n\n'''clinology''' (klī-nol′ọ̄-ji), ''n.''   [Irreg. < Gr. κλίνειν, decline (see ''cline''), + -λογία, < λέγειν, speak: see ''-ology''.]   The science of the decline or retrogression in form and function of an animal organism after maturity; especially, the doctrine of the correlation between the characteristics of the clinologic stages of one animal and the perfect adult stages of degraded forms of animals belonging to the same group.\n\n'''clinometer''' (klī-nom′e-tėr), ''n.''   [= F. ''clinomètre'', < Gr. κλίνειν, incline, + μέτρον, a measure.]   '''1.''' An instrument used to determine the dip of rock-strata. {{smaller|A simple form consists of a small pendulum moving on a graduated arc; it is inclosed in a square case with straight sides, one of which is to be placed parallel to the dip of the inclined strata; a compass-needle is ordinarily added.}}\n\n'''2.''' A carpenters’ tool for comparing slopes and levels. Also ''klinometer''.\n\n'''clinometer-level''' (klī-nom′e-tėr-lev″el), ''n.'' A hand-level with an arc on which angles of elevation and divisions for slopes are shown.\n\n'''clinometric, clinometrical''' (klī-nọ̄-met′rik, -ri-ka̤l), ''a.''   [< ''clinometer'' + ''-ic'', ''-ical''.]   '''1.''' Of or pertaining to a clinometer; ascertained or determined by a clinometer.—'''2.''' Pertaining to oblique crystalline forms, or to solids which have oblique angles between the axes: as, ''clinometric'' crystals.\n\n'''clinometry''' (klī-nom′e-tri), ''n.''   [< ''clinometer'' + ''-y.'']   In ''geol.'', the method or art of measuring the dip of rock-strata.\n\n'''clinopinacoid''' (klī-nō-pin′a̤-koid), ''n.''   [< Gr. κλίνειν, incline, + ''pinacoid.'']   In ''crystal.'', either of the two planes of a monoclinic crystal which are parallel to the vertical and inclined lateral axes. See ''pinacoid.'' Also ''klinopinacoid.''\n\n'''clinopinacoidal''' (klī-nō-pin-a-koi′dal), ''a.''   [< ''clinopinacoid'' + ''-al.'']   Pertaining to a clinopinacoid.\n{{smaller block|The ''clinopinacoidal'' cleavage. {{right|''Nature'', XXX. 91.}}}}\n\n'''clinoprism''' (klī′nọ̄-prizm), ''n.''   [< Gr. κλίνειν, incline, + πρίσμα, a prism.]   A prism of a monoclinic crystal lying between the unit prism and the clinopinacoid.\n\n'''clinopyramid''' (klī-nō-pir′a̤-mid), ''n.''   [< Gr. κλίνειν, incline, + πυραμίς, a pyramid.]   A pyramid of a monoclinic crystal lying between the zone of unit pyramids and the clinodomes.\n\n'''clinorhombic''' (klī-nọ̄-rom′bik), ''a.''   [< Gr. κλίνειν, incline, + ῥόμβος, a rhomb, + ''-ic.'']   In ''crystal.'', same as ''monoclinic.'' See ''crystallography'' and ''monoclinic.'' Also ''klinorhombic.''\n\n'''clinosporangium''' (klī″nọ̄-spọ̄-ran′ji-um), ''n.''; pl. ''clinosporangia'' (-ä̤).   [NL., < Gr. κλίνη, a bed (cf. ''torus''), + ''sporangium.'']   In ''lichenology'', a minute conceptacle resembling a spermogone, clothed within with short filaments called ''clinidia'', occurring chiefly in the lower forms belonging to the tribes ''Graphidacei'' and ''Verrucariacei.'' Also called ''pycnidium.''   ''Tuckerman.''\n\n'''clinospore''' (klī′nọ̄-spōr), ''n.''   [< Gr. κλίνη, a bed, + σπόρος, seed (spore).]   A spore produced at the summit of a clinidium in a clinosporangium.\n\n'''clinostat''' (klī′nọ̄-stat), ''n.''   [< Gr. κλίνειν, incline, + στατός, verbal n. of ἵστασθαι, stand: see ''static.'']   An apparatus for equalizing or regulating the exposure of growing plants to sunlight, consisting essentially of a revolving disk moved by clockwork.\n\n'''clinquant''' (kling′kant; F. pron. klaṅ-koṅ′), ''n.'' and ''a.''   [F., ppr. adj. as noun, < D. ''klinken'' = E. ''clink'', q. v. Cf. G. ''rauschgold'', tinsel, < ''rauschen'', rustle (see ''rush''<sup>2</sup>), + ''gold'' = E. ''gold.'']   '''I.''' ''n.'' '''1.''' Yellow copper; Dutch gold; a showy, cheap alloy.—'''2†.''' Tinsel; false glitter.\n\n'''II.†''' ''a.'' Decked with garish finery; glittering; flashy. Also ''clinkant.''\n{{smaller block|<poem>Their eyes sweet splendor seems a Pharos bright,\nWith ''clinquant'' Raies their Body’s clothed light.</poem>\n{{right|''Sylvester'', tr. of Du Bartas’s Weeks, ii., The Magnificence.}}}}\n{{smaller block|<poem>A ''clinquant'' petticoat of some rich stuff,\nTo catch the eye.</poem>\n{{right|''Fletcher and Rowley'', Maid in the Mill, v. 2.}}}}\n\n'''clint'''<sup>1</sup>† (klint), ''v. t.''   [Var. of ''clink'', ''clinch'', ''clench.'']   '''1.''' To clench.\n{{smaller block|The statute of præmunire was made, which ''clinted'' the naile which now was driven in.\n{{right|''Fuller'', Ch. Hist., III. ix. 28.}}}} 2. To finish; complete.\n\n'''clint'''<sup>2</sup> (klint), ''n.''   [< ME. ''klynt'' (cf. ''clent'', steep or rocky), < Icel. ''klettr'' (for *''klentr''), a rock, cliff, = Sw. ''klint'', the top of a mountain, = Dan. ''klint'', a cliff.]   '''1†.''' A cliff; a rocky shore.\n{{smaller block|<poem>So on rockes and ''klyntes'' thay runne and dryve,\nThat all brekes in pecies and sodenly doith ryve.</poem>\n{{right|''MS. Lansdowne'', 208, fol. 8. (''Halliwell.'')}}}}\n'''2.''' A hard or flinty rock; any large hard stone; a large coarse stone used in the game of curling. [Scotch.]—'''3.''' ''pl.'' Crevices among bare limestone rocks. [North. Eng.]—'''4.''' ''pl.'' The shelving sides of a river. [Scotch.]\n\n'''clinting''' (klin′ting), ''n.''   [Var. of ''clinking'', verbal n. of ''clink'', ''v.'': see ''clint''<sup>1</sup> and ''-ing''<sup>1</sup>.]   A clinking sound. [Rare.]\n{{smaller block|<poem>Mountains stretch’d around,\nGloomy was their tinting,\nAnd the horse’s hoofs\nMade a dismal ''clinting''.</poem>\n{{right|''Thackeray'', Peg of Limavaddy.}}}}\n\n'''Clinton bridge case.''' See ''case''<sup>1</sup>.\n\n'''Clinton group, ore''', etc. See the nouns.\n\n'''Clintonia''' (klin-tō′ni-ä), ''n.''   [NL., named after De Witt ''Clinton'' (1769–1828), a prominent statesman of New York.]   A liliaceous genus of plants, consisting of 6 species, divided equally among the Atlantic States, the Pacific coast of North America, and eastern Asia. {{smaller|They are stemless perennials of mountain woods, with rather large, lily-shaped, white or rose-colored flowers, solitary or umbellate on a short peduncle. The species of the Alleghanies and northward are ''C. borealis'' and ''C. umbellata''.}}\n\n'''clintonite''' (klin′tọn-īt), ''n.'' and ''a.''   [After De Witt ''Clinton:'' see ''Clintonia.'']   '''I.''' ''n.'' A micaceous mineral of a reddish-brown to copperred color, occurring in brittle foliated masses at Amity in New York. Also called ''seybertite.''\n\n'''II.''' ''a.'' Of or pertaining to the Clinton group (which see, under ''group'').\n\n'''clinty''' (klin′ti), ''a.''   [Sc., < ''clint''<sup>2</sup> + ''-y''<sup>1</sup>.]   Rocky; stony.\n\n'''Clinus''' (klī′nus), ''n.''   [NL., < (?) Gr. κλίνειν, bend, slope: see ''cline.'']   The typical genus of fishes of the family ''Clinidæ.'' It is a Cuvierian genus of blennioids.\n\n'''Clio''' (klī′ō), ''n.''   [L., < Gr. Κλειώ, < κλείειν, κλέειν, tell of, celebrate, > κλέος, fame, glory.]   '''1.''' In ''classical myth.'', the muse who sings of glorious actions; specifically, the Muse of History. {{smaller|She is usually represented with a scroll in her hand, and a scrinium, or case for manuscripts, by her side, and sometimes with the trumpet of fame in her hand.}}\n'''2.''' [NL.] In ''zoöl.'', a generic name for pteropods, variously used: (''a'') A genus of thecosomatous pteropods, now generally called ''Cleodora'' (which see).   ''Brown'', 1756;   ''Linnæus'', 1767;   ''Pelsener'', 1887. (''b'') A genus of gymnosomatous pteropods, founded by O. F. Müller in 1776, now generally called ''Clione'', and typical of the family ''Cliidæ'' (or ''Clionidæ'').\n\n[[File:century v02 p0180 c3f1.png|center|216px]]\n{{c|{{smaller|Clio.—Statue in the Vatican, Rome.}}}}\n\n'''Cliona''' (klī′ọ-nä), ''n.''   [NL., < ''Clio''. Cf. ''Clio'', 2.]   The typical genus of boring sponges, of the family ''Clionidæ'' and suborder ''Monactinellinæ''.   ''Grant.''\n\n'''Clione''' (klī′ọ-nē), ''n.''   [NL. (Pallas, 1774), < ''Clio'', myth. name.]   A genus {{img float|file=century v02 p0180 c3f2.png|width=93px|align=right|cap={{smaller|''Clione borealis.''}}}} of gymnosomatous pteropods, typical of the family ''Clionidæ''. {{smaller|''C. borealis'' swarms in northern seas, constituting a great part of the food of whales, and hence known as ''whale’s-food'' or ''brit''. There are other species, as ''C. papilionacea'', which occasionally occurs on the eastern coast of the United States. Originally called ''Clio''. See ''Clio'', 2 (''b'').}}\n\n'''clionid'''<sup>1</sup> (klī′ọ-nid), ''n.''   [< ''Clionidæ''<sup>1</sup>.]   A pteropod of the family ''Clionidæ''.\n\n'''clionid'''<sup>2</sup> (klī′ọ-nid), ''n.''   [< ''Clionidæ''<sup>2</sup>.]   A sponge of the family ''Clionidæ''.\n\n'''Clionidæ'''<sup>1</sup> (klī-on′i-dē), ''n. pl.''   [NL. (J. E. Gray, 1840), < ''Clione'' + ''-idæ''.]   A family of gymnosomatous pteropods, typified by the genus ''Clione'', to which different limits have been assigned. {{smaller|By the earlier writers some incongruous forms were associated with it. By recent zoölogists it is restricted to species without gills, with a short proboscis, and no jaw, but with 2 or 3 pairs of conical buccal appendages. Few species are certainly known; the most common is ''Clione borealis''. Also ''Cliidæ''.}}\n\n'''Clionidæ'''<sup>2</sup> (klī-on′i-dē), ''n. pl.''   [NL., < ''Cliona'' + ''-idæ.'']   A remarkable group of the ''Porifera'' or ''Spongida'', the boring sponges, having no fibrous skeleton, but provided with peculiar silicious spicula, by means of which they can burrow into the shells of the mollusks upon which they are parasitic. They existed in the Silurian epoch.\n\n'''clip'''<sup>1</sup> (klip), ''v. t.''; pret. and pp. ''clipped'' (sometimes ''clipt''), ppr. ''clipping.''   [< ME. ''clippen'', ''clyppen'', ''cluppen'', < AS. ''clyppan'', embrace. Connection with ''clip''<sup>2</sup> is uncertain. Cf. ''climp''<sup>1</sup>, ''clamp''<sup>1</sup>.]   '''1.''' To embrace; infold; hug; clasp; grasp; grip. [Archaic.]\n{{smaller block|Whan Arthur felte the Geaunte that so hym helde he . . . ''clippid'' his horse in bothe his armes a-boute the nekke.\n{{right|''Merlin'' (E. E. T. S.), ii. 346.}}}}\n{{smaller block|<poem>\nO! let me ''clip'' you\nIn arms as sound as when I woo’d.\n</poem>\n{{right|''Shak.'', Cor., i. 6.}}}}<noinclude><references/></noinclude>"
+}

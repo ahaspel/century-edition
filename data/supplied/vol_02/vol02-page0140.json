@@ -1,0 +1,202 @@
+{
+ "volume": 2,
+ "page_number": 140,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n139.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n139.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 974,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2549,
+     174
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     174,
+     980,
+     1248
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1248,
+     980,
+     2311
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2311,
+     980,
+     3321
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3321,
+     980,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     980,
+     169,
+     1723,
+     1266
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     980,
+     1266,
+     1723,
+     2310
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     980,
+     2310,
+     1723,
+     3382
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     980,
+     3382,
+     1723,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1723,
+     169,
+     2549,
+     1265
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1723,
+     1265,
+     2549,
+     2339
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1723,
+     2339,
+     2549,
+     3372
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1723,
+     3372,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|circuit|1008|circular}}",
+   "c1s1": "moving or passing around; a circular movement, progress, or journey; a revolution.\n{{smaller block|His [Jupiter’s] periodical ''circuit'' round the sun.\n{{right|''Watts'', Improvement of Mind.}}\nThe two men who carried the pigs continued to walk round me all the time, making at least a dozen ''circuits''.\n{{right|''Cook'', Voyages, VI. iii. 11.}}}}\n'''2.''' A boundary-line encompassing any object; the distance round any space, whether circular or of other form; circumference; limit; compass.\n{{smaller block|That Tour, with the Cytee, was of 25 Myle in ''cyrcuyt'' of the Walles.\n{{right|''Mandeville'', Travels, p. 41.}}\nThe ''circuit'' or compasse of Ireland is 1800 miles.\n{{right|''Stow'', Description of England.}}\nWe are now within the ''circuit'' of the ancient colony.\n{{right|''E. A. Freeman'', Venice, p. 59.}}}}\n'''3†.''' That which encircles; a ring or circlet.\n{{smaller block|<poem>The golden ''circuit'' on my head,\nLike to the glorious sun’s transparent beams.</poem>\n{{right|''Shak.'', 2 Hen. VI., iii. 1.}}}}\n'''4.''' The space inclosed in a circle or within certain limits.\n{{smaller block|That the comyns may haue knowleche of hur comyn grounde and of the ''circuite'' of ther ffraunchese.\n{{right|''English Gilds'' (E. E. T. S.), p. 370.}}\n<poem>Like Maia’s son he stood,\nAnd shook his plumes, that heavenly fragrance fill’d\nThe ''circuit'' wide.</poem>\n{{right|''Milton'', P. L., v. 287.}}\n<poem>All the pomp that fills\nThe ''circuit'' of the summer hills.</poem>\n{{right|''Bryant'', June.}}}}\n'''5.''' The journey of a judge or other person from one place to another for the purpose of holding court or performing other stated duties.",
+   "c1s2": "{{smaller block|He went from year to year in ''circuit'' to Bethel, and Gilgal, and Mizpeh, and judged Israel in all those places.\n{{right|1 Sam. vii. 16.}}}}\n\n'''6.''' The district or territory in which any business involving periodical journeys from place to place is carried on; the places visited. Specifically —'''7.''' The district or portion of country in which the same judge or judges hold courts for the trial of questions of fact. {{smaller|The circuits of England and Wales (of which there are seven fixed by order in Council) are now constituted as follows: the ''home circuit'', or ''southeastern circuit'', includes Hertford, Chelmsford, Lewes, Maidstone, Huntingdon, Cambridge, Ipswich (alternately with Bury St. Edmunds), and Norwich; the ''midland circuit'', Bedford, Aylesbury, Derby, Leicester, Lincoln, Northampton, Nottingham, Oakham, Warwick Division, and Birmingham; the ''northern circuit'', Carlisle, Appleby, Northern Division, Lancaster, Manchester, and Liverpool; the ''northeastern circuit'', Durham, Newcastle, York, and Leeds; the ''Oxford circuit'', Reading, Oxford, Worcester, Stafford, Shrewsbury, Hereford, Monmouth, and Gloucester; the ''western circuit'', general assizes, Winchester, Devizes (alternately with Salisbury), Dorchester, Exeter, Bodmin, Taunton (alternately with Wells), and Bristol; the ''North Wales circuit'', Welshpool (alternately with Newtown), Dolgelly, Carnarvon, Beaumaris, Ruthin, Mold, and Chester Castle; and ''South Wales circuit'', Haverfordwest, Cardigan, Carmarthen, Swansea or Cardiff, Brecon, and Presteign. Ireland is divided into six circuits; and Scotland, exclusive of the Lothians, is divided into three circuits, each presided over by two judges of the High Court of Judiciary, or Supreme Criminal Court. The circuits of the United States courts are now constituted as follows: ''First circuit'', the districts of Maine, New Hampshire, Massachusetts, and Rhode Island; ''second circuit'', the districts of Vermont, Connecticut, and New York (northern, southern, and eastern); ''third circuit'', the districts of New Jersey, Pennsylvania (eastern and western), and Delaware; ''fourth circuit'', the districts of Maryland, North Carolina (eastern and western), South Carolina (eastern and western), West Virginia,}}",
+   "c1s3": "{{smaller block|and Virginia (eastern and western); ''fifth circuit'', the districts of Georgia (northern and southern), Florida (northern and southern), Alabama (southern, middle, and northern), Mississippi (northern and southern), Louisiana (eastern and western), and Texas (eastern, western, and northern); ''sixth circuit'', the districts of Ohio (northern and southern), Michigan (eastern and western), Kentucky, and Tennessee (eastern, middle, and western); ''seventh circuit'', the districts of Indiana, Illinois (northern and southern), and Wisconsin (eastern and western); ''eighth circuit'', the districts of Minnesota, Iowa, Missouri (eastern and western), Kansas, Arkansas (eastern and western), Nebraska, Wyoming, Colorado, North Dakota, South Dakota, New Mexico, Oklahoma, and Utah; ''ninth circuit'', the districts of California, Oregon, Idaho, Nevada, Montana, Washington, Arizona, and Alaska.}}\n{{smaller block|His ''circuit'' grew into an empire.\n{{right|''Lincoln'', in Raymond, p. 170.}}}}\nHence—'''8.''' A circuit court (see below).—'''9.''' In the ''Meth. Ch.'', the district assigned to an itinerant preacher.\n{{smaller block|On his two ''circuits'' he has reported extraordinary revivals.\n{{right|''E. Eggleston'', Circuit-Rider, xx.}}}}\n{{smaller block|The societies of Methodism—each of these consisting of one or more “classes”—were themselves grouped into ''circuits'', each of which was placed under the care of one or more of Wesley’s Conference preachers.\n{{right|''Encyc. Brit.'', XVI. 188.}}}}\n'''10.''' A number of theaters controlled by one manager.—'''11.''' The name given by foreigners in China to a subdivision of a province, containing two or more fû or prefectures, under the control of an official styled a Tao-tai.—'''12.''' The arrangement by which a current of electricity is kept up between the two poles of an",
+   "c1s4": "",
+   "c2s1": "electrical machine or of a voltaic battery; the path of an electric current. {{smaller|In a voltaic battery the circuit consists of the metallic plates in the cells, with the liquid in which they are immersed, and also the conductor—for example, a wire—which joins the two poles of the battery; in the telegraph the earth forms part of the circuit. When the path of the current is completely made, so that the electricity is free to flow, the circuit is said to be ''made'', ''completed'', or ''closed''; if interrupted at any point, it is ''broken'' or ''opened''.}} '''13.''' A roundabout argument or statement; circumlocution. [Rare.]\n{{smaller block|Thou hast used no ''circuit'' of words.\n{{right|''Huloet.''}}}}\n'''14.''' In ''logic'', the extension of a term. See ''extension''.—'''15.''' In ''math.'', a closed path on a surface.—{{smaller|'''Circuit court''', the court held by a judge in circuit.—'''Commissioner of the Circuit Court.''' See ''commissioner''.—'''Independent circuits''', in ''math.'', circuits which cannot by continuous change be made to coincide.—'''Reducible circuit''', in ''math.'', a circuit which by continuous change can be made to shrink up into a point: opposed to ''irreducible circuit''.—'''To make a circuit''', to take a roundabout road; go out of the direct road.—'''To ride circuit''', or '''the circuit.''' (''a'') To ride or drive from place to place, accompanying a circuit court: said of judges or lawyers. (''b'') In the ''Meth. Ch.'', to go the rounds of a circuit as an itinerant preacher.—'''United States circuit courts''', federal courts held in the several judicial circuits (see def. 7). These courts have original jurisdiction in criminal cases, and in civil cases involving $500 or more, and until the establishment of the Circuit Court of Appeals in 1891 had appellate jurisdiction.}}\n\n'''circuit''' (sėr′kit), ''v.'' [< ''circuit'', ''n.''] '''I.†''' ''trans.'' To revolve about or go around in. [Rare.]\n{{smaller block|Geryon, having ''circuited'' the air.\n{{right|''T. Warton'', Hist. Eng. Poetry, III. 246.}}}}\n\n'''II.''' ''intrans.'' To move in a circle or circuit; go around. [Rare.]",
+   "c2s2": "{{smaller block|<poem>Pining with equinoctial heat, unless\nThe cordial cup perpetual motion keep,\nQuick ''circuiting.''</poem>\n{{right|''J. Philips.''}}}}\n{{smaller block|Atoms, he [Lotze] says, need not be simple or unextended. . . . Perhaps, although the most subtle and primitive of all things, even they have their periods, and are ''circuiting'' back to an earlier condition.\n{{right|''G. S. Hall'', German Culture, p. 96.}}}}\n\n'''circuit-breaker''' (sėr′kit-brā″kėr), ''n.'' A device for automatically opening an electric circuit, either at regular intervals, or to protect the circuit from excessive currents; a rheotome.\n\n'''circuit-closer''' (sėr′kit-klō″zėr), ''n.'' A device for closing an electrical circuit. {{smaller|The most common form is the telegraphic (Morse) key. A disk having intervals upon the rim covered with insulatory material is also used for certain purposes. A spring resting on the disk closes the circuit when by the revolution of the disk it is brought in contact with the parts not protected by the insulating material.}}\n\n'''circuiteer''' (sėr-ki-tēr′), ''n.'' [< ''circuit'' + ''-eer.''] One who moves in or travels a circuit. [Rare.]\n{{smaller block|Like your fellow-''circuiteer'' the sun, you travel the round of the earth, and behold all the iniquities under the heavens.\n{{right|''Pope'', To Mr. —— on the Circuit.}}}}\n\n'''circuiteer''' (sėr-ki-tēr′), ''v. i.'' [< ''circuiteer'', ''n.''] To go on a circuit. [Rare.]\n{{smaller block|We find the originals of our present iron railways in those wooden railways which Roger North, when ''circuiteering'' with his brother Lord North, noted as existing at Newcastle.\n{{right|''S. Dowell'', Taxes in England, III. 64.}}}}\n\n'''circuiter''' (sėr′kit-ėr), ''n.'' [< ''circuit'' + ''-er''<sup>1</sup>.] One who goes on a circuit; a circuit judge. [Rare.]\n{{smaller block|The thieves condemned by any ''circuiter.''\n{{right|''Whitlock'', Manners of Eng. People, p. 513.}}}}",
+   "c2s3": "¶\n'''circuition''' (sėr-kū-ish′ọn), ''n.'' [< L. ''circuitio(n-)'', ''circumitio(n-)'', < ''circuire'', ''circumire'', go round: see ''circuit'', ''n.''] '''1.''' The act of going round. ''Bp. Pearson.''—'''2.''' Circumlocution. [Rare in both uses.]\n\n{{smaller block|Intricate ''circuitions'' of discourse. {{right|''Hooker'', Eccl. Pol., v. 9.}}}}\n\n'''circuitous''' (sėr-kū′i-tus), ''a.'' [< ML. ''circuitosus'', < L. ''circuitus'', a circuit: see ''circuit'', ''n.''] Going round in a circuit; not direct; roundabout: as, a ''circuitous'' road or course; “''circuitous'' means,” ''Burke.''\n\n{{smaller block|His army marched by a ''circuitous'' path, near six miles in length. {{right|''Macaulay'', Hist. Eng., v.}}}}\n\n'''circuitously''' (sėr-kū′i-tus-li), ''adv.'' In a circuitous manner.\n\n'''circuitousness''' (sėr-kū′i-tus-nes), ''n.'' The quality, state, or condition of being circuitous or roundabout; circuity: as, the ''circuitousness'' of the route led to delay.\n\n'''circuit-rider''' (sėr′kit-rī″dėr), ''n.'' In the ''Meth. Ch.'', one who rides a circuit; a minister who supplies the several stations which constitute a circuit, preaching at each successively.\n\n{{smaller block|He was accustomed to preach twice every week-day and three times on every Sunday, after the laborious manner of the ''circuit-rider'' of his time.\n{{right|''E. Eggleston'', Circuit-Rider, xiii.}}}}\n\n'''circuity''' (sėr-kū′ị-ti), ''n.''; pl. ''circuities'' (-tiz). [< L. ''circuitus'', a circuit: see ''circuit'', ''n.''] '''1.''' A going round; movement in a circle or circuit.",
+   "c2s4": "",
+   "c3s1": "¶\n{{smaller block|The deer lies dead eight good miles from the spot where the tufters first roused him, although the ''circuities'' of the chase have made us travel over far more ground than the point measurement shows.\n{{right|''Nineteenth Century'', XX. 514.}}}}\nHence —'''2.''' A roundabout manner of moving or acting; departure from the nearest or straightest way or line: as, the ''circuity'' and delay of justice.—'''3.''' A tendency to assume a circular form; the state of being circular.\n{{smaller block|The characteristic property of running water is progress, of stagnant is ''circuity''.\n{{right|''T. Whately'', Modern Gardening, p. 67.}}}}\n'''4†.''' Compass; extent; circuit.\n{{smaller block|A dominion of muche more large and ample ''circuitee'' then the same whiche he was Lorde of before.\n{{right|''Udall'', tr. of Erasmus’s Apophthegms, p. 220.}}}}\n'''Circuity of action''', {{smaller|in ''law'', the indirectness of successive actions by different persons, when an action by the first person in the series directly against the last might afford relief with equal justice.}}\n\n'''circulable''' (sėr′kū-lạ-bl), ''a.'' [< ''circul(ate)'', ''v.'', + ''-able''.] Capable of being circulated.\n\n'''circulant''' (sėr′kū-lant), ''n.'' [< L. ''circulan(t-)s'', ppr. of ''circulari'', form a circle: see ''circulate''.] In ''math.'', a determinant having all the elements of the principal diagonal equal, and those of every row the same as those of any other cyclically transposed.—'''Skew circulant''', {{smaller|a determinant which differs from a circulant as above defined only in having the signs of all the elements on one side of the principal diagonal changed.}}\n\n'''circular''' (sėr′kū-lär), ''a.'' and ''n.'' [= F. ''circulaire'' = Pr. Sp. Pg. ''circular'' = It. ''circolare'', < LL. ''circularis'', < L. ''circulus'', a circle: see ''circle'', ''n.'', and ''-ar''<sup>3</sup>.] '''I.''' ''a.'' '''1.''' Having the form of a circle; round.",
+   "c3s2": "{{smaller block|<poem>The frame thereof seemed partly ''circulare'',\nAnd part triangulare. {{right|''Spenser'', F. Q., II. ix. 22.}}</poem>}}\n'''2.''' Moving in or forming a circle, circuit, or round; returning to the starting-point: as, ''circular'' motion.—'''3.''' Related to the circle: as, ''circular'' points. See below.—'''4.''' Figuratively, passing through a round or circuit of events or experiences; successive in order and recurrent. [Rare.]\n{{smaller block|<poem>The life of man is a perpetual war,\nIn misery and sorrow ''circular''.\n{{right|''Sandys'', Book of Job, p. 12.}}</poem>}}\n'''5.''' Adhering to a certain cycle of legends; cyclic: applied to certain poets. See ''cyclic''. [Rare.]\n{{smaller block|Had Virgil been a ''circular'' poet, and closely adhered to history, how could the Romans have had Dido? ''Dennis''.}}\n'''6.''' Intended for circulation among certain persons. See ''circular letter'', below.\n{{smaller block|The first thing we did was to settle the forme of a ''circular'' letter to the Governors of all his Ma<sup>tys</sup> Plantations and Territories in the West Indies and Islands thereof.\n{{right|''Evelyn'', Diary, May 26, 1671.}}}}\n'''7†.''' Complete; perfect.\n{{smaller block|<poem>The King and Queen’s court, which is ''circular''\nAnd perfect. ''B. Jonson'', Love’s Welcome at Bolsover.\n\nIn this, sister,\nYour wisdom is not ''circular''.\n{{right|''Massinger'', Emperor of the East, iii. 1.}}\n\nHow shall I then begin, or where conclude,\nTo draw a fame so truly ''circular''?\n{{right|''Dryden'', Death of Cromwell, l. 18.}}</poem>}}\n'''8†.''' Roundabout; circuitous; circumlocutory.\n{{smaller block|<poem>If you knew well my heart, you would not be\nSo ''circular''.</poem>}}",
+   "c3s3": "{{smaller block|{{right|''Middleton and Rowley'', Fair Quarrel, ii. 2.}}}}\n{{smaller|'''Circular arc,''' in ''math.'', an arc of a circle.—'''Circular canon,''' in ''music.'' See ''canon''<sup>1</sup>.—'''Circular cone.''' See ''cone.''—'''Circular constant,''' in ''math.'', the ratio of the circumference of a circle to its diameter.—'''Circular cubic,''' in ''math.'', a cubic curve passing through the two circular points at infinity.—'''Circular file.''' See ''file''<sup>1</sup>.—'''Circular function,''' in ''math.'', a simply periodic function having a real period; the sine, cosine, secant, cosecant, tangent, or cotangent of an angle.—'''Circular insanity,''' insanity in which there are distinct periods of exaltation and depression alternating with each other, with or without the interposition of periods of lucidity.—'''Circular instruments,''' astronomical or nautical instruments for measuring angles in which the graduation extends round the whole circumference of a circle, or to 360°; for instance, a mural circle.—'''Circular letter,''' a letter conveying information or instructions of common interest to a number of persons, either in a single copy to be passed from hand to hand, or addressed in independent copies to all those concerned. See II., 1.—'''Circular line,''' in ''math.'', a line tangent to the absolute, or passing through one of the circular points.—'''Circular loom,''' a loom in which the shuttle moves continuously in a circular race through warps arranged in a circle.—'''Circular measure.''' See ''measure.''—'''Circular micrometer.''' See ''annular micrometer'', under ''micrometer.''—'''Circular note,''' one of a number of notes or letters of credit, each for the same sum, furnished by bankers to persons about to travel abroad. Along with the note the traveler receives “a letter of indication,” bearing the names of certain foreign bankers who will cash the note or notes on presentation, on which letter he is required to write his name. On presentation the foreign banker can demand a view of the “letter of indication,” and by requiring the presenter to write his name in his presence can compare the signature thus made with that in the letter, and so far satisfy himself whether the pre-}}",
+   "c3s4": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2781,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 12041,
+    "output_tokens": 9129,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|circuit|1008|circular}}</noinclude>moving or passing around; a circular movement, progress, or journey; a revolution.\n{{smaller block|His [Jupiter’s] periodical ''circuit'' round the sun.\n{{right|''Watts'', Improvement of Mind.}}}}\n{{smaller block|The two men who carried the pigs continued to walk round me all the time, making at least a dozen ''circuits''.\n{{right|''Cook'', Voyages, VI. iii. 11.}}}}\n'''2.''' A boundary-line encompassing any object; the distance round any space, whether circular or of other form; circumference; limit; compass.\n{{smaller block|That Tour, with the Cytee, was of 25 Myle in ''cyrcuyt'' of the Walles.\n{{right|''Mandeville'', Travels, p. 41.}}}}\n{{smaller block|The ''circuit'' or compasse of Ireland is 1800 miles.\n{{right|''Stow'', Description of England.}}}}\n{{smaller block|We are now within the ''circuit'' of the ancient colony.\n{{right|''E. A. Freeman'', Venice, p. 59.}}}}\n'''3†.''' That which encircles; a ring or circlet.\n{{smaller block|<poem>The golden ''circuit'' on my head,\nLike to the glorious sun’s transparent beams.</poem>\n{{right|''Shak.'', 2 Hen. VI., iii. 1.}}}}\n'''4.''' The space inclosed in a circle or within certain limits.\n{{smaller block|That the comyns may haue knowleche of hur comyn grounde and of the ''circuite'' of ther ffraunchese.\n{{right|''English Gilds'' (E. E. T. S.), p. 370.}}}}\n{{smaller block|<poem>Like Maia’s son he stood,\nAnd shook his plumes, that heavenly fragrance fill’d\nThe ''circuit'' wide.</poem>\n{{right|''Milton'', P. L., v. 287.}}}}\n{{smaller block|<poem>All the pomp that fills\nThe ''circuit'' of the summer hills.</poem>\n{{right|''Bryant'', June.}}}}\n'''5.''' The journey of a judge or other person from one place to another for the purpose of holding court or performing other stated duties. {{smaller block|He went from year to year in ''circuit'' to Bethel, and Gilgal, and Mizpeh, and judged Israel in all those places.\n{{right|1 Sam. vii. 16.}}}}\n\n'''6.''' The district or territory in which any business involving periodical journeys from place to place is carried on; the places visited. Specifically —'''7.''' The district or portion of country in which the same judge or judges hold courts for the trial of questions of fact. {{smaller|The circuits of England and Wales (of which there are seven fixed by order in Council) are now constituted as follows: the ''home circuit'', or ''southeastern circuit'', includes Hertford, Chelmsford, Lewes, Maidstone, Huntingdon, Cambridge, Ipswich (alternately with Bury St. Edmunds), and Norwich; the ''midland circuit'', Bedford, Aylesbury, Derby, Leicester, Lincoln, Northampton, Nottingham, Oakham, Warwick Division, and Birmingham; the ''northern circuit'', Carlisle, Appleby, Northern Division, Lancaster, Manchester, and Liverpool; the ''northeastern circuit'', Durham, Newcastle, York, and Leeds; the ''Oxford circuit'', Reading, Oxford, Worcester, Stafford, Shrewsbury, Hereford, Monmouth, and Gloucester; the ''western circuit'', general assizes, Winchester, Devizes (alternately with Salisbury), Dorchester, Exeter, Bodmin, Taunton (alternately with Wells), and Bristol; the ''North Wales circuit'', Welshpool (alternately with Newtown), Dolgelly, Carnarvon, Beaumaris, Ruthin, Mold, and Chester Castle; and ''South Wales circuit'', Haverfordwest, Cardigan, Carmarthen, Swansea or Cardiff, Brecon, and Presteign. Ireland is divided into six circuits; and Scotland, exclusive of the Lothians, is divided into three circuits, each presided over by two judges of the High Court of Judiciary, or Supreme Criminal Court. The circuits of the United States courts are now constituted as follows: ''First circuit'', the districts of Maine, New Hampshire, Massachusetts, and Rhode Island; ''second circuit'', the districts of Vermont, Connecticut, and New York (northern, southern, and eastern); ''third circuit'', the districts of New Jersey, Pennsylvania (eastern and western), and Delaware; ''fourth circuit'', the districts of Maryland, North Carolina (eastern and western), South Carolina (eastern and western), West Virginia, and Virginia (eastern and western); ''fifth circuit'', the districts of Georgia (northern and southern), Florida (northern and southern), Alabama (southern, middle, and northern), Mississippi (northern and southern), Louisiana (eastern and western), and Texas (eastern, western, and northern); ''sixth circuit'', the districts of Ohio (northern and southern), Michigan (eastern and western), Kentucky, and Tennessee (eastern, middle, and western); ''seventh circuit'', the districts of Indiana, Illinois (northern and southern), and Wisconsin (eastern and western); ''eighth circuit'', the districts of Minnesota, Iowa, Missouri (eastern and western), Kansas, Arkansas (eastern and western), Nebraska, Wyoming, Colorado, North Dakota, South Dakota, New Mexico, Oklahoma, and Utah; ''ninth circuit'', the districts of California, Oregon, Idaho, Nevada, Montana, Washington, Arizona, and Alaska.}}\n{{smaller block|His ''circuit'' grew into an empire.\n{{right|''Lincoln'', in Raymond, p. 170.}}}}\nHence—'''8.''' A circuit court (see below).—'''9.''' In the ''Meth. Ch.'', the district assigned to an itinerant preacher.\n{{smaller block|On his two ''circuits'' he has reported extraordinary revivals.\n{{right|''E. Eggleston'', Circuit-Rider, xx.}}}}\n{{smaller block|The societies of Methodism—each of these consisting of one or more “classes”—were themselves grouped into ''circuits'', each of which was placed under the care of one or more of Wesley’s Conference preachers.\n{{right|''Encyc. Brit.'', XVI. 188.}}}}\n'''10.''' A number of theaters controlled by one manager.—'''11.''' The name given by foreigners in China to a subdivision of a province, containing two or more fû or prefectures, under the control of an official styled a Tao-tai.—'''12.''' The arrangement by which a current of electricity is kept up between the two poles of an electrical machine or of a voltaic battery; the path of an electric current. {{smaller|In a voltaic battery the circuit consists of the metallic plates in the cells, with the liquid in which they are immersed, and also the conductor—for example, a wire—which joins the two poles of the battery; in the telegraph the earth forms part of the circuit. When the path of the current is completely made, so that the electricity is free to flow, the circuit is said to be ''made'', ''completed'', or ''closed''; if interrupted at any point, it is ''broken'' or ''opened''.}} '''13.''' A roundabout argument or statement; circumlocution. [Rare.]\n{{smaller block|Thou hast used no ''circuit'' of words.\n{{right|''Huloet.''}}}}\n'''14.''' In ''logic'', the extension of a term. See ''extension''.—'''15.''' In ''math.'', a closed path on a surface.—{{smaller|'''Circuit court''', the court held by a judge in circuit.—'''Commissioner of the Circuit Court.''' See ''commissioner''.—'''Independent circuits''', in ''math.'', circuits which cannot by continuous change be made to coincide.—'''Reducible circuit''', in ''math.'', a circuit which by continuous change can be made to shrink up into a point: opposed to ''irreducible circuit''.—'''To make a circuit''', to take a roundabout road; go out of the direct road.—'''To ride circuit''', or '''the circuit.''' (''a'') To ride or drive from place to place, accompanying a circuit court: said of judges or lawyers. (''b'') In the ''Meth. Ch.'', to go the rounds of a circuit as an itinerant preacher.—'''United States circuit courts''', federal courts held in the several judicial circuits (see def. 7). These courts have original jurisdiction in criminal cases, and in civil cases involving $500 or more, and until the establishment of the Circuit Court of Appeals in 1891 had appellate jurisdiction.}}\n\n'''circuit''' (sėr′kit), ''v.''   [< ''circuit'', ''n.'']   '''I.†''' ''trans.'' To revolve about or go around in. [Rare.]\n{{smaller block|Geryon, having ''circuited'' the air.\n{{right|''T. Warton'', Hist. Eng. Poetry, III. 246.}}}}\n\n'''II.''' ''intrans.'' To move in a circle or circuit; go around. [Rare.] {{smaller block|<poem>Pining with equinoctial heat, unless\nThe cordial cup perpetual motion keep,\nQuick ''circuiting.''</poem>\n{{right|''J. Philips.''}}}}\n{{smaller block|Atoms, he [Lotze] says, need not be simple or unextended. . . . Perhaps, although the most subtle and primitive of all things, even they have their periods, and are ''circuiting'' back to an earlier condition.\n{{right|''G. S. Hall'', German Culture, p. 96.}}}}\n\n'''circuit-breaker''' (sėr′kit-brā″kėr), ''n.'' A device for automatically opening an electric circuit, either at regular intervals, or to protect the circuit from excessive currents; a rheotome.\n\n'''circuit-closer''' (sėr′kit-klō″zėr), ''n.'' A device for closing an electrical circuit. {{smaller|The most common form is the telegraphic (Morse) key. A disk having intervals upon the rim covered with insulatory material is also used for certain purposes. A spring resting on the disk closes the circuit when by the revolution of the disk it is brought in contact with the parts not protected by the insulating material.}}\n\n'''circuiteer''' (sėr-ki-tēr′), ''n.''   [< ''circuit'' + ''-eer.'']   One who moves in or travels a circuit. [Rare.]\n{{smaller block|Like your fellow-''circuiteer'' the sun, you travel the round of the earth, and behold all the iniquities under the heavens.\n{{right|''Pope'', To Mr. —— on the Circuit.}}}}\n\n'''circuiteer''' (sėr-ki-tēr′), ''v. i.''   [< ''circuiteer'', ''n.'']   To go on a circuit. [Rare.]\n{{smaller block|We find the originals of our present iron railways in those wooden railways which Roger North, when ''circuiteering'' with his brother Lord North, noted as existing at Newcastle.\n{{right|''S. Dowell'', Taxes in England, III. 64.}}}}\n\n'''circuiter''' (sėr′kit-ėr), ''n.''   [< ''circuit'' + ''-er''<sup>1</sup>.]   One who goes on a circuit; a circuit judge. [Rare.]\n{{smaller block|The thieves condemned by any ''circuiter.''\n{{right|''Whitlock'', Manners of Eng. People, p. 513.}}}}\n\n'''circuition''' (sėr-kū-ish′ọn), ''n.''   [< L. ''circuitio(n-)'', ''circumitio(n-)'', < ''circuire'', ''circumire'', go round: see ''circuit'', ''n.'']   '''1.''' The act of going round.   ''Bp. Pearson.''—'''2.''' Circumlocution. [Rare in both uses.]\n\n{{smaller block|Intricate ''circuitions'' of discourse. {{right|''Hooker'', Eccl. Pol., v. 9.}}}}\n\n'''circuitous''' (sėr-kū′i-tus), ''a.''   [< ML. ''circuitosus'', < L. ''circuitus'', a circuit: see ''circuit'', ''n.'']   Going round in a circuit; not direct; roundabout: as, a ''circuitous'' road or course; “''circuitous'' means,” ''Burke.''\n\n{{smaller block|His army marched by a ''circuitous'' path, near six miles in length. {{right|''Macaulay'', Hist. Eng., v.}}}}\n\n'''circuitously''' (sėr-kū′i-tus-li), ''adv.'' In a circuitous manner.\n\n'''circuitousness''' (sėr-kū′i-tus-nes), ''n.'' The quality, state, or condition of being circuitous or roundabout; circuity: as, the ''circuitousness'' of the route led to delay.\n\n'''circuit-rider''' (sėr′kit-rī″dėr), ''n.'' In the ''Meth. Ch.'', one who rides a circuit; a minister who supplies the several stations which constitute a circuit, preaching at each successively.\n\n{{smaller block|He was accustomed to preach twice every week-day and three times on every Sunday, after the laborious manner of the ''circuit-rider'' of his time.\n{{right|''E. Eggleston'', Circuit-Rider, xiii.}}}}\n\n'''circuity''' (sėr-kū′ị-ti), ''n.''; pl. ''circuities'' (-tiz).   [< L. ''circuitus'', a circuit: see ''circuit'', ''n.'']   '''1.''' A going round; movement in a circle or circuit.\n\n{{smaller block|The deer lies dead eight good miles from the spot where the tufters first roused him, although the ''circuities'' of the chase have made us travel over far more ground than the point measurement shows.\n{{right|''Nineteenth Century'', XX. 514.}}}}\nHence —'''2.''' A roundabout manner of moving or acting; departure from the nearest or straightest way or line: as, the ''circuity'' and delay of justice.—'''3.''' A tendency to assume a circular form; the state of being circular.\n{{smaller block|The characteristic property of running water is progress, of stagnant is ''circuity''.\n{{right|''T. Whately'', Modern Gardening, p. 67.}}}}\n'''4†.''' Compass; extent; circuit.\n{{smaller block|A dominion of muche more large and ample ''circuitee'' then the same whiche he was Lorde of before.\n{{right|''Udall'', tr. of Erasmus’s Apophthegms, p. 220.}}}}\n'''Circuity of action''', {{smaller|in ''law'', the indirectness of successive actions by different persons, when an action by the first person in the series directly against the last might afford relief with equal justice.}}\n\n'''circulable''' (sėr′kū-lạ-bl), ''a.''   [< ''circul(ate)'', ''v.'', + ''-able''.]   Capable of being circulated.\n\n'''circulant''' (sėr′kū-lant), ''n.''   [< L. ''circulan(t-)s'', ppr. of ''circulari'', form a circle: see ''circulate''.]   In ''math.'', a determinant having all the elements of the principal diagonal equal, and those of every row the same as those of any other cyclically transposed.—'''Skew circulant''', {{smaller|a determinant which differs from a circulant as above defined only in having the signs of all the elements on one side of the principal diagonal changed.}}\n\n'''circular''' (sėr′kū-lär), ''a.'' and ''n.''   [= F. ''circulaire'' = Pr. Sp. Pg. ''circular'' = It. ''circolare'', < LL. ''circularis'', < L. ''circulus'', a circle: see ''circle'', ''n.'', and ''-ar''<sup>3</sup>.]   '''I.''' ''a.'' '''1.''' Having the form of a circle; round. {{smaller block|<poem>The frame thereof seemed partly ''circulare'',\nAnd part triangulare. {{right|''Spenser'', F. Q., II. ix. 22.}}</poem>}}\n'''2.''' Moving in or forming a circle, circuit, or round; returning to the starting-point: as, ''circular'' motion.—'''3.''' Related to the circle: as, ''circular'' points. See below.—'''4.''' Figuratively, passing through a round or circuit of events or experiences; successive in order and recurrent. [Rare.]\n{{smaller block|<poem>The life of man is a perpetual war,\nIn misery and sorrow ''circular''.\n{{right|''Sandys'', Book of Job, p. 12.}}</poem>}}\n'''5.''' Adhering to a certain cycle of legends; cyclic: applied to certain poets. See ''cyclic''. [Rare.]\n{{smaller block|Had Virgil been a ''circular'' poet, and closely adhered to history, how could the Romans have had Dido? ''Dennis''.}}\n'''6.''' Intended for circulation among certain persons. See ''circular letter'', below.\n{{smaller block|The first thing we did was to settle the forme of a ''circular'' letter to the Governors of all his Ma<sup>tys</sup> Plantations and Territories in the West Indies and Islands thereof.\n{{right|''Evelyn'', Diary, May 26, 1671.}}}}\n'''7†.''' Complete; perfect.\n{{smaller block|<poem>The King and Queen’s court, which is ''circular''\nAnd perfect. ''B. Jonson'', Love’s Welcome at Bolsover.\n\nIn this, sister,\nYour wisdom is not ''circular''.\n{{right|''Massinger'', Emperor of the East, iii. 1.}}\n\nHow shall I then begin, or where conclude,\nTo draw a fame so truly ''circular''?\n{{right|''Dryden'', Death of Cromwell, l. 18.}}</poem>}}\n'''8†.''' Roundabout; circuitous; circumlocutory.\n{{smaller block|<poem>If you knew well my heart, you would not be\nSo ''circular''.</poem> {{right|''Middleton and Rowley'', Fair Quarrel, ii. 2.}}}}\n{{smaller|'''Circular arc,''' in ''math.'', an arc of a circle.—'''Circular canon,''' in ''music.'' See ''canon''<sup>1</sup>.—'''Circular cone.''' See ''cone.''—'''Circular constant,''' in ''math.'', the ratio of the circumference of a circle to its diameter.—'''Circular cubic,''' in ''math.'', a cubic curve passing through the two circular points at infinity.—'''Circular file.''' See ''file''<sup>1</sup>.—'''Circular function,''' in ''math.'', a simply periodic function having a real period; the sine, cosine, secant, cosecant, tangent, or cotangent of an angle.—'''Circular insanity,''' insanity in which there are distinct periods of exaltation and depression alternating with each other, with or without the interposition of periods of lucidity.—'''Circular instruments,''' astronomical or nautical instruments for measuring angles in which the graduation extends round the whole circumference of a circle, or to 360°; for instance, a mural circle.—'''Circular letter,''' a letter conveying information or instructions of common interest to a number of persons, either in a single copy to be passed from hand to hand, or addressed in independent copies to all those concerned. See II., 1.—'''Circular line,''' in ''math.'', a line tangent to the absolute, or passing through one of the circular points.—'''Circular loom,''' a loom in which the shuttle moves continuously in a circular race through warps arranged in a circle.—'''Circular measure.''' See ''measure.''—'''Circular micrometer.''' See ''annular micrometer'', under ''micrometer.''—'''Circular note,''' one of a number of notes or letters of credit, each for the same sum, furnished by bankers to persons about to travel abroad. Along with the note the traveler receives “a letter of indication,” bearing the names of certain foreign bankers who will cash the note or notes on presentation, on which letter he is required to write his name. On presentation the foreign banker can demand a view of the “letter of indication,” and by requiring the presenter to write his name in his presence can compare the signature thus made with that in the letter, and so far satisfy himself whether the pre-}}<noinclude><references/></noinclude>"
+}

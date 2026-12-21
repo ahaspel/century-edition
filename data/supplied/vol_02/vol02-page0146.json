@@ -1,0 +1,202 @@
+{
+ "volume": 2,
+ "page_number": 146,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n145.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n145.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 887,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     180,
+     0,
+     2549,
+     159
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     180,
+     157,
+     915,
+     1238
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     180,
+     1238,
+     915,
+     2338
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     180,
+     2338,
+     915,
+     3374
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     180,
+     3374,
+     915,
+     3474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     915,
+     158,
+     1671,
+     1132
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     915,
+     1132,
+     1671,
+     2209
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     915,
+     2209,
+     1671,
+     3253
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     915,
+     3253,
+     1671,
+     3474
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1671,
+     159,
+     2549,
+     1078
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1671,
+     1078,
+     2549,
+     2160
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1671,
+     2160,
+     2549,
+     3179
+    ]
+   },
+   {
+    "name": "c3s4",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1671,
+     3179,
+     2549,
+     3474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|circumstantiable|1014|circus}}",
+   "c1s1": "¶\n'''circumstantiable†''' (sėr-kum-stan′shi-a-bl), ''a.'' [< ''circumstanti(ate)'', ''v.'', + ''-able.''] Capable of being circumstantiated. ''Jer. Taylor.''\n\n'''circumstantial''' (sėr-kum-stan′shal), ''a.'' and ''n.'' [= F. ''circonstanciel'' = Sp. ''circunstancial'' = Pg. ''circumstancial'', < L. as if *''circumstantialis'', < ''circumstantia'', circumstance: see ''circumstance'', ''n.''] '''I.''' ''a.'' '''1.''' Attending; incidental; casual; sustaining a minor or less important relation.\n{{smaller block|This is an attempt to separate what is substantial and material from what is ''circumstantial'' and useless in history.\n{{right|''Goldsmith'', The Martial Review, Pref.}}\nAll that is merely ''circumstantial'' shall be subordinated to and in keeping with what is essential.\n{{right|''J. Caird.''}}}}\n'''2.''' Consisting in, pertaining to, or derived from circumstances or particular incidents: as, ''circumstantial'' evidence.\n{{smaller block|The usual character of human testimony is substantial truth under ''circumstantial'' variety.\n{{right|''Paley.''}}\nStrangers, whether wrecked and clinging to a raft, or duly escorted and accompanied by portmanteaus, have always had a ''circumstantial'' fascination for the virgin mind, against which native merit has urged itself in vain.\n{{right|''George Eliot'', Middlemarch, I. 129.}}}}\n'''3.''' Abounding with circumstances; exhibiting or stating all the circumstances; minute; particular; detailed: as, a ''circumstantial'' account or recital.\n{{smaller block|All the rest the prisoner himself confirmed by a more ''circumstantial'' account.\n{{right|''Goldsmith'', Vicar, xxxi.}}}}\n{{smaller|'''Circumstantial evidence''', evidence from more or less relevant circumstances or incidents bearing upon a case under consideration, as distinguished from direct testimony. Such evidence may either be quite inadequate to establish the fact, or constitute by logical inference the}}",
+   "c1s2": "{{smaller block|strongest proof of its existence. ='''Syn. 3.''' ''Particular'', etc. See ''minute'', ''a.''}}\n\n'''II.''' ''n.'' Something incidental and of subordinate importance; an accident or incident; a circumstance: opposed to an ''essential.''\n\n{{smaller block|To study thy preceptive will, to understand even the niceties and ''circumstantials'' of my duty.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 73.}}\nWho would not prefer a religion that differs from his own in the ''circumstantials'' before one that differs from it in the essentials? {{right|''Addison'', Freeholder.}}}}\n\n'''circumstantiality''' (sėr-kum-stan-shi-al′i̤-ti), ''n.''; pl. ''circumstantialities'' (-tiz). [< ''circumstantial'' + ''-ity.''] '''1.''' The quality of being circumstantial; minuteness; fullness of detail: as, the ''circumstantiality'' of a story or description.\n\n{{smaller block|From the ''circumstantiality'' . . . [of Homer’s account of killing a wild goat], it is evident that some honour attached to the sportsman who had succeeded in such a capture.\n{{right|''De Quincey'', Homer, ii.}}}}\n\n'''2.''' A circumstance; a particular detail.\n\n{{smaller block|The deep impression of so memorable a tragedy had carried into popular remembrance vast numbers of specialties and ''circumstantialities.'' {{right|''De Quincey'', Homer, iii.}}}}\n\n'''circumstantially''' (sėr-kum-stan′sha̤l-i), ''adv.'' '''1.''' In regard to circumstances; not essentially; accidentally. [Rare.]\n\n{{smaller block|Of the fancy and intellect the powers are only ''circumstantially'' different. {{right|''Glanville'', Scep. Sci.}}}}\n\n'''2.''' Minutely; exactly; with every circumstance or particular.\n\n{{smaller block|To set down somewhat ''circumstantially'' not only the events but the manner of my trials.\n{{right|''Boyle'', Works, II. 470.}}}}\n\n'''circumstantiate''' (sėr-kum-stan′shi-āt), ''v. t.'';",
+   "c1s3": "pret. and pp. ''circumstantiated'', ppr. ''circumstantiating''. [< NL. as if *''circumstantiatus'', pp. of *''circumstantiare'', < L. ''circumstantia'', circumstance: see ''circumstance'', ''n.'', and ''-ate''<sup>2</sup>.] '''1.''' To place in particular circumstances; invest with particular conditions, accidents, or adjuncts. [Rare.]\n{{smaller block|If the act were otherwise ''circumstantiated'', it might will that freely which now it wills reluctantly.\n{{right|''Bramhall.''}}}}\n'''2.''' To place in a particular condition with regard to power or wealth. [Rare.]\n{{smaller block|A number infinitely superior and the best ''circumstantiated'' are for the succession of Hanover.\n{{right|''Swift.''}}}}\n'''3.''' To confirm by circumstances; establish circumstantially. [The prevalent use of the word.]\n{{smaller block|Neither will time permit to ''circumstantiate'' these particulars.\n{{right|''Hargrave.''}}}}\n'''4.''' To describe circumstantially; give full or minute details regarding. [Rare.]\n{{smaller block|De Foe is the only author known who has so plausibly ''circumstantiated'' his false historical records as to make them pass for genuine, even with literary men and critics.\n{{right|''De Quincey'', Homer, iii.}}}}\n\n'''circumstantiate†''' (sėr-kum-stan′shi-āt), ''a.'' [< NL. *''circumstantiatus'', pp.: see the verb.] Circumstantial.\n{{smaller block|God . . . also does distinguish us by the proportions and ''circumstantiate'' applications of his grace to every singular capacity.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 49.}}}}",
+   "c1s4": "",
+   "c2s1": "¶\n'''circumstantiation''' (sėr-kum-stan-shi-ā′shọn), ''n.'' [< ''circumstantiate'', ''v.'': see ''-ation''.] The act of circumstantiating, or investing with circumstantial and plausible adjuncts.\n{{smaller block|By inventing such little ''circumstantiations'' of any character or incident as seem, by their apparent inertness of effect, to verify themselves. {{right|''De Quincey'', Homer, iii.}}}}\n\n'''circumstantly†''' (sėr′kum-stant-li), ''adv.'' [< ''circumstant'' (with ref. to ''circumstance'') + ''-ly''<sup>2</sup>.] Circumstantially; exactly.\n{{smaller block|A gentleman . . . cuttes asunder certain partes of the wild beaste in a certain order very ''circumstantly''.\n{{right|''Chaloner'', Praise of Follie.}}}}\n\n'''circumterraneous''' (ser″kum-te-rā′nē-us), ''a.'' [< L. ''circum'', around, + ''terra'', earth: see ''terraneous''.] Around the earth; being or dwelling around the earth. ''Hallywell.'' [Rare.]\n\n'''circumtorsion''' (sėr-kum-tôr′shọn), ''n.'' [< ''circum-'' + ''torsion''.] A torsional stress; an elastic force tending to make a bar, fiber, etc., untwist itself.\n\n'''circumtriangle''' (sėr′kum-trī″ang-gl), ''n.'' [< ''circum-'' + ''triangle''.] In ''math.'', a circumscribed triangle.\n\n'''circumtropical''' (sėr-kum-trop′i-kal), ''a.'' [< ''circum-'' + ''tropic'' + ''-al''.] Surrounding the tropics; adjacent to tropical regions.\n{{smaller block|The total number of species of coral in the ''circumtropical'' seas must be very great; in the Red Sea alone, 120 kinds, according to Ehrenberg, have been observed.\n{{right|''Darwin'', Coral Reefs, p. 87.}}}}",
+   "c2s2": "¶\n'''circumundulate''' (sėr-kum-un′dū-lāt), ''v. t.'' [< ''circum-'' + ''undulate'', ''v.''] To flow round, as waves. [Rare.]\n\n'''circumvallate''' (sėr-kum-val′āt), ''v. t.''; pret. and pp. ''circumvallated'', ppr. ''circumvallating''. [< L. ''circumvallatus'', pp. of ''circumvallare'' (> It. ''circonvallare'' = Sp. ''circunvalar'' = Pg. ''circumvallar''), wall around, < ''circum'', around, + ''vallare'', wall, fortify with a rampart, < ''vallum'', wall, rampart: see ''wall''.] To surround with or as with a rampart or fortified lines. ''Johnson.''\n\n'''circumvallate''' (sėr-kum-val′āt), ''a.'' [< L. ''circumvallatus'', pp.: see the verb.] Walled in; surrounded by or as by a parapet.—{{smaller|'''Circumvallate papillæ,''' large papillæ, 7 to 12 in number, on the back part of the tongue. They are of the shape of a truncated cone, and are surrounded by an annular depression (fossa) and elevation (vallum). Also called ''calyciform papillæ''.}}\n\n'''circumvallation''' (sėr″kum-va-lā′shọn), ''n.'' [= F. ''circonvallation'' = Sp. ''circunvalacion'' = Pg. ''circumvallação'' = It. ''circonvallazione'', < NL. *''circumvallatio''(''n''-), < L. ''circumvallare'', wall around: see ''circumvallate'', ''v.''] In ''fort.'', the art or act of throwing up fortifications about a place, either for defense or attack; the line of works so formed. {{smaller|Specifically—(''a'') A line of works thrown up to protect an investing or besieging army from attacks in the rear. (''b'') A line of field-works consisting of a rampart or parapet with a trench, surrounding a besieged place or the camp of a besieging army.}}\n{{smaller block|3 August, at night, we rode about the lines of ''circumvallation'', the Gener’ll being then in the field.\n{{right|''Evelyn'', Diary, 1641.}}\nThe wall of ''circumvallation'' round Paris, and the places by which we are to be let out and in, are nearly completed.\n{{right|''Jefferson'', Correspondence, II. 224.}}}}",
+   "c2s3": "{{smaller block|The besieging forces closed round [the place] . . . on every side, and the lines of ''circumvallation'' were rapidly formed.\n{{right|''Macaulay'', Hist. Eng., xxi.}}}}\n\n¶\n'''circumvection†''' (sėr-kum-vek′shọn), ''n.'' [< L. ''circumvectio(n-)'', < ''circumvectus'', pp. of *''circumvehere'', carry around, dep. ''circumvehi'', ride around, < ''circum'', around, + ''vehere'', carry, move: see ''vehicle'', and cf. ''convection'', etc.] A carrying about. ''E. Phillips'', 1706.\n\n'''circumvent''' (sėr-kum-vent′), ''v. t.'' [< L. ''circumventus'', pp. of ''circumvenire'' (> F. ''circonvenir'' = Sp. ''circunvenir'' (obs.) = It. ''circonvenire''), come around, encompass, beset, deceive, cheat, < ''circum'', around, + ''venire'' = E. ''come''.] To gain advantage over by artfulness, stratagem, or deception; defeat or get the better of by cunning; get around; outwit; overreach: as, to ''circumvent'' one’s enemies.\n{{smaller block|It might be the pate of a politician, . . . one that could ''circumvent'' God, might it not? {{right|''Shak.'', Hamlet, v. 1.}}\n''Circumvented'' thus by fraud. {{right|''Milton'', P. L., iii. 152.}}\nWith a commonplace capacity, and with a narrow political education, he intended to ''circumvent'' the most profound statesman of his age.\n{{right|''Motley'', Dutch Republic, III. 530.}}}}\n='''Syn.''' See ''cheat''<sup>1</sup>.\n\n'''circumvention''' (sėr-kum-ven′shọn), ''n.'' [= F. ''circonvention'' = Sp. ''circunvencion'' = It. ''circonvenzione'', < LL. ''circumventio(n-)'', < L. ''circumvenire'', circumvent: see ''circumvent''.] '''1.''' The act of circumventing; the act of outwitting or overreaching; deception; fraud; stratagem.\n{{smaller block|They stuff thir Prisons, but with men committed rather by ''circumvention'', then any just cause.}}",
+   "c2s4": "{{right|''Milton'', Hist. Eng., iii.}}",
+   "c3s1": "'''2.''' Means of circumventing. ''Shak.'' [Rare.] —'''3.''' In ''Scots law'', an act of fraud or deceit.\n\n'''circumventive''' (sėr-kum-ven′tiv), ''a.'' [< ''circumvent'' + ''-ive.''] Tending or designed to circumvent; deceiving by artifices; outwitting; deluding.\n\n'''circumventor''' (sėr-kum-ven′tor), ''n.'' [< LL. ''circumventor'', < L. ''circumvenire'', circumvent: see ''circumvent.''] '''1.''' One who circumvents, or gains his purpose by cunning or wiles; a plotter or schemer.\n{{smaller block|Your majesty now of late hath found . . . the said Thomas Cromwell, Earl of Essex, . . . to be the most false and corrupt traitour, deceiver, and ''circumventor'' against your most royal person.\n{{right|''Bp. Burnet'', Records, iii. 16.}}}}\n'''2.''' Same as ''circumferentor'', 1.\n\n'''circumversion†''' (sėr-kum-vėr′shọn), ''n.'' [< L. ''circumversio(n-)'', < ''circumvertere'', pp. ''circumversus'', turn around, < ''circum'', around, + ''vertere'', pp. ''versus'', turn: see ''verse.''] A turning about. ''Holland.'' [Rare.]\n\n'''circumvest†''' (sėr-kum-vest′), ''v. t.'' [< L. ''circumvestire'', clothe or cover over, < ''circum'', around, + ''vestire'', clothe: see ''vest'', ''invest'', etc.] To cover round, as with a garment.\n{{smaller block|<poem>Who on this base the earth didst firmly found,\nAnd mad’st the deep to ''circumvest'' it round.</poem>\n{{right|''Sir H. Wotton'', Poems.}}}}",
+   "c3s2": "¶\n'''circumvolation''' (sėr″kum-vọ̄-lā′shọn), ''n.'' [< L. as if *''circumvolatio''(''n''-), < ''circumvolare'', pp. ''circumvolatus'', fly around, < ''circum'', around, + ''volare'', fly: see ''volant''.] The act of flying about. [Rare.]\n\n'''circumvolution''' (sėr″kum-vọ̄-lū′shọn), ''n.'' [= F. ''circonvolution'' = Sp. ''circunvolucion'' = Pg. ''circumvolução'' = It. ''circonvoluzione'', < L. as if *''circumvolutio''(''n''-), < ''circumvolvere'', pp. ''circumvolutus'', roll around: see ''circumvolve''.] '''1.''' The act of rolling around.\n{{smaller block|<poem>Stable, without ''circumvolution;''\nEternall rest.</poem>\n{{right|''Dr. H. More'', Psychathanasia, III. ii. 36.}}}}\n'''2.''' The state of being rolled around or wound into a roll.\n{{smaller block|The twisting of the guts is really either a ''circumvolution'' or insertion of one part of the gut within the other.\n{{right|''Arbuthnot.''}}}}\n'''3.''' One of the windings of a thing wound or twisted; a convolution. [Rare.]—'''4.''' Figuratively, a winding; a roundabout method of procedure.\n{{smaller block|He had neither time nor temper for sentimental ''circumvolutions.'' {{right|''Disraeli'', Coningsby, vi. 2.}}\nNever did a monarch hold so steadfastly to a deadly purpose, or proceed so languidly and with so much ''circumvolution'' to his goal. {{right|''Motley'', Dutch Republic, II. 102.}}}}\n\n'''circumvolve†''' (sėr-kum-volv′), ''v.'' [= It. ''circonvolgere'', < L. ''circumvolvere'', roll around, < ''circum'', around, + ''volvere'', roll: see ''volution''.] '''I.''' ''trans.'' To turn or cause to roll about; cause to revolve.\n{{smaller block|Whene’er we ''circumvolve'' our eyes.\n{{right|''Herrick'', On Fletcher’s Incomparable Plays.}}}}",
+   "c3s3": "¶\n{{smaller block|To ascribe to each sphere an intelligence to ''circumvolve'' it were unphilosophical.\n{{right|''Glanville'', Scep. Sci.}}}}\n'''II.''' ''intrans.'' To roll around; revolve. ''E. Darwin.''\n\n'''circumvolvence†''' (sėr-kum-vol′vens), ''n.'' [< ''circumvolve'' + ''-ence.''] Circumvolution; revolution.\n{{smaller block|See the piled floors of the sky, and their furniture, clouds, ''circumvolvence'', contest, and war.\n{{right|''H. Jennings'', Rosicrucians, p. 75.}}}}\n\n'''circus''' (sėr′kus), ''n.'' [= F. ''cirque'' = Sp. Pg. It. ''circo'' = D. G. Sw. ''circus'' = Dan. ''cirkus'', < L. ''circus'', a circle, ring (in this sense commonly ''circulus:'' see ''circle''), a circus (see def. 1), a race-course, = Gr. κρίκος, later κίρκος, a ring, a circle, also, after the L., a circus. Hence (from L. ''circus'') ult. E. ''circ'', ''circle'', ''circum-'', ''circulate'', ''cirque'', ''encircle'', etc., and ''search'', q. v.] '''1.''' In ''Rom. antiq.'', a large, oblong, roofless inclosure, used especially for horse- and chariot-races. {{smaller|It was rounded at one end, and had at the other the barriers or starting-places for the horses. The course passed round a low central wall, called the ''spina'', which reached nearly from end to end, and was surrounded by tiers of seats rising one above another for the accommodation of the spectators. It was essentially an adaptation of the Greek hippodrome, but was used also, like the amphitheater, for gladiatorial contests, combats with wild beasts, etc.}}\n{{smaller block|<poem>This broken ''circus'', where the rock-weeds climb,\nFlaunting with yellow blossoms, and defy\nThe gods to whom its walls were piled so high.</poem>\n{{right|''Bryant'', Ruins of Italica (trans.).}}}}\n'''2.''' In modern times, a place of amusement where feats of horsemanship and acrobatic dis-",
+   "c3s4": "plays form the principal entertainment; the company of performers in such a place, with their equipage; the entertainment given."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2781,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 11160,
+    "output_tokens": 9065,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 51558
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|circumstantiable|1014|circus}}</noinclude>{{nop}}'''circumstantiable†''' (sėr-kum-stan′shi-a-bl), ''a.''   [< ''circumstanti(ate)'', ''v.'', + ''-able.'']   Capable of being circumstantiated.   ''Jer. Taylor.''\n\n'''circumstantial''' (sėr-kum-stan′shal), ''a.'' and ''n.''   [= F. ''circonstanciel'' = Sp. ''circunstancial'' = Pg. ''circumstancial'', < L. as if *''circumstantialis'', < ''circumstantia'', circumstance: see ''circumstance'', ''n.'']   '''I.''' ''a.'' '''1.''' Attending; incidental; casual; sustaining a minor or less important relation.\n{{smaller block|This is an attempt to separate what is substantial and material from what is ''circumstantial'' and useless in history.\n{{right|''Goldsmith'', The Martial Review, Pref.}}}}\n{{smaller block|All that is merely ''circumstantial'' shall be subordinated to and in keeping with what is essential.\n{{right|''J. Caird.''}}}}\n'''2.''' Consisting in, pertaining to, or derived from circumstances or particular incidents: as, ''circumstantial'' evidence.\n{{smaller block|The usual character of human testimony is substantial truth under ''circumstantial'' variety.\n{{right|''Paley.''}}}}\n{{smaller block|Strangers, whether wrecked and clinging to a raft, or duly escorted and accompanied by portmanteaus, have always had a ''circumstantial'' fascination for the virgin mind, against which native merit has urged itself in vain.\n{{right|''George Eliot'', Middlemarch, I. 129.}}}}\n'''3.''' Abounding with circumstances; exhibiting or stating all the circumstances; minute; particular; detailed: as, a ''circumstantial'' account or recital.\n{{smaller block|All the rest the prisoner himself confirmed by a more ''circumstantial'' account.\n{{right|''Goldsmith'', Vicar, xxxi.}}}}\n{{smaller|'''Circumstantial evidence''', evidence from more or less relevant circumstances or incidents bearing upon a case under consideration, as distinguished from direct testimony. Such evidence may either be quite inadequate to establish the fact, or constitute by logical inference the strongest proof of its existence. ='''Syn. 3.''' ''Particular'', etc. See ''minute'', ''a.''}}\n\n'''II.''' ''n.'' Something incidental and of subordinate importance; an accident or incident; a circumstance: opposed to an ''essential.''\n\n{{smaller block|To study thy preceptive will, to understand even the niceties and ''circumstantials'' of my duty.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 73.}}}}\n{{smaller block|Who would not prefer a religion that differs from his own in the ''circumstantials'' before one that differs from it in the essentials? {{right|''Addison'', Freeholder.}}}}\n\n'''circumstantiality''' (sėr-kum-stan-shi-al′i̤-ti), ''n.''; pl. ''circumstantialities'' (-tiz).   [< ''circumstantial'' + ''-ity.'']   '''1.''' The quality of being circumstantial; minuteness; fullness of detail: as, the ''circumstantiality'' of a story or description.\n\n{{smaller block|From the ''circumstantiality'' . . . [of Homer’s account of killing a wild goat], it is evident that some honour attached to the sportsman who had succeeded in such a capture.\n{{right|''De Quincey'', Homer, ii.}}}}\n\n'''2.''' A circumstance; a particular detail.\n\n{{smaller block|The deep impression of so memorable a tragedy had carried into popular remembrance vast numbers of specialties and ''circumstantialities.'' {{right|''De Quincey'', Homer, iii.}}}}\n\n'''circumstantially''' (sėr-kum-stan′sha̤l-i), ''adv.'' '''1.''' In regard to circumstances; not essentially; accidentally. [Rare.]\n\n{{smaller block|Of the fancy and intellect the powers are only ''circumstantially'' different. {{right|''Glanville'', Scep. Sci.}}}}\n\n'''2.''' Minutely; exactly; with every circumstance or particular.\n\n{{smaller block|To set down somewhat ''circumstantially'' not only the events but the manner of my trials.\n{{right|''Boyle'', Works, II. 470.}}}}\n\n'''circumstantiate''' (sėr-kum-stan′shi-āt), ''v. t.''; pret. and pp. ''circumstantiated'', ppr. ''circumstantiating''.   [< NL. as if *''circumstantiatus'', pp. of *''circumstantiare'', < L. ''circumstantia'', circumstance: see ''circumstance'', ''n.'', and ''-ate''<sup>2</sup>.]   '''1.''' To place in particular circumstances; invest with particular conditions, accidents, or adjuncts. [Rare.]\n{{smaller block|If the act were otherwise ''circumstantiated'', it might will that freely which now it wills reluctantly.\n{{right|''Bramhall.''}}}}\n'''2.''' To place in a particular condition with regard to power or wealth. [Rare.]\n{{smaller block|A number infinitely superior and the best ''circumstantiated'' are for the succession of Hanover.\n{{right|''Swift.''}}}}\n'''3.''' To confirm by circumstances; establish circumstantially. [The prevalent use of the word.]\n{{smaller block|Neither will time permit to ''circumstantiate'' these particulars.\n{{right|''Hargrave.''}}}}\n'''4.''' To describe circumstantially; give full or minute details regarding. [Rare.]\n{{smaller block|De Foe is the only author known who has so plausibly ''circumstantiated'' his false historical records as to make them pass for genuine, even with literary men and critics.\n{{right|''De Quincey'', Homer, iii.}}}}\n\n'''circumstantiate†''' (sėr-kum-stan′shi-āt), ''a.''   [< NL. *''circumstantiatus'', pp.: see the verb.]   Circumstantial.\n{{smaller block|God . . . also does distinguish us by the proportions and ''circumstantiate'' applications of his grace to every singular capacity.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 49.}}}}\n\n'''circumstantiation''' (sėr-kum-stan-shi-ā′shọn), ''n.''   [< ''circumstantiate'', ''v.'': see ''-ation''.]   The act of circumstantiating, or investing with circumstantial and plausible adjuncts.\n{{smaller block|By inventing such little ''circumstantiations'' of any character or incident as seem, by their apparent inertness of effect, to verify themselves. {{right|''De Quincey'', Homer, iii.}}}}\n\n'''circumstantly†''' (sėr′kum-stant-li), ''adv.''   [< ''circumstant'' (with ref. to ''circumstance'') + ''-ly''<sup>2</sup>.]   Circumstantially; exactly.\n{{smaller block|A gentleman . . . cuttes asunder certain partes of the wild beaste in a certain order very ''circumstantly''.\n{{right|''Chaloner'', Praise of Follie.}}}}\n\n'''circumterraneous''' (ser″kum-te-rā′nē-us), ''a.''   [< L. ''circum'', around, + ''terra'', earth: see ''terraneous''.]   Around the earth; being or dwelling around the earth.   ''Hallywell.'' [Rare.]\n\n'''circumtorsion''' (sėr-kum-tôr′shọn), ''n.''   [< ''circum-'' + ''torsion''.]   A torsional stress; an elastic force tending to make a bar, fiber, etc., untwist itself.\n\n'''circumtriangle''' (sėr′kum-trī″ang-gl), ''n.''   [< ''circum-'' + ''triangle''.]   In ''math.'', a circumscribed triangle.\n\n'''circumtropical''' (sėr-kum-trop′i-kal), ''a.''   [< ''circum-'' + ''tropic'' + ''-al''.]   Surrounding the tropics; adjacent to tropical regions.\n{{smaller block|The total number of species of coral in the ''circumtropical'' seas must be very great; in the Red Sea alone, 120 kinds, according to Ehrenberg, have been observed.\n{{right|''Darwin'', Coral Reefs, p. 87.}}}}\n\n'''circumundulate''' (sėr-kum-un′dū-lāt), ''v. t.''   [< ''circum-'' + ''undulate'', ''v.'']   To flow round, as waves. [Rare.]\n\n'''circumvallate''' (sėr-kum-val′āt), ''v. t.''; pret. and pp. ''circumvallated'', ppr. ''circumvallating''.   [< L. ''circumvallatus'', pp. of ''circumvallare'' (> It. ''circonvallare'' = Sp. ''circunvalar'' = Pg. ''circumvallar''), wall around, < ''circum'', around, + ''vallare'', wall, fortify with a rampart, < ''vallum'', wall, rampart: see ''wall''.]   To surround with or as with a rampart or fortified lines.   ''Johnson.''\n\n'''circumvallate''' (sėr-kum-val′āt), ''a.''   [< L. ''circumvallatus'', pp.: see the verb.]   Walled in; surrounded by or as by a parapet.—{{smaller|'''Circumvallate papillæ,''' large papillæ, 7 to 12 in number, on the back part of the tongue. They are of the shape of a truncated cone, and are surrounded by an annular depression (fossa) and elevation (vallum). Also called ''calyciform papillæ''.}}\n\n'''circumvallation''' (sėr″kum-va-lā′shọn), ''n.''   [= F. ''circonvallation'' = Sp. ''circunvalacion'' = Pg. ''circumvallação'' = It. ''circonvallazione'', < NL. *''circumvallatio''(''n''-), < L. ''circumvallare'', wall around: see ''circumvallate'', ''v.'']   In ''fort.'', the art or act of throwing up fortifications about a place, either for defense or attack; the line of works so formed. {{smaller|Specifically—(''a'') A line of works thrown up to protect an investing or besieging army from attacks in the rear. (''b'') A line of field-works consisting of a rampart or parapet with a trench, surrounding a besieged place or the camp of a besieging army.}}\n{{smaller block|3 August, at night, we rode about the lines of ''circumvallation'', the Gener’ll being then in the field.\n{{right|''Evelyn'', Diary, 1641.}}}}\n{{smaller block|The wall of ''circumvallation'' round Paris, and the places by which we are to be let out and in, are nearly completed.\n{{right|''Jefferson'', Correspondence, II. 224.}}}}\n{{smaller block|The besieging forces closed round [the place] . . . on every side, and the lines of ''circumvallation'' were rapidly formed.\n{{right|''Macaulay'', Hist. Eng., xxi.}}}}\n\n'''circumvection†''' (sėr-kum-vek′shọn), ''n.''   [< L. ''circumvectio(n-)'', < ''circumvectus'', pp. of *''circumvehere'', carry around, dep. ''circumvehi'', ride around, < ''circum'', around, + ''vehere'', carry, move: see ''vehicle'', and cf. ''convection'', etc.]   A carrying about.   ''E. Phillips'', 1706.\n\n'''circumvent''' (sėr-kum-vent′), ''v. t.''   [< L. ''circumventus'', pp. of ''circumvenire'' (> F. ''circonvenir'' = Sp. ''circunvenir'' (obs.) = It. ''circonvenire''), come around, encompass, beset, deceive, cheat, < ''circum'', around, + ''venire'' = E. ''come''.]   To gain advantage over by artfulness, stratagem, or deception; defeat or get the better of by cunning; get around; outwit; overreach: as, to ''circumvent'' one’s enemies.\n{{smaller block|It might be the pate of a politician, . . . one that could ''circumvent'' God, might it not? {{right|''Shak.'', Hamlet, v. 1.}}}}\n{{smaller block|''Circumvented'' thus by fraud. {{right|''Milton'', P. L., iii. 152.}}}}\n{{smaller block|With a commonplace capacity, and with a narrow political education, he intended to ''circumvent'' the most profound statesman of his age.\n{{right|''Motley'', Dutch Republic, III. 530.}}}}\n='''Syn.''' See ''cheat''<sup>1</sup>.\n\n'''circumvention''' (sėr-kum-ven′shọn), ''n.''   [= F. ''circonvention'' = Sp. ''circunvencion'' = It. ''circonvenzione'', < LL. ''circumventio(n-)'', < L. ''circumvenire'', circumvent: see ''circumvent''.]   '''1.''' The act of circumventing; the act of outwitting or overreaching; deception; fraud; stratagem.\n{{smaller block|They stuff thir Prisons, but with men committed rather by ''circumvention'', then any just cause.\n{{right|''Milton'', Hist. Eng., iii.}}}} '''2.''' Means of circumventing.   ''Shak.'' [Rare.] —'''3.''' In ''Scots law'', an act of fraud or deceit.\n\n'''circumventive''' (sėr-kum-ven′tiv), ''a.''   [< ''circumvent'' + ''-ive.'']   Tending or designed to circumvent; deceiving by artifices; outwitting; deluding.\n\n'''circumventor''' (sėr-kum-ven′tor), ''n.''   [< LL. ''circumventor'', < L. ''circumvenire'', circumvent: see ''circumvent.'']   '''1.''' One who circumvents, or gains his purpose by cunning or wiles; a plotter or schemer.\n{{smaller block|Your majesty now of late hath found . . . the said Thomas Cromwell, Earl of Essex, . . . to be the most false and corrupt traitour, deceiver, and ''circumventor'' against your most royal person.\n{{right|''Bp. Burnet'', Records, iii. 16.}}}}\n'''2.''' Same as ''circumferentor'', 1.\n\n'''circumversion†''' (sėr-kum-vėr′shọn), ''n.''   [< L. ''circumversio(n-)'', < ''circumvertere'', pp. ''circumversus'', turn around, < ''circum'', around, + ''vertere'', pp. ''versus'', turn: see ''verse.'']   A turning about.   ''Holland.'' [Rare.]\n\n'''circumvest†''' (sėr-kum-vest′), ''v. t.''   [< L. ''circumvestire'', clothe or cover over, < ''circum'', around, + ''vestire'', clothe: see ''vest'', ''invest'', etc.]   To cover round, as with a garment.\n{{smaller block|<poem>Who on this base the earth didst firmly found,\nAnd mad’st the deep to ''circumvest'' it round.</poem>\n{{right|''Sir H. Wotton'', Poems.}}}}\n\n'''circumvolation''' (sėr″kum-vọ̄-lā′shọn), ''n.''   [< L. as if *''circumvolatio''(''n''-), < ''circumvolare'', pp. ''circumvolatus'', fly around, < ''circum'', around, + ''volare'', fly: see ''volant''.]   The act of flying about. [Rare.]\n\n'''circumvolution''' (sėr″kum-vọ̄-lū′shọn), ''n.''   [= F. ''circonvolution'' = Sp. ''circunvolucion'' = Pg. ''circumvolução'' = It. ''circonvoluzione'', < L. as if *''circumvolutio''(''n''-), < ''circumvolvere'', pp. ''circumvolutus'', roll around: see ''circumvolve''.]   '''1.''' The act of rolling around.\n{{smaller block|<poem>Stable, without ''circumvolution;''\nEternall rest.</poem>\n{{right|''Dr. H. More'', Psychathanasia, III. ii. 36.}}}}\n'''2.''' The state of being rolled around or wound into a roll.\n{{smaller block|The twisting of the guts is really either a ''circumvolution'' or insertion of one part of the gut within the other.\n{{right|''Arbuthnot.''}}}}\n'''3.''' One of the windings of a thing wound or twisted; a convolution. [Rare.]—'''4.''' Figuratively, a winding; a roundabout method of procedure.\n{{smaller block|He had neither time nor temper for sentimental ''circumvolutions.'' {{right|''Disraeli'', Coningsby, vi. 2.}}}}\n{{smaller block|Never did a monarch hold so steadfastly to a deadly purpose, or proceed so languidly and with so much ''circumvolution'' to his goal. {{right|''Motley'', Dutch Republic, II. 102.}}}}\n\n'''circumvolve†''' (sėr-kum-volv′), ''v.''   [= It. ''circonvolgere'', < L. ''circumvolvere'', roll around, < ''circum'', around, + ''volvere'', roll: see ''volution''.]   '''I.''' ''trans.'' To turn or cause to roll about; cause to revolve.\n{{smaller block|Whene’er we ''circumvolve'' our eyes.\n{{right|''Herrick'', On Fletcher’s Incomparable Plays.}}}}\n\n{{smaller block|To ascribe to each sphere an intelligence to ''circumvolve'' it were unphilosophical.\n{{right|''Glanville'', Scep. Sci.}}}}\n'''II.''' ''intrans.'' To roll around; revolve.   ''E. Darwin.''\n\n'''circumvolvence†''' (sėr-kum-vol′vens), ''n.''   [< ''circumvolve'' + ''-ence.'']   Circumvolution; revolution.\n{{smaller block|See the piled floors of the sky, and their furniture, clouds, ''circumvolvence'', contest, and war.\n{{right|''H. Jennings'', Rosicrucians, p. 75.}}}}\n\n'''circus''' (sėr′kus), ''n.''   [= F. ''cirque'' = Sp. Pg. It. ''circo'' = D. G. Sw. ''circus'' = Dan. ''cirkus'', < L. ''circus'', a circle, ring (in this sense commonly ''circulus:'' see ''circle''), a circus (see def. 1), a race-course, = Gr. κρίκος, later κίρκος, a ring, a circle, also, after the L., a circus. Hence (from L. ''circus'') ult. E. ''circ'', ''circle'', ''circum-'', ''circulate'', ''cirque'', ''encircle'', etc., and ''search'', q. v.]   '''1.''' In ''Rom. antiq.'', a large, oblong, roofless inclosure, used especially for horse- and chariot-races. {{smaller|It was rounded at one end, and had at the other the barriers or starting-places for the horses. The course passed round a low central wall, called the ''spina'', which reached nearly from end to end, and was surrounded by tiers of seats rising one above another for the accommodation of the spectators. It was essentially an adaptation of the Greek hippodrome, but was used also, like the amphitheater, for gladiatorial contests, combats with wild beasts, etc.}}\n{{smaller block|<poem>This broken ''circus'', where the rock-weeds climb,\nFlaunting with yellow blossoms, and defy\nThe gods to whom its walls were piled so high.</poem>\n{{right|''Bryant'', Ruins of Italica (trans.).}}}}\n'''2.''' In modern times, a place of amusement where feats of horsemanship and acrobatic displays form the principal entertainment; the company of performers in such a place, with their equipage; the entertainment given.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,219 @@
+{
+ "volume": 2,
+ "page_number": 139,
+ "source": "scan",
+ "title": "https://archive.org/download/centurydictionary02whit/page/n138.jpg",
+ "provenance": {
+  "scan": "https://archive.org/download/centurydictionary02whit/page/n138.jpg",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 851,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2336,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     175,
+     859,
+     1125
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1125,
+     859,
+     1644
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1644,
+     859,
+     2366
+    ]
+   },
+   {
+    "name": "c1f1",
+    "kind": "figure",
+    "column": 1,
+    "box": [
+     115,
+     1643,
+     855,
+     2309
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2366,
+     859,
+     3292
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     859,
+     177,
+     1607,
+     1247
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     859,
+     1247,
+     1607,
+     2307
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     859,
+     2307,
+     1607,
+     3292
+    ]
+   },
+   {
+    "name": "c3s1",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1607,
+     181,
+     2336,
+     1265
+    ]
+   },
+   {
+    "name": "c3s2",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1607,
+     1265,
+     2336,
+     2289
+    ]
+   },
+   {
+    "name": "c3s3",
+    "kind": "text",
+    "column": 3,
+    "box": [
+     1607,
+     2289,
+     2336,
+     3292
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|circle|1007|circuit}}",
+   "c1s1": "''circle.''—'''11.''' The English equivalent of the name given in some countries, as in Germany, to certain administrative divisions.—'''12.''' In ''astron.'' and ''geod.'', a piece of metal or glass with lines engraved upon it so as to form graduations dividing the circumference of a circle into equal parts; hence, any instrument of which such a graduated circle forms the part that is most important or most difficult to make.—'''13.''' A small shuttle made in the form of a horseshoe, and moving in a circular path. {{smaller|It is a French improvement on the simple swivel, and is used in tissue-weaving to form figures on the surface of a fabric.}}\n{{smaller block|The small shuttles called ''circles'' are an elaborate substitute for the simple swivel, over which they have certain advantages.\n{{right|''A. Barlow'', Weaving, p. 184.}}}}\n\n{{smaller block|'''Addendum-circle.''' See ''addendum.''—'''Altitude and azimuth circle,''' an altazimuth; a telescope moving upon a vertical and a horizontal axis, both being provided with circles.—'''Antarctic circle, arctic circle.''' See the adjectives.—'''Argument in a circle.''' See def. 10, above.—'''Auxiliary circle.''' See ''auxiliary.''—'''Azimuth circles.''' See ''azimuth.''—'''Bifid circle.''' See ''bifid.''—'''Brocard circle''' (named from the discoverer, the French mathematician Captain H. Brocard), a circle passing through the symmedian point and circumcenter of any triangle, and through five other points, two of which are each the intersection of three lines from the vertices of the triangle parallel to the sides of one of the triangles inscribed in the given triangle and in the Tucker circle, while the other three points are each the intersection of two such lines (one parallel to one inscribed triangle, and the other to the other) with one of the three lines through the symmedian point parallel to the sides of the original triangle. The Brocard circle is concen-}}",
+   "c1s2": "tric with the Tucker circle. Also called ''seven-point circle.'' —'''Circle in definition''' (''circulus in definiendo''), a fault of a definition consisting in introducing a word or conception which can be understood only when the word or conception to be defined is understood.—'''Circle of aberration.''' See ''aberration.''—'''Circle of altitude.''' Same as ''almucantar.''—'''Circle of Apis,''' a period of 25 years used in ancient Egypt in connection with the worship of Osiris.—'''Circle of convergence.''' See ''convergence.''—'''Circle of curvature,''' the osculating circle at any point of a curve. —'''Circle of declination,''' a great circle the plane of which is perpendicular to the equator.—'''Circle of dissipation.''' See ''dissipation.''—'''Circle of glory,''' in ''her.'', a sort of crown made by rays, leaving a circular open space in the middle.—'''Circle of higher order,''' a curve which passes more than twice through the circular points at infinity.—'''Circle of inversion.''' See ''inversion.''—'''Circle of keys,''' in ''music'', an arrangement of keys or tonalities in the order of their closest relationship—that is, each keynote being the dominant (fifth) or subdominant (fourth)",
+   "c1s3": "[[FIGURE]]\n{{c|{{smaller|F is the subdominant of C; B♭ is the subdominant of F; etc. G is the dominant of C; D is the dominant of G; etc.}}}}",
+   "c1s4": "of the one before it. The circle is perfect in the tempered scale of the pianoforte, but not strictly so in theoretical acoustics. The theoretical error, <math>\\tfrac{531441}{524288}</math>, is called a ''Pythagorean comma'', and is approximately represented as <math>\\tfrac{74}{73}</math>.—'''Circle of latitude.''' (''a'') In ''astron.'', a great circle perpendicular to the plane of the ecliptic. Upon such circles celestial latitudes are measured. (''b'') In ''geog.'', a small circle the plane of which is perpendicular to the axis of the earth; a circle of the globe parallel to the equator: more usually called a ''parallel of latitude''.—'''Circle of least confusion.''' See ''confusion''.—'''Circle of perpetual apparition.''' See ''apparition''.—'''Circle of perpetual occultation.''' See ''occultation''.—'''Circle of the empire,''' an administrative division of the Roman German Empire.—'''Circle of the sphere,''' a circle described on the sphere of the earth or the heavens. The equator, the ecliptic, the meridians, and the parallels of latitude are all circles of the sphere. A great circle of the sphere is one the plane of which passes through the center of the earth, as the equator.—'''Circle of Ulloa,''' a luminous ring or white rainbow sometimes appearing in alpine regions opposite the sun during foggy weather.—'''Circle of Willis,''' the circle of arteries at the base of the brain formed by the posterior cerebral, the posterior communicating, the internal carotid, the anterior cerebral, and the anterior communicating arteries.—'''Circle parade,''' or '''the parade of circle,''' in ''fencing'', a method of parrying by wheeling the foil closely and rapidly round from right to left, to throw off the adversary’s weapon from the center of attack. ''Rolando'' (ed. Forsyth).—'''Coaxial circles,''' a system of circles having one line of centers and one radical axis.—'''Cotes’s properties of the circle''' (named from the discoverer, the English mathematician Roger Cotes, 1682–1716), the two theorems that, given a circle of radius R and a point P at a distance ''r'' from the center ''c'', if, starting with the intersection of Pc with the circumference, we divide the",
+   "c2s1": "{{smaller block|latter into ''n'' equal parts, then the continued product of the distances of P from the ''n'' points so obtained is equal to <math>\\pm(\\mathrm{R}^n - r^n)</math>, and the continued product of the distances of P from the middle points of the ''n'' arcs is <math>\\mathrm{R}^n + r^n</math>.—'''De Moivre’s property of the circle''' (named from the discoverer, the Franco-English mathematician Abraham de Moivre, 1667–1754), the theorem that, if the circumference of a circle of radius R is divided into ''n'' equal parts, and P be any point at a distance ''r'' from the center ''c'', then the continued product of the squares of the distances of P from the ''n'' points on the circumference is <math>\\mathrm{R}^{2n} - 2r^n\\mathrm{R}^n \\cos n\\theta + r^{2n}</math>, where <math>\\theta</math> is the angle between P''c'' and the radius to one of the points of division of the circumference.—'''Diametral circle.''' See ''diametral.''—'''Diffraction circles''', small circles round the well-defined image of a star as seen in a telescope under favorable circumstances.—'''Diffusion circles.''' See ''diffusion.''—'''Directing circle.''' See ''gabion.''—'''Director circle''', in ''geom.'', the locus of the intersection of two tangents to a conic cutting each other at right angles.—'''Diurnal circle''', a circle described by a star or other point in the heavens, in its apparent diurnal revolution about the earth, or, in reality, in the rotation of the earth upon its axis.—'''Druidical circles.''' See ''druidical.''—'''Fairy circle.''' See ''fairy.''—'''Galactic circle.''' See ''galactic.''—'''Great circle''', a circle on a sphere the plane of which passes through the center of the sphere.—'''Horary circle''', or '''hour-circle.''' (''a'') In artificial globes, a small brass circle fixed to the north pole, divided into 24 parts of 15° each, corresponding to the 24 hours of the day, and furnished with an index to point them out. (''b'') A line showing the hour on a sun-dial. (''c'') A circle of declination: referred to as the ''two-hour circle'', etc., especially as the ''six-hour circle.''—'''Knights of the Golden Circle.''' See ''knight.''—'''Mural circle''', a transit-circle attached to a wall instead of being mounted between two piers.—'''Nine-point circle''', a circle drawn through the middle points of the sides of a triangle, the feet of the perpendiculars let fall on the sides from the vertices, and the middle points of the lines from the common intersection of these perpendiculars to the vertices.—'''Oblique circle.''' See ''oblique.''—'''On the circle''', in ''com.'', a phrase used of bills or similar obligations maturing or successively falling due in the course of busi-}}",
+   "c2s2": "{{smaller|ness. [Eng.]—'''Osculating circle''', a circle having a higher order of contact with a curve at a given point than any other circle, and passing through at least three consecutive points of the curve. See ''osculation''.—'''Polar circle.''' See ''polar''.—'''Radical axis of two circles.''' See ''axis''<sup>1</sup>.—'''Reflecting circle''', an instrument constructed upon the principle of the sextant, but carrying two verniers.—'''Repeating circle''', an instrument so arranged that successive measures of the same angle are mechanically added together upon a graduated circle: a mode of construction formerly much employed with a view of eliminating the errors of graduation.—'''Secondary circle''', a great circle of a sphere perpendicular to another regarded as primary.—'''Seven-point circle.''' Same as ''Brocard circle'' (which see, above).—'''To square the circle.''' See ''circle-squarer''.—'''Tucker circle''' (named from the discoverer, an English mathematician, Robert Tucker), the circle through the six points where the sides of any triangle are cut by parallels to the other sides through the symmedian point.—'''Vanishing circle''', a great circle of the heavens in which a number of parallel planes meet or appear to meet.—'''Vertical circle''', an instrument used in geodesy, consisting of a theodolite provided with a very accurate circle attached to its horizontal axis, for the purpose of measuring angular elevations.—'''Vicious circle''', in ''logic'', an argumentation in a circle. See def. 10, above.}}\n\n¶\n'''circle''' (sėr′kl), ''v.''; pret. and pp. ''circled'', ppr. ''circling''. [< ME. ''cerclen'', < OF. ''cercler'' = Pr. ''celclar'' = Sp. Pg. ''circular'' = It. ''circolare'', also ''cerchiare'', = G. ''zirkeln'' = Sw. ''cirkla'' = Dan. ''cirkle'', < LL. ''circulare'', make circular, encircle, < L. ''circulus'', circle: see ''circle'', ''n.''] '''I.''' ''trans.'' '''1.''' To encircle; encompass; surround; inclose.\n{{smaller block|<poem>Where should I stay? To what end should I hope?\nAm I not ''circled'' round with misery?</poem>\n{{right|''Fletcher'' (''and another''), Sea Voyage, i. 1.}}\nWe may find fault with the rich valleys of Thasus, because they are ''circled'' by sharp mountains.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 439.}}}}",
+   "c2s3": "{{smaller block|<poem>''Circled'' with the glow Elysian\nOf thine exulting vision.</poem>\n{{right|''Lowell'', To the Future.}}}}\n'''2.''' To move around; revolve around. [Rare.]\n{{smaller block|Drake’s old ship at Deptford may sooner ''circle'' the world again.\n{{right|''B. Jonson'', Every Man in his Humour, i. 2.}}}}\n'''3.''' To make to move in a circle or to revolve.\n{{smaller block|The acrobat went about to market and fair, ''circling'' knives and balls adroitly through his hands.\n{{right|''Welsh'', English Literature, I. 70.}}}}\n{{smaller|'''To circle in''', to confine; keep together by encircling or inclosing. ''Sir K. Digby.''}}\n\n'''II.''' ''intrans.'' '''1.''' To move in a round or circle; circulate; revolve or turn circularly.\n{{smaller block|<poem>Full well the busy whisper ''circling'' round\nConveyed the dismal tidings when he frowned.</poem>\n{{right|''Goldsmith'', Deserted Village, l. 203.}}\n<poem>Each ''circling'' wheel a wreath of flowers entwines.</poem>\n{{right|''Dr. E. Darwin'', Botanic Garden.}}\n<poem>Her mate . . . with short uneasy sweeps\n''Circles'' above his eyry.</poem>\n{{right|''M. Arnold'', Sohrab and Rustum.}}}}\n'''2.''' To form a circle; assume or have the form of a circle.\n{{smaller block|The forme of this City is in maner round with 3. strong wals, ''circuling'' the one within the other.\n{{right|''Hakluyt’s Voyages'', I. 479.}}\n<poem>Impenetrable, impaled with ''circling'' fire.</poem>\n{{right|''Milton'', P. L., ii. 647.}}\n<poem>Peers who ''circled'' round the king.</poem>\n{{right|''Scott'', L. of the L., v. 24.}}}}\n\n'''circle-cutter''' (sėr′kl-kut″ėr), ''n.'' A tool used by opticians to cut circles in thin glass.",
+   "c3s1": "¶\n'''circled''' (sėr′kld), ''a.'' [< ''circle'', ''n.'', + ''-ed''<sup>2</sup>.] '''1.''' Having the form of a circle; circular; round.\n{{smaller block|<poem>O, swear not by the moon, the inconstant moon,\nThat monthly changes in her ''circled'' orb.</poem>\n{{right|''Shak.'', R. and J., ii. 2.}}\nLike a cat’s splendid ''circled'' eyes.\n{{right|''A. C. Swinburne'', Felise.}}}}\n'''2.''' In ''her.'', surrounded by rays of light forming a sort of halo.\n\n'''circle-iron''' (sėr′kl-ī″ėrn), ''n.'' '''1.''' A hollow punch for cutting circular blanks, wafers, etc.—'''2.''' The fifth wheel in a carriage; a horizontal circle of iron between the fore axle and the body. ''E. H. Knight.''\n\n'''circler''' (sėr′klėr), ''n.'' [< ''circle'' + ''-er''<sup>1</sup>; in sense 2, a translation of Horace’s ''scriptor cyclicus'': see ''cyclic'' and ''circular'', ''a.'', 5.] '''1.''' One who circles or goes around anything.\n{{smaller block|Neptune, ''circler'' of the earth. {{right|''Chapman'', Iliad, xiii. 42.}}}}\n'''2†.''' A cyclic poet. See ''cyclic'' and ''circular'', 5.\n{{smaller block|<poem>Nor so begin, as did that ''circler'' late:\nI sing a noble war and Priam’s fate.</poem>\n{{right|''B. Jonson'', Art of Poetry.}}}}\n\n'''circle-reading''' (sėr′kl-rē″ding), ''n.'' The reading of a graduated circle in a mathematical instrument.\n{{smaller block|The mean of the results from the four microscopes is called the ''circle-reading.'' {{right|''Newcomb'', Astronomy, p. 156.}}}}\n\n'''circle-squarer''' (sėr′kl-skwãr″ėr), ''n.'' A person who devotes himself to attempts to solve one of the two impossible problems of squaring the circle, namely: 1st, by means of a ruler and compasses only to construct a square of the same area as a given circle; 2d, to state in ex-",
+   "c3s2": "act arithmetical terms the ratio of the circumference to the diameter.\n\n'''circlet''' (sėr′klet), ''n.'' [< ''circle'' + dim. ''-et.''] '''1.''' A little circle; a ring-shaped ornament or article of dress, especially for the head; a chaplet; a head-band.\n{{smaller block|Her faire lockes in rich ''circlet'' be enrold.\n{{right|''Spenser'', F. Q., III. v. 5.}}\nCertain Ladies or Countesses, with plain ''circlets'' of gold, without flowers.\n{{right|''Shak.'', Hen. VIII., iv. 1.}}}}\n'''2.''' An orb or a disk-shaped body.\n{{smaller block|<poem>Till Hesperus displayed\nHis golden ''circlet'' in the western shade.</poem>\n{{right|''Pope'', Odyssey.}}}}\n'''3.''' A circular piece of wood put under a dish at table. [Prov. Eng.]\n\n'''circlewise''' (sėr′kl-wīz), ''adv.'' [< ''circle'' + ''-wise.''] In a circle.\n{{smaller block|<poem>''Circlewise'' sit they, with bound locks\nAnd foreheads garlanded.</poem>\n{{right|''D. G. Rossetti'', The Blessed Damozel.}}}}\n\n'''circline''' (sėr′klin), ''n.'' [< ''circle'' + ''-ine''<sup>1</sup>.] A broad sash used to confine a cassock at the waist: more commonly called a ''cincture.''\n\n'''circling-boy†''' (sėr′kling-boi), ''n.'' A ruffian; a roaring blade; a bully.\n{{smaller block|One Val Cutting that helps Jordan to roar, a ''circling-boy.''\n{{right|''B. Jonson'', Bartholomew Fair, iv. 2.}}\nThose lawless ruffians, who, to the disgrace of the city, under the various names of Mohawks, Roarers, ''Circling-boys'', Twibills, Blades, Tityre-tu’s, Oatmeals, etc., infested the streets almost with impunity, from the days of Elizabeth down to the beginning of the last century.\n{{right|''Dyce'', in Ford’s Sun’s Darling, i. 1.}}}}",
+   "c3s3": "¶\n'''circly''' (sėr′kli), ''a.'' [< ''circle'' + ''-y''<sup>1</sup>.] Having the form of a circle. ''Huloet.'' [Rare.]\n\n'''circondario''' (It. pron. chēr-kon-dä′rē-ọ̄), ''n.'' [It., < ''circondare'' = Sp. ''circundar'' = Pg. ''circumdar'', < L. ''circumdare'', surround, inclose, < ''circum'', around, + ''dare'', put.] In Italy, a district; a subdivision of a province.\n{{smaller block|Faenza, a city of Italy, at the head of a ''circondario'' in the province of Ravenna.\n{{right|''Encyc. Brit.'', VIII. 846.}}}}\n\n'''Circoporidæ''' (sėr-kọ̄-por′i-dē), ''n. pl.'' [NL., < ''Circoporus'' + ''-idæ''.] A family of tripyleans with a fenestrated shell which is spherical, subspherical, or polyhedric in shape. {{smaller|Sometimes the shell is composed of reticulated plates; it always has one large principal opening and several detached porous areas, and usually hollow radial spicules. Leading genera are ''Circoporus'', ''Porostephanus'', and ''Porospathis''.}}\n\n'''Circoporus''' (sėr-kop′ọ̄-rus), ''n.'' [NL., < L. ''circus'' (Gr. κίρκος), a circle, + ''porus'' (Gr. πόρος), a passage.] The typical genus of tripyleans of the family ''Circoporidæ''.\n\n'''circovarian''' (sėr-kọ̄-vā′ri-a̤n), ''a.'' [< L. ''circus'', a circle, + NL. ''ovarium'', ovary.] Surrounding an ovary: specifically said of certain plates or ossicles encircling the ovary of cystic crinoids. [Rare.]\n\n'''circuit''' (sėr′kit), ''n.'' [< ME. ''circuit'', < OF. ''circuit'', F. ''circuit'' = Pr. ''circuit'' = Sp. ''circúito'' = Pg. It. ''circuito'', < L. ''circuitus'', a going round, < ''circuire'' or ''circumire'', pp. ''circuitus'', go around, < ''circum'', around (see ''circum-''), + ''ire'' = Gr. ἰέναι = Skt. √ ''i'', go: see ''go''.] '''1.''' The act of"
+  },
+  "figure_files": {
+   "c1f1": "century v02 p0139 c1f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     127,
+     1655,
+     843,
+     2297
+    ],
+    "caption": [
+     128,
+     2311,
+     842,
+     2355
+    ],
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     120,
+     1639,
+     764,
+     2299
+    ]
+   }
+  ],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    1,
+    0
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 4650,
+    "output_tokens": 97,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 10446,
+    "output_tokens": 10092,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 43626
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|circle|1007|circuit}}</noinclude>''circle.''—'''11.''' The English equivalent of the name given in some countries, as in Germany, to certain administrative divisions.—'''12.''' In ''astron.'' and ''geod.'', a piece of metal or glass with lines engraved upon it so as to form graduations dividing the circumference of a circle into equal parts; hence, any instrument of which such a graduated circle forms the part that is most important or most difficult to make.—'''13.''' A small shuttle made in the form of a horseshoe, and moving in a circular path. {{smaller|It is a French improvement on the simple swivel, and is used in tissue-weaving to form figures on the surface of a fabric.}}\n{{smaller block|The small shuttles called ''circles'' are an elaborate substitute for the simple swivel, over which they have certain advantages.\n{{right|''A. Barlow'', Weaving, p. 184.}}}}\n\n{{smaller block|'''Addendum-circle.''' See ''addendum.''—'''Altitude and azimuth circle,''' an altazimuth; a telescope moving upon a vertical and a horizontal axis, both being provided with circles.—'''Antarctic circle, arctic circle.''' See the adjectives.—'''Argument in a circle.''' See def. 10, above.—'''Auxiliary circle.''' See ''auxiliary.''—'''Azimuth circles.''' See ''azimuth.''—'''Bifid circle.''' See ''bifid.''—'''Brocard circle''' (named from the discoverer, the French mathematician Captain H. Brocard), a circle passing through the symmedian point and circumcenter of any triangle, and through five other points, two of which are each the intersection of three lines from the vertices of the triangle parallel to the sides of one of the triangles inscribed in the given triangle and in the Tucker circle, while the other three points are each the intersection of two such lines (one parallel to one inscribed triangle, and the other to the other) with one of the three lines through the symmedian point parallel to the sides of the original triangle. The Brocard circle is concentric}} with the Tucker circle. Also called ''seven-point circle.'' —'''Circle in definition''' (''circulus in definiendo''), a fault of a definition consisting in introducing a word or conception which can be understood only when the word or conception to be defined is understood.—'''Circle of aberration.''' See ''aberration.''—'''Circle of altitude.''' Same as ''almucantar.''—'''Circle of Apis,''' a period of 25 years used in ancient Egypt in connection with the worship of Osiris.—'''Circle of convergence.''' See ''convergence.''—'''Circle of curvature,''' the osculating circle at any point of a curve. —'''Circle of declination,''' a great circle the plane of which is perpendicular to the equator.—'''Circle of dissipation.''' See ''dissipation.''—'''Circle of glory,''' in ''her.'', a sort of crown made by rays, leaving a circular open space in the middle.—'''Circle of higher order,''' a curve which passes more than twice through the circular points at infinity.—'''Circle of inversion.''' See ''inversion.''—'''Circle of keys,''' in ''music'', an arrangement of keys or tonalities in the order of their closest relationship—that is, each keynote being the dominant (fifth) or subdominant (fourth) of the one before it. The circle is perfect in the tempered scale of the pianoforte, but not strictly so in theoretical acoustics. The theoretical error, <math>\\tfrac{531441}{524288}</math>, is called a ''Pythagorean comma'', and is approximately represented as <math>\\tfrac{74}{73}</math>.—'''Circle of latitude.''' (''a'') In ''astron.'', a great circle perpendicular to the plane of the ecliptic. Upon such circles celestial latitudes are measured. (''b'') In ''geog.'', a small circle the plane of which is perpendicular to the axis of the earth; a circle of the globe parallel to the equator: more usually called a ''parallel of latitude''.—'''Circle of least confusion.''' See ''confusion''.—'''Circle of perpetual apparition.''' See ''apparition''.—'''Circle of perpetual occultation.''' See ''occultation''.—'''Circle of the empire,''' an administrative division of the Roman German Empire.—'''Circle of the sphere,''' a circle described on the sphere of the earth or the heavens. The equator, the ecliptic, the meridians, and the parallels of latitude are all circles of the sphere. A great circle of the sphere is one the plane of which passes through the center of the earth, as the equator.—'''Circle of Ulloa,''' a luminous ring or white rainbow sometimes appearing in alpine regions opposite the sun during foggy weather.—'''Circle of Willis,''' the circle of arteries at the base of the brain formed by the posterior cerebral, the posterior communicating, the internal carotid, the anterior cerebral, and the anterior communicating arteries.—'''Circle parade,''' or '''the parade of circle,''' in ''fencing'', a method of parrying by wheeling the foil closely and rapidly round from right to left, to throw off the adversary’s weapon from the center of attack. ''Rolando'' (ed. Forsyth).—'''Coaxial circles,''' a system of circles having one line of centers and one radical axis.—'''Cotes’s properties of the circle''' (named from the discoverer, the English mathematician Roger Cotes, 1682–1716), the two theorems that, given a circle of radius R and a point P at a distance ''r'' from the center ''c'', if, starting with the intersection of Pc with the circumference, we divide the {{smaller block|latter into ''n'' equal parts, then the continued product of the distances of P from the ''n'' points so obtained is equal to <math>\\pm(\\mathrm{R}^n - r^n)</math>, and the continued product of the distances of P from the middle points of the ''n'' arcs is <math>\\mathrm{R}^n + r^n</math>.—'''De Moivre’s property of the circle''' (named from the discoverer, the Franco-English mathematician Abraham de Moivre, 1667–1754), the theorem that, if the circumference of a circle of radius R is divided into ''n'' equal parts, and P be any point at a distance ''r'' from the center ''c'', then the continued product of the squares of the distances of P from the ''n'' points on the circumference is <math>\\mathrm{R}^{2n} - 2r^n\\mathrm{R}^n \\cos n\\theta + r^{2n}</math>, where <math>\\theta</math> is the angle between P''c'' and the radius to one of the points of division of the circumference.—'''Diametral circle.''' See ''diametral.''—'''Diffraction circles''', small circles round the well-defined image of a star as seen in a telescope under favorable circumstances.—'''Diffusion circles.''' See ''diffusion.''—'''Directing circle.''' See ''gabion.''—'''Director circle''', in ''geom.'', the locus of the intersection of two tangents to a conic cutting each other at right angles.—'''Diurnal circle''', a circle described by a star or other point in the heavens, in its apparent diurnal revolution about the earth, or, in reality, in the rotation of the earth upon its axis.—'''Druidical circles.''' See ''druidical.''—'''Fairy circle.''' See ''fairy.''—'''Galactic circle.''' See ''galactic.''—'''Great circle''', a circle on a sphere the plane of which passes through the center of the sphere.—'''Horary circle''', or '''hour-circle.''' (''a'') In artificial globes, a small brass circle fixed to the north pole, divided into 24 parts of 15° each, corresponding to the 24 hours of the day, and furnished with an index to point them out. (''b'') A line showing the hour on a sun-dial. (''c'') A circle of declination: referred to as the ''two-hour circle'', etc., especially as the ''six-hour circle.''—'''Knights of the Golden Circle.''' See ''knight.''—'''Mural circle''', a transit-circle attached to a wall instead of being mounted between two piers.—'''Nine-point circle''', a circle drawn through the middle points of the sides of a triangle, the feet of the perpendiculars let fall on the sides from the vertices, and the middle points of the lines from the common intersection of these perpendiculars to the vertices.—'''Oblique circle.''' See ''oblique.''—'''On the circle''', in ''com.'', a phrase used of bills or similar obligations maturing or successively falling due in the course of business. [Eng.]—'''Osculating circle''', a circle having a higher order of contact with a curve at a given point than any other circle, and passing through at least three consecutive points of the curve. See ''osculation''.—'''Polar circle.''' See ''polar''.—'''Radical axis of two circles.''' See ''axis''<sup>1</sup>.—'''Reflecting circle''', an instrument constructed upon the principle of the sextant, but carrying two verniers.—'''Repeating circle''', an instrument so arranged that successive measures of the same angle are mechanically added together upon a graduated circle: a mode of construction formerly much employed with a view of eliminating the errors of graduation.—'''Secondary circle''', a great circle of a sphere perpendicular to another regarded as primary.—'''Seven-point circle.''' Same as ''Brocard circle'' (which see, above).—'''To square the circle.''' See ''circle-squarer''.—'''Tucker circle''' (named from the discoverer, an English mathematician, Robert Tucker), the circle through the six points where the sides of any triangle are cut by parallels to the other sides through the symmedian point.—'''Vanishing circle''', a great circle of the heavens in which a number of parallel planes meet or appear to meet.—'''Vertical circle''', an instrument used in geodesy, consisting of a theodolite provided with a very accurate circle attached to its horizontal axis, for the purpose of measuring angular elevations.—'''Vicious circle''', in ''logic'', an argumentation in a circle. See def. 10, above.}}\n\n[[File:century v02 p0139 c1f1.png|center|313px]]\n{{c|{{smaller|F is the subdominant of C; B♭ is the subdominant of F; etc. G is the dominant of C; D is the dominant of G; etc.}}}}\n\n'''circle''' (sėr′kl), ''v.''; pret. and pp. ''circled'', ppr. ''circling''.   [< ME. ''cerclen'', < OF. ''cercler'' = Pr. ''celclar'' = Sp. Pg. ''circular'' = It. ''circolare'', also ''cerchiare'', = G. ''zirkeln'' = Sw. ''cirkla'' = Dan. ''cirkle'', < LL. ''circulare'', make circular, encircle, < L. ''circulus'', circle: see ''circle'', ''n.'']   '''I.''' ''trans.'' '''1.''' To encircle; encompass; surround; inclose.\n{{smaller block|<poem>Where should I stay? To what end should I hope?\nAm I not ''circled'' round with misery?</poem>\n{{right|''Fletcher'' (''and another''), Sea Voyage, i. 1.}}}}\n{{smaller block|We may find fault with the rich valleys of Thasus, because they are ''circled'' by sharp mountains.\n{{right|''Jer. Taylor'', Works (ed. 1835), I. 439.}}}}\n{{smaller block|<poem>''Circled'' with the glow Elysian\nOf thine exulting vision.</poem>\n{{right|''Lowell'', To the Future.}}}}\n'''2.''' To move around; revolve around. [Rare.]\n{{smaller block|Drake’s old ship at Deptford may sooner ''circle'' the world again.\n{{right|''B. Jonson'', Every Man in his Humour, i. 2.}}}}\n'''3.''' To make to move in a circle or to revolve.\n{{smaller block|The acrobat went about to market and fair, ''circling'' knives and balls adroitly through his hands.\n{{right|''Welsh'', English Literature, I. 70.}}}}\n{{smaller|'''To circle in''', to confine; keep together by encircling or inclosing.   ''Sir K. Digby.''}}\n\n'''II.''' ''intrans.'' '''1.''' To move in a round or circle; circulate; revolve or turn circularly.\n{{smaller block|<poem>Full well the busy whisper ''circling'' round\nConveyed the dismal tidings when he frowned.</poem>\n{{right|''Goldsmith'', Deserted Village, l. 203.}}}}\n{{smaller block|<poem>Each ''circling'' wheel a wreath of flowers entwines.</poem>\n{{right|''Dr. E. Darwin'', Botanic Garden.}}}}\n{{smaller block|<poem>Her mate . . . with short uneasy sweeps\n''Circles'' above his eyry.</poem>\n{{right|''M. Arnold'', Sohrab and Rustum.}}}}\n'''2.''' To form a circle; assume or have the form of a circle.\n{{smaller block|The forme of this City is in maner round with 3. strong wals, ''circuling'' the one within the other.\n{{right|''Hakluyt’s Voyages'', I. 479.}}}}\n{{smaller block|<poem>Impenetrable, impaled with ''circling'' fire.</poem>\n{{right|''Milton'', P. L., ii. 647.}}}}\n{{smaller block|<poem>Peers who ''circled'' round the king.</poem>\n{{right|''Scott'', L. of the L., v. 24.}}}}\n\n'''circle-cutter''' (sėr′kl-kut″ėr), ''n.'' A tool used by opticians to cut circles in thin glass.\n\n'''circled''' (sėr′kld), ''a.''   [< ''circle'', ''n.'', + ''-ed''<sup>2</sup>.]   '''1.''' Having the form of a circle; circular; round.\n{{smaller block|<poem>O, swear not by the moon, the inconstant moon,\nThat monthly changes in her ''circled'' orb.</poem>\n{{right|''Shak.'', R. and J., ii. 2.}}}}\n{{smaller block|Like a cat’s splendid ''circled'' eyes.\n{{right|''A. C. Swinburne'', Felise.}}}}\n'''2.''' In ''her.'', surrounded by rays of light forming a sort of halo.\n\n'''circle-iron''' (sėr′kl-ī″ėrn), ''n.'' '''1.''' A hollow punch for cutting circular blanks, wafers, etc.—'''2.''' The fifth wheel in a carriage; a horizontal circle of iron between the fore axle and the body.   ''E. H. Knight.''\n\n'''circler''' (sėr′klėr), ''n.''   [< ''circle'' + ''-er''<sup>1</sup>; in sense 2, a translation of Horace’s ''scriptor cyclicus'': see ''cyclic'' and ''circular'', ''a.'', 5.]   '''1.''' One who circles or goes around anything.\n{{smaller block|Neptune, ''circler'' of the earth. {{right|''Chapman'', Iliad, xiii. 42.}}}}\n'''2†.''' A cyclic poet. See ''cyclic'' and ''circular'', 5.\n{{smaller block|<poem>Nor so begin, as did that ''circler'' late:\nI sing a noble war and Priam’s fate.</poem>\n{{right|''B. Jonson'', Art of Poetry.}}}}\n\n'''circle-reading''' (sėr′kl-rē″ding), ''n.'' The reading of a graduated circle in a mathematical instrument.\n{{smaller block|The mean of the results from the four microscopes is called the ''circle-reading.'' {{right|''Newcomb'', Astronomy, p. 156.}}}}\n\n'''circle-squarer''' (sėr′kl-skwãr″ėr), ''n.'' A person who devotes himself to attempts to solve one of the two impossible problems of squaring the circle, namely: 1st, by means of a ruler and compasses only to construct a square of the same area as a given circle; 2d, to state in exact arithmetical terms the ratio of the circumference to the diameter.\n\n'''circlet''' (sėr′klet), ''n.''   [< ''circle'' + dim. ''-et.'']   '''1.''' A little circle; a ring-shaped ornament or article of dress, especially for the head; a chaplet; a head-band.\n{{smaller block|Her faire lockes in rich ''circlet'' be enrold.\n{{right|''Spenser'', F. Q., III. v. 5.}}}}\n{{smaller block|Certain Ladies or Countesses, with plain ''circlets'' of gold, without flowers.\n{{right|''Shak.'', Hen. VIII., iv. 1.}}}}\n'''2.''' An orb or a disk-shaped body.\n{{smaller block|<poem>Till Hesperus displayed\nHis golden ''circlet'' in the western shade.</poem>\n{{right|''Pope'', Odyssey.}}}}\n'''3.''' A circular piece of wood put under a dish at table. [Prov. Eng.]\n\n'''circlewise''' (sėr′kl-wīz), ''adv.''   [< ''circle'' + ''-wise.'']   In a circle.\n{{smaller block|<poem>''Circlewise'' sit they, with bound locks\nAnd foreheads garlanded.</poem>\n{{right|''D. G. Rossetti'', The Blessed Damozel.}}}}\n\n'''circline''' (sėr′klin), ''n.''   [< ''circle'' + ''-ine''<sup>1</sup>.]   A broad sash used to confine a cassock at the waist: more commonly called a ''cincture.''\n\n'''circling-boy†''' (sėr′kling-boi), ''n.'' A ruffian; a roaring blade; a bully.\n{{smaller block|One Val Cutting that helps Jordan to roar, a ''circling-boy.''\n{{right|''B. Jonson'', Bartholomew Fair, iv. 2.}}}}\n{{smaller block|Those lawless ruffians, who, to the disgrace of the city, under the various names of Mohawks, Roarers, ''Circling-boys'', Twibills, Blades, Tityre-tu’s, Oatmeals, etc., infested the streets almost with impunity, from the days of Elizabeth down to the beginning of the last century.\n{{right|''Dyce'', in Ford’s Sun’s Darling, i. 1.}}}}\n\n'''circly''' (sėr′kli), ''a.''   [< ''circle'' + ''-y''<sup>1</sup>.]   Having the form of a circle.   ''Huloet.'' [Rare.]\n\n'''circondario''' (It. pron. chēr-kon-dä′rē-ọ̄), ''n.''   [It., < ''circondare'' = Sp. ''circundar'' = Pg. ''circumdar'', < L. ''circumdare'', surround, inclose, < ''circum'', around, + ''dare'', put.]   In Italy, a district; a subdivision of a province.\n{{smaller block|Faenza, a city of Italy, at the head of a ''circondario'' in the province of Ravenna.\n{{right|''Encyc. Brit.'', VIII. 846.}}}}\n\n'''Circoporidæ''' (sėr-kọ̄-por′i-dē), ''n. pl.''   [NL., < ''Circoporus'' + ''-idæ''.]   A family of tripyleans with a fenestrated shell which is spherical, subspherical, or polyhedric in shape. {{smaller|Sometimes the shell is composed of reticulated plates; it always has one large principal opening and several detached porous areas, and usually hollow radial spicules. Leading genera are ''Circoporus'', ''Porostephanus'', and ''Porospathis''.}}\n\n'''Circoporus''' (sėr-kop′ọ̄-rus), ''n.''   [NL., < L. ''circus'' (Gr. κίρκος), a circle, + ''porus'' (Gr. πόρος), a passage.]   The typical genus of tripyleans of the family ''Circoporidæ''.\n\n'''circovarian''' (sėr-kọ̄-vā′ri-a̤n), ''a.''   [< L. ''circus'', a circle, + NL. ''ovarium'', ovary.]   Surrounding an ovary: specifically said of certain plates or ossicles encircling the ovary of cystic crinoids. [Rare.]\n\n'''circuit''' (sėr′kit), ''n.''   [< ME. ''circuit'', < OF. ''circuit'', F. ''circuit'' = Pr. ''circuit'' = Sp. ''circúito'' = Pg. It. ''circuito'', < L. ''circuitus'', a going round, < ''circuire'' or ''circumire'', pp. ''circuitus'', go around, < ''circum'', around (see ''circum-''), + ''ire'' = Gr. ἰέναι = Skt. √ ''i'', go: see ''go''.]   '''1.''' The act of<noinclude><references/></noinclude>"
+}
