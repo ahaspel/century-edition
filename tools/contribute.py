@@ -43,17 +43,13 @@ from pathlib import Path
 from century import CENTURY, TEXT_STARTS, scan_url
 from century.scans import scan
 from wikikit.scan import batch, supplied
-from wikikit.scan.model import MODEL, USAGE_FIELDS
+from wikikit.scan.model import BATCH_PRICE as PRICE, MODEL, USAGE_FIELDS
 
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "data" / "derived" / "contrib_ledger.json"
-#: Batch prices, US$ per million tokens (half the standard rate): checked
-#: against the Anthropic pricing page when this was written; update with it.
-PRICE = {"input_tokens": 2.5, "output_tokens": 12.5,
-         "cache_read_input_tokens": 0.25, "cache_creation_input_tokens": 3.125}
-#: A page read now pays the standard rate.
+#: A page read now pays the standard rate (PRICE is the batch rate).
 STANDARD = 2
 #: Until real pages have been measured: a dense three-column dictionary page.
 FALLBACK_PER_PAGE = 0.20
