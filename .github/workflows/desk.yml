@@ -1,4 +1,4 @@
-# The proofreading desk (tools/desk.py, tools/desk.html), on GitHub Pages.
+# The proofreading desk (tools/desk.py, wikikit.scan.desk_site), on GitHub Pages.
 #
 # A person presses Send at their desk: it commits desk/send.json to their
 # branch, which runs this.  Their saved pages (desk/inbox/) go into the book
@@ -123,7 +123,7 @@ jobs:
           set -euo pipefail
           git fetch -q origin
           git show origin/master:tools/desk.py > "$RUNNER_TEMP/desk.py"
-          git show origin/master:tools/desk.html > "$RUNNER_TEMP/desk.html"
+          git show origin/master:tools/desk.css > "$RUNNER_TEMP/desk.css"
           git show origin/master:desk/people.json > "$RUNNER_TEMP/people.json"
           site="$GITHUB_WORKSPACE/site"
           mkdir -p "$site/desk"

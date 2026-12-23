@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&display=swap");
+/* The Century's part of the desk (wikikit.scan.desk_site): its faces, and how
+   its print sets an entry and a citation. */
+/* Greek in its own face, GFS Didot, as on the site (the files beside this
+   page, wikikit.scan.desk.DESK_FONTS): Georgia has none of the polytonic
+   letters.  Only the Greek code points and the combining accents. */
+@font-face { font-family: "Greek Didot"; src: url(fonts/gfs-didot-regular.woff2) format("woff2");
+  unicode-range: U+0300-036F, U+0370-03FF, U+1F00-1FFF; }
+@font-face { font-family: "Greek Didot"; src: url(fonts/gfs-didot-italic.woff2) format("woff2");
+  font-style: italic; unicode-range: U+0300-036F, U+0370-03FF, U+1F00-1FFF; }
+@font-face { font-family: "Greek Didot"; src: url(fonts/gfs-didot-bold.woff2) format("woff2");
+  font-weight: 700; unicode-range: U+0300-036F, U+0370-03FF, U+1F00-1FFF; }
+@font-face { font-family: "Greek Didot"; src: url(fonts/gfs-didot-bold-italic.woff2) format("woff2");
+  font-weight: 700; font-style: italic; unicode-range: U+0300-036F, U+0370-03FF, U+1F00-1FFF; }
+:root {
+  --text: "Gentium Plus", "Charis SIL", "Noto Serif", "Times New Roman", serif;
+  --reader: "Greek Didot", Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif;
+}
+/* An entry's first line hangs: the column's text is set in about a character
+   and the headword stands out to the left of it (vol. 1 p. 60: "accessional"
+   16px left of its turnovers, its senses and citations; alaemmle,
+   2026-12-04).  A sense ("4. In law"), a phrase in small type, a citation
+   are at the margin.  Which paragraphs are entries: `entries()`. */
+.render { padding-left: calc(16px + 1em); }
+.render .rh { margin-left: -1em; }
+.render p.entry { text-indent: -1em; }
+/* A prose citation opens with a paragraph indent, and nothing else the book
+   sets small does (synonyms, notes, sub-entries: vol. 1 pp. 38, 42, 35).  A
+   citation is a small block ending in its source set right — one to a block
+   (`century.rules`, CITATIONS).  Its source floats right: on the last line
+   when it fits, as the print sets it, else on a line of its own.  In em, the
+   indent scales with the small type. */
+.render div[style*="font-size:83%"] { display: flow-root; text-indent: 0; }
+.render div[style*="font-size:83%"]:has(> div[style*="text-align:right"]:last-child) { text-indent: 1.5em; }
+.render div[style*="font-size:83%"] > div[style*="text-align:right"]:last-child { float: right; text-indent: 0; margin-left: 1em; }
+.render div[style*="font-size:83%"] .verse { text-indent: 0; }

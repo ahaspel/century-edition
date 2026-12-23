@@ -60,7 +60,7 @@ import re
 #: a sense's number, all a bold run holds when a sense opens: '''2.''',
 #: '''II.''', '''2'''; obsolete, '''4†.''' or '''II.†''' (66 paragraphs,
 #: 2026-12-04).  Not a headword; the desk hangs only an entry's first line
-#: (tools/desk.html, through site.json).
+#: (wikikit.scan.desk_site, through site.json).
 SENSE_NUMBER = r"[\dIVXLC]+†?\.?†?"
 #: an entry: its headword in bold, opening a line (the page's first behind
 #: its {{nop}}; some behind the book's ¶) or following a quotation's close on
