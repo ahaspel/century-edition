@@ -66,13 +66,14 @@ def scan_url(volume: int, page: int) -> str:
 
 def _page_layout(volume: int, page: int):
     """The dictionary's text pages (volumes 1-8, from `TEXT_STARTS` on) print
-    three columns.  Declared, not measured: the gutter finder took a line of
+    three columns, the middle one 734-755 pixels wide in the scans of every
+    volume.  Declared, not measured: the gutter finder took a line of
     word spaces running down a column for a gutter (vol. 1 pp. 8, 12, 16, 18,
     30, 40, 44: the first column split lengthwise, or a strip of it never
     read).  Elsewhere, as the ink shows."""
     from wikikit.scan.layout import PageLayout
     if volume <= 8 and page >= TEXT_STARTS[volume]:
-        return PageLayout(columns=3)
+        return PageLayout(columns=3, column_width=745)
     return PageLayout()
 
 

@@ -12,7 +12,7 @@ from PIL import Image
 from century import scan_url
 
 SCANS = Path("data/scans")
-AGENT = {"User-Agent": "century-edition/0.1 (ahaspel@gmail.com)"}
+AGENT = {"User-Agent": "scan-fetcher/1.0"}
 
 
 def _whole(data: bytes) -> bool:
