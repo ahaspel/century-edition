@@ -64,6 +64,13 @@ def scan_url(volume: int, page: int) -> str:
     return f"https://archive.org/download/{_ia_item(volume)}/page/n{page - 1}.jpg"
 
 
+#: The lists behind the dictionary in volume 8: amended spellings in six lists
+#: of words (their first page is prose, in two columns), then the writers
+#: quoted, in two.
+BACK_LISTS = range(851, 881)
+SPELLINGS = range(852, 859)
+
+
 def _page_layout(volume: int, page: int):
     """The dictionary's text pages (volumes 1-8, from `TEXT_STARTS` on) print
     three columns, the middle one 734-755 pixels wide in the scans of every
@@ -72,6 +79,8 @@ def _page_layout(volume: int, page: int):
     30, 40, 44: the first column split lengthwise, or a strip of it never
     read).  Elsewhere, as the ink shows."""
     from wikikit.scan.layout import PageLayout
+    if volume == 8 and page in BACK_LISTS:
+        return PageLayout(columns=6, column_width=375) if page in SPELLINGS else PageLayout(columns=2)
     if volume <= 8 and page >= TEXT_STARTS[volume]:
         return PageLayout(columns=3, column_width=745)
     return PageLayout()

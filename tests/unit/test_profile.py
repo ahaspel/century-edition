@@ -17,3 +17,10 @@ def test_every_volume_has_a_scan_and_a_page_count():
 def test_the_century_refuses_a_volume_it_does_not_have():
     with pytest.raises(ValueError, match="volumes 1-10"):
         CENTURY.scan_name(11)
+
+
+def test_the_lists_behind_volume_8_are_not_set_in_three_columns():
+    layout = CENTURY.page_layout
+    assert [layout(8, n).columns for n in (850, 851, 852, 858, 859, 880)] == [3, 2, 6, 6, 2, 2]
+    assert layout(8, 850).column_width == 745 and layout(8, 855).column_width == 375
+    assert layout(7, 860).columns == 3
