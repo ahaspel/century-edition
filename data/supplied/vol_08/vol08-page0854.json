@@ -6,20 +6,20 @@
  "provenance": {
   "scan": "https://archive.org/download/centurydictionary08whit/page/n853.jpg",
   "model": "claude-opus-5-5",
-  "transcribed": "2026-11-10",
-  "fetched_by": "alaemmle",
+  "transcribed": "2026-12-26",
+  "fetched_by": "ahaspel",
   "angle": 0.0,
-  "column_width": 500,
+  "column_width": 702,
   "items": [
    {
     "name": "head",
     "kind": "head",
     "column": 0,
     "box": [
-     334,
+     120,
      66,
      2442,
-     911
+     119
     ]
    },
    {
@@ -27,10 +27,10 @@
     "kind": "text",
     "column": 1,
     "box": [
-     334,
-     911,
-     1194,
-     2008
+     120,
+     107,
+     470,
+     1203
     ]
    },
    {
@@ -38,10 +38,10 @@
     "kind": "text",
     "column": 1,
     "box": [
-     334,
-     2008,
-     1194,
-     2851
+     120,
+     1203,
+     470,
+     2303
     ]
    },
    {
@@ -49,9 +49,9 @@
     "kind": "text",
     "column": 1,
     "box": [
-     334,
-     2851,
-     1194,
+     120,
+     2303,
+     470,
      3304
     ]
    },
@@ -60,10 +60,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1194,
-     911,
-     1954,
-     1978
+     470,
+     107,
+     833,
+     1203
     ]
    },
    {
@@ -71,10 +71,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1194,
-     1978,
-     1954,
-     2959
+     470,
+     1203,
+     833,
+     2273
     ]
    },
    {
@@ -82,9 +82,9 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1194,
-     2959,
-     1954,
+     470,
+     2273,
+     833,
      3304
     ]
    },
@@ -93,10 +93,10 @@
     "kind": "text",
     "column": 3,
     "box": [
-     1954,
-     911,
-     2442,
-     1977
+     833,
+     108,
+     1187,
+     1201
     ]
    },
    {
@@ -104,10 +104,10 @@
     "kind": "text",
     "column": 3,
     "box": [
-     1954,
-     1977,
-     2442,
-     3062
+     833,
+     1201,
+     1187,
+     2278
     ]
    },
    {
@@ -115,24 +115,132 @@
     "kind": "text",
     "column": 3,
     "box": [
-     1954,
-     3062,
+     833,
+     2278,
+     1187,
+     3304
+    ]
+   },
+   {
+    "name": "c4s1",
+    "kind": "text",
+    "column": 4,
+    "box": [
+     1187,
+     103,
+     1572,
+     1199
+    ]
+   },
+   {
+    "name": "c4s2",
+    "kind": "text",
+    "column": 4,
+    "box": [
+     1187,
+     1199,
+     1572,
+     2282
+    ]
+   },
+   {
+    "name": "c4s3",
+    "kind": "text",
+    "column": 4,
+    "box": [
+     1187,
+     2282,
+     1572,
+     3304
+    ]
+   },
+   {
+    "name": "c5s1",
+    "kind": "text",
+    "column": 5,
+    "box": [
+     1572,
+     107,
+     1946,
+     1165
+    ]
+   },
+   {
+    "name": "c5s2",
+    "kind": "text",
+    "column": 5,
+    "box": [
+     1572,
+     1165,
+     1946,
+     2248
+    ]
+   },
+   {
+    "name": "c5s3",
+    "kind": "text",
+    "column": 5,
+    "box": [
+     1572,
+     2248,
+     1946,
+     3304
+    ]
+   },
+   {
+    "name": "c6s1",
+    "kind": "text",
+    "column": 6,
+    "box": [
+     1946,
+     119,
+     2442,
+     1200
+    ]
+   },
+   {
+    "name": "c6s2",
+    "kind": "text",
+    "column": 6,
+    "box": [
+     1946,
+     1200,
+     2442,
+     2251
+    ]
+   },
+   {
+    "name": "c6s3",
+    "kind": "text",
+    "column": 6,
+    "box": [
+     1946,
+     2251,
      2442,
      3304
     ]
    }
   ],
   "readings": {
-   "head": "{{RunningHeader||AMENDED SPELLINGS|}}",
-   "c1s1": "<poem>\n''dismissed: dismist''\ndismissive: dismissiv\ndispatch: dispach\n''dispelled: dispeld''\ndispensable: dispensabl\n''dispensed: dispenst''\ndispersive: dispersiv\n''displayed: displayd''\ndispleasure: displezure\ndisplosive: displosiv\n''dispossessed: dispossest''\ndisputable: disputabl\ndisreputable: disreputabl\ndissemble: dissembl\n''dissembled: dissembld''\ndissoluble: dissolubl\ndissolvable: dissolvabl\ndissolve: dissolv\n''dissolved: dissolvd''\ndissuasive: dissuasiv\ndissyllable: dissyllabl\ndistaff: distaf\n''distained: distaind''\n''distempered: distemperd''\ndistensible: distensibl\ndistill, distil: distil\n''distilled: distild''\ndistinctive: distinctiv\ndistinguishable: distinguishabl\n''distinguished: distinguisht''\ndistractive: distractiv\n''distrained: distraind''\n</poem>\n<poem>\ndurable: durabl\ndutiable: dutiabl\n''dwarfed: dwarft''\ndwell: dwel\n''dwelled: dweld''\ndwindle: dwindl\n''dwindled: dwindld''\n\neagle: eagl\n''eared: eard''\nearl: erl\nearly: erly\nearn: ern\n''earned: ernd''\nearnest: ernest\nearnings: ernings\nearth: erth\nearthen: erthen\nearthling: erthling\nearthly: erthly\neatable: eatabl\n''eaten: eatn''\nebb: eb\n''ebbed: ebd''\neclipse: eclips\n''eclipsed: eclipst''\neclogue: eclog\n''-ed = d: -d''\n''-ed = t: -t''\nedged: edgd\neffable: effabl\neffective: effectiv\neffectual: effectual\n</poem>",
-   "c1s2": "<poem>\neffrontery: effruntery\neffuse: effuze\neffusive: effusiv\negg: eg\n''egged: egd''\nelapse: elaps\n''elapsed: elapst''\nelective: electiv\nelectrifiable: electrifiabl\nelectrize, -ise: electrize\neligible: eligibl\nellipse: ellips\nelusive: elusiv\n''embarked: embarkt''\n''embarrassed: embarrast''\n''embellished: embellisht''\nembezzle: embezl\n''embezzled: embezld''\nembossed: embost\n''emboweled, embowelled: emboweld''\n''embowered: embowerd''\n''embroidered: embroiderd''\n''embroiled: embroild''\nemphasis: emfasis\n</poem>",
-   "c1s3": "<poem>\ndrabble: drabl\ndraff: draf\ndraft, draught: draft\n''dragged: dragd''\ndraggle: dragl\n''draggled: dragld''\n''dragooned: dragoond''\ndraught, draft: draft\ndread: dred\ndreadful: dredful\n''dreamed: dreamd''\n</poem>\n<poem>\nemphasize : emfasize\nemphatic : emfatic\n''employed : employd''\nempurple : empurpl\nemulsive : emulsiv\nenactive : enactiv\n''enameled, enamelled: enameld''\n''encamped : encampt''\nencircle : encircl\n''encircled : encircld''\n</poem>",
-   "c2s1": "{|\n|enkindle : enkindl||''faltered : falterd''\n|-\n|enough : enuf||famine : famin\n|-\n|''enravished : enravisht''||''famished : famisht''\n|-\n|''enriched : enricht''||farewell : farewel\n|-\n|enroll, enrol : enrol||''farmed : farmd''\n|-\n|''enrolled : enrold''||fascicle : fascicl\n|-\n|ensanguine : ensanguin||''fashioned : fashiond''\n|-\n|''ensealed : ensealed''||fashionable : fashionabl\n|-\n|''entailed : entaild''||''fastened : fastend''\n|-\n|entangle : entangl||''fathered : fatherd''\n|-\n|''entangled : entangld''||''fathomed : fathomd''\n|-\n|''entered : enterd''||fathomable : fathomabl\n|-\n|''entertained : entertaind''||''fattened : fattend''\n|-\n|entrance, ''v.'' : entranse||favor, favour : favor\n|-\n|''entranced : entranst''||''favored : favord''\n|-\n|''entrapped : entrapt''||favorite : favorit\n|-\n|enunciative : enunciativ||''fawned : fawnd''\n|-\n|''enveloped : envelopt''||''feared : feard''\n|-\n|''envenomed : envenomd''||feasible : feasibl\n|-\n|epaulet, epaulette : epaulet||feather : fether\n|-\n|ephemera : efemera||''feathered : fetherd''\n|-\n|ephemeral : efemeral||feathery : fethery\n|-\n|epigraph : epigraf||febrile : febril\n|-\n|epilogue : epilog||federative : federativ\n|-\n|epitaph : epitaf||feeble : feebl\n|-\n|equable : equabl||feign : fein\n|-\n|''equaled, equalled : equald''||''feigned : feind''\n|-\n|''equipped : equipt''||feminine : feminin\n|-\n|equitable : equitabl||fence : fense\n|-\n|erasable : erasabl||fermentative : fermentativ\n|-\n|ermine : ermin||fertile : fertil, -ile\n|-\n|erosive : erosiv||festive : festiv\n|}",
-   "c2s2": "{|\n|err: er||fetch: fech\n|-\n|''erred: erd''||''fetched: fecht''\n|-\n|eruptive: eruptiv||fevered: feverd\n|-\n|''eschewed: eschewd''||fiber, fibre: fiber\n|-\n|''established: establisht''||fibered: fiberd\n|-\n|estimable: estimabl||fibrine: fibrin\n|-\n|etch: ech||fickle: fickl\n|-\n|''etched: echt''||fiddle: fidl\n|-\n|euphemism: eufemism||''fiddled: fidld''\n|-\n|euphemistic: eufemistic||''fidgetting: fidgeting''\n|-\n|euphonic: eufonic||fierce: fierse\n|-\n|euphony: eufony||''filched: filcht''\n|-\n|euphuism: eufuism||fill: fil\n|-\n|evasive: evasiv||''filled: fild''\n|-\n|evincive: evinciv||''filliped: fillipt''\n|-\n|evitable: evitabl||''filtered: filterd''\n|-\n|evolve: evolv||''fingered: fingerd''\n|-\n|''evolved: evolvd''||''finished: finisht''\n|-\n|examine: examin||''fished: fisht''\n|-\n|''examined: examind''||fissile: fissil\n|-\n|exceptionable: exceptionabl||''fixed: fixt''\n|-\n|excessive: excessiv||fizz: fiz\n|-\n|excitable: excitabl||''fizzed: fizd''\n|-\n|exclusive: exclusiv||''flagged: flagd''\n|-\n|excretive: excretiv||''flapped: flapt''\n|-\n|excursive: excursiv||''flashed: flasht''\n|-\n|excusable: excuzabl||''flattened: flattend''\n|-\n|excuse, ''v.'': excuze||''flattered: flatterd''\n|-\n|execrable: execrabl||flavor, flavour: flavor\n|}",
-   "c2s3": "{|\n|executive: executiv||''flavored, flavoured: flavord''\n|-\n|exercise: exercize||''flawed: flawd''\n|-\n|exhaustible: exhaustibl||''fledged: fledgd''\n|-\n|exorcise: exorcize||''fleered: fleerd''\n|-\n|expansible: expansibl||''fleshed: flesht''\n|-\n|expansive: expansiv||'''flexible: flexibl'''\n|-\n|''expelled: expeld''||'''flexile: flexil'''\n|-\n|expensive: expensiv||''flinched: flincht''\n|}\n4",
-   "c3s1": "<poem>\n''foregone: foregon''\nforehead: forhed\nforeign: foren\nforeigner: forener\n''forewarned: forewarnd''\nforgive: forgiv\nforgiveness: forgivness\n''forgone: forgon''\n''formed: formd''\nformative: formativ\nformidable: formidabl\nfosse, foss: foss\n''fostered: fosterd''\n''fouled: fould''\n''foundered: founderd''\n''foxed: foxt''\nfragile: fragil\nfreckle: freckl\n''freckled: freckld''\nfreeze: freez\n''freshened: freshend''\nfribble: fribbl\nfriend: frend\nfrieze: friez\n''frightened: frightend''\nfrill: fril\n''frilled: frild''\n''frisked: friskt''\n''frittered: fritterd''\nfrizz: friz\n''frizzed: frizd''\nfrizzle: frizl\n</poem>",
-   "c3s2": "<poem>\n''frizzled: frizld''\n''frolicked: frolickt''\n'''frolicsome: frolicsum'''\n'''front: frunt'''\n''frowned: frownd''\n'''fugitive: fugitiv'''\n'''fulfill, fulfil: fulfil'''\n''fulfilled: fulfild''\n'''full: ful'''\n''fulled: fuld''\n'''fulsome: fulsum'''\n'''fumble: fumbl'''\n''fumbled: fumbld''\n''furbished: furbisht''\n''furled: furld''\n'''furlough: furlo'''\n''furloughed: furloed''\n''furnished: furnisht''\n''furthered: furtherd''\n'''furtive: furtiv'''\n'''furze: furz'''\n'''fuse: fuze'''\n'''fusible: fuzibl'''\n'''fusion: fuzion'''\n''fussed: fust''\n'''futile: futil, -ile'''\n'''fuzz: fuz'''\n\n''gabbed: gabd''\n'''gabble: gabl'''\n''gabbled: gabbld''\n'''gaff: gaf'''\n</poem>",
-   "c3s3": "<poem>\ngaffle: gafl\n''gagged: gagd''\n''gained: gaind''\n''galled: galld''\ngamble: gambl\n</poem>"
+   "head": "{{c|AMENDED SPELLINGS}}",
+   "c1s1": "<poem>\ndemonstrative: demonstrativ\ndenominative: denominativ\ndeplorable: deplorabl\n''deployed: deployd''\n''depressed: deprest''\ndepressive: depressiv\nderisive: derisiv\nderivative: derivativ\ndescriptive: descriptiv\ndeserve: deserv\n''designed: designd''\ndesignable: designabl\ndesirable: desirabl\n''despaired: despaird''\ndespatch: despach\ndespicable: despicabl\n''despoiled: despoild''\n''destroyed: destroyd''\ndestructive: destructiv\n''detached: detacht''\n''detailed: detaild''\n''detained: detaind''\ndetective: detectiv\ndeterminable: determinabl\ndetermine: determin\n''determined: determind''\ndetersive: detersiv\ndevelop, develope: develop\n''developed: developt''\ndevisable: devizabl\ndevise: devize\n</poem>",
+   "c1s2": "<poem>\ndevolve: devolv\n''devolved: devolvd''\n''dewed: dewd''\n''dialed, dialled: diald''\ndialing, dialling: dialing\ndialist, diallist: dialist\ndialogue: dialog\ndiaphanous: diafanous\ndiaphoretic: diaforetic\ndiaphragm: diafragm\ndicephalous: dicefalous\ndiffuse, ''v.'': diffuze\ndiffusible: diffuzibl\ndiffusive: diffusiv\ndigestible: digestibl\ndigraph: digraf\ndigressive: digressiv\n''dimmed: dimd''\n''diminished: diminisht''\ndiminutive: diminutiv\ndimple: dimpl\ndimpled: dimpld\ndingle: dingl\n''dinned: dind''\n''dipped: dipt''\ndirective: directiv\ndisabuse: disabuze\ndisagreeable: disagreeabl\n''disappeared: disappeard''\n''disarrayed: disarrayd''\n''disavowed: disavowd''\ndisbelieve: disbeliev\n''disbelieved: disbelievd''\n</poem>",
+   "c1s3": "<poem>\n''disboweled: disboweld''\n''disburdened: disburdend''\n''disbursed: disburst''\ndiscernible: discernibl\n''discerned: discernd''\ndiscipline: disciplin\n''disclaimed: disclaimd''\ndisclose: discloze\ndisclosure: disclozure\ndiscolor: disculor\n''discolored, -oured: disculord''\ndiscomfit: discumfit\ndiscomfort: discumfort\ndiscourage: discurage\ndiscourteous: discurteous\ndiscourtesy: discurtesy\ndiscover: discuver\n''discovered: discuverd''\ndiscovery: discuvery\ndiscreditable: discreditabl\ndiscriminative: discriminativ\ndiscursive: discursiv\n''discussed: discust''\ndiscussive: discussiv\n''disdained: disdaind''\n</poem>",
+   "c2s1": "<poem>\n''disembarked: disembarkt''\n''disembarrassed: disembarrast''\n''disemboweled: disemboweld''\ndisentangle: disentangl\n''disentangled: disentangld''\n''disesteemed: disesteemd''\ndisfavor, disfavour: disfavor\n''disfavored, disfavoured: disfavord''\ndisguise: disguize\n''dished: disht''\ndishearten: disharten\n''disheartened: dishartend''\n''disheveled: disheveld''\n''dishonored, dishonoured: dishonord''\n''disinterred: disinterd''\ndisjunctive: disjunctiv\ndismantle: dismantl\n''dismantled: dismantld''\n''dismembered: dismemberd''\n''dismissed: dismist''\ndismissive: dismissiv\ndispatch: dispach\n''dispelled: dispeld''\ndispensable: dispensabl\n''dispensed: dispenst''\ndispersive: dispersiv\n''displayed: displayd''\ndispleasure: displezure\n</poem>",
+   "c2s2": "<poem>\ndisplosive: displosiv\n''dispossessed: dispossest''\ndisputable: disputabl\ndisreputable: disreputabl\ndissemble: dissembl\n''dissembled: dissembld''\ndissoluble: dissolubl\ndissolvable: dissolvabl\ndissolve: dissolv\n''dissolved: dissolvd''\ndissuasive: dissuasiv\ndissyllable: dissyllabl\ndistaff: distaf\n''distained: distaind''\n''distempered: distemperd''\ndistensible: distensibl\ndistill, distil: distil\n''distilled: distild''\ndistinctive: distinctiv\ndistinguishable: distinguishabl\n''distinguished: distinguisht''\ndistractive: distractiv\n''distrained: distraind''\n''distressed: distrest''\ndistributive: distributiv\n''disturbed: disturbd''\ndisuse, ''v.'': disuze\n''ditched: dicht''\ndivisible: divisibl\ndocile: docil, docile\n''docked: dockt''\n</poem>",
+   "c2s3": "<poem>\ndoctrine: doctrin\ndoff: dof\n''doffed: doft''\ndoll: dol\ndolphin: dolfin\ndomicile: domicil\n''domiciled: domicild''\ndonative: donativ\ndouble: dubl, ''dubls''\n''doubled: dubld''\ndoublet: dublet\ndoubloon: dubloon\ndoubt: dout\ndoubtful: doutful\ndove: duv\n''dowered: dowerd''\ndozen: duzen\ndrabble: drabl\ndraff: draf\ndraft, draught: draft\n''dragged: dragd''\ndraggle: dragl\n''draggled: dragld''\n''dragooned: dragoond''\ndraught, draft: draft\ndread: dred\ndreadful: dredful\n''dreamed: dreamd''\n</poem>",
+   "c3s1": "<poem>\n''dreamt: dremt''\n''dredged: dredgd''\n''drenched: drencht''\n''dressed: drest''\ndribble: dribl\n''dribbled: dribld''\ndriblet, dribblet: driblet\ndrill: dril\n''drilled: drild''\n''dripped: dript''\n''driven: drivn''\ndrizzle: drizl\n''drizzled: drizld''\n''dropped: dropt''\n''drowned: drownd''\n''drugged: drugd''\n''drummed: drumd''\n''ducked: duckt''\nductile: ductil\nduelist, duellist: duelist\ndull: dul, ''duls''\n''dulled: duld''\ndumb: dum\ndurable: durabl\ndutiable: dutiabl\n''dwarfed: dwarft''\ndwell: dwel\n''dwelled: dweld''\ndwindle: dwindl\n''dwindled: dwindld''\neagle: eagl\n</poem>",
+   "c3s2": "<poem>\n''eared: eard''\nearl: erl\nearly: erly\nearn: ern\n''earned: ernd''\nearnest: ernest\nearnings: ernings\nearth: erth\nearthen: erthen\nearthling: erthling\nearthly: erthly\neatable: eatabl\n''eaten: eatn''\nebb: eb\n''ebbed: ebd''\neclipse: eclips\n''eclipsed: eclipst''\neclogue: eclog\n''-ed = d: -d''\n''-ed = t: -t''\nedged: edgd\neffable: effabl\neffective: effectiv\neffectual: effectual\neffrontery: effruntery\neffuse: effuze\neffusive: effusiv\negg: eg\n''egged: egd''\nelapse: elaps\n''elapsed: elapst''\nelective: electiv\n</poem>",
+   "c3s3": "<poem>\nelectrifiable: electrifiabl\nelectrize, -ise: electrize\neligible: eligibl\nellipse: ellips\nelusive: elusiv\n''embarked: embarkt''\n''embarrassed: embarrast''\n''embellished: embellisht''\nembezzle: embezl\n''embezzled: embezld''\nembossed: embost\n''emboweled, embowelled: emboweld''\n''embowered: embowerd''\n''embroidered: embroiderd''\n''embroiled: embroild''\nemphasis: emfasis\nemphasize: emfasize\nemphatic: emfatic\n''employed: employd''\nempurple: empurpl\nemulsive: emulsiv\nenactive: enactiv\n''enameled, enamelled: enameld''\n''encamped: encampt''\nencircle: encircl\n''encircled: encircld''\n</poem>",
+   "c4s1": "<poem>\nencompass: encumpas\n''encompassed: encumpast''\n''encountered: encounterd''\nencourage: encurage\n''encroached: encroacht''\n''encumbered: encumberd''\n''endeared: endeard''\nendeavor, endeavour: endevor\n''endeavored, endeavoured: endevord''\n''endowed: endowd''\nendurable: endurabl\nenfeeble: enfeebl\n''enfeebled: enfeebld''\nenfeoff: enfef\n''enfeoffed: enfeft''\n''engendered: engenderd''\nengine: engin\nenginery: enginry\n''engrained: engraind''\n''engulfed: engulft''\n''enjoyed: enjoyd''\nenkindle: enkindl\nenough: enuf\n''enravished: enravisht''\n''enriched: enricht''\nenroll, enrol: enrol\n''enrolled: enrold''\nensanguine: ensanguin\n''ensealed: enseald''\n''entailed: entaild''\n</poem>",
+   "c4s2": "<poem>\nentangle: entangl\n''entangled: entangld''\n''entered: enterd''\n''entertained: entertaind''\nentrance, ''v.'': entranse\n''entranced: entranst''\n''entrapped: entrapt''\nenunciative: enunciativ\n''enveloped: envelopt''\n''envenomed: envenomd''\nepaulet, epaulette: epaulet\nephemera: efemera\nephemeral: efemeral\nepigraph: epigraf\nepilogue: epilog\nepitaph: epitaf\nequable: equabl\n''equaled, equalled: equald''\n''equipped: equipt''\nequitable: equitabl\nerasable: erasabl\nermine: ermin\nerosive: erosiv\nerr: er\n''erred: erd''\neruptive: eruptiv\n''eschewed: eschewd''\n''established: establisht''\nestimable: estimabl\netch: ech\n''etched: echt''\neuphemism: eufemism\n</poem>",
+   "c4s3": "<poem>\neuphemistic: eufemistic\neuphonic: eufonic\neuphony: eufony\neuphuism: eufuism\nevasive: evasiv\nevincive: evinciv\nevitable: evitabl\nevolve: evolv\n''evolved: evolvd''\nexamine: examin\n''examined: examind''\nexceptionable: exceptionabl\nexcessive: excessiv\nexcitable: excitabl\nexclusive: exclusiv\nexcretive: excretiv\nexcursive: excursiv\nexcusable: excuzabl\nexcuse, ''v.'': excuze\nexecrable: execrabl\nexecutive: executiv\nexercise: exercize\nexhaustible: exhaustibl\nexorcise: exorcize\nexpansible: expansibl\nexpansive: expansiv\n''expelled: expeld''\nexpensive: expensiv\n4\n</poem>",
+   "c5s1": "<poem>\nexpiable: expiabl\nexplainable: explainabl\n''explained: explaind''\nexpletive: expletiv\nexplicative: explicativ\nexplosive: explosiv\n''expressed: exprest''\nexpressive: expressiv\nexpugnable: expugnabl\nexpulsive: expulsiv\nexquisite: exquisit\nextensible: extensibl\nextensive: extensiv\n''extinguished: extinguisht''\n''extolled: extold''\nextractive: extractiv\nextricable: extricabl\neye: ey\nfactitive: factitiv\n''fagged: fagd''\n''failed: faild''\nfallible: fallibl\n''faltered: falterd''\nfamine: famin\n''famished: famisht''\nfarewell: farewel\n''farmed: farmd''\nfascicle: fascicl\n''fashioned: fashiond''\nfashionable: fashionabl\n</poem>",
+   "c5s2": "<poem>\n''fastened: fastend''\n''fathered: fatherd''\n''fathomed: fathomd''\nfathomable: fathomabl\n''fattened: fattend''\nfavor, favour: favor\n''favored: favord''\nfavorite: favorit\n''fawned: fawnd''\n''feared: feard''\nfeasible: feasibl\nfeather: fether\n''feathered: fetherd''\nfeathery: fethery\nfebrile: febril\nfederative: federativ\nfeeble: feebl\nfeign: fein\n''feigned: feind''\nfeminine: feminin\nfence: fense\nfermentative: fermentativ\nfertile: fertil, -ile\nfestive: festiv\nfetch: fech\n''fetched: fecht''\nfevered: feverd\nfiber, fibre: fiber\nfibered: fiberd\nfibrine: fibrin\nfickle: fickl\nfiddle: fidl\n</poem>",
+   "c5s3": "<poem>\n''fiddled: fidld''\n''fidgetting: fidgeting''\nfierce: fierse\n''filched: filcht''\nfill: fil\n''filled: fild''\n''filliped: fillipt''\n''filtered: filterd''\n''fingered: fingerd''\n''finished: finisht''\n''fished: fisht''\nfissile: fissil\n''fixed: fixt''\nfizz: fiz\n''fizzed: fizd''\n''flagged: flagd''\n''flapped: flapt''\n''flashed: flasht''\n''flattened: flattend''\n''flattered: flatterd''\nflavor, flavour: flavor\n''flavored, flavoured: flavord''\n''flawed: flawd''\n''fledged: fledgd''\n''fleered: fleerd''\n''fleshed: flesht''\nflexible: flexibl\nflexile: flexil\n''flinched: flincht''\n</poem>",
+   "c6s1": "<poem>\n''flogged: flogd''\n''floored: floord''\n''floundered: flounderd''\nflourish: flurish\n''flourished: flurisht''\n''flushed: flusht''\n''flustered: flusterd''\n''fluttered: flutterd''\n''fluxed: fluxt''\nfluxible: fluxibl\n''foaled: foald''\n''foamed: foamd''\n''fobbed: fobd''\n''focused: focust''\nfoible: foibl\n''foiled: foild''\n''followed: followd''\nfondle: fondl\n''fondled: fondld''\n''fooled: foold''\n''forbade: forbad''\nforbidden: forbidn\nforcible: forcibl\n''foregone: foregon''\nforehead: forhed\nforeign: foren\nforeigner: forener\n''forewarned: forewarnd''\nforgive: forgiv\nforgiveness: forgivness\n''forgone: forgon''\n''formed: formd''\n</poem>",
+   "c6s2": "<poem>\nformative: formativ\nformidable. formidabl\nfosse, foss: foss\n''fostered: fosterd''\n''fouled · fould''\n''foundered: founderd''\n''foxed: foxt''\nfragile: fragil\nfreckle: freckl\n''freckled: freckld''\nfreeze: freez\n''freshened: freshend''\nfribble: fribbl\nfriend: frend\nfrieze: friez\n''frightened: frightend''\nfrill: fril\n''frilled: frild''\n''frisked: friskt''\n''frittered: fritterd''\nfrizz: friz\n''frizzed: frizd''\nfrizzle: frizl\n''frizzled: frizld''\n''frolicked: frolickt''\nfrolicsome: frolicsum\nfront: frunt\n''frowned: frownd''\nfugitive: fugitiv\nfulfill, fulfil: fulfil\n''fulfilled: fulfild''\n</poem>",
+   "c6s3": "<poem>\nfull: ful\n''fulled: fuld''\nfulsome: fulsum\nfumble: fumbl\n''fumbled: fumbld''\n''furbished: furbisht''\n''furled: furld''\nfurlough: furlo\n''furloughed: furloed''\n''furnished: furnisht''\n''furthered: furtherd''\nfurtive: furtiv\nfurze: furz\nfuse: fuze\nfusible: fuzibl\nfusion: fuzion\n''fussed: fust''\nfutile: futil, -ile\nfuzz: fuz\n''gabbed: gabd''\ngabble: gabl\n''gabbled: gabbld''\ngaff: gaf\ngaffle: gafl\n''gagged: gagd''\n''gained: gaind''\n''galled: galld''\ngamble: gambl\n</poem>"
   },
   "figure_files": {},
   "figures": [],
@@ -143,26 +251,24 @@
   "disagreements": {},
   "usage": {
    "figures": {
-    "model": "claude-opus-5-5",
-    "batch": false,
+    "batch": true,
     "calls": 1,
-    "input_tokens": 4,
+    "input_tokens": 2781,
     "output_tokens": 14,
-    "cache_creation_input_tokens": 2777,
+    "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0
    },
    "text": {
-    "model": "claude-opus-5-5",
-    "batch": false,
-    "calls": 10,
-    "input_tokens": 9369,
-    "output_tokens": 7367,
+    "batch": true,
+    "calls": 19,
+    "input_tokens": 10474,
+    "output_tokens": 12089,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 39660
+    "cache_read_input_tokens": 75354
    }
   },
   "captions_marked": true,
   "insets": {}
  },
- "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||AMENDED SPELLINGS|}}</noinclude><poem>\n''dismissed: dismist''\ndismissive: dismissiv\ndispatch: dispach\n''dispelled: dispeld''\ndispensable: dispensabl\n''dispensed: dispenst''\ndispersive: dispersiv\n''displayed: displayd''\ndispleasure: displezure\ndisplosive: displosiv\n''dispossessed: dispossest''\ndisputable: disputabl\ndisreputable: disreputabl\ndissemble: dissembl\n''dissembled: dissembld''\ndissoluble: dissolubl\ndissolvable: dissolvabl\ndissolve: dissolv\n''dissolved: dissolvd''\ndissuasive: dissuasiv\ndissyllable: dissyllabl\ndistaff: distaf\n''distained: distaind''\n''distempered: distemperd''\ndistensible: distensibl\ndistill, distil: distil\n''distilled: distild''\ndistinctive: distinctiv\ndistinguishable: distinguishabl\n''distinguished: distinguisht''\ndistractive: distractiv\n''distrained: distraind''\n</poem>\n<poem>\ndurable: durabl\ndutiable: dutiabl\n''dwarfed: dwarft''\ndwell: dwel\n''dwelled: dweld''\ndwindle: dwindl\n''dwindled: dwindld''\n\neagle: eagl\n''eared: eard''\nearl: erl\nearly: erly\nearn: ern\n''earned: ernd''\nearnest: ernest\nearnings: ernings\nearth: erth\nearthen: erthen\nearthling: erthling\nearthly: erthly\neatable: eatabl\n''eaten: eatn''\nebb: eb\n''ebbed: ebd''\neclipse: eclips\n''eclipsed: eclipst''\neclogue: eclog\n''-ed = d: -d''\n''-ed = t: -t''\nedged: edgd\neffable: effabl\neffective: effectiv\neffectual: effectual\n</poem>\n<poem>\neffrontery: effruntery\neffuse: effuze\neffusive: effusiv\negg: eg\n''egged: egd''\nelapse: elaps\n''elapsed: elapst''\nelective: electiv\nelectrifiable: electrifiabl\nelectrize, -ise: electrize\neligible: eligibl\nellipse: ellips\nelusive: elusiv\n''embarked: embarkt''\n''embarrassed: embarrast''\n''embellished: embellisht''\nembezzle: embezl\n''embezzled: embezld''\nembossed: embost\n''emboweled, embowelled: emboweld''\n''embowered: embowerd''\n''embroidered: embroiderd''\n''embroiled: embroild''\nemphasis: emfasis\n</poem>\n<poem>\ndrabble: drabl\ndraff: draf\ndraft, draught: draft\n''dragged: dragd''\ndraggle: dragl\n''draggled: dragld''\n''dragooned: dragoond''\ndraught, draft: draft\ndread: dred\ndreadful: dredful\n''dreamed: dreamd''\n</poem>\n<poem>\nemphasize : emfasize\nemphatic : emfatic\n''employed : employd''\nempurple : empurpl\nemulsive : emulsiv\nenactive : enactiv\n''enameled, enamelled: enameld''\n''encamped : encampt''\nencircle : encircl\n''encircled : encircld''\n</poem>\n{| style=\"margin:auto\"\n|enkindle : enkindl||''faltered : falterd''\n|-\n|enough : enuf||famine : famin\n|-\n|''enravished : enravisht''||''famished : famisht''\n|-\n|''enriched : enricht''||farewell : farewel\n|-\n|enroll, enrol : enrol||''farmed : farmd''\n|-\n|''enrolled : enrold''||fascicle : fascicl\n|-\n|ensanguine : ensanguin||''fashioned : fashiond''\n|-\n|''ensealed : ensealed''||fashionable : fashionabl\n|-\n|''entailed : entaild''||''fastened : fastend''\n|-\n|entangle : entangl||''fathered : fatherd''\n|-\n|''entangled : entangld''||''fathomed : fathomd''\n|-\n|''entered : enterd''||fathomable : fathomabl\n|-\n|''entertained : entertaind''||''fattened : fattend''\n|-\n|entrance, ''v.'' : entranse||favor, favour : favor\n|-\n|''entranced : entranst''||''favored : favord''\n|-\n|''entrapped : entrapt''||favorite : favorit\n|-\n|enunciative : enunciativ||''fawned : fawnd''\n|-\n|''enveloped : envelopt''||''feared : feard''\n|-\n|''envenomed : envenomd''||feasible : feasibl\n|-\n|epaulet, epaulette : epaulet||feather : fether\n|-\n|ephemera : efemera||''feathered : fetherd''\n|-\n|ephemeral : efemeral||feathery : fethery\n|-\n|epigraph : epigraf||febrile : febril\n|-\n|epilogue : epilog||federative : federativ\n|-\n|epitaph : epitaf||feeble : feebl\n|-\n|equable : equabl||feign : fein\n|-\n|''equaled, equalled : equald''||''feigned : feind''\n|-\n|''equipped : equipt''||feminine : feminin\n|-\n|equitable : equitabl||fence : fense\n|-\n|erasable : erasabl||fermentative : fermentativ\n|-\n|ermine : ermin||fertile : fertil, -ile\n|-\n|erosive : erosiv||festive : festiv\n|}\n{| style=\"margin:auto\"\n|err: er||fetch: fech\n|-\n|''erred: erd''||''fetched: fecht''\n|-\n|eruptive: eruptiv||fevered: feverd\n|-\n|''eschewed: eschewd''||fiber, fibre: fiber\n|-\n|''established: establisht''||fibered: fiberd\n|-\n|estimable: estimabl||fibrine: fibrin\n|-\n|etch: ech||fickle: fickl\n|-\n|''etched: echt''||fiddle: fidl\n|-\n|euphemism: eufemism||''fiddled: fidld''\n|-\n|euphemistic: eufemistic||''fidgetting: fidgeting''\n|-\n|euphonic: eufonic||fierce: fierse\n|-\n|euphony: eufony||''filched: filcht''\n|-\n|euphuism: eufuism||fill: fil\n|-\n|evasive: evasiv||''filled: fild''\n|-\n|evincive: evinciv||''filliped: fillipt''\n|-\n|evitable: evitabl||''filtered: filterd''\n|-\n|evolve: evolv||''fingered: fingerd''\n|-\n|''evolved: evolvd''||''finished: finisht''\n|-\n|examine: examin||''fished: fisht''\n|-\n|''examined: examind''||fissile: fissil\n|-\n|exceptionable: exceptionabl||''fixed: fixt''\n|-\n|excessive: excessiv||fizz: fiz\n|-\n|excitable: excitabl||''fizzed: fizd''\n|-\n|exclusive: exclusiv||''flagged: flagd''\n|-\n|excretive: excretiv||''flapped: flapt''\n|-\n|excursive: excursiv||''flashed: flasht''\n|-\n|excusable: excuzabl||''flattened: flattend''\n|-\n|excuse, ''v.'': excuze||''flattered: flatterd''\n|-\n|execrable: execrabl||flavor, flavour: flavor\n|}\n{| style=\"margin:auto\"\n|executive: executiv||''flavored, flavoured: flavord''\n|-\n|exercise: exercize||''flawed: flawd''\n|-\n|exhaustible: exhaustibl||''fledged: fledgd''\n|-\n|exorcise: exorcize||''fleered: fleerd''\n|-\n|expansible: expansibl||''fleshed: flesht''\n|-\n|expansive: expansiv||'''flexible: flexibl'''\n|-\n|''expelled: expeld''||'''flexile: flexil'''\n|-\n|expensive: expensiv||''flinched: flincht''\n|}\n4\n<poem>\n''foregone: foregon''\nforehead: forhed\nforeign: foren\nforeigner: forener\n''forewarned: forewarnd''\nforgive: forgiv\nforgiveness: forgivness\n''forgone: forgon''\n''formed: formd''\nformative: formativ\nformidable: formidabl\nfosse, foss: foss\n''fostered: fosterd''\n''fouled: fould''\n''foundered: founderd''\n''foxed: foxt''\nfragile: fragil\nfreckle: freckl\n''freckled: freckld''\nfreeze: freez\n''freshened: freshend''\nfribble: fribbl\nfriend: frend\nfrieze: friez\n''frightened: frightend''\nfrill: fril\n''frilled: frild''\n''frisked: friskt''\n''frittered: fritterd''\nfrizz: friz\n''frizzed: frizd''\nfrizzle: frizl\n</poem>\n<poem>\n''frizzled: frizld''\n''frolicked: frolickt''\n'''frolicsome: frolicsum'''\n'''front: frunt'''\n''frowned: frownd''\n'''fugitive: fugitiv'''\n'''fulfill, fulfil: fulfil'''\n''fulfilled: fulfild''\n'''full: ful'''\n''fulled: fuld''\n'''fulsome: fulsum'''\n'''fumble: fumbl'''\n''fumbled: fumbld''\n''furbished: furbisht''\n''furled: furld''\n'''furlough: furlo'''\n''furloughed: furloed''\n''furnished: furnisht''\n''furthered: furtherd''\n'''furtive: furtiv'''\n'''furze: furz'''\n'''fuse: fuze'''\n'''fusible: fuzibl'''\n'''fusion: fuzion'''\n''fussed: fust''\n'''futile: futil, -ile'''\n'''fuzz: fuz'''\n\n''gabbed: gabd''\n'''gabble: gabl'''\n''gabbled: gabbld''\n'''gaff: gaf'''\n</poem>\n<poem>\ngaffle: gafl\n''gagged: gagd''\n''gained: gaind''\n''galled: galld''\ngamble: gambl\n</poem><noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{nop}}{{c|AMENDED SPELLINGS}}\n<poem>\ndemonstrative: demonstrativ\ndenominative: denominativ\ndeplorable: deplorabl\n''deployed: deployd''\n''depressed: deprest''\ndepressive: depressiv\nderisive: derisiv\nderivative: derivativ\ndescriptive: descriptiv\ndeserve: deserv\n''designed: designd''\ndesignable: designabl\ndesirable: desirabl\n''despaired: despaird''\ndespatch: despach\ndespicable: despicabl\n''despoiled: despoild''\n''destroyed: destroyd''\ndestructive: destructiv\n''detached: detacht''\n''detailed: detaild''\n''detained: detaind''\ndetective: detectiv\ndeterminable: determinabl\ndetermine: determin\n''determined: determind''\ndetersive: detersiv\ndevelop, develope: develop\n''developed: developt''\ndevisable: devizabl\ndevise: devize\n</poem>\n<poem>\ndevolve: devolv\n''devolved: devolvd''\n''dewed: dewd''\n''dialed, dialled: diald''\ndialing, dialling: dialing\ndialist, diallist: dialist\ndialogue: dialog\ndiaphanous: diafanous\ndiaphoretic: diaforetic\ndiaphragm: diafragm\ndicephalous: dicefalous\ndiffuse, ''v.'': diffuze\ndiffusible: diffuzibl\ndiffusive: diffusiv\ndigestible: digestibl\ndigraph: digraf\ndigressive: digressiv\n''dimmed: dimd''\n''diminished: diminisht''\ndiminutive: diminutiv\ndimple: dimpl\ndimpled: dimpld\ndingle: dingl\n''dinned: dind''\n''dipped: dipt''\ndirective: directiv\ndisabuse: disabuze\ndisagreeable: disagreeabl\n''disappeared: disappeard''\n''disarrayed: disarrayd''\n''disavowed: disavowd''\ndisbelieve: disbeliev\n''disbelieved: disbelievd''\n</poem>\n<poem>\n''disboweled: disboweld''\n''disburdened: disburdend''\n''disbursed: disburst''\ndiscernible: discernibl\n''discerned: discernd''\ndiscipline: disciplin\n''disclaimed: disclaimd''\ndisclose: discloze\ndisclosure: disclozure\ndiscolor: disculor\n''discolored, -oured: disculord''\ndiscomfit: discumfit\ndiscomfort: discumfort\ndiscourage: discurage\ndiscourteous: discurteous\ndiscourtesy: discurtesy\ndiscover: discuver\n''discovered: discuverd''\ndiscovery: discuvery\ndiscreditable: discreditabl\ndiscriminative: discriminativ\ndiscursive: discursiv\n''discussed: discust''\ndiscussive: discussiv\n''disdained: disdaind''\n</poem>\n<poem>\n''disembarked: disembarkt''\n''disembarrassed: disembarrast''\n''disemboweled: disemboweld''\ndisentangle: disentangl\n''disentangled: disentangld''\n''disesteemed: disesteemd''\ndisfavor, disfavour: disfavor\n''disfavored, disfavoured: disfavord''\ndisguise: disguize\n''dished: disht''\ndishearten: disharten\n''disheartened: dishartend''\n''disheveled: disheveld''\n''dishonored, dishonoured: dishonord''\n''disinterred: disinterd''\ndisjunctive: disjunctiv\ndismantle: dismantl\n''dismantled: dismantld''\n''dismembered: dismemberd''\n''dismissed: dismist''\ndismissive: dismissiv\ndispatch: dispach\n''dispelled: dispeld''\ndispensable: dispensabl\n''dispensed: dispenst''\ndispersive: dispersiv\n''displayed: displayd''\ndispleasure: displezure\n</poem>\n<poem>\ndisplosive: displosiv\n''dispossessed: dispossest''\ndisputable: disputabl\ndisreputable: disreputabl\ndissemble: dissembl\n''dissembled: dissembld''\ndissoluble: dissolubl\ndissolvable: dissolvabl\ndissolve: dissolv\n''dissolved: dissolvd''\ndissuasive: dissuasiv\ndissyllable: dissyllabl\ndistaff: distaf\n''distained: distaind''\n''distempered: distemperd''\ndistensible: distensibl\ndistill, distil: distil\n''distilled: distild''\ndistinctive: distinctiv\ndistinguishable: distinguishabl\n''distinguished: distinguisht''\ndistractive: distractiv\n''distrained: distraind''\n''distressed: distrest''\ndistributive: distributiv\n''disturbed: disturbd''\ndisuse, ''v.'': disuze\n''ditched: dicht''\ndivisible: divisibl\ndocile: docil, docile\n''docked: dockt''\n</poem>\n<poem>\ndoctrine: doctrin\ndoff: dof\n''doffed: doft''\ndoll: dol\ndolphin: dolfin\ndomicile: domicil\n''domiciled: domicild''\ndonative: donativ\ndouble: dubl, ''dubls''\n''doubled: dubld''\ndoublet: dublet\ndoubloon: dubloon\ndoubt: dout\ndoubtful: doutful\ndove: duv\n''dowered: dowerd''\ndozen: duzen\ndrabble: drabl\ndraff: draf\ndraft, draught: draft\n''dragged: dragd''\ndraggle: dragl\n''draggled: dragld''\n''dragooned: dragoond''\ndraught, draft: draft\ndread: dred\ndreadful: dredful\n''dreamed: dreamd''\n</poem>\n<poem>\n''dreamt: dremt''\n''dredged: dredgd''\n''drenched: drencht''\n''dressed: drest''\ndribble: dribl\n''dribbled: dribld''\ndriblet, dribblet: driblet\ndrill: dril\n''drilled: drild''\n''dripped: dript''\n''driven: drivn''\ndrizzle: drizl\n''drizzled: drizld''\n''dropped: dropt''\n''drowned: drownd''\n''drugged: drugd''\n''drummed: drumd''\n''ducked: duckt''\nductile: ductil\nduelist, duellist: duelist\ndull: dul, ''duls''\n''dulled: duld''\ndumb: dum\ndurable: durabl\ndutiable: dutiabl\n''dwarfed: dwarft''\ndwell: dwel\n''dwelled: dweld''\ndwindle: dwindl\n''dwindled: dwindld''\neagle: eagl\n</poem>\n<poem>\n''eared: eard''\nearl: erl\nearly: erly\nearn: ern\n''earned: ernd''\nearnest: ernest\nearnings: ernings\nearth: erth\nearthen: erthen\nearthling: erthling\nearthly: erthly\neatable: eatabl\n''eaten: eatn''\nebb: eb\n''ebbed: ebd''\neclipse: eclips\n''eclipsed: eclipst''\neclogue: eclog\n''-ed = d: -d''\n''-ed = t: -t''\nedged: edgd\neffable: effabl\neffective: effectiv\neffectual: effectual\neffrontery: effruntery\neffuse: effuze\neffusive: effusiv\negg: eg\n''egged: egd''\nelapse: elaps\n''elapsed: elapst''\nelective: electiv\n</poem>\n<poem>\nelectrifiable: electrifiabl\nelectrize, -ise: electrize\neligible: eligibl\nellipse: ellips\nelusive: elusiv\n''embarked: embarkt''\n''embarrassed: embarrast''\n''embellished: embellisht''\nembezzle: embezl\n''embezzled: embezld''\nembossed: embost\n''emboweled, embowelled: emboweld''\n''embowered: embowerd''\n''embroidered: embroiderd''\n''embroiled: embroild''\nemphasis: emfasis\nemphasize: emfasize\nemphatic: emfatic\n''employed: employd''\nempurple: empurpl\nemulsive: emulsiv\nenactive: enactiv\n''enameled, enamelled: enameld''\n''encamped: encampt''\nencircle: encircl\n''encircled: encircld''\n</poem>\n<poem>\nencompass: encumpas\n''encompassed: encumpast''\n''encountered: encounterd''\nencourage: encurage\n''encroached: encroacht''\n''encumbered: encumberd''\n''endeared: endeard''\nendeavor, endeavour: endevor\n''endeavored, endeavoured: endevord''\n''endowed: endowd''\nendurable: endurabl\nenfeeble: enfeebl\n''enfeebled: enfeebld''\nenfeoff: enfef\n''enfeoffed: enfeft''\n''engendered: engenderd''\nengine: engin\nenginery: enginry\n''engrained: engraind''\n''engulfed: engulft''\n''enjoyed: enjoyd''\nenkindle: enkindl\nenough: enuf\n''enravished: enravisht''\n''enriched: enricht''\nenroll, enrol: enrol\n''enrolled: enrold''\nensanguine: ensanguin\n''ensealed: enseald''\n''entailed: entaild''\n</poem>\n<poem>\nentangle: entangl\n''entangled: entangld''\n''entered: enterd''\n''entertained: entertaind''\nentrance, ''v.'': entranse\n''entranced: entranst''\n''entrapped: entrapt''\nenunciative: enunciativ\n''enveloped: envelopt''\n''envenomed: envenomd''\nepaulet, epaulette: epaulet\nephemera: efemera\nephemeral: efemeral\nepigraph: epigraf\nepilogue: epilog\nepitaph: epitaf\nequable: equabl\n''equaled, equalled: equald''\n''equipped: equipt''\nequitable: equitabl\nerasable: erasabl\nermine: ermin\nerosive: erosiv\nerr: er\n''erred: erd''\neruptive: eruptiv\n''eschewed: eschewd''\n''established: establisht''\nestimable: estimabl\netch: ech\n''etched: echt''\neuphemism: eufemism\n</poem>\n<poem>\neuphemistic: eufemistic\neuphonic: eufonic\neuphony: eufony\neuphuism: eufuism\nevasive: evasiv\nevincive: evinciv\nevitable: evitabl\nevolve: evolv\n''evolved: evolvd''\nexamine: examin\n''examined: examind''\nexceptionable: exceptionabl\nexcessive: excessiv\nexcitable: excitabl\nexclusive: exclusiv\nexcretive: excretiv\nexcursive: excursiv\nexcusable: excuzabl\nexcuse, ''v.'': excuze\nexecrable: execrabl\nexecutive: executiv\nexercise: exercize\nexhaustible: exhaustibl\nexorcise: exorcize\nexpansible: expansibl\nexpansive: expansiv\n''expelled: expeld''\nexpensive: expensiv\n4\n</poem>\n<poem>\nexpiable: expiabl\nexplainable: explainabl\n''explained: explaind''\nexpletive: expletiv\nexplicative: explicativ\nexplosive: explosiv\n''expressed: exprest''\nexpressive: expressiv\nexpugnable: expugnabl\nexpulsive: expulsiv\nexquisite: exquisit\nextensible: extensibl\nextensive: extensiv\n''extinguished: extinguisht''\n''extolled: extold''\nextractive: extractiv\nextricable: extricabl\neye: ey\nfactitive: factitiv\n''fagged: fagd''\n''failed: faild''\nfallible: fallibl\n''faltered: falterd''\nfamine: famin\n''famished: famisht''\nfarewell: farewel\n''farmed: farmd''\nfascicle: fascicl\n''fashioned: fashiond''\nfashionable: fashionabl\n</poem>\n<poem>\n''fastened: fastend''\n''fathered: fatherd''\n''fathomed: fathomd''\nfathomable: fathomabl\n''fattened: fattend''\nfavor, favour: favor\n''favored: favord''\nfavorite: favorit\n''fawned: fawnd''\n''feared: feard''\nfeasible: feasibl\nfeather: fether\n''feathered: fetherd''\nfeathery: fethery\nfebrile: febril\nfederative: federativ\nfeeble: feebl\nfeign: fein\n''feigned: feind''\nfeminine: feminin\nfence: fense\nfermentative: fermentativ\nfertile: fertil, -ile\nfestive: festiv\nfetch: fech\n''fetched: fecht''\nfevered: feverd\nfiber, fibre: fiber\nfibered: fiberd\nfibrine: fibrin\nfickle: fickl\nfiddle: fidl\n</poem>\n<poem>\n''fiddled: fidld''\n''fidgetting: fidgeting''\nfierce: fierse\n''filched: filcht''\nfill: fil\n''filled: fild''\n''filliped: fillipt''\n''filtered: filterd''\n''fingered: fingerd''\n''finished: finisht''\n''fished: fisht''\nfissile: fissil\n''fixed: fixt''\nfizz: fiz\n''fizzed: fizd''\n''flagged: flagd''\n''flapped: flapt''\n''flashed: flasht''\n''flattened: flattend''\n''flattered: flatterd''\nflavor, flavour: flavor\n''flavored, flavoured: flavord''\n''flawed: flawd''\n''fledged: fledgd''\n''fleered: fleerd''\n''fleshed: flesht''\nflexible: flexibl\nflexile: flexil\n''flinched: flincht''\n</poem>\n<poem>\n''flogged: flogd''\n''floored: floord''\n''floundered: flounderd''\nflourish: flurish\n''flourished: flurisht''\n''flushed: flusht''\n''flustered: flusterd''\n''fluttered: flutterd''\n''fluxed: fluxt''\nfluxible: fluxibl\n''foaled: foald''\n''foamed: foamd''\n''fobbed: fobd''\n''focused: focust''\nfoible: foibl\n''foiled: foild''\n''followed: followd''\nfondle: fondl\n''fondled: fondld''\n''fooled: foold''\n''forbade: forbad''\nforbidden: forbidn\nforcible: forcibl\n''foregone: foregon''\nforehead: forhed\nforeign: foren\nforeigner: forener\n''forewarned: forewarnd''\nforgive: forgiv\nforgiveness: forgivness\n''forgone: forgon''\n''formed: formd''\n</poem>\n<poem>\nformative: formativ\nformidable. formidabl\nfosse, foss: foss\n''fostered: fosterd''\n''fouled · fould''\n''foundered: founderd''\n''foxed: foxt''\nfragile: fragil\nfreckle: freckl\n''freckled: freckld''\nfreeze: freez\n''freshened: freshend''\nfribble: fribbl\nfriend: frend\nfrieze: friez\n''frightened: frightend''\nfrill: fril\n''frilled: frild''\n''frisked: friskt''\n''frittered: fritterd''\nfrizz: friz\n''frizzed: frizd''\nfrizzle: frizl\n''frizzled: frizld''\n''frolicked: frolickt''\nfrolicsome: frolicsum\nfront: frunt\n''frowned: frownd''\nfugitive: fugitiv\nfulfill, fulfil: fulfil\n''fulfilled: fulfild''\n</poem>\n<poem>\nfull: ful\n''fulled: fuld''\nfulsome: fulsum\nfumble: fumbl\n''fumbled: fumbld''\n''furbished: furbisht''\n''furled: furld''\nfurlough: furlo\n''furloughed: furloed''\n''furnished: furnisht''\n''furthered: furtherd''\nfurtive: furtiv\nfurze: furz\nfuse: fuze\nfusible: fuzibl\nfusion: fuzion\n''fussed: fust''\nfutile: futil, -ile\nfuzz: fuz\n''gabbed: gabd''\ngabble: gabl\n''gabbled: gabbld''\ngaff: gaf\ngaffle: gafl\n''gagged: gagd''\n''gained: gaind''\n''galled: galld''\ngamble: gambl\n</poem><noinclude><references/></noinclude>"
 }
