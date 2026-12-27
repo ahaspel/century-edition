@@ -13,6 +13,7 @@ DjVu file: the engine's Wikisource ``Page:`` addressing does not apply to this
 book, and reading pages from the scans is engine work still to be built.
 """
 from wikikit.corpora import Corpus
+from wikikit.xrefs.cues import after, before
 
 from century.rules import (caption_joined, etymology_spacing, one_citation_per_block, source_spacing,
                            verse_as_poem)
@@ -123,6 +124,8 @@ CENTURY = Corpus(
     # size.  Set small as each page is read; a caption found printed full size
     # has its {{smaller|…}} taken off at the desk.
     captions_small=True,
+    # How it refers to its own entries.
+    reference_cues=(*before("(q.v.)"), *after("see", "see also", "cf.", "compare")),
     # What the book sets that a reading misses, set wherever a page's text is
     # written (`century.rules`).
     text_rules=(verse_as_poem, caption_joined, etymology_spacing, one_citation_per_block, source_spacing),
