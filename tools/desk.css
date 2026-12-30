@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&display=swap");
 /* The Century's part of the desk (wikikit.scan.desk_site): its faces, and how
    its print sets an entry and a citation. */
 /* Greek in its own face, GFS Didot, as on the site (the files beside this
@@ -12,9 +11,22 @@
   font-weight: 700; unicode-range: U+0300-036F, U+0370-03FF, U+1F00-1FFF; }
 @font-face { font-family: "Greek Didot"; src: url(fonts/gfs-didot-bold-italic.woff2) format("woff2");
   font-weight: 700; font-style: italic; unicode-range: U+0300-036F, U+0370-03FF, U+1F00-1FFF; }
+/* The letters the Century marks (a̤ o̤ ẹ …), in Junicode, whole, from the files
+   beside this page (wikikit.scan.desk.DESK_FONTS).  Not Google's Gentium: its
+   copy has no double dot below, nor has Georgia, so the dots came from any
+   font the reader's computer had, off centre (alaemmle, 2026-12-30).  Sized
+   to stand beside Georgia: Georgia's x-height over Junicode's. */
+@font-face { font-family: "Marked"; src: url(fonts/Junicode-Regular.woff2) format("woff2");
+  font-weight: 400; font-style: normal; size-adjust: 116%; }
+@font-face { font-family: "Marked"; src: url(fonts/Junicode-Italic.woff2) format("woff2");
+  font-weight: 400; font-style: italic; size-adjust: 116%; }
+@font-face { font-family: "Marked"; src: url(fonts/Junicode-Bold.woff2) format("woff2");
+  font-weight: 700; font-style: normal; size-adjust: 116%; }
+@font-face { font-family: "Marked"; src: url(fonts/Junicode-BoldItalic.woff2) format("woff2");
+  font-weight: 700; font-style: italic; size-adjust: 116%; }
 :root {
-  --text: "Gentium Plus", "Charis SIL", "Noto Serif", "Times New Roman", serif;
-  --reader: "Greek Didot", Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif;
+  --text: "Marked", "Charis SIL", "Noto Serif", "Times New Roman", serif;
+  --reader: "Greek Didot", Georgia, "Marked", "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif;
 }
 /* An entry's first line hangs: the column's text is set in about a character
    and the headword stands out to the left of it (vol. 1 p. 60: "accessional"
