@@ -26,6 +26,10 @@ gave several citations is split after each source; a source read run in is
 set in {{right|…}}.  A citation broken by the page is one block once the
 pages are joined (`preprocess`: small type fused at the seam).
 
+The indent is the CSS's: one typed at a citation's opening ({{gap}}, where the
+desk showed none at a page's foot; alaemmle, 2026-12-30) is taken off, or the
+citation would be set in twice.  A verse's indents are its own.
+
 SOURCES IN A DEFINITION (user, 2026-10-25): a source given without a
 citation, closing a definition, is set off by two spaces, as an etymology is
 ("…signification of terms of art or the professions.  Warton.", vol. 8
@@ -338,6 +342,10 @@ def caption_joined(text: str) -> str:
     return "".join(out)
 
 
+#: an indent typed at a block's opening, not before verse
+_TYPED_INDENT = re.compile(r"^\s*(?:\{\{gap(?:\|[^{}]*)?\}\}\s*)+(?!\s*<poem>)")
+
+
 def one_citation_per_block(text: str) -> str:
     """Each prose citation in a {{smaller block}} of its own, ending in its
     source set right (module doc)."""
@@ -359,6 +367,7 @@ def one_citation_per_block(text: str) -> str:
                 start = m.end()
         pieces.append(inner[start:])
         pieces = [pieces[0]] + [p.lstrip("\n ") for p in pieces[1:]]
+        pieces = [_TYPED_INDENT.sub("", p) for p in pieces]
         out.append(text[last:i] + "\n".join(BLOCK + _source_set_right(p) + "}}" for p in pieces))
         last = i = end
     out.append(text[last:])

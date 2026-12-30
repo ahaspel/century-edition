@@ -9,6 +9,14 @@ def test_the_committed_book_is_the_century():
     assert current_corpus() is CENTURY
 
 
+def test_an_indent_typed_at_a_citations_opening_is_the_csss():
+    from century.rules import one_citation_per_block as rule
+    said = rule("{{smaller block|{{gap}}The district Nitria\n{{right|''Smith.''}}}}")
+    assert said == "{{smaller block|The district Nitria\n{{right|''Smith.''}}}}" == rule(said)
+    verse = "{{smaller block|{{gap}}<poem>{{gap}}Alas!\nMe</poem>}}"
+    assert rule(verse) == verse
+
+
 def test_every_volume_has_a_scan_and_a_page_count():
     assert sorted(IA_ITEMS) == CENTURY.volumes == list(range(1, 11))
     assert CENTURY.scan_name(10) == "willcenturydicti10whit"

@@ -36,6 +36,7 @@
 .render { padding-left: calc(16px + 1em); }
 .render .rh { margin-left: -1em; }
 .render p.entry { text-indent: -1em; }
+.render .marked { font-family: "Marked", var(--reader); }
 /* A prose citation opens with a paragraph indent, and nothing else the book
    sets small does (synonyms, notes, sub-entries: vol. 1 pp. 38, 42, 35).  A
    citation is a small block ending in its source set right — one to a block
@@ -44,5 +45,9 @@
    indent scales with the small type. */
 .render div[style*="font-size:83%"] { display: flow-root; text-indent: 0; }
 .render div[style*="font-size:83%"]:has(> div[style*="text-align:right"]:last-child) { text-indent: 1.5em; }
+/* One the page break cuts (`acrossPages()`): its opening is indented though
+   its source is on the next page, its rest is not though its source is here. */
+.render div.runs-over[style*="font-size:83%"] { text-indent: 1.5em; }
+.render div.runs-on { text-indent: 0 !important; }
 .render div[style*="font-size:83%"] > div[style*="text-align:right"]:last-child { float: right; text-indent: 0; margin-left: 1em; }
 .render div[style*="font-size:83%"] .verse { text-indent: 0; }
