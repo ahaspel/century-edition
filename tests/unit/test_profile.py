@@ -17,6 +17,14 @@ def test_an_indent_typed_at_a_citations_opening_is_the_csss():
     assert rule(verse) == verse
 
 
+def test_a_numbered_sense_opens_a_paragraph():
+    from century.rules import sense_opens_paragraph as rule
+    said = rule("'''Piros.''' '''1.''' A tribe. {{smaller|Few.}}\n'''2.''' See ''Piro''.")
+    assert "{{smaller|Few.}}\n\n'''2.''' See" in said and rule(said) == said
+    for kept in ("<poem>\n'''1.''' a\n'''2.''' b</poem>", "{{smaller block|a\n'''2.''' b}}", "a\n'''Bold''' b"):
+        assert rule(kept) == kept
+
+
 def test_every_volume_has_a_scan_and_a_page_count():
     assert sorted(IA_ITEMS) == CENTURY.volumes == list(range(1, 11))
     assert CENTURY.scan_name(10) == "willcenturydicti10whit"

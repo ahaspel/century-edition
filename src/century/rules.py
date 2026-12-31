@@ -48,6 +48,12 @@ lines are so broken is set as a poem, its source, if read run in on the last
 line, set right below it.  Only a citation: a note, a synonym paragraph or
 a sub-entry (`_NOT_PROSE`) is left to the proofreader, as is a line's indent.
 
+SENSES (alaemmle, 2026-12-31): a numbered sense opens a line, always; a bold
+number opening a line of the text opens a paragraph, so a blank line goes
+before it.  A plain line break reads as a space, and ran sense 2 on into
+sense 1 wherever sense 1 ended in small type in its line (vol. 9, Piros;
+240 places).
+
 CAPTIONS (user, 2026-11-17: joined — "That's a CSS issue, not a markup
 issue"): a caption's printed lines (the figure's name, then its key: "Hoary
 Pea (Tephrosia Virginiana). / a, the fruits.") are one text; where they
@@ -344,6 +350,22 @@ def caption_joined(text: str) -> str:
 
 #: an indent typed at a block's opening, not before verse
 _TYPED_INDENT = re.compile(r"^\s*(?:\{\{gap(?:\|[^{}]*)?\}\}\s*)+(?!\s*<poem>)")
+
+
+#: a bold sense number opening a line right under another
+_SENSE_LINE = re.compile(r"(?<=[^\n])[ \t]*\n(?='''" + SENSE_NUMBER + r"''')")
+
+
+def sense_opens_paragraph(text: str) -> str:
+    """A blank line before each numbered sense (module doc) — not inside a
+    template, a poem or a table, whose lines are its own."""
+    def spaced(m):
+        before = text[:m.start()]
+        inside = (before.count("{{") > before.count("}}")
+                  or before.count("<poem>") > before.count("</poem>")
+                  or before.count("\n{|") > before.count("\n|}"))
+        return m[0] if inside else "\n\n"
+    return _SENSE_LINE.sub(spaced, text)
 
 
 def one_citation_per_block(text: str) -> str:

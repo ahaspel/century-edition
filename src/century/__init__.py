@@ -15,7 +15,7 @@ book, and reading pages from the scans is engine work still to be built.
 from wikikit.corpora import Corpus
 from wikikit.xrefs.cues import after, before
 
-from century.rules import (caption_joined, etymology_spacing, one_citation_per_block, source_spacing,
+from century.rules import (caption_joined, etymology_spacing, one_citation_per_block, sense_opens_paragraph, source_spacing,
                            verse_as_poem)
 
 #: Volume -> its Internet Archive item.  Volume 10's identifier is spelled
@@ -128,5 +128,6 @@ CENTURY = Corpus(
     reference_cues=(*before("(q.v.)"), *after("see", "see also", "cf.", "compare")),
     # What the book sets that a reading misses, set wherever a page's text is
     # written (`century.rules`).
-    text_rules=(verse_as_poem, caption_joined, etymology_spacing, one_citation_per_block, source_spacing),
+    text_rules=(verse_as_poem, caption_joined, etymology_spacing, one_citation_per_block, source_spacing,
+                sense_opens_paragraph),
 )

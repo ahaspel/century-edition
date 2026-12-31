@@ -36,6 +36,8 @@
 .render { padding-left: calc(16px + 1em); }
 .render .rh { margin-left: -1em; }
 .render p.entry { text-indent: -1em; }
+/* A sense starts a line, with no space above it (vol. 9 p. 809, Piros). */
+.render p:has(+ p.sense) { margin-bottom: 0; }
 .render .marked { font-family: "Marked", var(--reader); }
 /* A prose citation opens with a paragraph indent, and nothing else the book
    sets small does (synonyms, notes, sub-entries: vol. 1 pp. 38, 42, 35).  A
